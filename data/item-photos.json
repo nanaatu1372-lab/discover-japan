@@ -2743,15 +2743,34 @@
    ]
   },
   "takato": {
-   "query": "Takato Castle Park cherry blossoms",
-   "file": "File:源八橋から大阪城 - Flickr - m-louis.jpg",
-   "author": "m-louis .® from Osaka, Japan",
-   "license": "CC BY-SA 2.0",
+   "query": "Takato Castle Ruins Park",
+   "file": "File:Takato Joushi Park1.jpg",
+   "author": "江戸村のとくぞう",
+   "license": "CC BY-SA 4.0",
    "local": "assets/photos/item-season-spring-7.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3A%E6%BA%90%E5%85%AB%E6%A9%8B%E3%81%8B%E3%82%89%E5%A4%A7%E9%98%AA%E5%9F%8E_-_Flickr_-_m-louis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATakato_Joushi_Park1.jpg",
    "en": "Takato Castle Park, Nagano",
    "ja": "高遠城址公園（長野県）",
-   "others": []
+   "others": [
+    "File:Takato-Joshi-Park Cherry.jpg",
+    "File:Takato Joushi Park2.jpg",
+    "File:TakatoCastle（高遠城）.JPG"
+   ]
+  },
+  "chidorigafuchi": {
+   "query": "Chidorigafuchi",
+   "file": "File:Chidorigafuchi Green Way - Tokyo, Japan - DSC06038.jpg",
+   "author": "Daderot",
+   "license": "CC0",
+   "local": "assets/photos/item-season-spring-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AChidorigafuchi_Green_Way_-_Tokyo%2C_Japan_-_DSC06038.jpg",
+   "en": "Chidorigafuchi, Tokyo",
+   "ja": "千鳥ヶ淵（東京都）",
+   "others": [
+    "File:Chidorigafuchi sakura.JPG",
+    "File:Chidorigafuchi Promenade 20130325.jpg",
+    "File:Chidorigafuchi02s3000.jpg"
+   ]
   }
  },
  "season-summer": {
@@ -3026,6 +3045,50 @@
     "File:Kenrokuen Garden, Kanazawa (53621201294).jpg",
     "File:Kenrokuen bridge.jpg",
     "File:Kenrokuen in winter 01.jpg"
+   ]
+  },
+  "ginzan": {
+   "query": "Ginzan Onsen",
+   "file": "File:Ginzan Onsen Takimi Bridge.jpg",
+   "author": "ブルーノ・プラス",
+   "license": "CC BY 4.0",
+   "local": "assets/photos/item-season-winter-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AGinzan_Onsen_Takimi_Bridge.jpg",
+   "en": "Ginzan Onsen, Yamagata",
+   "ja": "銀山温泉（山形県）",
+   "others": [
+    "File:Ginzan Onsen Ashiyu.jpg",
+    "File:Takimi-tei in Ginzan Onsen 20181006.jpg",
+    "File:Night in Ginzan Onsen town January 2022 A.jpg"
+   ]
+  },
+  "sapporo-snow": {
+   "query": "Sapporo Snow Festival 2019",
+   "file": "File:The U.S. 7th Fleet Band performs at the 70th annual Sapporo Snow Festival (46147976845)..jpg",
+   "author": "Official U.S. Navy Page from United States of America\n\nMC2 Adam K. Thomas/U.S. N",
+   "license": "Public domain",
+   "local": "assets/photos/item-season-winter-4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AThe_U.S._7th_Fleet_Band_performs_at_the_70th_annual_Sapporo_Snow_Festival_%2846147976845%29..jpg",
+   "en": "Sapporo Snow Festival, Hokkaido",
+   "ja": "さっぽろ雪まつり（北海道）",
+   "others": [
+    "File:Yosakoi Soran dance festival performers, Odori Park, Sapporo, Hokkaido, Japan.jpg",
+    "File:Snow in Hokkaido (MODIS 2019-01-31).jpg"
+   ]
+  },
+  "zao": {
+   "query": "Zao snow monsters",
+   "file": "File:Snow Monsters, Zao Onsen Ski Resort.jpg",
+   "author": "ZAO Ropeway",
+   "license": "CC BY 4.0",
+   "local": "assets/photos/item-season-winter-5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ASnow_Monsters%2C_Zao_Onsen_Ski_Resort.jpg",
+   "en": "Zao snow monsters, Yamagata",
+   "ja": "蔵王の樹氷（山形県）",
+   "others": [
+    "File:Mt. Zao snow monsters (51843581919).jpg",
+    "File:Mt. Zao snow monsters (51843220786).jpg",
+    "File:Mt. Zao snow monsters (51843220026).jpg"
    ]
   }
  }
