@@ -3,761 +3,1277 @@
   "Tempura Asakusa SAKURA": {
    "q": "tempura Japanese food",
    "en": "Tempura (example photo)",
-   "ja": "天ぷら（イメージ）"
+   "ja": "天ぷら（イメージ）",
+   "more": [
+    "tempura Japanese",
+    "Tempura"
+   ]
   },
   "Asakusa Mugitoro": {
    "q": "tororo grated yam rice",
    "en": "Mugitoro: grated yam over barley rice (example photo)",
-   "ja": "麦とろ（イメージ）"
+   "ja": "麦とろ（イメージ）",
+   "more": [
+    "tororo grated",
+    "Mugitoro: grated yam over barley rice"
+   ]
   },
   "FUGLEN ASAKUSA": {
    "q": "Asakusa street Tokyo",
    "en": "Asakusa (example photo)",
-   "ja": "浅草（イメージ）"
+   "ja": "浅草（イメージ）",
+   "more": [
+    "Asakusa street",
+    "Asakusa"
+   ]
   },
   "A Traditional Japanese Confectionery with 120 Years of History": {
    "q": "amanatto",
    "en": "Amanatto sweet beans (example photo)",
-   "ja": "甘納豆（イメージ）"
+   "ja": "甘納豆（イメージ）",
+   "more": [
+    "Amanatto sweet beans"
+   ]
   },
   "🏯 Summary of Mount Takao’s History": {
    "q": "Yakuoin Takao",
    "en": "Yakuo-in Temple, Mount Takao",
-   "ja": "高尾山薬王院"
+   "ja": "高尾山薬王院",
+   "more": [
+    "Yakuoin",
+    "Yakuo-in Temple, Mount Takao"
+   ]
   }
  },
  "sightseeing-hokkaido": {
   "Sapporo Snow Festival": {
    "q": "Sapporo Snow Festival",
    "en": "Sapporo Snow Festival",
-   "ja": "さっぽろ雪まつり"
+   "ja": "さっぽろ雪まつり",
+   "more": [
+    "Sapporo Snow"
+   ]
   },
   "YOSAKOI Soran Festival": {
    "q": "YOSAKOI Soran Festival Sapporo",
    "en": "YOSAKOI Soran Festival",
-   "ja": "YOSAKOIソーラン祭り"
+   "ja": "YOSAKOIソーラン祭り",
+   "more": [
+    "YOSAKOI Soran",
+    "YOSAKOI Soran Festival"
+   ]
   },
   "Oudon Cafe Hozuki": {
    "q": "udon noodle bowl",
    "en": "Udon (example photo)",
-   "ja": "うどん（イメージ）"
+   "ja": "うどん（イメージ）",
+   "not": [
+    "File:Udon noodle Bowl (Nongshim) 20210701 002.jpg"
+   ],
+   "more": [
+    "kake udon",
+    "kitsune udon"
+   ]
   },
   "Niseko Ramen Potera": {
    "q": "miso ramen Sapporo",
    "en": "Miso ramen (example photo)",
-   "ja": "味噌ラーメン（イメージ）"
+   "ja": "味噌ラーメン（イメージ）",
+   "more": [
+    "miso ramen",
+    "Miso ramen"
+   ]
   },
   "AFURI": {
    "q": "shio ramen",
    "en": "Shio ramen (example photo)",
-   "ja": "塩ラーメン（イメージ）"
+   "ja": "塩ラーメン（イメージ）",
+   "more": [
+    "shio"
+   ]
   },
   "Mountain Kiosk Coffee": {
    "q": "Niseko Mount Yotei",
    "en": "Mount Yotei from Niseko",
-   "ja": "ニセコから見る羊蹄山"
+   "ja": "ニセコから見る羊蹄山",
+   "more": [
+    "Niseko Mount",
+    "Mount Yotei from Niseko"
+   ]
   },
   "Hikoma Pork Restaurant & Butcher Shop Boodeli": {
    "q": "tonkatsu pork cutlet",
    "en": "Pork cutlet (example photo)",
-   "ja": "豚かつ（イメージ）"
+   "ja": "豚かつ（イメージ）",
+   "more": [
+    "tonkatsu pork",
+    "Pork cutlet"
+   ]
   },
   "Farm to Table TERRA": {
    "q": "Hokkaido vegetables farm",
    "en": "Hokkaido farm (example photo)",
-   "ja": "北海道の畑（イメージ）"
+   "ja": "北海道の畑（イメージ）",
+   "more": [
+    "Hokkaido vegetables",
+    "Hokkaido farm"
+   ]
   },
   "Steak Restaurant Gannen": {
    "q": "wagyu steak",
    "en": "Steak (example photo)",
-   "ja": "ステーキ（イメージ）"
+   "ja": "ステーキ（イメージ）",
+   "not": [
+    "File:Wagyu Steak Sandwich.jpg"
+   ],
+   "more": [
+    "beef steak Japan",
+    "teppanyaki steak"
+   ]
   },
   "Hokkaido Ski Resorts": {
    "q": "Niseko ski",
    "en": "Skiing in Niseko",
-   "ja": "ニセコのスキー"
+   "ja": "ニセコのスキー",
+   "more": [
+    "Niseko",
+    "Skiing in Niseko"
+   ]
   },
   "Noboribetsu Onse": {
    "q": "Noboribetsu Jigokudani",
    "en": "Jigokudani, Noboribetsu Onsen",
-   "ja": "登別温泉の地獄谷"
+   "ja": "登別温泉の地獄谷",
+   "more": [
+    "Noboribetsu",
+    "Jigokudani, Noboribetsu Onsen"
+   ]
   },
   "Ainu Culture": {
    "q": "Upopoy National Ainu Museum",
    "en": "Upopoy, National Ainu Museum",
-   "ja": "ウポポイ（民族共生象徴空間）"
+   "ja": "ウポポイ（民族共生象徴空間）",
+   "more": [
+    "Upopoy National",
+    "Upopoy, National Ainu Museum"
+   ]
   },
   "rokkatei": {
    "q": "Marusei butter sand",
    "en": "Rokkatei butter sandwich cookies",
-   "ja": "六花亭のマルセイバターサンド"
+   "ja": "六花亭のマルセイバターサンド",
+   "more": [
+    "Marusei butter",
+    "Rokkatei butter sandwich cookies"
+   ]
   },
   "ISHIYA": {
    "q": "Shiroi Koibito",
    "en": "Shiroi Koibito cookies",
-   "ja": "白い恋人"
+   "ja": "白い恋人",
+   "more": [
+    "Shiroi",
+    "Shiroi Koibito cookies"
+   ]
   }
  },
  "sightseeing-aichi": {
   "Hitsumabushi": {
    "q": "hitsumabushi",
    "en": "Hitsumabushi",
-   "ja": "ひつまぶし"
+   "ja": "ひつまぶし",
+   "more": []
   },
   "Miso katsu": {
    "q": "miso katsu Nagoya",
    "en": "Miso katsu",
-   "ja": "味噌かつ"
+   "ja": "味噌かつ",
+   "more": [
+    "miso katsu",
+    "Miso katsu"
+   ]
   },
   "Kishimen & tebasaki": {
    "q": "tebasaki chicken wings Nagoya",
    "en": "Tebasaki chicken wings",
-   "ja": "手羽先"
+   "ja": "手羽先",
+   "more": [
+    "tebasaki chicken",
+    "Tebasaki chicken wings"
+   ]
   },
   "Tokoname ware": {
    "q": "Tokoname ware teapot",
    "en": "Tokoname ware",
-   "ja": "常滑焼"
+   "ja": "常滑焼",
+   "more": [
+    "Tokoname ware"
+   ]
   },
   "Arimatsu shibori": {
    "q": "Arimatsu shibori",
    "en": "Arimatsu shibori",
-   "ja": "有松絞り"
+   "ja": "有松絞り",
+   "more": [
+    "Arimatsu"
+   ]
   },
   "Inuyama Castle": {
    "q": "Inuyama Castle",
    "en": "Inuyama Castle",
-   "ja": "犬山城"
+   "ja": "犬山城",
+   "more": [
+    "Inuyama"
+   ]
   },
   "Tokugawa Art Museum": {
    "q": "Tokugawa Art Museum Nagoya",
    "en": "Tokugawa Art Museum",
-   "ja": "徳川美術館"
+   "ja": "徳川美術館",
+   "more": [
+    "Tokugawa Art",
+    "Tokugawa Art Museum"
+   ]
   },
   "Toyota Commemorative Museum": {
    "q": "Toyota Commemorative Museum of Industry and Technology",
    "en": "Toyota Commemorative Museum",
-   "ja": "トヨタ産業技術記念館"
+   "ja": "トヨタ産業技術記念館",
+   "more": [
+    "Toyota Commemorative",
+    "Toyota Commemorative Museum"
+   ]
   }
  },
  "sightseeing-akita": {
   "Sato Yosuke（佐藤養助）": {
    "q": "Inaniwa udon",
    "en": "Inaniwa udon (example photo)",
-   "ja": "稲庭うどん（イメージ）"
+   "ja": "稲庭うどん（イメージ）",
+   "more": [
+    "Inaniwa"
+   ]
   },
   "Akita Kiritanpo-ya（秋田きりたんぽ屋）": {
    "q": "kiritanpo nabe",
    "en": "Kiritanpo hot pot (example photo)",
-   "ja": "きりたんぽ鍋（イメージ）"
+   "ja": "きりたんぽ鍋（イメージ）",
+   "more": [
+    "kiritanpo",
+    "Kiritanpo hot pot"
+   ]
   },
   "Suehiro Ramen Honpo（末廣ラーメン本舗）": {
    "q": "shoyu ramen",
    "en": "Soy sauce ramen (example photo)",
-   "ja": "醤油ラーメン（イメージ）"
+   "ja": "醤油ラーメン（イメージ）",
+   "more": [
+    "shoyu",
+    "Soy sauce ramen"
+   ]
   },
   "Iburigakko smoked pickles": {
    "q": "iburigakko",
    "en": "Iburigakko smoked pickles",
-   "ja": "いぶりがっこ"
+   "ja": "いぶりがっこ",
+   "more": [
+    "Iburigakko smoked pickles"
+   ]
   },
   "Akita bijin": {
    "q": "Kakunodate samurai district",
    "en": "Kakunodate, Akita",
-   "ja": "秋田・角館"
+   "ja": "秋田・角館",
+   "more": [
+    "Kakunodate samurai",
+    "Kakunodate, Akita"
+   ]
   }
  },
  "sightseeing-aomori": {
   "Aomori Nebuta Festival": {
    "q": "Aomori Nebuta Festival",
    "en": "Aomori Nebuta Festival",
-   "ja": "青森ねぶた祭"
+   "ja": "青森ねぶた祭",
+   "more": [
+    "Aomori Nebuta"
+   ]
   }
  },
  "sightseeing-chiba": {
   "Kawatoyo Honten (Narita)": {
    "q": "unadon grilled eel",
    "en": "Grilled eel over rice (example photo)",
-   "ja": "うな重（イメージ）"
+   "ja": "うな重（イメージ）",
+   "more": [
+    "unadon grilled",
+    "Grilled eel over rice"
+   ]
   },
   "Ezawa (Katsuura)": {
    "q": "Katsuura tantanmen",
    "en": "Katsuura tantanmen (example photo)",
-   "ja": "勝浦タンタンメン（イメージ）"
+   "ja": "勝浦タンタンメン（イメージ）",
+   "more": [
+    "Katsuura"
+   ]
   },
   "Tomita Shokudo (Matsudo)": {
    "q": "tsukemen",
    "en": "Tsukemen dipping noodles (example photo)",
-   "ja": "つけ麺（イメージ）"
+   "ja": "つけ麺（イメージ）",
+   "more": [
+    "Tsukemen dipping noodles"
+   ]
   },
   "Boshu uchiwa fan": {
    "q": "Boshu uchiwa",
    "en": "Boshu uchiwa fans",
-   "ja": "房州うちわ"
+   "ja": "房州うちわ",
+   "more": [
+    "Boshu",
+    "Boshu uchiwa fans"
+   ]
   },
   "Sghr glassware": {
    "q": "Japanese hand blown glass",
    "en": "Hand-blown glass (example photo)",
-   "ja": "手吹きガラス（イメージ）"
+   "ja": "手吹きガラス（イメージ）",
+   "more": [
+    "Japanese hand",
+    "Hand-blown glass"
+   ]
   },
   "Chiba peanuts": {
    "q": "peanuts in shell",
    "en": "Peanuts in the shell (example photo)",
-   "ja": "殻つき落花生（イメージ）"
+   "ja": "殻つき落花生（イメージ）",
+   "more": [
+    "peanuts in",
+    "Peanuts in the shell"
+   ]
   }
  },
  "sightseeing-fukuoka": {
   "Ichiran (Hakata)": {
    "q": "Hakata tonkotsu ramen",
    "en": "Hakata tonkotsu ramen (example photo)",
-   "ja": "博多とんこつラーメン（イメージ）"
+   "ja": "博多とんこつラーメン（イメージ）",
+   "more": [
+    "Hakata tonkotsu"
+   ]
   },
   "Ganso Hakata Mentaiju": {
    "q": "mentaiko",
    "en": "Mentaiko spicy cod roe (example photo)",
-   "ja": "明太子（イメージ）"
+   "ja": "明太子（イメージ）",
+   "more": [
+    "Mentaiko spicy cod roe"
+   ]
   },
   "Chikae (Tenjin)": {
    "q": "Japanese sashimi platter",
    "en": "Sashimi (example photo)",
-   "ja": "刺身（イメージ）"
+   "ja": "刺身（イメージ）",
+   "more": [
+    "Japanese sashimi",
+    "Sashimi"
+   ]
   },
   "Hakata-ori textile": {
    "q": "Hakata-ori",
    "en": "Hakata-ori textile",
-   "ja": "博多織"
+   "ja": "博多織",
+   "more": [
+    "Hakata-ori textile"
+   ]
   },
   "Agano ware": {
    "q": "Agano ware",
    "en": "Agano ware",
-   "ja": "上野焼"
+   "ja": "上野焼",
+   "more": [
+    "Agano"
+   ]
   },
   "Hakata doll": {
    "q": "Hakata doll",
    "en": "Hakata doll",
-   "ja": "博多人形"
+   "ja": "博多人形",
+   "more": [
+    "Hakata"
+   ]
   }
  },
  "sightseeing-fukushima": {
   "Bannai Shokudo（坂内食堂）": {
    "q": "Kitakata ramen",
    "en": "Kitakata ramen (example photo)",
-   "ja": "喜多方ラーメン（イメージ）"
+   "ja": "喜多方ラーメン（イメージ）",
+   "more": [
+    "Kitakata"
+   ]
   },
   "Takino（田季野）": {
    "q": "wappa meshi",
    "en": "Wappa-meshi (example photo)",
-   "ja": "わっぱめし（イメージ）"
+   "ja": "わっぱめし（イメージ）",
+   "more": [
+    "wappa",
+    "Wappa-meshi"
+   ]
   },
   "Marusei Orchard（まるせい果樹園）": {
    "q": "peach orchard Fukushima",
    "en": "Peach orchard (example photo)",
-   "ja": "桃畑（イメージ）"
+   "ja": "桃畑（イメージ）",
+   "more": [
+    "peach orchard",
+    "Peach orchard"
+   ]
   },
   "Kitakata ramen set": {
    "q": "Kitakata ramen shop",
    "en": "Kitakata ramen",
-   "ja": "喜多方ラーメン"
+   "ja": "喜多方ラーメン",
+   "more": [
+    "Kitakata ramen"
+   ]
   },
   "Aizu kozuyu soup": {
    "q": "kozuyu",
    "en": "Kozuyu soup",
-   "ja": "こづゆ"
+   "ja": "こづゆ",
+   "more": [
+    "Kozuyu soup"
+   ]
   },
   "Fukushima peaches": {
    "q": "peach fruit Japan",
    "en": "Peaches (example photo)",
-   "ja": "桃（イメージ）"
+   "ja": "桃（イメージ）",
+   "more": [
+    "peach fruit",
+    "Peaches"
+   ]
   }
  },
  "sightseeing-gifu": {
   "Hidagyu Maruaki": {
    "q": "Hida beef",
    "en": "Hida beef (example photo)",
-   "ja": "飛騨牛（イメージ）"
+   "ja": "飛騨牛（イメージ）",
+   "more": [
+    "Hida"
+   ]
   },
   "Menya Shirakawa": {
    "q": "Takayama ramen",
    "en": "Takayama ramen (example photo)",
-   "ja": "高山ラーメン（イメージ）"
+   "ja": "高山ラーメン（イメージ）",
+   "more": [
+    "Takayama"
+   ]
   },
   "Kotte Gyu": {
    "q": "Hida beef sushi",
    "en": "Hida beef sushi (example photo)",
-   "ja": "飛騨牛のにぎり（イメージ）"
+   "ja": "飛騨牛のにぎり（イメージ）",
+   "more": [
+    "Hida beef"
+   ]
   },
   "Mino washi paper": {
    "q": "Mino washi",
    "en": "Mino washi paper",
-   "ja": "美濃和紙"
+   "ja": "美濃和紙",
+   "more": [
+    "Mino",
+    "Mino washi paper"
+   ]
   },
   "Seki knives": {
    "q": "Seki Gifu knife",
    "en": "Seki knives",
-   "ja": "関の刃物"
+   "ja": "関の刃物",
+   "more": [
+    "Seki Gifu",
+    "Seki knives"
+   ]
   },
   "Gifu Castle & the Nagara River": {
    "q": "Gifu Castle",
    "en": "Gifu Castle",
-   "ja": "岐阜城"
+   "ja": "岐阜城",
+   "more": [
+    "Gifu"
+   ]
   }
  },
  "sightseeing-gunma": {
   "Osawaya（大澤屋）": {
    "q": "Mizusawa udon",
    "en": "Mizusawa udon (example photo)",
-   "ja": "水沢うどん（イメージ）"
+   "ja": "水沢うどん（イメージ）",
+   "more": [
+    "Mizusawa"
+   ]
   },
   "Chuji Chaya（忠治茶屋）": {
    "q": "yakimanju Gunma",
    "en": "Yakimanju (example photo)",
-   "ja": "焼きまんじゅう（イメージ）"
+   "ja": "焼きまんじゅう（イメージ）",
+   "more": [
+    "yakimanju",
+    "Yakimanju"
+   ]
   },
   "Daimonya（大門屋）": {
    "q": "Takasaki daruma",
    "en": "Takasaki daruma (example photo)",
-   "ja": "高崎だるま（イメージ）"
+   "ja": "高崎だるま（イメージ）",
+   "more": [
+    "Takasaki"
+   ]
   },
   "Mizusawa udon": {
    "q": "Mizusawa udon Ikaho",
    "en": "Mizusawa udon",
-   "ja": "水沢うどん"
+   "ja": "水沢うどん",
+   "more": [
+    "Mizusawa udon"
+   ]
   },
   "Takasaki daruma": {
    "q": "Shorinzan Daruma temple",
    "en": "Daruma dolls at Shorinzan",
-   "ja": "少林山達磨寺のだるま"
+   "ja": "少林山達磨寺のだるま",
+   "more": [
+    "Shorinzan Daruma",
+    "Daruma dolls at Shorinzan"
+   ]
   },
   "Yakimanju & konnyaku": {
    "q": "konnyaku",
    "en": "Konnyaku (example photo)",
-   "ja": "こんにゃく（イメージ）"
+   "ja": "こんにゃく（イメージ）",
+   "more": []
   }
  },
  "sightseeing-ibaraki": {
   "Tengu Natto（てんぐ納豆）": {
    "q": "wara natto straw",
    "en": "Straw-wrapped natto (example photo)",
-   "ja": "わら納豆（イメージ）"
+   "ja": "わら納豆（イメージ）",
+   "more": [
+    "wara natto",
+    "Straw-wrapped natto"
+   ]
   },
   "Sudaann（寿多庵）": {
    "q": "anko nabe anglerfish",
    "en": "Anglerfish hot pot (example photo)",
-   "ja": "あんこう鍋（イメージ）"
+   "ja": "あんこう鍋（イメージ）",
+   "more": [
+    "anko nabe",
+    "Anglerfish hot pot"
+   ]
   },
   "Hitachino（常陸野）": {
    "q": "sukiyaki",
    "en": "Sukiyaki (example photo)",
-   "ja": "すき焼き（イメージ）"
+   "ja": "すき焼き（イメージ）",
+   "more": []
   },
   "Mito natto": {
    "q": "natto",
    "en": "Natto (example photo)",
-   "ja": "納豆（イメージ）"
+   "ja": "納豆（イメージ）",
+   "more": []
   },
   "Anko nabe set": {
    "q": "anglerfish Oarai",
    "en": "Anglerfish (example photo)",
-   "ja": "あんこう（イメージ）"
+   "ja": "あんこう（イメージ）",
+   "more": [
+    "anglerfish",
+    "Anglerfish"
+   ]
   },
   "Hitachi beef": {
    "q": "wagyu marbled beef",
    "en": "Wagyu (example photo)",
-   "ja": "和牛（イメージ）"
+   "ja": "和牛（イメージ）",
+   "more": [
+    "wagyu marbled",
+    "Wagyu"
+   ]
   }
  },
  "sightseeing-iwate": {
   "Azumaya（東家）": {
    "q": "wanko soba",
    "en": "Wanko soba (example photo)",
-   "ja": "わんこそば（イメージ）"
+   "ja": "わんこそば（イメージ）",
+   "more": [
+    "wanko"
+   ]
   },
   "Pyonpyonsya（ぴょんぴょん舎）": {
    "q": "Morioka reimen",
    "en": "Morioka reimen (example photo)",
-   "ja": "盛岡冷麺（イメージ）"
+   "ja": "盛岡冷麺（イメージ）",
+   "more": [
+    "Morioka"
+   ]
   },
   "Seirokaku（盛楼閣）": {
    "q": "yakiniku",
    "en": "Yakiniku (example photo)",
-   "ja": "焼肉（イメージ）"
+   "ja": "焼肉（イメージ）",
+   "more": []
   },
   "Kamome no Tamago sweets": {
    "q": "Kamome no Tamago",
    "en": "Kamome no Tamago sweets",
-   "ja": "かもめの玉子"
+   "ja": "かもめの玉子",
+   "more": [
+    "Kamome no",
+    "Kamome no Tamago sweets"
+   ]
   },
   "Morioka reimen set": {
    "q": "reimen cold noodles",
    "en": "Cold noodles (example photo)",
-   "ja": "冷麺（イメージ）"
+   "ja": "冷麺（イメージ）",
+   "more": [
+    "reimen cold",
+    "Cold noodles"
+   ]
   },
   "Nambu ironware teapot": {
    "q": "Nambu tekki",
    "en": "Nambu ironware",
-   "ja": "南部鉄器"
+   "ja": "南部鉄器",
+   "more": [
+    "Nambu",
+    "Nambu ironware"
+   ]
   }
  },
  "sightseeing-kanagawa": {
   "Kiyoken (Yokohama)": {
    "q": "shumai Kiyoken",
    "en": "Shumai (example photo)",
-   "ja": "シウマイ（イメージ）"
+   "ja": "シウマイ（イメージ）",
+   "more": [
+    "shumai",
+    "Shumai"
+   ]
   },
   "Matsubara-an (Kamakura)": {
    "q": "zaru soba",
    "en": "Soba (example photo)",
-   "ja": "そば（イメージ）"
+   "ja": "そば（イメージ）",
+   "more": [
+    "zaru",
+    "Soba"
+   ]
   },
   "Daruma (Odawara)": {
    "q": "tempura",
    "en": "Tempura (example photo)",
-   "ja": "天ぷら（イメージ）"
+   "ja": "天ぷら（イメージ）",
+   "more": []
   },
   "Hakone yosegi puzzle box": {
    "q": "Hakone yosegi",
    "en": "Hakone yosegi marquetry",
-   "ja": "箱根寄木細工"
+   "ja": "箱根寄木細工",
+   "more": [
+    "Hakone",
+    "Hakone yosegi marquetry"
+   ]
   },
   "Kamakura-bori lacquerware": {
    "q": "Kamakura-bori",
    "en": "Kamakura-bori",
-   "ja": "鎌倉彫"
+   "ja": "鎌倉彫",
+   "more": []
   },
   "Suzuhiro kamaboko": {
    "q": "kamaboko",
    "en": "Kamaboko fish cake (example photo)",
-   "ja": "かまぼこ（イメージ）"
+   "ja": "かまぼこ（イメージ）",
+   "not": [
+    "File:Kamaboko shop by macglee in Nishiki Ichiba, Kyoto.jpg"
+   ],
+   "more": [
+    "kamaboko fish cake",
+    "Odawara kamaboko"
+   ]
   }
  },
  "sightseeing-miyagi": {
   "Rikyu（利久）": {
    "q": "gyutan Sendai",
    "en": "Sendai gyutan (example photo)",
-   "ja": "仙台牛たん（イメージ）"
+   "ja": "仙台牛たん（イメージ）",
+   "more": [
+    "gyutan",
+    "Sendai gyutan"
+   ]
   },
   "Shiogama Sushitetsu（塩釜すし哲）": {
    "q": "nigiri sushi",
    "en": "Sushi (example photo)",
-   "ja": "寿司（イメージ）"
+   "ja": "寿司（イメージ）",
+   "more": [
+    "nigiri",
+    "Sushi"
+   ]
   },
   "Zunda Saryo（ずんだ茶寮）": {
    "q": "zunda mochi",
    "en": "Zunda mochi (example photo)",
-   "ja": "ずんだ餅（イメージ）"
+   "ja": "ずんだ餅（イメージ）",
+   "more": [
+    "zunda"
+   ]
   },
   "Sendai gyutan set": {
    "q": "gyutan grilled beef tongue",
    "en": "Grilled beef tongue (example photo)",
-   "ja": "牛たん焼き（イメージ）"
+   "ja": "牛たん焼き（イメージ）",
+   "more": [
+    "gyutan grilled",
+    "Grilled beef tongue"
+   ]
   },
   "Shiogama tuna": {
    "q": "Shiogama fish market",
    "en": "Shiogama (example photo)",
-   "ja": "塩釜（イメージ）"
+   "ja": "塩釜（イメージ）",
+   "more": [
+    "Shiogama fish",
+    "Shiogama"
+   ]
   }
  },
  "sightseeing-nagano": {
   "Uzuraya": {
    "q": "Togakushi soba",
    "en": "Togakushi soba (example photo)",
-   "ja": "戸隠そば（イメージ）"
+   "ja": "戸隠そば（イメージ）",
+   "more": [
+    "Togakushi"
+   ]
   },
   "Teuchi Soba Momo": {
    "q": "soba noodles",
    "en": "Soba (example photo)",
-   "ja": "そば（イメージ）"
+   "ja": "そば（イメージ）",
+   "more": [
+    "soba",
+    "Soba"
+   ]
   },
   "Irohado": {
    "q": "oyaki Nagano",
    "en": "Oyaki (example photo)",
-   "ja": "おやき（イメージ）"
+   "ja": "おやき（イメージ）",
+   "more": [
+    "oyaki",
+    "Oyaki"
+   ]
   },
   "Yawataya Isogoro shichimi": {
    "q": "shichimi togarashi",
    "en": "Shichimi spice (example photo)",
-   "ja": "七味（イメージ）"
+   "ja": "七味（イメージ）",
+   "more": [
+    "shichimi",
+    "Shichimi spice"
+   ]
   },
   "Iida mizuhiki": {
    "q": "mizuhiki",
    "en": "Mizuhiki (example photo)",
-   "ja": "水引（イメージ）"
+   "ja": "水引（イメージ）",
+   "more": []
   },
   "Zenko-ji Temple": {
    "q": "Zenkoji",
    "en": "Zenko-ji Temple",
-   "ja": "善光寺"
+   "ja": "善光寺",
+   "more": [
+    "Zenko-ji Temple"
+   ]
   },
   "Jigokudani Snow Monkey Park": {
    "q": "Jigokudani snow monkey",
    "en": "Snow monkeys at Jigokudani",
-   "ja": "地獄谷のスノーモンキー"
+   "ja": "地獄谷のスノーモンキー",
+   "more": [
+    "Jigokudani snow",
+    "Snow monkeys at Jigokudani"
+   ]
   },
   "Narai-juku & the Kiso valley": {
    "q": "Narai-juku",
    "en": "Narai-juku",
-   "ja": "奈良井宿"
+   "ja": "奈良井宿",
+   "more": []
   }
  },
  "sightseeing-niigata": {
   "Kojimaya (Tokamachi)": {
    "q": "hegi soba",
    "en": "Hegi soba (example photo)",
-   "ja": "へぎそば（イメージ）"
+   "ja": "へぎそば（イメージ）",
+   "more": [
+    "hegi"
+   ]
   },
   "Koshu Hanten (Tsubame)": {
    "q": "Tsubame Sanjo ramen",
    "en": "Tsubame-Sanjo ramen (example photo)",
-   "ja": "燕三条ラーメン（イメージ）"
+   "ja": "燕三条ラーメン（イメージ）",
+   "more": [
+    "Tsubame Sanjo",
+    "Tsubame-Sanjo ramen"
+   ]
   },
   "Bandai Bus Center curry (Niigata City)": {
    "q": "Japanese curry rice",
    "en": "Japanese curry (example photo)",
-   "ja": "カレーライス（イメージ）"
+   "ja": "カレーライス（イメージ）",
+   "more": [
+    "Japanese curry"
+   ]
   },
   "SUWADA nail clippers": {
    "q": "Tsubame Sanjo metalwork",
    "en": "Tsubame-Sanjo metalwork (example photo)",
-   "ja": "燕三条の金属加工（イメージ）"
+   "ja": "燕三条の金属加工（イメージ）",
+   "more": [
+    "Tsubame Sanjo",
+    "Tsubame-Sanjo metalwork"
+   ]
   },
   "Gyokusendo copperware": {
    "q": "tsuiki copper",
    "en": "Hammered copperware (example photo)",
-   "ja": "鎚起銅器（イメージ）"
+   "ja": "鎚起銅器（イメージ）",
+   "more": [
+    "tsuiki",
+    "Hammered copperware"
+   ]
   },
   "Tojiro kitchen knife": {
    "q": "Japanese kitchen knife gyuto",
    "en": "Japanese chef's knife (example photo)",
-   "ja": "包丁（イメージ）"
+   "ja": "包丁（イメージ）",
+   "more": [
+    "Japanese kitchen",
+    "Japanese chef's knife"
+   ]
   }
  },
  "sightseeing-saitama": {
   "Kameya (亀屋)": {
    "q": "dorayaki",
    "en": "Dorayaki (example photo)",
-   "ja": "どら焼き（イメージ）"
+   "ja": "どら焼き（イメージ）",
+   "more": []
   },
   "Unagi Masuya (満寿家)": {
    "q": "unaju eel",
    "en": "Grilled eel (example photo)",
-   "ja": "うな重（イメージ）"
+   "ja": "うな重（イメージ）",
+   "more": [
+    "unaju",
+    "Grilled eel"
+   ]
   },
   "Tougyoku (東玉)": {
    "q": "hina dolls",
    "en": "Hina dolls (example photo)",
-   "ja": "ひな人形（イメージ）"
+   "ja": "ひな人形（イメージ）",
+   "more": [
+    "hina"
+   ]
   },
   "Iwatsuki hina dolls": {
    "q": "Iwatsuki doll",
    "en": "Iwatsuki dolls",
-   "ja": "岩槻人形"
+   "ja": "岩槻人形",
+   "not": [
+    "File:Iwatsukiningyo.jpg"
+   ],
+   "more": [
+    "hina ningyo",
+    "hinamatsuri dolls"
+   ]
   },
   "Kawagoe sweet-potato sweets": {
    "q": "Kawagoe sweet potato",
    "en": "Kawagoe sweet potato",
-   "ja": "川越のさつまいも"
+   "ja": "川越のさつまいも",
+   "more": [
+    "Kawagoe sweet"
+   ]
   },
   "Sayama tea": {
    "q": "Sayama tea field",
    "en": "Sayama tea fields",
-   "ja": "狭山茶の茶畑"
+   "ja": "狭山茶の茶畑",
+   "more": [
+    "Sayama tea",
+    "Sayama tea fields"
+   ]
   }
  },
  "sightseeing-shizuoka": {
   "Sawayaka (さわやか)": {
    "q": "hamburg steak Japanese",
    "en": "Hamburg steak (example photo)",
-   "ja": "ハンバーグ（イメージ）"
+   "ja": "ハンバーグ（イメージ）",
+   "more": [
+    "hamburg steak",
+    "Hamburg steak"
+   ]
   },
   "Chojiya (丁子屋)": {
    "q": "Chojiya Mariko",
    "en": "Chojiya, Mariko-juku",
-   "ja": "丁子屋（丸子宿）"
+   "ja": "丁子屋（丸子宿）",
+   "more": [
+    "Chojiya",
+    "Chojiya, Mariko-juku"
+   ]
   },
   "Umibozu (海ぼうず)": {
    "q": "Shizuoka oden",
    "en": "Shizuoka oden (example photo)",
-   "ja": "静岡おでん（イメージ）"
+   "ja": "静岡おでん（イメージ）",
+   "more": [
+    "Shizuoka"
+   ]
   },
   "Mariko tea & Shizuoka tea": {
    "q": "Shizuoka tea plantation",
    "en": "Tea fields in Shizuoka",
-   "ja": "静岡の茶畑"
+   "ja": "静岡の茶畑",
+   "more": [
+    "Shizuoka tea",
+    "Tea fields in Shizuoka"
+   ]
   },
   "Suruga bamboo lattice craft": {
    "q": "bamboo craft Japan",
    "en": "Bamboo craft (example photo)",
-   "ja": "竹細工（イメージ）"
+   "ja": "竹細工（イメージ）",
+   "not": [
+    "File:Basket Weaver in Japan (1915 by Elstner Hilton).jpg"
+   ],
+   "more": [
+    "Suruga bamboo",
+    "Japanese bamboo basket"
+   ]
   },
   "Miho no Matsubara": {
    "q": "Miho no Matsubara",
    "en": "Miho no Matsubara",
-   "ja": "三保松原"
+   "ja": "三保松原",
+   "more": [
+    "Miho no"
+   ]
   },
   "Aoba Oden Street": {
    "q": "oden Japanese",
    "en": "Oden (example photo)",
-   "ja": "おでん（イメージ）"
+   "ja": "おでん（イメージ）",
+   "more": [
+    "oden",
+    "Oden"
+   ]
   }
  },
  "sightseeing-tochigi": {
   "Utsunomiya Minmin（みんみん）": {
    "q": "Utsunomiya gyoza",
    "en": "Utsunomiya gyoza (example photo)",
-   "ja": "宇都宮餃子（イメージ）"
+   "ja": "宇都宮餃子（イメージ）",
+   "more": [
+    "Utsunomiya"
+   ]
   },
   "Tsukamoto（つかもと）": {
    "q": "Mashiko ware",
    "en": "Mashiko pottery (example photo)",
-   "ja": "益子焼（イメージ）"
+   "ja": "益子焼（イメージ）",
+   "more": [
+    "Mashiko",
+    "Mashiko pottery"
+   ]
   },
   "Nikko Yuba Fujiya（ふじや）": {
    "q": "yuba",
    "en": "Yuba (example photo)",
-   "ja": "湯波（イメージ）"
+   "ja": "湯波（イメージ）",
+   "more": []
   },
   "Mashiko pottery": {
    "q": "Mashiko pottery fair",
    "en": "Mashiko pottery",
-   "ja": "益子焼"
+   "ja": "益子焼",
+   "more": [
+    "Mashiko pottery"
+   ]
   },
   "Utsunomiya gyoza": {
    "q": "gyoza dumplings",
    "en": "Gyoza (example photo)",
-   "ja": "餃子（イメージ）"
+   "ja": "餃子（イメージ）",
+   "more": [
+    "gyoza",
+    "Gyoza"
+   ]
   },
   "Tochiotome strawberry sweets": {
    "q": "Tochiotome strawberry",
    "en": "Tochiotome strawberries",
-   "ja": "とちおとめ"
+   "ja": "とちおとめ",
+   "more": [
+    "Tochiotome",
+    "Tochiotome strawberries"
+   ]
   }
  },
  "sightseeing-yamagata": {
   "Tokiwa（登起波）": {
    "q": "Yonezawa beef",
    "en": "Yonezawa beef (example photo)",
-   "ja": "米沢牛（イメージ）"
+   "ja": "米沢牛（イメージ）",
+   "more": [
+    "Yonezawa"
+   ]
   },
   "Shojiya（庄司屋）": {
    "q": "ita soba Yamagata",
    "en": "Ita-soba (example photo)",
-   "ja": "板そば（イメージ）"
+   "ja": "板そば（イメージ）",
+   "more": [
+    "ita soba",
+    "Ita-soba"
+   ]
   },
   "Sakaeya Honten（栄屋本店）": {
    "q": "hiyashi ramen Yamagata",
    "en": "Cold ramen (example photo)",
-   "ja": "冷やしラーメン（イメージ）"
+   "ja": "冷やしラーメン（イメージ）",
+   "more": [
+    "hiyashi ramen",
+    "Cold ramen"
+   ]
   },
   "Yonezawa beef": {
    "q": "sukiyaki beef",
    "en": "Sukiyaki (example photo)",
-   "ja": "すき焼き（イメージ）"
+   "ja": "すき焼き（イメージ）",
+   "more": [
+    "sukiyaki",
+    "Sukiyaki"
+   ]
   },
   "Yamagata soba noodles": {
    "q": "soba buckwheat noodles",
    "en": "Soba (example photo)",
-   "ja": "そば（イメージ）"
+   "ja": "そば（イメージ）",
+   "more": [
+    "soba buckwheat",
+    "Soba"
+   ]
   },
   "Hiyashi ramen set": {
    "q": "Yamadera",
    "en": "Yamadera, Yamagata",
-   "ja": "山形の山寺"
+   "ja": "山形の山寺",
+   "more": [
+    "Yamadera, Yamagata"
+   ]
   }
  },
  "autumn-leaves": {
   "Kyoto – Tofuku-ji Temple and Arashiyama": {
    "q": "Tofukuji autumn",
    "en": "Tofuku-ji, Kyoto",
-   "ja": "京都・東福寺"
+   "ja": "京都・東福寺",
+   "more": [
+    "Tofukuji",
+    "Tofuku-ji, Kyoto"
+   ]
   },
   "Tochigi – Nikko": {
    "q": "Nikko autumn leaves",
    "en": "Nikko in autumn",
-   "ja": "秋の日光"
+   "ja": "秋の日光",
+   "more": [
+    "Nikko autumn",
+    "Nikko in autumn"
+   ]
   },
   "Hokkaido – Daisetsuzan National Park": {
    "q": "Daisetsuzan autumn",
    "en": "Daisetsuzan in autumn",
-   "ja": "秋の大雪山"
+   "ja": "秋の大雪山",
+   "more": [
+    "Daisetsuzan",
+    "Daisetsuzan in autumn"
+   ]
   },
   "Nara – Nara Park": {
    "q": "Nara Park autumn deer",
    "en": "Nara Park in autumn",
-   "ja": "秋の奈良公園"
+   "ja": "秋の奈良公園",
+   "more": [
+    "Nara Park",
+    "Nara Park in autumn"
+   ]
   },
   "Aomori – Oirase Gorge": {
    "q": "Oirase autumn",
    "en": "Oirase Gorge in autumn",
-   "ja": "秋の奥入瀬渓流"
+   "ja": "秋の奥入瀬渓流",
+   "more": [
+    "Oirase",
+    "Oirase Gorge in autumn"
+   ]
   },
   "Nagano – Kamikochi": {
    "q": "Kamikochi autumn",
    "en": "Kamikochi in autumn",
-   "ja": "秋の上高地"
+   "ja": "秋の上高地",
+   "more": [
+    "Kamikochi",
+    "Kamikochi in autumn"
+   ]
   }
  },
  "cherry-blossoms": {
   "Kyoto – Philosopher's Path and Maruyama Park": {
    "q": "Philosopher's Walk cherry blossoms",
    "en": "Philosopher's Path in spring",
-   "ja": "春の哲学の道"
+   "ja": "春の哲学の道",
+   "more": [
+    "Philosopher's Walk",
+    "Philosopher's Path in spring"
+   ]
   },
   "Tokyo – Ueno Park and the Meguro River": {
    "q": "Meguro River cherry blossoms",
    "en": "Meguro River cherry blossoms",
-   "ja": "目黒川の桜"
+   "ja": "目黒川の桜",
+   "more": [
+    "Meguro River"
+   ]
   },
   "Aomori – Hirosaki Castle Park": {
    "q": "Hirosaki Castle cherry blossoms",
    "en": "Hirosaki Castle cherry blossoms",
-   "ja": "弘前城の桜"
+   "ja": "弘前城の桜",
+   "more": [
+    "Hirosaki Castle"
+   ]
   },
   "Nara – Mount Yoshino": {
-   "q": "Yoshino cherry blossoms",
+   "q": "Yoshinoyama cherry blossoms",
    "en": "Mount Yoshino in spring",
-   "ja": "春の吉野山"
+   "ja": "春の吉野山",
+   "not": [
+    "File:Cherry blossoms (Somei Yoshino), Nagai Botanical Garden, April 2026 -1488.jpg"
+   ],
+   "more": [
+    "Mount Yoshino sakura",
+    "Yoshinoyama"
+   ]
   },
   "Hyogo – Himeji Castle": {
    "q": "Himeji Castle cherry blossoms",
    "en": "Himeji Castle in spring",
-   "ja": "春の姫路城"
+   "ja": "春の姫路城",
+   "not": [
+    "File:Himeji Castle Cherry Blossoms.jpg"
+   ],
+   "more": [
+    "Himeji Castle sakura",
+    "Himeji Castle spring"
+   ]
   },
   "Fukuoka – Maizuru Park": {
    "q": "Maizuru Park Fukuoka cherry",
    "en": "Maizuru Park in spring",
-   "ja": "春の舞鶴公園"
+   "ja": "春の舞鶴公園",
+   "more": [
+    "Maizuru Park",
+    "Maizuru Park in spring"
+   ]
   }
  },
  "snow-winter": {
   "Hokkaido – Sapporo Snow Festival and Niseko skiing": {
    "q": "Sapporo Snow Festival sculpture",
    "en": "Sapporo Snow Festival",
-   "ja": "さっぽろ雪まつり"
+   "ja": "さっぽろ雪まつり",
+   "more": [
+    "Sapporo Snow",
+    "Sapporo Snow Festival"
+   ]
   },
   "Nagano – Hakuba skiing and Jigokudani snow monkeys": {
    "q": "Hakuba ski",
    "en": "Hakuba in winter",
-   "ja": "冬の白馬"
+   "ja": "冬の白馬",
+   "more": [
+    "Hakuba",
+    "Hakuba in winter"
+   ]
   },
   "Niigata – Yuzawa skiing and onsen": {
    "q": "Echigo-Yuzawa snow",
    "en": "Echigo-Yuzawa in winter",
-   "ja": "冬の越後湯沢"
+   "ja": "冬の越後湯沢",
+   "more": [
+    "Echigo-Yuzawa",
+    "Echigo-Yuzawa in winter"
+   ]
   },
   "Aomori – Hirosaki Castle snow lanterns": {
    "q": "Hirosaki Castle snow lantern festival",
    "en": "Hirosaki Castle snow lanterns",
-   "ja": "弘前城雪燈籠まつり"
+   "ja": "弘前城雪燈籠まつり",
+   "more": [
+    "Hirosaki Castle",
+    "Hirosaki Castle snow lanterns"
+   ]
   },
   "Yamagata – Ginzan Onsen": {
    "q": "Ginzan Onsen snow",
    "en": "Ginzan Onsen in snow",
-   "ja": "雪の銀山温泉"
+   "ja": "雪の銀山温泉",
+   "more": [
+    "Ginzan Onsen",
+    "Ginzan Onsen in snow"
+   ]
   },
   "Gunma – Kusatsu Onsen": {
    "q": "Kusatsu Onsen yubatake winter",
    "en": "Kusatsu Onsen",
-   "ja": "草津温泉"
+   "ja": "草津温泉",
+   "more": [
+    "Kusatsu Onsen"
+   ]
   }
  }
 }

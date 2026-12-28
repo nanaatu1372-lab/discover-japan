@@ -20,7 +20,7 @@ OUT = os.path.join(ROOT, "data", "item-photos.json")
 PHOTO_DIR = os.path.join(ROOT, "assets", "photos")
 API = "https://commons.wikimedia.org/w/api.php"
 UA = "DiscoverJapanSite/1.0 (https://github.com/nanaatu1372-lab/discover-japan)"
-OK_LICENSE = re.compile(r"^(cc0|public domain|pd|cc by(-sa)? \d(\.\d)?( [a-z]+)?)", re.I)
+OK_LICENSE = re.compile(r"^(cc0|cc-zero|public domain|pd\b|pd-|cc[- ]by([- ]sa)?[- ]\d(\.\d)?)", re.I)
 BAD_TITLE = re.compile(r"logo|map|diagram|flag|emblem|icon|chart|sign\b|menu", re.I)
 
 
@@ -56,8 +56,8 @@ def info_from_pages(pages):
     return sorted(out, key=lambda x: x["index"])
 
 
-def acceptable(c, used):
-    return (c["mime"] == "image/jpeg" and c["width"] >= 800 and c["height"] >= 500
+def acceptable(c, used, skip=()):
+    return (c["file"] not in skip and c["mime"] == "image/jpeg" and c["width"] >= 800 and c["height"] >= 500
             and OK_LICENSE.match(c["license"] or "") and not BAD_TITLE.search(c["file"])
             and not c["restrictions"] and c["file"] not in used and c["thumb"])
 
@@ -100,17 +100,26 @@ def main():
             old = page.get(item)
             want_file = q.get("file")
             if old and old.get("query") == q["q"] and (not want_file or old.get("file") == want_file) \
+                    and old.get("file") not in set(q.get("not", [])) \
                     and old.get("local") == local and os.path.exists(os.path.join(ROOT, local)):
                 used.add(old["file"])
                 continue
-            try:
-                cands = by_file(want_file) if want_file else search(q["q"])
-            except Exception as e:
-                print("search failed:", slug, item, e)
-                continue
-            pick = next((c for c in cands if want_file or acceptable(c, used)), None)
+            skip = set(q.get("not", []))
+            cands = []
+            pick = None
+            for query in ([want_file] if want_file else [q["q"]] + q.get("more", [])):
+                try:
+                    cands = by_file(query) if want_file else search(query)
+                except Exception as e:
+                    print("search failed:", slug, item, e)
+                    cands = []
+                pick = next((c for c in cands if want_file or acceptable(c, used, skip)), None)
+                if pick:
+                    break
+                time.sleep(0.5)
             if not pick:
-                print("no photo:", slug, item, "|", q["q"])
+                why = "; ".join(f'{c["file"][5:40]} {c["mime"]} {c["width"]} {c["license"]} {c["restrictions"][:20]}' for c in cands[:3])
+                print("no photo:", slug, item, "|", q["q"], "|", len(cands), "results |", why)
                 page.pop(item, None)
                 continue
             try:
@@ -123,7 +132,7 @@ def main():
                           "license": pick["license"], "local": local,
                           "page": "https://commons.wikimedia.org/wiki/" + urllib.parse.quote(pick["file"].replace(" ", "_")),
                           "en": q["en"], "ja": q["ja"],
-                          "others": [c["file"] for c in cands if c is not pick and acceptable(c, used)][:3]}
+                          "others": [c["file"] for c in cands if c is not pick and acceptable(c, used, skip)][:3]}
             print("ok:", slug, item, "->", pick["file"], "|", pick["license"])
             time.sleep(0.5)
         for item in list(page):
