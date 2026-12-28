@@ -624,7 +624,7 @@ def render(page, slugs):
                 cls = "btn-out"
             links.append(f'<li><a class="{cls}" href="{esc(url)}"{attrs}>{shown}{" ↗" if ext else " →"}</a></li>')
             continue
-        if "h" in b and pending_map[0]:
+        if (links or "h" in b) and pending_map[0]:
             links.append(f'<li>{maps_link(pending_map[0])}</li>')
             pending_map[0] = None
         flush_links()
