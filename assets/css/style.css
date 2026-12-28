@@ -81,7 +81,7 @@ a:focus-visible, button:focus-visible, select:focus-visible {
   border: 0; background: transparent; font: inherit; font-size: 11px;
   min-width: 30px; height: 24px; border-radius: var(--radius); cursor: pointer; color: var(--ink);
 }
-.lang-switch button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.lang-switch button[aria-pressed="true"] { background: #bc002d; color: #fff; }
 
 /* ---------- Drawer menu (opened by the three-line button) ---------- */
 .drawer-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.2); z-index: 50; display: none; }
