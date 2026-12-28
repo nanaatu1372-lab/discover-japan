@@ -35,7 +35,7 @@ OLD_MAP = {
     "": "index.html", "home": "index.html", "sightseeing": "japan-travel-guide.html",
     "seasons": "seasons.html", "sakura-spots": "cherry-blossoms.html", "best-beaches": "seasons.html",
     "autumn-leaves": "autumn-leaves.html", "food": "food.html", "objects-to-keep": "shop.html",
-    "crafts-makers": "crafts-makers.html", "japanese-language": "japanese-language.html",
+    "japanese-language": "japanese-language.html",
     "japanese-language/0-class": "japanese-0-class.html", "japanese-language/beginner": "japanese-beginner.html",
     "japanese-language/advanced": "japanese-advanced.html", "japanese-language/japanese-for-kids": "japanese-for-kids.html",
     "japanese-culture": "japanese-culture.html", "japanese-culture/book-creator": "book-creator.html",
@@ -343,8 +343,6 @@ def url_label(url, text, heading=""):
         if m:
             k = m.group(1)
             return pair(f"{k.capitalize()} guide", f"{PREF_JA.get(k, k)}のガイド")
-        if url == "crafts-makers.html":
-            return pair("Crafts & Makers", "工芸品と作り手")
         return pair("Open the page", "ページを開く")
     host = urllib.parse.urlparse(url).netloc.lower()
     if host.endswith("amazon.co.jp") or host.endswith("amazon.com"):
@@ -481,9 +479,10 @@ def map_section(guide_pages):
     frame = ""
     if ins:
         frame = f'<rect class="inset" x="{ins[0]}" y="{ins[1]}" width="{ins[2] - ins[0]}" height="{ins[3] - ins[1]}"/>'
-    return ('<section class="jmap" aria-label="Map of Japan">' + modes +
+    return ('<section class="jmap" aria-label="Map of Japan">'
             '<div class="jmap-stage">'
             f'<svg class="jmap-svg" viewBox="{vb}" data-full="{vb}" role="group" aria-label="Prefectures of Japan">{frame}{"".join(shapes)}<g class="city-dots">{dots}</g></svg>'
+            + modes +
             '<button type="button" class="jmap-back" hidden><span data-lang="en">← All of Japan</span><span data-lang="ja">← 全国の地図へ</span></button>'
             + "".join(cards) + '</div>'
             '<p class="credit"><span data-lang="en">Map data</span><span data-lang="ja">地図データ</span>: '

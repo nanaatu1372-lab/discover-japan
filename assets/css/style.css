@@ -403,3 +403,10 @@ html.intro-done::before, html.intro-done::after { display: none; }
 @media (prefers-reduced-motion: reduce) { html.intro-on::before, html.intro-on::after { display: none; } }
 .hero .caption h1 .h1-sub { display: block; font-size: 0.55em; font-weight: 400; margin-top: 0.35em; letter-spacing: -0.01em; }
 .video + .video-link + .video { margin-top: 28px; }
+
+/* Map on white with no frame; 5G / No Signal sit inside the map, in the open sea at the bottom right */
+.jmap-stage { background: #fff; border-radius: 0; }
+.jmap-svg .inset { stroke: none; }
+.jmap-stage .jmap-modes { position: absolute; right: 4%; bottom: 6%; flex-direction: column; align-items: flex-start; gap: 6px; margin: 0; }
+.jmap-svg.zoomed ~ .jmap-modes { display: none; }
+@media (max-width: 700px) { .jmap-stage .jmap-modes .mode { font-size: 16px; padding: 4px 0; } .jmap-modes .bars { width: 22px; height: 16px; } }
