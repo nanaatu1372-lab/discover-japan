@@ -1,5 +1,66 @@
 {
- "sightseeing-tokyo": {},
+ "sightseeing-tokyo": {
+  "Tempura Asakusa SAKURA": {
+   "query": "tempura Japanese food",
+   "file": "File:KISU no TEMPURA or Sillaginidae Sand Borer Tempura 2021.jpg",
+   "author": "ウィキ太郎(WikiTaro)",
+   "license": "CC0",
+   "local": "assets/photos/item-sightseeing-tokyo-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKISU_no_TEMPURA_or_Sillaginidae_Sand_Borer_Tempura_2021.jpg",
+   "en": "Tempura (example photo)",
+   "ja": "天ぷら（イメージ）",
+   "others": [
+    "File:Maitake Mushroom Tempura 2021 Grifola frondosa 舞茸の天ぷら.jpg",
+    "File:Tempura Manju, Kowashimizu, Fukushima, Japan, April 2020.jpg",
+    "File:Tempura 003.jpg"
+   ]
+  },
+  "Asakusa Mugitoro": {
+   "query": "tororo grated yam rice",
+   "file": "File:Tororo (grated Dioscorea polystachya).jpg",
+   "author": "en:User:Ish_ishwar",
+   "license": "Public domain",
+   "local": "assets/photos/item-sightseeing-tokyo-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATororo_%28grated_Dioscorea_polystachya%29.jpg",
+   "en": "Mugitoro: grated yam over barley rice (example photo)",
+   "ja": "麦とろ（イメージ）",
+   "others": [
+    "File:Mix of sticky slimy food at udon restauran in Tokyo.jpg",
+    "File:Tororo soba by jetalone in Hachioji, Tokyo.jpg",
+    "File:TororoUdon.jpg"
+   ]
+  },
+  "FUGLEN ASAKUSA": {
+   "query": "Asakusa street Tokyo",
+   "file": "File:Nakamise, Asakusa, Tokyo as seen from the Asakusa Culture Tourist Information Center 20190420 2.jpg",
+   "author": "DXR",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-sightseeing-tokyo-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ANakamise%2C_Asakusa%2C_Tokyo_as_seen_from_the_Asakusa_Culture_Tourist_Information_Center_20190420_2.jpg",
+   "en": "Asakusa (example photo)",
+   "ja": "浅草（イメージ）",
+   "others": [
+    "File:A street in Asakusa, Tokyo.jpg",
+    "File:Street in Asakusa district of Tokyo, 20240821 1608 5237.jpg",
+    "File:Street in Asakusa 2007.jpg"
+   ]
+  },
+  "🏯 Summary of Mount Takao’s History": {
+   "query": "Yakuoin Takao",
+   "file": "File:Deva gate of the Yakuoin temple (Mito city, Ibaraki, Japan).jpg",
+   "author": "小石川人晃",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-sightseeing-tokyo-5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ADeva_gate_of_the_Yakuoin_temple_%28Mito_city%2C_Ibaraki%2C_Japan%29.jpg",
+   "en": "Yakuo-in Temple, Mount Takao",
+   "ja": "高尾山薬王院",
+   "others": [
+    "File:Takaosan Yakuouin hondo.JPG",
+    "File:高尾山薬王院20221009-P1004480.jpg",
+    "File:Takaosan Yakuoin Temple firewalking festival A 2016 March 13.jpg"
+   ]
+  }
+ },
  "sightseeing-hokkaido": {
   "YOSAKOI Soran Festival": {
    "query": "YOSAKOI Soran Festival Sapporo",
@@ -18,17 +79,17 @@
   },
   "Oudon Cafe Hozuki": {
    "query": "udon noodle bowl",
-   "file": "File:Udon noodle Bowl (Nongshim) 20210701 002.jpg",
-   "author": "Mobius6",
-   "license": "CC BY-SA 4.0",
+   "file": "File:Udon by udono.jpg",
+   "author": "udono",
+   "license": "CC BY 2.0",
    "local": "assets/photos/item-sightseeing-hokkaido-3.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AUdon_noodle_Bowl_%28Nongshim%29_20210701_002.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AUdon_by_udono.jpg",
    "en": "Udon (example photo)",
    "ja": "うどん（イメージ）",
    "others": [
-    "File:Udon noodle Bowl (Nongshim) 20210701 001.jpg",
-    "File:Udon noodle Bowl (Nongshim) 20210701 003.jpg",
-    "File:Bowl of Kitsune Udon.jpg"
+    "File:Udon (Kitsune udon) 2.jpg",
+    "File:Kitsune udon at Tennōji.jpg",
+    "File:Kitsune Udon in Hiroshima.jpg"
    ]
   },
   "Niseko Ramen Potera": {
@@ -58,21 +119,6 @@
    "others": [
     "File:石狩北部広域農道 (Regional farm road in northern Ishikari) - panoramio (1).jpg",
     "File:石田ファーム（Ishida Farm）低農薬野菜地販売 - panoramio.jpg"
-   ]
-  },
-  "Steak Restaurant Gannen": {
-   "query": "wagyu steak",
-   "file": "File:Wagyu Steak Sandwich.jpg",
-   "author": "Alpha",
-   "license": "CC BY-SA 2.0",
-   "local": "assets/photos/item-sightseeing-hokkaido-9.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AWagyu_Steak_Sandwich.jpg",
-   "en": "Steak (example photo)",
-   "ja": "ステーキ（イメージ）",
-   "others": [
-    "File:Wagyu Steak Sandwich - half - Sapore AUD18.jpg",
-    "File:Wagyu rump steak and eggs - Jones the Grocer, Chadstone.jpg",
-    "File:Sizzling Japanese Wagyu from Steak Shack (2024-08-18).jpg"
    ]
   },
   "Hokkaido Ski Resorts": {
@@ -119,6 +165,36 @@
     "File:Shiroi Koibito (3).jpg",
     "File:Shiroi Koibito (1).jpg"
    ]
+  },
+  "Sapporo Snow Festival": {
+   "query": "Sapporo Snow Festival",
+   "file": "File:71th Sapporo Snow Festival Tube Sliders.jpg",
+   "author": "禁樹なずな",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-sightseeing-hokkaido-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A71th_Sapporo_Snow_Festival_Tube_Sliders.jpg",
+   "en": "Sapporo Snow Festival",
+   "ja": "さっぽろ雪まつり",
+   "others": [
+    "File:Sapporo Snow Festival 2025 (8846078).jpg",
+    "File:Sapporo Snow Festival 2025 (8848721).jpg",
+    "File:Sapporo Snow Festival 2025 (8848701).jpg"
+   ]
+  },
+  "rokkatei": {
+   "query": "Marusei butter sand",
+   "file": "File:Marusei-butter.JPG",
+   "author": "Dddeco",
+   "license": "CC BY 2.5",
+   "local": "assets/photos/item-sightseeing-hokkaido-13.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AMarusei-butter.JPG",
+   "en": "Rokkatei butter sandwich cookies",
+   "ja": "六花亭のマルセイバターサンド",
+   "others": [
+    "File:Marusei butter sand of Rokkatei (1).jpg",
+    "File:Marusei butter sand of Rokkatei (2).jpg",
+    "File:帯広空港 2009 (3220058620).jpg"
+   ]
   }
  },
  "sightseeing-aichi": {
@@ -151,6 +227,51 @@
     "File:Toyota Commemorative Museum of Industry and Technology - 3.jpg",
     "File:Toyota Commemorative Museum of Industry and Technology - 5.jpg"
    ]
+  },
+  "Hitsumabushi": {
+   "query": "hitsumabushi",
+   "file": "File:Hitsumabushi1.jpg",
+   "author": "Kanesue",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-sightseeing-aichi-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AHitsumabushi1.jpg",
+   "en": "Hitsumabushi",
+   "ja": "ひつまぶし",
+   "others": [
+    "File:Hitsumabushi (2930938826).jpg",
+    "File:Hitsumabushi 2.JPG",
+    "File:Hitsumabushi (22669421028).jpg"
+   ]
+  },
+  "Tokoname ware": {
+   "query": "Tokoname ware teapot",
+   "file": "File:Large jar, Tokoname ware, Japan, Heian period, 1100s AD, natural glaze - Tokyo National Museum - Tokyo, Japan - DSC08941.jpg",
+   "author": "Daderot",
+   "license": "Public domain",
+   "local": "assets/photos/item-sightseeing-aichi-4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ALarge_jar%2C_Tokoname_ware%2C_Japan%2C_Heian_period%2C_1100s_AD%2C_natural_glaze_-_Tokyo_National_Museum_-_Tokyo%2C_Japan_-_DSC08941.jpg",
+   "en": "Tokoname ware",
+   "ja": "常滑焼",
+   "others": [
+    "File:Jar, Tokoname ware, Heian period, 12th century, excavated at Mizoguchi, Futami-cho, Ise-shi, Mie, natural glaze - Tokyo National Museum - DSC05235.JPG",
+    "File:Tokoname landscape ac (4).jpg",
+    "File:Large jar, Tokoname ware, Heian perioid, 1100s AD, ceramic - Tokyo National Museum - Ueno Park, Tokyo, Japan - DSC08829.jpg"
+   ]
+  },
+  "Inuyama Castle": {
+   "query": "Inuyama Castle",
+   "file": "File:Castle in Inuyama.JPG",
+   "author": "ThorstenS",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-sightseeing-aichi-6.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ACastle_in_Inuyama.JPG",
+   "en": "Inuyama Castle",
+   "ja": "犬山城",
+   "others": [
+    "File:Inuyama Castle Keep Tower 20170409.jpg",
+    "File:Inuyama Castle (Inuyama Aichi) VLux5 hdsr 24.jpg",
+    "File:Inuyama Castle (Inuyama Aichi) VLux5 hdsr 21.jpg"
+   ]
   }
  },
  "sightseeing-akita": {
@@ -179,6 +300,34 @@
    "en": "Kakunodate, Akita",
    "ja": "秋田・角館",
    "others": []
+  },
+  "Akita Kiritanpo-ya（秋田きりたんぽ屋）": {
+   "query": "kiritanpo nabe",
+   "file": "File:Kiritanpo nabe z.JPG",
+   "author": "Chensiyuan",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-sightseeing-akita-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKiritanpo_nabe_z.JPG",
+   "en": "Kiritanpo hot pot (example photo)",
+   "ja": "きりたんぽ鍋（イメージ）",
+   "others": [
+    "File:Traditionnal nabe dish from the region of Akita in Japan.jpg"
+   ]
+  },
+  "Suehiro Ramen Honpo（末廣ラーメン本舗）": {
+   "query": "shoyu ramen",
+   "file": "File:Vite Ramen, Vegan White Miso & Roasted Soy Sauce Chicken.jpg",
+   "author": "DakotaRaine",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-sightseeing-akita-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AVite_Ramen%2C_Vegan_White_Miso_%26_Roasted_Soy_Sauce_Chicken.jpg",
+   "en": "Soy sauce ramen (example photo)",
+   "ja": "醤油ラーメン（イメージ）",
+   "others": [
+    "File:Mussels and green peas on ramen noodles, with soy sauce - Massachusetts.jpg",
+    "File:Shoyu Ramen.jpg",
+    "File:JAXA Space food Ramen (Soy sauce).jpg"
+   ]
   }
  },
  "sightseeing-aomori": {},
@@ -197,6 +346,19 @@
     "File:Roasted Peanuts with shell.jpg",
     "File:Arachis hypogaea - Peanuts in shell.jpg"
    ]
+  },
+  "Ezawa (Katsuura)": {
+   "query": "Katsuura tantanmen",
+   "file": "File:勝浦タンタンメン（御食事処いしい）20230211-P1022627.jpg",
+   "author": "くろふね",
+   "license": "CC BY 4.0",
+   "local": "assets/photos/item-sightseeing-chiba-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A%E5%8B%9D%E6%B5%A6%E3%82%BF%E3%83%B3%E3%82%BF%E3%83%B3%E3%83%A1%E3%83%B3%EF%BC%88%E5%BE%A1%E9%A3%9F%E4%BA%8B%E5%87%A6%E3%81%84%E3%81%97%E3%81%84%EF%BC%8920230211-P1022627.jpg",
+   "en": "Katsuura tantanmen (example photo)",
+   "ja": "勝浦タンタンメン（イメージ）",
+   "others": [
+    "File:Katsuura TanTanMen.jpg"
+   ]
   }
  },
  "sightseeing-fukuoka": {
@@ -214,6 +376,47 @@
     "File:Sashimi platter with salad, Kanazawa, September 2024.jpg",
     "File:Sashimi-01.jpg"
    ]
+  },
+  "Ichiran (Hakata)": {
+   "query": "Hakata tonkotsu ramen",
+   "file": "File:Tonkotsu Miso Ramen, Hakata Choten, Paris 002.jpg",
+   "author": "Guilhem Vellut from Paris, France",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-sightseeing-fukuoka-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATonkotsu_Miso_Ramen%2C_Hakata_Choten%2C_Paris_002.jpg",
+   "en": "Hakata tonkotsu ramen (example photo)",
+   "ja": "博多とんこつラーメン（イメージ）",
+   "others": [
+    "File:Tonkotsu Miso Ramen, Hakata Choten, Paris 001.jpg",
+    "File:Tonkotsu Ramen Special, Hakata Choten, Paris 001.jpg",
+    "File:Tonkotsu ramen @ Hakata Choten @ Les Halles @ Paris (33244996512).jpg"
+   ]
+  },
+  "Ganso Hakata Mentaiju": {
+   "query": "mentaiko",
+   "file": "File:Shiromi Mentai - close-up - Shira Nui AUD5.50 each (4759860109).jpg",
+   "author": "Alpha from Melbourne, Australia",
+   "license": "CC BY-SA 2.0",
+   "local": "assets/photos/item-sightseeing-fukuoka-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AShiromi_Mentai_-_close-up_-_Shira_Nui_AUD5.50_each_%284759860109%29.jpg",
+   "en": "Mentaiko spicy cod roe (example photo)",
+   "ja": "明太子（イメージ）",
+   "others": [
+    "File:Shiromi Mentai - Shira Nui AUD5.50 each (4760494838).jpg"
+   ]
+  },
+  "Hakata doll": {
+   "query": "Hakata doll",
+   "file": "File:JR Hakata City 2011 Jan.jpg",
+   "author": "ぱちょぴ",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-sightseeing-fukuoka-6.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AJR_Hakata_City_2011_Jan.jpg",
+   "en": "Hakata doll",
+   "ja": "博多人形",
+   "others": [
+    "File:Hakata Uma Uma.JPG"
+   ]
   }
  },
  "sightseeing-fukushima": {
@@ -229,6 +432,47 @@
    "others": [
     "File:田季野の輪箱飯20190811-P1040251.jpg",
     "File:五種輪箱（田季野・会津若松）20230702-P1027970.jpg"
+   ]
+  },
+  "Marusei Orchard（まるせい果樹園）": {
+   "query": "peach orchard Fukushima",
+   "file": "File:Peach Orchard, AR 003.jpg",
+   "author": "Brandonrush",
+   "license": "CC0",
+   "local": "assets/photos/item-sightseeing-fukushima-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3APeach_Orchard%2C_AR_003.jpg",
+   "en": "Peach orchard (example photo)",
+   "ja": "桃畑（イメージ）",
+   "others": [
+    "File:Peach-Orchard-Main-ar.jpg",
+    "File:Peach-Orchard-RR-tracks-ar.jpg",
+    "File:Peach-Orchard-post-office-ar.jpg"
+   ]
+  },
+  "Aizu kozuyu soup": {
+   "query": "kozuyu",
+   "file": "File:Kozuyu.jpg",
+   "author": "Opqr",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-sightseeing-fukushima-5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKozuyu.jpg",
+   "en": "Kozuyu soup",
+   "ja": "こづゆ",
+   "others": []
+  },
+  "Fukushima peaches": {
+   "query": "peach fruit Japan",
+   "file": "File:Japan red fruit peach packed products Aug-2012.jpg",
+   "author": "Sonneifer",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-sightseeing-fukushima-6.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AJapan_red_fruit_peach_packed_products_Aug-2012.jpg",
+   "en": "Peaches (example photo)",
+   "ja": "桃（イメージ）",
+   "others": [
+    "File:Two boxes of Japanese Peaches at the Fruit Shop in Tsuen Wan.jpg",
+    "File:Package, Momotaro (ice pops), Niigata, Japan, 20170726.jpg",
+    "File:Rahm Emanuel with box of peaches, Fukushima Station 2024-0.jpg"
    ]
   }
  },
@@ -246,6 +490,59 @@
     "File:Gifu (Tenshuka-ku, Gifu) VLux5 hdsr 29.jpg",
     "File:Gifu (Tenshuka-ku, Gifu) VLux5 hdsr 07.jpg",
     "File:Gifu (Tenshuka-ku, Gifu) VLux5 hdsr 02.jpg"
+   ]
+  },
+  "Hidagyu Maruaki": {
+   "query": "Hida beef",
+   "file": "File:Hida beef with Hoba-miso.jpg",
+   "author": "Gofukuji",
+   "license": "CC0",
+   "local": "assets/photos/item-sightseeing-gifu-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AHida_beef_with_Hoba-miso.jpg",
+   "en": "Hida beef (example photo)",
+   "ja": "飛騨牛（イメージ）",
+   "others": [
+    "File:Hida Beef Box Lunch.jpg",
+    "File:Grilling Hida Beef (Takayama Street Food) (35910429046).jpg",
+    "File:Sushi, Hida Beef.jpg"
+   ]
+  },
+  "Menya Shirakawa": {
+   "query": "Takayama ramen",
+   "file": "File:Takayama ramen 001.jpg",
+   "author": "Ocdp",
+   "license": "CC0",
+   "local": "assets/photos/item-sightseeing-gifu-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATakayama_ramen_001.jpg",
+   "en": "Takayama ramen (example photo)",
+   "ja": "高山ラーメン（イメージ）",
+   "others": [
+    "File:Takayama-Ramen-Matsuri-Osu.jpg",
+    "File:中華そば（つづみそば）.jpg"
+   ]
+  },
+  "Kotte Gyu": {
+   "query": "Hida beef sushi",
+   "file": "File:Sushi, Hida Beef.jpg",
+   "author": "Miyuki Meinaka",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-sightseeing-gifu-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ASushi%2C_Hida_Beef.jpg",
+   "en": "Hida beef sushi (example photo)",
+   "ja": "飛騨牛のにぎり（イメージ）",
+   "others": []
+  },
+  "Seki knives": {
+   "query": "Seki Gifu knife",
+   "file": "File:Gyuto (11424210283).jpg",
+   "author": "Marcelo Träsel from Porto Alegre, Brasil",
+   "license": "CC BY-SA 2.0",
+   "local": "assets/photos/item-sightseeing-gifu-5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AGyuto_%2811424210283%29.jpg",
+   "en": "Seki knives",
+   "ja": "関の刃物",
+   "others": [
+    "File:Gyuto (11424216043).jpg"
    ]
   }
  },
@@ -278,6 +575,36 @@
     "File:Mizusawa Udon, Matsushimaya, Ikaho - Jun 6, 2012.jpg",
     "File:Mizusawa Udon, Shimizuya, Ikaho - Aug 30, 2009.jpg",
     "File:Mizusawa Udon, Mimasuya, Ikaho - Feb 16, 2010.jpg"
+   ]
+  },
+  "Daimonya（大門屋）": {
+   "query": "Takasaki daruma",
+   "file": "File:Daruma dolls at Daruma-ji (Takasaki) 2010-04-01 02.jpg",
+   "author": "puffyjet",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-sightseeing-gunma-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ADaruma_dolls_at_Daruma-ji_%28Takasaki%29_2010-04-01_02.jpg",
+   "en": "Takasaki daruma (example photo)",
+   "ja": "高崎だるま（イメージ）",
+   "others": [
+    "File:Daruma dolls at Daruma-ji (Takasaki) 2010-04-01 01.jpg",
+    "File:Black Daruma at Takasaki Station Gunma Prefecture Japan.jpg",
+    "File:Maneki neko with Daruma dolls at Daruma-ji (Takasaki) 2010-04-01.jpg"
+   ]
+  },
+  "Takasaki daruma": {
+   "query": "Shorinzan Daruma temple",
+   "file": "File:少林山達磨寺霊符堂.JPG",
+   "author": "小池 隆",
+   "license": "CC BY 3.0",
+   "local": "assets/photos/item-sightseeing-gunma-5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A%E5%B0%91%E6%9E%97%E5%B1%B1%E9%81%94%E7%A3%A8%E5%AF%BA%E9%9C%8A%E7%AC%A6%E5%A0%82.JPG",
+   "en": "Daruma dolls at Shorinzan",
+   "ja": "少林山達磨寺のだるま",
+   "others": [
+    "File:Shenshintei-洗心亭 少林山達磨寺 Takasaki BrunoTaut 1934 0003.jpg",
+    "File:Chōzuya of Daruma-ji (Takasaki) 2010-04-01.jpg",
+    "File:Shenshintei-洗心亭 少林山達磨寺 Takasaki BrunoTaut 1934 0001.jpg"
    ]
   }
  },
@@ -328,6 +655,21 @@
     "File:Steak at yakiniku restaurant just outside Moon Beach.jpg",
     "File:Panna cotta at yakiniku restaurant just outside Moon Beach.jpg"
    ]
+  },
+  "Morioka reimen set": {
+   "query": "reimen cold noodles",
+   "file": "File:Cold noodles at Xinchuan (20170622163023).jpg",
+   "author": "N509FZ",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-sightseeing-iwate-5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ACold_noodles_at_Xinchuan_%2820170622163023%29.jpg",
+   "en": "Cold noodles (example photo)",
+   "ja": "冷麺（イメージ）",
+   "others": [
+    "File:Sesame oil cold noodles.jpg",
+    "File:Cold noodles at Xinchuan Noodles, Xinjiekou (20220810155646).jpg",
+    "File:Cold noodles at Xinchuan (20210621190023).jpg"
+   ]
   }
  },
  "sightseeing-kanagawa": {
@@ -361,19 +703,19 @@
     "File:Kamakurabori Kaikan 02.jpg"
    ]
   },
-  "Suzuhiro kamaboko": {
-   "query": "kamaboko",
-   "file": "File:Kamaboko shop by macglee in Nishiki Ichiba, Kyoto.jpg",
-   "author": "macglee",
-   "license": "CC BY-SA 2.0",
-   "local": "assets/photos/item-sightseeing-kanagawa-6.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AKamaboko_shop_by_macglee_in_Nishiki_Ichiba%2C_Kyoto.jpg",
-   "en": "Kamaboko fish cake (example photo)",
-   "ja": "かまぼこ（イメージ）",
+  "Daruma (Odawara)": {
+   "query": "tempura",
+   "file": "File:Tempura 01.jpg",
+   "author": "Yaco*",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-sightseeing-kanagawa-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATempura_01.jpg",
+   "en": "Tempura (example photo)",
+   "ja": "天ぷら（イメージ）",
    "others": [
-    "File:Sasa-Kamaboko 001.jpg",
-    "File:ひょうたん揚げ（阿部蒲鉾本店・仙台）20220312-P1330555.jpg",
-    "File:Medieval Kamaboko.jpg"
+    "File:KISU no TEMPURA or Sillaginidae Sand Borer Tempura 2021.jpg",
+    "File:Tempura and Hegisoba in Yuzawa.jpg",
+    "File:Maitake Mushroom Tempura 2021 Grifola frondosa 舞茸の天ぷら.jpg"
    ]
   }
  },
@@ -391,6 +733,62 @@
     "File:Sendai gyutan.JPG",
     "File:Sendai montage.jpg",
     "File:Matsusaka Beef tongue of Korean barbecue.jpg"
+   ]
+  },
+  "Shiogama Sushitetsu（塩釜すし哲）": {
+   "query": "nigiri sushi",
+   "file": "File:Sashimi of São Paulo.jpg",
+   "author": "Wilfredo Rodríguez (Wilfredor)",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-sightseeing-miyagi-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ASashimi_of_S%C3%A3o_Paulo.jpg",
+   "en": "Sushi (example photo)",
+   "ja": "寿司（イメージ）",
+   "others": [
+    "File:Nigiri Sushi (26505096851).jpg",
+    "File:Nigiri Sushi (25966163204).jpg",
+    "File:Various sushi, beautiful October night at midnight.jpg"
+   ]
+  },
+  "Zunda Saryo（ずんだ茶寮）": {
+   "query": "zunda mochi",
+   "file": "File:Zunda-mochi.jpg",
+   "author": "Σ64",
+   "license": "CC BY 4.0",
+   "local": "assets/photos/item-sightseeing-miyagi-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AZunda-mochi.jpg",
+   "en": "Zunda mochi (example photo)",
+   "ja": "ずんだ餅（イメージ）",
+   "others": [
+    "File:Zunda-mochi 02.jpg",
+    "File:パックのずんだ餅.jpg",
+    "File:ずんだ餅 (ずんだ茶寮).jpg"
+   ]
+  },
+  "Sendai gyutan set": {
+   "query": "gyutan grilled beef tongue",
+   "file": "File:Tail soup.JPG",
+   "author": "Sakurai Midori",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-sightseeing-miyagi-4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATail_soup.JPG",
+   "en": "Grilled beef tongue (example photo)",
+   "ja": "牛たん焼き（イメージ）",
+   "others": []
+  },
+  "Shiogama tuna": {
+   "query": "Shiogama fish market",
+   "file": "File:塩竈湾 Shiogama Gulf - panoramio.jpg",
+   "author": "Tomofumi Sato",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-sightseeing-miyagi-5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A%E5%A1%A9%E7%AB%88%E6%B9%BE_Shiogama_Gulf_-_panoramio.jpg",
+   "en": "Shiogama (example photo)",
+   "ja": "塩釜（イメージ）",
+   "others": [
+    "File:Shiogama Shrine romon.jpeg",
+    "File:Shiogama and sendai from an aeroplane.jpg",
+    "File:Shiogama and sendai from an aeroplane2.jpg"
    ]
   }
  },
@@ -469,9 +867,113 @@
     "File:Narai-Juku - panoramio.jpg",
     "File:220729 Nakasendo Narai-juku Shiojiri Nagano pref Japan05s3.jpg"
    ]
+  },
+  "Irohado": {
+   "query": "oyaki Nagano",
+   "file": "File:Oyaki 001.jpg",
+   "author": "Ocdp",
+   "license": "CC0",
+   "local": "assets/photos/item-sightseeing-nagano-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AOyaki_001.jpg",
+   "en": "Oyaki (example photo)",
+   "ja": "おやき（イメージ）",
+   "others": [
+    "File:Oyaki Being Cooked.JPG",
+    "File:Asakusa Oyaki (20015132006).jpg",
+    "File:Nozawana-Oyaki-Nagano.JPG"
+   ]
+  },
+  "Zenko-ji Temple": {
+   "query": "Zenkoji",
+   "file": "File:Zenko-ji temple buddhas.jpg",
+   "author": "Bernie Ongewe",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-sightseeing-nagano-6.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AZenko-ji_temple_buddhas.jpg",
+   "en": "Zenko-ji Temple",
+   "ja": "善光寺",
+   "others": [
+    "File:Zenko-ji temple.jpg",
+    "File:Nagano Zenko-ji Park.jpg",
+    "File:Sakabe-Zenko-Ji Temple, Zengo-cho Toyoake 2018.jpg"
+   ]
+  },
+  "Jigokudani Snow Monkey Park": {
+   "query": "Jigokudani snow monkey",
+   "file": "File:Jigokudani hotspring in Nagano Japan 001.jpg",
+   "author": "Yosemite",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-sightseeing-nagano-7.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AJigokudani_hotspring_in_Nagano_Japan_001.jpg",
+   "en": "Snow monkeys at Jigokudani",
+   "ja": "地獄谷のスノーモンキー",
+   "others": [
+    "File:Macaca fuscata meditation.jpg",
+    "File:Two snow monkeys at Jigokudani Monkey Park.jpg",
+    "File:Snow Monkey at Jigokudani Monkey Park.jpg"
+   ]
   }
  },
- "sightseeing-niigata": {},
+ "sightseeing-niigata": {
+  "Kojimaya (Tokamachi)": {
+   "query": "hegi soba",
+   "file": "File:Hegi soba closeup by niigata-ryokou in Ojiya, Niigata.jpg",
+   "author": "niigata-ryokou from Soba restaurant Ojiya Soba - Wada in Ojiya, Niigata",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-sightseeing-niigata-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AHegi_soba_closeup_by_niigata-ryokou_in_Ojiya%2C_Niigata.jpg",
+   "en": "Hegi soba (example photo)",
+   "ja": "へぎそば（イメージ）",
+   "others": [
+    "File:Hegi soba by k14.jpg",
+    "File:Hegi soba, Kojima-ya, Niigata station.jpg",
+    "File:Hegi soba closeup by yoppy.jpg"
+   ]
+  },
+  "Koshu Hanten (Tsubame)": {
+   "query": "Tsubame Sanjo ramen",
+   "file": "File:Tsubame Sanjo Masaru.jpg",
+   "author": "Totti",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-sightseeing-niigata-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATsubame_Sanjo_Masaru.jpg",
+   "en": "Tsubame-Sanjo ramen (example photo)",
+   "ja": "燕三条ラーメン（イメージ）",
+   "others": [
+    "File:Tsubamesanjoramen.jpg"
+   ]
+  },
+  "Bandai Bus Center curry (Niigata City)": {
+   "query": "Japanese curry rice",
+   "file": "File:Beef curry rice 003.jpg",
+   "author": "Ocdp",
+   "license": "CC0",
+   "local": "assets/photos/item-sightseeing-niigata-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ABeef_curry_rice_003.jpg",
+   "en": "Japanese curry (example photo)",
+   "ja": "カレーライス（イメージ）",
+   "others": [
+    "File:Pumpkin Curry Rice - Pompoko.jpg",
+    "File:Chicken katsu curry rice - Korpan.jpg",
+    "File:Chicken katsu curry rice - Korpan 2023-08-23.jpg"
+   ]
+  },
+  "Gyokusendo copperware": {
+   "query": "tsuiki copper",
+   "file": "File:Tsuiki airfield aerial photograph.jpg",
+   "author": "国土交通省",
+   "license": "CC BY 4.0",
+   "local": "assets/photos/item-sightseeing-niigata-5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATsuiki_airfield_aerial_photograph.jpg",
+   "en": "Hammered copperware (example photo)",
+   "ja": "鎚起銅器（イメージ）",
+   "others": [
+    "File:Tsuiki airfield aerial photograph 2023.jpg",
+    "File:Tsuiki Station 2006.jpg",
+    "File:2017 Tsuiki Station.jpg"
+   ]
+  }
+ },
  "sightseeing-saitama": {
   "Unagi Masuya (満寿家)": {
    "query": "unaju eel",
@@ -487,17 +989,6 @@
     "File:Unaju, grilled eel on the rice.jpg",
     "File:Unagi1.jpg"
    ]
-  },
-  "Iwatsuki hina dolls": {
-   "query": "Iwatsuki doll",
-   "file": "File:Iwatsukiningyo.jpg",
-   "author": "Kurounmo",
-   "license": "Public domain",
-   "local": "assets/photos/item-sightseeing-saitama-4.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AIwatsukiningyo.jpg",
-   "en": "Iwatsuki dolls",
-   "ja": "岩槻人形",
-   "others": []
   },
   "Kawagoe sweet-potato sweets": {
    "query": "Kawagoe sweet potato",
@@ -523,6 +1014,21 @@
     "File:Iruma Sayama Tea Field 1.JPG",
     "File:Iruma Sayama Tea Field 3.JPG",
     "File:Sayama-cha Tokorozawa tea field 09.jpg"
+   ]
+  },
+  "Tougyoku (東玉)": {
+   "query": "hina dolls",
+   "file": "File:Matsuoka Museum, hina dolls palace (70656).jpg",
+   "author": "Syced",
+   "license": "CC0",
+   "local": "assets/photos/item-sightseeing-saitama-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AMatsuoka_Museum%2C_hina_dolls_palace_%2870656%29.jpg",
+   "en": "Hina dolls (example photo)",
+   "ja": "ひな人形（イメージ）",
+   "others": [
+    "File:Matsuoka Museum, hina dolls palace (86063).jpg",
+    "File:Matsuoka Museum, hina dolls palace.jpg",
+    "File:Matsuoka Museum, hina dolls palace (11149).jpg"
    ]
   }
  },
@@ -559,17 +1065,17 @@
   },
   "Suruga bamboo lattice craft": {
    "query": "bamboo craft Japan",
-   "file": "File:Basket Weaver in Japan (1915 by Elstner Hilton).jpg",
-   "author": "A.Davey from Portland, Oregon, EE UU",
-   "license": "CC BY 2.0",
+   "file": "File:Suruga Bamboo Craft36 （駿河竹千筋細工）.jpg",
+   "author": "なまけもの人間",
+   "license": "CC BY 4.0",
    "local": "assets/photos/item-sightseeing-shizuoka-5.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ABasket_Weaver_in_Japan_%281915_by_Elstner_Hilton%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ASuruga_Bamboo_Craft36_%EF%BC%88%E9%A7%BF%E6%B2%B3%E7%AB%B9%E5%8D%83%E7%AD%8B%E7%B4%B0%E5%B7%A5%EF%BC%89.jpg",
    "en": "Bamboo craft (example photo)",
    "ja": "竹細工（イメージ）",
    "others": [
+    "File:Suruga Bamboo Craft37 （駿河竹千筋細工）.jpg",
     "File:Suruga Bamboo Craft 20 （駿河竹千筋細工）.jpg",
-    "File:Suruga Bamboo Craft 03 （駿河竹千筋細工）.jpg",
-    "File:Suruga Bamboo Craft 05 （駿河竹千筋細工）.jpg"
+    "File:Suruga Bamboo Craft 03 （駿河竹千筋細工）.jpg"
    ]
   },
   "Miho no Matsubara": {
@@ -585,6 +1091,36 @@
     "File:Miho no Matsubara 01.jpg",
     "File:Miho no Matsubara 13.jpg",
     "File:Miho no Matsubara 08.jpg"
+   ]
+  },
+  "Sawayaka (さわやか)": {
+   "query": "hamburg steak Japanese",
+   "file": "File:Hamburg-Steak.jpg",
+   "author": "MaedaAkihiko",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-sightseeing-shizuoka-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AHamburg-Steak.jpg",
+   "en": "Hamburg steak (example photo)",
+   "ja": "ハンバーグ（イメージ）",
+   "others": [
+    "File:Tofu Hamburg steak 20141107.jpg",
+    "File:Teriyaki Hamburger Steak at Suzuki Kitchen, Lidu (20201206171408).jpg",
+    "File:Yoshoku plate with hamburg steak, fried prawn, and Napolitan.jpg"
+   ]
+  },
+  "Umibozu (海ぼうず)": {
+   "query": "Shizuoka oden",
+   "file": "File:Shizuoka montage.jpg",
+   "author": "File:Shizuoka Sengen Shrine Ohaiden.jpg by User:Mnd\nFile:Nihondaira_stadium20090",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-sightseeing-shizuoka-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AShizuoka_montage.jpg",
+   "en": "Shizuoka oden (example photo)",
+   "ja": "静岡おでん（イメージ）",
+   "others": [
+    "File:Shizuoka Prefectural Office (4).jpg",
+    "File:Shizuoka City Hall (4).jpg",
+    "File:Shizuoka Prefectural Office (3).jpg"
    ]
   }
  },
@@ -618,6 +1154,20 @@
     "File:Vegetable fusion gyoza and salmon full house - itsu 2025-11-15.jpg",
     "File:Dumplings 3.jpg"
    ]
+  },
+  "Tochiotome strawberry sweets": {
+   "query": "Tochiotome strawberry",
+   "file": "File:とちおとめ 2017 (33281580752).jpg",
+   "author": "L1NDUS",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-sightseeing-tochigi-6.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A%E3%81%A8%E3%81%A1%E3%81%8A%E3%81%A8%E3%82%81_2017_%2833281580752%29.jpg",
+   "en": "Tochiotome strawberries",
+   "ja": "とちおとめ",
+   "others": [
+    "File:とちおとめ (2413573026).jpg",
+    "File:Strawberry Tochiotome - Apr 7, 2026.jpg"
+   ]
   }
  },
  "sightseeing-yamagata": {
@@ -634,6 +1184,36 @@
     "File:Beef for sukiyaki (7320143894).jpg",
     "File:Beef sukiyaki lunch of Sukiya.jpg",
     "File:Sukiyaki beef bowl of Sukiya.jpg"
+   ]
+  },
+  "Sakaeya Honten（栄屋本店）": {
+   "query": "hiyashi ramen Yamagata",
+   "file": "File:Santouka Cold Ramen .jpg",
+   "author": "Northwalker",
+   "license": "CC0",
+   "local": "assets/photos/item-sightseeing-yamagata-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ASantouka_Cold_Ramen_.jpg",
+   "en": "Cold ramen (example photo)",
+   "ja": "冷やしラーメン（イメージ）",
+   "others": [
+    "File:Pork salad ramen with creamy sesame sauce - Goemon Ramen Bar 2024-08-02.jpg",
+    "File:Zaru-ramen by Hachiban Ramen.jpeg",
+    "File:Ramen dan Teh Manis Dingin.jpg"
+   ]
+  },
+  "Yamagata soba noodles": {
+   "query": "soba buckwheat noodles",
+   "file": "File:Iwamizawa Komoro-buckwheat-noodles-eating-shop meet-with-buckwheat-noodles.JPG",
+   "author": "SelEle-MS",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-sightseeing-yamagata-5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AIwamizawa_Komoro-buckwheat-noodles-eating-shop_meet-with-buckwheat-noodles.JPG",
+   "en": "Soba (example photo)",
+   "ja": "そば（イメージ）",
+   "others": [
+    "File:Dried soba noodles by FotoosVanRobin.jpg",
+    "File:Soba and curry soba in Roppongi by Eric I. E.jpg",
+    "File:Soba Noodle Bowl.jpg"
    ]
   }
  },
@@ -666,6 +1246,51 @@
     "File:Asahidake, Daisetsuzan Volcanic Group - Asahidake6045.jpg",
     "File:Kurodake, Daisetsuzan Volcanic Group - Kurodake6058.jpg",
     "File:Asahidake, Daisetsuzan Volcanic Group - Asahidake6039.jpg"
+   ]
+  },
+  "Kyoto – Tofuku-ji Temple and Arashiyama": {
+   "query": "Tofukuji autumn",
+   "file": "File:Tofukuji-autumn-foliage-2017-Luka-Peternel.jpg",
+   "author": "Luka Peternel",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-autumn-leaves-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATofukuji-autumn-foliage-2017-Luka-Peternel.jpg",
+   "en": "Tofuku-ji, Kyoto",
+   "ja": "京都・東福寺",
+   "others": [
+    "File:Tofukuji-bridge-autumn-2017-Luka-Peternel.jpg",
+    "File:Tofukuji 08.JPG",
+    "File:Tofukuji 04.JPG"
+   ]
+  },
+  "Aomori – Oirase Gorge": {
+   "query": "Oirase autumn",
+   "file": "File:Oirase Gorge - OiraseGorge7015.jpg",
+   "author": "lumoplank",
+   "license": "CC0",
+   "local": "assets/photos/item-autumn-leaves-5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AOirase_Gorge_-_OiraseGorge7015.jpg",
+   "en": "Oirase Gorge in autumn",
+   "ja": "秋の奥入瀬渓流",
+   "others": [
+    "File:Oirase Gorge - OiraseGorge7022.jpg",
+    "File:Oirase Gorge - OiraseGorge7016.jpg",
+    "File:Oirase Gorge - OiraseGorge7014.jpg"
+   ]
+  },
+  "Nagano – Kamikochi": {
+   "query": "Kamikochi autumn",
+   "file": "File:Kamikochi - Kamikochi6531.jpg",
+   "author": "lumoplank",
+   "license": "CC0",
+   "local": "assets/photos/item-autumn-leaves-6.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKamikochi_-_Kamikochi6531.jpg",
+   "en": "Kamikochi in autumn",
+   "ja": "秋の上高地",
+   "others": [
+    "File:Kamikochi - Kamikochi6529.jpg",
+    "File:Kamikochi - Kamikochi6537.jpg",
+    "File:Kamikochi - Kamikochi6534.jpg"
    ]
   }
  },
@@ -701,33 +1326,33 @@
    ]
   },
   "Nara – Mount Yoshino": {
-   "query": "Yoshino cherry blossoms",
-   "file": "File:Cherry blossoms (Somei Yoshino), Nagai Botanical Garden, April 2026 -1488.jpg",
-   "author": "Laitche",
-   "license": "CC BY-SA 4.0",
+   "query": "Yoshinoyama cherry blossoms",
+   "file": "File:Cherry blossoms at Yoshinoyama 09.jpg",
+   "author": "Tawashi2006",
+   "license": "CC BY 2.1 jp",
    "local": "assets/photos/item-cherry-blossoms-4.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ACherry_blossoms_%28Somei_Yoshino%29%2C_Nagai_Botanical_Garden%2C_April_2026_-1488.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ACherry_blossoms_at_Yoshinoyama_09.jpg",
    "en": "Mount Yoshino in spring",
    "ja": "春の吉野山",
    "others": [
-    "File:雪月花 吉野-Cherry Blossoms at Yoshino (Yoshino), from the series Snow, Moon, and Flowers (Setsugekka) MET DP141232.jpg",
-    "File:雪月花 吉野-Cherry Blossoms at Yoshino (Yoshino), from the series Snow, Moon, and Flowers (Setsugekka) MET DP141242.jpg",
-    "File:Yoshino-yama-cherry-blossom-2018-Luka-Peternel.jpg"
+    "File:Cherry blossoms at Yoshinoyama 06.jpg",
+    "File:Cherry blossoms at Yoshinoyama 07.jpg",
+    "File:Cherry blossoms at Yoshinoyama 05.jpg"
    ]
   },
   "Hyogo – Himeji Castle": {
    "query": "Himeji Castle cherry blossoms",
-   "file": "File:Himeji Castle Cherry Blossoms.jpg",
-   "author": "663highland",
-   "license": "CC BY-SA 3.0",
+   "file": "File:Himeji Castle with cherry blossoms from Himeji Zoo.jpg",
+   "author": "Seattleite7",
+   "license": "CC BY-SA 4.0",
    "local": "assets/photos/item-cherry-blossoms-5.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AHimeji_Castle_Cherry_Blossoms.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AHimeji_Castle_with_cherry_blossoms_from_Himeji_Zoo.jpg",
    "en": "Himeji Castle in spring",
    "ja": "春の姫路城",
    "others": [
-    "File:Himeji Castle with cherry blossoms from Himeji Zoo.jpg",
     "File:Himeji Castle with cherry blossoms from front.jpg",
-    "File:Himeji Castle with cherry blossoms from SouthWest.jpg"
+    "File:Himeji Castle with cherry blossoms from SouthWest.jpg",
+    "File:Himeji cherry blossoms 1.jpg"
    ]
   },
   "Fukuoka – Maizuru Park": {
@@ -743,6 +1368,21 @@
     "File:Cherry blossoms in Ohori Park 2.jpg",
     "File:Cherry blossoms near Najimamon Gate of Fukuoka Castle.JPG",
     "File:Cherry blossoms in Ohori Park.jpg"
+   ]
+  },
+  "Kyoto – Philosopher's Path and Maruyama Park": {
+   "query": "Philosopher's Walk cherry blossoms",
+   "file": "File:Philosopher's Walk.JPG",
+   "author": "SimonP",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-cherry-blossoms-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3APhilosopher%27s_Walk.JPG",
+   "en": "Philosopher's Path in spring",
+   "ja": "春の哲学の道",
+   "others": [
+    "File:Japan Kyoto philosophers walk DSC00297.jpg",
+    "File:Philosopher's Walk, Toronto - DSC09871.JPG",
+    "File:Faculty of Music, University of Toronto - from Philosopher's Walk - DSC09874.JPG"
    ]
   }
  },
@@ -760,6 +1400,51 @@
     "File:Hirosaki Snow Festival - Panoramio 47936461.jpg",
     "File:弘前城 - panoramio (1).jpg",
     "File:弘前城 - panoramio (5).jpg"
+   ]
+  },
+  "Hokkaido – Sapporo Snow Festival and Niseko skiing": {
+   "query": "Sapporo Snow Festival sculpture",
+   "file": "File:Sapporo Snow Festival 2025 (8846078).jpg",
+   "author": "U.S. Navy photo by Petty Officer 2nd Class Matthew Fischer",
+   "license": "Public domain",
+   "local": "assets/photos/item-snow-winter-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ASapporo_Snow_Festival_2025_%288846078%29.jpg",
+   "en": "Sapporo Snow Festival",
+   "ja": "さっぽろ雪まつり",
+   "others": [
+    "File:Sapporo Snow Festival 2025 (8848721).jpg",
+    "File:Sapporo Snow Festival 2025 (8856586).jpg",
+    "File:Sapporo Snow Festival 2025 (8846080).jpg"
+   ]
+  },
+  "Niigata – Yuzawa skiing and onsen": {
+   "query": "Echigo-Yuzawa snow",
+   "file": "File:Echigo-Yuzawa Station 20191209.jpg",
+   "author": "国立寺",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-snow-winter-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AEchigo-Yuzawa_Station_20191209.jpg",
+   "en": "Echigo-Yuzawa in winter",
+   "ja": "冬の越後湯沢",
+   "others": [
+    "File:Echigo-Yuzawa station sprinkler.jpg",
+    "File:Echigo-Yuzawa Station on 30 December 2017.JPG",
+    "File:HK681 Hakutaka20 Echigo-Yuzawa 20150215.jpg"
+   ]
+  },
+  "Yamagata – Ginzan Onsen": {
+   "query": "Ginzan Onsen snow",
+   "file": "File:Ginzan Onsen Takimi Bridge.jpg",
+   "author": "ブルーノ・プラス",
+   "license": "CC BY 4.0",
+   "local": "assets/photos/item-snow-winter-5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AGinzan_Onsen_Takimi_Bridge.jpg",
+   "en": "Ginzan Onsen in snow",
+   "ja": "雪の銀山温泉",
+   "others": [
+    "File:Ginzan Onsen Ashiyu.jpg",
+    "File:Takimi-tei in Ginzan Onsen 20181006.jpg",
+    "File:Night in Ginzan Onsen town January 2022 A.jpg"
    ]
   }
  }
