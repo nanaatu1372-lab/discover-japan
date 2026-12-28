@@ -1,0 +1,58 @@
+{
+  "_help_ja": "トップの大きな写真です。current を \"auto\" にすると月で自動に切り替わります（12〜2月=冬、3〜5月=春、6〜8月=夏、9〜11月=秋）。固定したいときは \"winter\" などと書きます。",
+  "current": "auto",
+  "seasons": {
+    "winter": {
+      "months": [12, 1, 2],
+      "label": { "en": "Winter", "ja": "冬" },
+      "title": { "en": "Japan in winter: snow villages, onsen and quiet light", "ja": "冬の日本：雪の里、温泉、静かな光" },
+      "text": {
+        "en": "Things to do in Japan in winter: walk through the snow at Shirakawa-go, soak in an onsen town, and see the snow monkeys of Nagano.",
+        "ja": "冬の日本でできること。白川郷の雪景色、温泉街めぐり、長野のスノーモンキー。"
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Shirakawa-go_002.jpg",
+      "alt": { "en": "Gassho-style houses in Shirakawa-go covered in snow", "ja": "雪に包まれた白川郷の合掌造り" },
+      "credit": "Photo: tsuda, CC BY-SA 2.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Shirakawa-go_002.jpg"
+    },
+    "spring": {
+      "months": [3, 4, 5],
+      "label": { "en": "Spring", "ja": "春" },
+      "title": { "en": "Cherry blossoms in Japan: where to see sakura", "ja": "日本の桜：お花見の名所" },
+      "text": {
+        "en": "Best places to see cherry blossoms in Japan, from Hirosaki Castle in the north to the parks of Tokyo.",
+        "ja": "北の弘前城から東京の公園まで、桜の名所を紹介します。"
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/Cherry_blossoms_along_the_moat_of_Hirosaki_Castle_at_night_20260420f.jpg",
+      "alt": { "en": "Cherry blossoms along the moat of Hirosaki Castle at night", "ja": "夜の弘前城の堀と桜" },
+      "credit": "Photo: 掬茶, CC BY-SA 4.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Cherry_blossoms_along_the_moat_of_Hirosaki_Castle_at_night_20260420f.jpg"
+    },
+    "summer": {
+      "months": [6, 7, 8],
+      "label": { "en": "Summer", "ja": "夏" },
+      "title": { "en": "Summer in Japan: islands, sea and green", "ja": "夏の日本：島と海と緑" },
+      "text": {
+        "en": "Okinawa travel in summer: drive the Kouri Bridge over turquoise water to a quiet island.",
+        "ja": "夏の沖縄旅行。青い海の上の古宇利大橋をわたって、静かな島へ。"
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Nago_Okinawa_Kouri-Bridge-01.jpg",
+      "alt": { "en": "Kouri Bridge over turquoise sea in Okinawa", "ja": "沖縄・古宇利大橋と青い海" },
+      "credit": "Photo: CEphoto, Uwe Aranas, CC BY-SA 3.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Nago_Okinawa_Kouri-Bridge-01.jpg"
+    },
+    "autumn": {
+      "months": [9, 10, 11],
+      "label": { "en": "Autumn", "ja": "秋" },
+      "title": { "en": "Autumn leaves in Japan: best places for fall colors", "ja": "日本の紅葉：紅葉の名所" },
+      "text": {
+        "en": "Kyoto autumn leaves at Tofukuji Temple, and more places for koyo (fall foliage) across Japan.",
+        "ja": "京都・東福寺の紅葉など、日本各地の紅葉の名所。"
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/TofukujiTsutenkyo_Koyou.jpg",
+      "alt": { "en": "Autumn leaves around Tsutenkyo bridge, Tofukuji, Kyoto", "ja": "京都・東福寺の通天橋と紅葉" },
+      "credit": "Photo: ＋－, CC BY-SA 3.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:TofukujiTsutenkyo_Koyou.jpg"
+    }
+  }
+}

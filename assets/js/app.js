@@ -1,0 +1,396 @@
+/* Discover Japan — Nihongo Michi
+   One small script, no outside libraries.
+   Safety: every text from the data files is set with textContent (never as HTML),
+   and only https:// or same-site links are allowed. */
+(function () {
+  "use strict";
+
+  var SUBSCRIBE_URL = "https://nihongomichi.substack.com/subscribe";
+  var CONTACT = "nihongomichi.support@gmail.com";
+
+  /* ---------- Words used on every page ---------- */
+  var T = {
+    en: {
+      menu: "MENU", close: "Close menu", concept: "CONCEPT", shop: "SHOP",
+      newsletter: "Newsletter", newsTitle: "Get seasonal picks from Japan", newsSub: "(Free, about once a month)",
+      closeNews: "Close newsletter",
+      placesTitle: "Places to go this season", placesLead: "Things to do in Japan right now, with links to each area's guide.",
+      shopTitle: "Japanese crafts & makers", shopLead: "Traditional Japanese crafts made to use every day. Each item links to a shop you can buy from.",
+      notesTitle: "Journal", notesLead: "Notes on Japanese language and culture, from note.",
+      learnTitle: "Learn Japanese", viewAll: "View all", readOnNote: "Read on note",
+      all: "All", sort: "Sort", sortDefault: "Recommended", sortName: "Name A–Z",
+      buy: "Buy at", visit: "Open", price: "PRICE", maker: "Maker",
+      story: "Story", materials: "Materials & care", background: "Background", howToBuy: "How to buy",
+      howToBuyText: "This button opens the seller's own page. Prices, stock and shipping are shown there.",
+      disclosure: "PR: Some links on this site are affiliate links. If you buy through them, Nihongo Michi may earn a small commission at no extra cost to you.",
+      own: "Nihongo Michi", affiliate: "PR", makerDirect: "From the maker",
+      photo: "Photo", seasonWinter: "Winter", seasonSpring: "Spring", seasonSummer: "Summer", seasonAutumn: "Autumn",
+      guide: "Area guide", notFound: "This item was not found.", back: "Back",
+      footAbout: "About", footFollow: "Follow", footContact: "Contact",
+      forMakers: "For makers", privacy: "Privacy & affiliate policy",
+      loadError: "Sorry, this list could not be loaded."
+    },
+    ja: {
+      menu: "MENU", close: "メニューを閉じる", concept: "コンセプト", shop: "ショップ",
+      newsletter: "ニュースレター", newsTitle: "日本の季節のおすすめを届けます", newsSub: "（無料・月1回ほど）",
+      closeNews: "ニュースレターを閉じる",
+      placesTitle: "今の季節に行ける場所", placesLead: "今、日本でできること。各地のガイドにつながります。",
+      shopTitle: "日本の工芸と作り手", shopLead: "毎日使うための日本の伝統工芸。各商品から、買えるお店のページへ進めます。",
+      notesTitle: "読みもの", notesLead: "日本語と日本文化についての記事（note）。",
+      learnTitle: "日本語を学ぶ", viewAll: "すべて見る", readOnNote: "noteで読む",
+      all: "すべて", sort: "並び替え", sortDefault: "おすすめ順", sortName: "名前順",
+      buy: "購入する：", visit: "ひらく", price: "価格", maker: "作り手",
+      story: "ストーリー", materials: "素材・お手入れ", background: "背景", howToBuy: "購入方法",
+      howToBuyText: "ボタンを押すと販売元のページがひらきます。価格・在庫・送料はそちらで確認できます。",
+      disclosure: "PR：このサイトにはアフィリエイトリンクがあります。リンクから購入されると、Nihongo Michi に紹介料が入ることがあります（お客様の負担は増えません）。",
+      own: "Nihongo Michi", affiliate: "PR", makerDirect: "作り手から直接",
+      photo: "写真", seasonWinter: "冬", seasonSpring: "春", seasonSummer: "夏", seasonAutumn: "秋",
+      guide: "エリアガイド", notFound: "この商品は見つかりませんでした。", back: "戻る",
+      footAbout: "サイトについて", footFollow: "フォロー", footContact: "お問い合わせ",
+      forMakers: "職人・作り手の方へ", privacy: "プライバシーとアフィリエイトについて",
+      loadError: "一覧を読みこめませんでした。"
+    }
+  };
+
+  /* ---------- Language ---------- */
+  function getLang() {
+    var q = new URLSearchParams(location.search).get("lang");
+    if (q === "ja" || q === "en") { try { localStorage.setItem("dj-lang", q); } catch (e) {} return q; }
+    try { var s = localStorage.getItem("dj-lang"); if (s === "ja" || s === "en") return s; } catch (e) {}
+    return "en";
+  }
+  var LANG = getLang();
+  function t(key) { return (T[LANG] && T[LANG][key]) || T.en[key] || key; }
+  function pick(obj) {
+    if (obj == null) return "";
+    if (typeof obj === "string") return obj;
+    return obj[LANG] || obj.en || obj.ja || "";
+  }
+  function setLang(l) {
+    try { localStorage.setItem("dj-lang", l); } catch (e) {}
+    var u = new URL(location.href); u.searchParams.delete("lang");
+    location.replace(u.toString());
+  }
+  document.documentElement.lang = LANG;
+
+  /* ---------- Safe helpers ---------- */
+  function safeUrl(u) {
+    if (!u || typeof u !== "string") return "";
+    u = u.trim();
+    if (u === "mailto:" + CONTACT) return u;
+    if (/^https:\/\//i.test(u)) return u;
+    if (/^[a-z0-9_\-]+\.html(\?[a-z0-9=&_\-%]*)?(#[a-z0-9_\-]*)?$/i.test(u)) return u;
+    return "";
+  }
+  function el(tag, attrs, children) {
+    var n = document.createElement(tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) {
+      var v = attrs[k];
+      if (v == null || v === false) return;
+      if (k === "text") n.textContent = v;
+      else if (k === "class") n.className = v;
+      else if (k === "href") { var s = safeUrl(v); if (s) n.setAttribute("href", s); }
+      else if (k === "src") { var s2 = safeUrl(v); if (s2) n.setAttribute("src", s2); }
+      else n.setAttribute(k, v);
+    });
+    (children || []).forEach(function (c) { if (c) n.appendChild(typeof c === "string" ? document.createTextNode(c) : c); });
+    return n;
+  }
+  function extLink(attrs, children, sponsored) {
+    var a = el("a", attrs, children);
+    if (/^https:/i.test(a.getAttribute("href") || "")) {
+      a.setAttribute("target", "_blank");
+      a.setAttribute("rel", "noopener noreferrer" + (sponsored ? " sponsored nofollow" : ""));
+    }
+    return a;
+  }
+  function getJSON(path) {
+    return fetch(path, { credentials: "same-origin" }).then(function (r) {
+      if (!r.ok) throw new Error(path);
+      return r.json();
+    });
+  }
+  function img(src, alt, label) {
+    var i = el("img", { src: src, alt: alt || "", loading: "lazy", decoding: "async", referrerpolicy: "no-referrer" });
+    // If a photo cannot load, show a quiet box with the name instead of a broken image
+    i.addEventListener("error", function () {
+      var box = el("span", { class: "placeholder", text: label || alt || "" });
+      if (i.parentNode) i.parentNode.replaceChild(box, i);
+    });
+    return i;
+  }
+  function fail(container) { container.textContent = t("loadError"); }
+
+  /* ---------- Static text on the page ---------- */
+  function applyStaticText() {
+    document.querySelectorAll("[data-t]").forEach(function (n) { n.textContent = t(n.getAttribute("data-t")); });
+  }
+
+  /* ---------- Header, menu, footer, newsletter ---------- */
+  function buildChrome() {
+    var header = document.getElementById("site-header");
+    var tab = null;
+    if (header) {
+      var sw = el("div", { class: "lang-switch", role: "group", "aria-label": "Language / 言語" });
+      ["en", "ja"].forEach(function (l) {
+        var b = el("button", { type: "button", "aria-pressed": String(LANG === l), text: l.toUpperCase(), lang: l });
+        b.addEventListener("click", function () { if (l !== LANG) setLang(l); });
+        sw.appendChild(b);
+      });
+      tab = el("button", { class: "burger", type: "button", "aria-controls": "drawer", "aria-expanded": "false", "aria-label": t("menu") },
+        [el("span"), el("span"), el("span")]);
+      header.appendChild(el("div", { class: "bar" }, [
+        el("div", { class: "left" }, [tab, el("a", { class: "brand", href: "index.html", text: "Discover Japan" })]),
+        sw
+      ]));
+    }
+    var backdrop = el("div", { class: "drawer-backdrop" });
+    var drawer = el("nav", { class: "drawer", id: "drawer", "aria-label": "Menu" });
+    var closeBtn = el("button", { class: "close", type: "button", "aria-label": t("close"), text: "×" });
+    drawer.appendChild(closeBtn);
+    function open(v) {
+      document.body.classList.toggle("menu-open", v);
+      tab.setAttribute("aria-expanded", String(v));
+      if (v) closeBtn.focus(); else if (tab) tab.focus();
+    }
+    if (tab) tab.addEventListener("click", function () { open(true); });
+    closeBtn.addEventListener("click", function () { open(false); });
+    backdrop.addEventListener("click", function () { open(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && document.body.classList.contains("menu-open")) open(false); });
+    document.body.appendChild(backdrop); document.body.appendChild(drawer);
+
+    getJSON("data/menu.json").then(function (m) {
+      // Each group is a fold-out: tap the group name to show its pages
+      var here = location.pathname.split("/").pop() || "index.html";
+      (m.groups || []).forEach(function (g) {
+        var list = el("div", { class: "group-items" });
+        var isHere = false;
+        (g.items || []).forEach(function (it) {
+          var label = LANG === "ja" ? (it.ja || it.en) : (it.en || it.ja);
+          var a = it.external ? extLink({ href: it.href }, [label, el("span", { class: "ext", text: "↗" })]) : el("a", { href: it.href, text: label });
+          if (!it.external && it.href === here + location.search.replace(/[?&]lang=(en|ja)/, "")) { isHere = true; a.setAttribute("aria-current", "page"); }
+          list.appendChild(a);
+        });
+        var group = el("details", { class: "group" }, [el("summary", { text: pick(g.title) }), list]);
+        if (isHere) group.open = true;
+        drawer.appendChild(group);
+      });
+    }).catch(function () {});
+
+    var footer = document.getElementById("site-footer");
+    if (footer) {
+      var w = el("div", { class: "wrap" });
+      w.appendChild(el("div", {}, [
+        el("h3", { text: t("footAbout") }),
+        el("a", { href: "concept.html", text: t("concept") }),
+        el("a", { href: "concept.html#makers", text: t("forMakers") }),
+        el("a", { href: "concept.html#policy", text: t("privacy") })
+      ]));
+      w.appendChild(el("div", {}, [
+        el("h3", { text: t("footFollow") }),
+        extLink({ href: "https://note.com/nihongomichi", text: "note" }),
+        extLink({ href: "https://www.instagram.com/nihongo_michi00/", text: "Instagram" }),
+        extLink({ href: "https://www.tiktok.com/@nihongomichi00", text: "TikTok" }),
+        extLink({ href: SUBSCRIBE_URL, text: "Newsletter" })
+      ]));
+      w.appendChild(el("div", {}, [
+        el("h3", { text: t("footContact") }),
+        el("a", { href: "mailto:" + CONTACT, text: CONTACT })
+      ]));
+      w.appendChild(el("p", { class: "fine", id: "credits" }));
+      w.appendChild(el("p", { class: "fine", text: t("disclosure") + "  © Nihongo Michi" }));
+      footer.appendChild(w);
+    }
+  }
+
+  /* ---------- Photo credits (listed once, at the bottom of the page) ---------- */
+  var seenCredits = {};
+  function addCredit(text, url) {
+    if (!text || seenCredits[text]) return;
+    seenCredits[text] = 1;
+    var box = document.getElementById("credits");
+    if (!box) return;
+    if (!box.firstChild) box.appendChild(document.createTextNode(t("photo") + ": "));
+    else box.appendChild(document.createTextNode(" / "));
+    box.appendChild(extLink({ href: url, text: text }));
+  }
+
+  /* ---------- Cards ---------- */
+  function seasonOf(cfg) {
+    var key = cfg.current;
+    if (key && key !== "auto" && cfg.seasons[key]) return key;
+    var m = new Date().getMonth() + 1;
+    return Object.keys(cfg.seasons).filter(function (k) { return (cfg.seasons[k].months || []).indexOf(m) > -1; })[0] || "winter";
+  }
+  function placeCard(p) {
+    var thumb = el("div", { class: "thumb" }, [p.image ? img(p.image, pick(p.name)) : el("span", { class: "placeholder", text: pick(p.name) })]);
+    var a = extLink({ class: "card", href: p.link }, [
+      thumb,
+      el("div", { class: "meta" }, [
+        el("div", { class: "code", text: pick(p.prefecture).toUpperCase() }),
+        el("h3", { class: "name", text: pick(p.name) }),
+        el("p", { class: "sub", text: pick(p.text) })
+      ])
+    ]);
+    addCredit(p.credit, p.credit_url);
+    return a;
+  }
+  function badgeFor(p) {
+    if (p.type === "own") return el("span", { class: "badge", text: t("own") });
+    if (p.type === "maker") return el("span", { class: "badge", text: t("makerDirect") });
+    return el("span", { class: "badge", text: t("affiliate") });
+  }
+  function productCard(p) {
+    addCredit(p.credit, p.credit_url);
+    return el("a", { class: "card", href: "product.html?id=" + encodeURIComponent(p.id) }, [
+      el("div", { class: "thumb" }, [p.image ? img(p.image, pick(p.name)) : el("span", { class: "placeholder", text: pick(p.name) })]),
+      el("div", { class: "meta" }, [
+        el("div", { class: "code", text: (p.code || "") + (p.type === "affiliate" ? " · PR" : "") }),
+        el("h3", { class: "name", text: pick(p.name) }),
+        el("div", { class: "sub", text: pick(p.maker) })
+      ])
+    ]);
+  }
+  function noteCard(n) {
+    return extLink({ class: "card note-card", href: n.url }, [
+      el("div", { class: "thumb" }, [n.image ? img(n.image, "") : el("span", { class: "placeholder", text: n.title })]),
+      el("div", { class: "meta" }, [
+        el("div", { class: "date", text: n.date || "" }),
+        el("h3", { class: "name", text: n.title })
+      ])
+    ]);
+  }
+
+  /* ---------- Pages ---------- */
+  var pages = {};
+
+  pages.home = function () {
+    var heroBox = document.getElementById("hero");
+    var placesBox = document.getElementById("home-places");
+    var shopBox = document.getElementById("home-shop");
+    var notesBox = document.getElementById("home-notes");
+
+    Promise.all([getJSON("data/seasons.json"), getJSON("data/places.json")]).then(function (r) {
+      var cfg = r[0], key = seasonOf(cfg), s = cfg.seasons[key];
+      var heroImg = el("img", { src: s.image, alt: pick(s.alt), fetchpriority: "high", referrerpolicy: "no-referrer" });
+      heroImg.addEventListener("error", function () { heroBox.classList.add("noimg"); heroImg.replaceWith(el("div", { class: "hero-fallback", text: pick(s.alt) })); });
+      heroBox.appendChild(el("figure", {}, [heroImg]));
+      heroBox.appendChild(el("div", { class: "caption" }, [
+        el("p", { class: "season-tag", text: pick(s.label) }),
+        el("h1", { text: pick(s.title) }),
+        el("p", { class: "lead", text: pick(s.text) })
+      ]));
+      addCredit(s.credit.replace(/^Photo:\s*/, "").replace(/, via Wikimedia Commons$/, ""), s.credit_url);
+      var list = (r[1].places || []).filter(function (p) { return (p.seasons || []).indexOf(key) > -1; }).slice(0, 3);
+      list.forEach(function (p) { placesBox.appendChild(placeCard(p)); });
+    }).catch(function () { fail(placesBox); });
+
+    getJSON("data/products.json").then(function (d) {
+      (d.products || []).slice(0, 3).forEach(function (p) { shopBox.appendChild(productCard(p)); });
+    }).catch(function () { fail(shopBox); });
+
+    getJSON("data/notes.json").then(function (d) {
+      (d.notes || []).slice(0, 3).forEach(function (n) { notesBox.appendChild(noteCard(n)); });
+    }).catch(function () { fail(notesBox); });
+  };
+
+  pages.places = function () {
+    var box = document.getElementById("places-grid");
+    var bar = document.getElementById("season-filter");
+    Promise.all([getJSON("data/seasons.json"), getJSON("data/places.json")]).then(function (r) {
+      var cfg = r[0], all = r[1].places || [];
+      var current = new URLSearchParams(location.search).get("season") || seasonOf(cfg);
+      function render(key) {
+        box.textContent = "";
+        all.filter(function (p) { return key === "all" || (p.seasons || []).indexOf(key) > -1; })
+           .forEach(function (p) { box.appendChild(placeCard(p)); });
+        bar.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.key === key)); });
+      }
+      ["all"].concat(Object.keys(cfg.seasons)).forEach(function (k) {
+        var b = el("button", { class: "pill", type: "button", text: k === "all" ? t("all") : pick(cfg.seasons[k].label) });
+        b.dataset.key = k;
+        b.addEventListener("click", function () { render(k); });
+        bar.appendChild(b);
+      });
+      render(current);
+    }).catch(function () { fail(box); });
+  };
+
+  pages.shop = function () {
+    var box = document.getElementById("shop-grid");
+    var bar = document.getElementById("cat-filter");
+    var sort = document.getElementById("sort");
+    getJSON("data/products.json").then(function (d) {
+      var all = d.products || [];
+      var cat = new URLSearchParams(location.search).get("cat") || "all";
+      function render() {
+        box.textContent = "";
+        var list = all.filter(function (p) { return cat === "all" || p.category === cat; });
+        if (sort.value === "name") list = list.slice().sort(function (a, b) { return pick(a.name).localeCompare(pick(b.name), LANG); });
+        list.forEach(function (p) { box.appendChild(productCard(p)); });
+        bar.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.key === cat)); });
+      }
+      [{ id: "all", en: T.en.all, ja: T.ja.all }].concat(d.categories || []).forEach(function (c) {
+        var b = el("button", { class: "pill", type: "button", text: LANG === "ja" ? c.ja : c.en });
+        b.dataset.key = c.id;
+        b.addEventListener("click", function () { cat = c.id; render(); });
+        bar.appendChild(b);
+      });
+      sort.querySelector('[value="default"]').textContent = t("sortDefault");
+      sort.querySelector('[value="name"]').textContent = t("sortName");
+      sort.addEventListener("change", render);
+      render();
+    }).catch(function () { fail(box); });
+  };
+
+  pages.product = function () {
+    var box = document.getElementById("product");
+    var id = new URLSearchParams(location.search).get("id");
+    getJSON("data/products.json").then(function (d) {
+      var p = (d.products || []).filter(function (x) { return x.id === id; })[0];
+      if (!p) { box.appendChild(el("p", { text: t("notFound") })); return; }
+      document.title = pick(p.name) + " | Discover Japan";
+      var gallery = el("div", { class: "gallery" }, [p.image ? img(p.image, pick(p.name)) : el("span", { class: "placeholder", text: pick(p.name) })]);
+      var accs = [["story", p.story], ["materials", p.materials], ["background", p.background], ["howToBuy", { en: T.en.howToBuyText, ja: T.ja.howToBuyText }]]
+        .filter(function (x) { return pick(x[1]); })
+        .map(function (x, i) {
+          var dEl = el("details", { class: "acc" }, [el("summary", { text: t(x[0]) }), el("div", { class: "acc-body", text: pick(x[1]) })]);
+          if (i === 0) dEl.open = true;
+          return dEl;
+        });
+      var info = el("div", { class: "info" }, [
+        el("div", { class: "code", text: p.code || "" }),
+        el("h1", { text: pick(p.name) }),
+        el("p", { class: "price" }, [el("span", { text: t("price") }), pick(p.price)]),
+        el("p", { class: "where", text: t("maker") + ": " + pick(p.maker) }),
+        badgeFor(p),
+        extLink({ class: "buy", href: p.buy_url, text: (LANG === "ja" ? t("buy") + (p.shop || "") : t("buy") + " " + (p.shop || "")) + " ↗" }, null, p.type === "affiliate")
+      ].concat(accs).concat([
+        p.type === "affiliate" ? el("p", { class: "disclosure", text: t("disclosure") }) : null,
+        null
+      ]));
+      addCredit(p.credit, p.credit_url);
+      box.appendChild(el("a", { class: "back", href: "shop.html", "aria-label": t("back"), text: "‹" }));
+      box.appendChild(el("div", { class: "detail" }, [gallery, info]));
+    }).catch(function () { fail(box); });
+  };
+
+  pages.journal = function () {
+    var box = document.getElementById("notes-grid");
+    getJSON("data/notes.json").then(function (d) {
+      (d.notes || []).forEach(function (n) { box.appendChild(noteCard(n)); });
+    }).catch(function () { fail(box); });
+  };
+
+  /* ---------- Start ---------- */
+  var started = false;
+  function start() {
+    if (started) return; started = true;
+    applyStaticText();
+    buildChrome();
+    var page = document.body.getAttribute("data-page");
+    if (pages[page]) pages[page]();
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+  else start();
+})();
