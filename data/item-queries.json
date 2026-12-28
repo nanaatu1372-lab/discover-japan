@@ -1650,5 +1650,239 @@
    "en": "Sakurajima, Kagoshima",
    "ja": "桜島（鹿児島県）"
   }
+ },
+ "season-spring": {
+  "yoshino": {
+   "q": "Yoshinoyama cherry blossoms",
+   "more": [
+    "Mount Yoshino sakura",
+    "Yoshino Nara"
+   ],
+   "en": "Mount Yoshino, Nara",
+   "ja": "吉野山（奈良県）"
+  },
+  "hirosaki": {
+   "q": "Hirosaki Park cherry blossoms",
+   "more": [
+    "Hirosaki castle sakura"
+   ],
+   "en": "Hirosaki Park, Aomori",
+   "ja": "弘前公園（青森県）"
+  },
+  "chidorigafuchi": {
+   "q": "Chidorigafuchi cherry blossoms",
+   "more": [
+    "Chidorigafuchi sakura boats"
+   ],
+   "en": "Chidorigafuchi, Tokyo",
+   "ja": "千鳥ヶ淵（東京都）"
+  },
+  "philosophers-path": {
+   "q": "Philosopher's Path Kyoto cherry",
+   "more": [
+    "Tetsugaku no michi"
+   ],
+   "en": "Philosopher's Path, Kyoto",
+   "ja": "哲学の道（京都府）"
+  },
+  "hitachi": {
+   "q": "Hitachi Seaside Park nemophila",
+   "more": [
+    "Hitachi Seaside Park"
+   ],
+   "en": "Hitachi Seaside Park, Ibaraki",
+   "ja": "国営ひたち海浜公園（茨城県）"
+  },
+  "ashikaga": {
+   "q": "Ashikaga Flower Park wisteria",
+   "more": [
+    "Ashikaga wisteria"
+   ],
+   "en": "Ashikaga Flower Park, Tochigi",
+   "ja": "あしかがフラワーパーク（栃木県）"
+  },
+  "takato": {
+   "q": "Takato Castle Park cherry blossoms",
+   "more": [
+    "Takato castle sakura"
+   ],
+   "en": "Takato Castle Park, Nagano",
+   "ja": "高遠城址公園（長野県）"
+  }
+ },
+ "season-summer": {
+  "furano": {
+   "q": "Farm Tomita lavender Furano",
+   "more": [
+    "Furano lavender"
+   ],
+   "en": "Furano lavender fields, Hokkaido",
+   "ja": "富良野のラベンダー畑（北海道）"
+  },
+  "kouri": {
+   "q": "Kouri Bridge Okinawa",
+   "more": [
+    "Kouri Island Okinawa"
+   ],
+   "en": "Kouri Island, Okinawa",
+   "ja": "古宇利島（沖縄県）"
+  },
+  "nebuta": {
+   "q": "Aomori Nebuta Festival",
+   "more": [
+    "Nebuta float"
+   ],
+   "en": "Aomori Nebuta Festival, Aomori",
+   "ja": "青森ねぶた祭（青森県）"
+  },
+  "gion": {
+   "q": "Gion Matsuri yamaboko",
+   "more": [
+    "Gion festival Kyoto float"
+   ],
+   "en": "Gion Festival, Kyoto",
+   "ja": "祇園祭（京都府）"
+  },
+  "sumida": {
+   "q": "Sumidagawa fireworks",
+   "more": [
+    "Sumida River fireworks"
+   ],
+   "en": "Sumida River Fireworks, Tokyo",
+   "ja": "隅田川花火大会（東京都）"
+  },
+  "kamikochi": {
+   "q": "Kamikochi Kappa Bridge",
+   "more": [
+    "Kamikochi Azusa River"
+   ],
+   "en": "Kamikochi, Nagano",
+   "ja": "上高地（長野県）"
+  },
+  "fuji": {
+   "q": "Mount Fuji climbing trail",
+   "more": [
+    "Mount Fuji summit sunrise"
+   ],
+   "en": "Climbing Mount Fuji, Yamanashi",
+   "ja": "富士登山（山梨県）"
+  }
+ },
+ "season-autumn": {
+  "tofukuji": {
+   "q": "Tofukuji Tsutenkyo autumn",
+   "more": [
+    "Tofuku-ji autumn leaves"
+   ],
+   "en": "Tofuku-ji, Kyoto",
+   "ja": "東福寺（京都府）"
+  },
+  "eikando": {
+   "q": "Eikando autumn leaves",
+   "more": [
+    "Eikan-do Zenrinji"
+   ],
+   "en": "Eikan-do, Kyoto",
+   "ja": "永観堂（京都府）"
+  },
+  "nikko": {
+   "q": "Irohazaka autumn",
+   "more": [
+    "Lake Chuzenji autumn",
+    "Nikko autumn leaves"
+   ],
+   "en": "Nikko and Irohazaka, Tochigi",
+   "ja": "日光・いろは坂（栃木県）"
+  },
+  "oirase": {
+   "q": "Oirase Stream autumn",
+   "more": [
+    "Oirase Gorge"
+   ],
+   "en": "Oirase Gorge, Aomori",
+   "ja": "奥入瀬渓流（青森県）"
+  },
+  "korankei": {
+   "q": "Korankei autumn",
+   "more": [
+    "Korankei Toyota maple"
+   ],
+   "en": "Korankei, Aichi",
+   "ja": "香嵐渓（愛知県）"
+  },
+  "daisetsuzan": {
+   "q": "Daisetsuzan autumn",
+   "more": [
+    "Asahidake autumn"
+   ],
+   "en": "Daisetsuzan, Hokkaido",
+   "ja": "大雪山（北海道）"
+  },
+  "kochia": {
+   "q": "Hitachi Seaside Park kochia",
+   "more": [
+    "Kochia Hitachinaka"
+   ],
+   "en": "Hitachi Seaside Park kochia, Ibaraki",
+   "ja": "ひたち海浜公園のコキア（茨城県）"
+  }
+ },
+ "season-winter": {
+  "shirakawa": {
+   "q": "Shirakawa-go winter",
+   "more": [
+    "Shirakawago snow"
+   ],
+   "en": "Shirakawa-go, Gifu",
+   "ja": "白川郷（岐阜県）"
+  },
+  "jigokudani": {
+   "q": "Jigokudani snow monkey",
+   "more": [
+    "Jigokudani Monkey Park"
+   ],
+   "en": "Jigokudani Monkey Park, Nagano",
+   "ja": "地獄谷野猿公苑（長野県）"
+  },
+  "ginzan": {
+   "q": "Ginzan Onsen snow",
+   "more": [
+    "Ginzan Onsen winter"
+   ],
+   "en": "Ginzan Onsen, Yamagata",
+   "ja": "銀山温泉（山形県）"
+  },
+  "sapporo-snow": {
+   "q": "Sapporo Snow Festival",
+   "more": [
+    "Sapporo Yuki Matsuri"
+   ],
+   "en": "Sapporo Snow Festival, Hokkaido",
+   "ja": "さっぽろ雪まつり（北海道）"
+  },
+  "zao": {
+   "q": "Zao juhyo snow monsters",
+   "more": [
+    "Zao Onsen ski resort juhyo"
+   ],
+   "en": "Zao snow monsters, Yamagata",
+   "ja": "蔵王の樹氷（山形県）"
+  },
+  "nyuto": {
+   "q": "Nyuto Onsen Tsurunoyu",
+   "more": [
+    "Tsurunoyu Onsen"
+   ],
+   "en": "Nyuto Onsen, Akita",
+   "ja": "乳頭温泉郷（秋田県）"
+  },
+  "kenrokuen": {
+   "q": "Kenrokuen yukitsuri",
+   "more": [
+    "Kenroku-en winter snow"
+   ],
+   "en": "Kenroku-en in winter, Ishikawa",
+   "ja": "冬の兼六園（石川県）"
+  }
  }
 }
