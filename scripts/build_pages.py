@@ -160,7 +160,6 @@ def head(title, desc):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <link rel="stylesheet" href="assets/css/style.css">
-<script src="assets/js/intro.js"></script>
 <script src="assets/js/app.js" defer></script>
 </head>
 <body data-page="article">
