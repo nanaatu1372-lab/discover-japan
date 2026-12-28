@@ -28,7 +28,7 @@ def get(params):
     """Ask Commons, waiting and trying again when it is busy."""
     url = API + "?" + urllib.parse.urlencode(params)
     data = {}
-    for wait in (0, 5, 15, 40):
+    for wait in (0, 4, 12):
         time.sleep(wait)
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -98,7 +98,11 @@ def download(url, path):
         f.write(data)
 
 
+BUDGET = 9 * 60   # seconds per run; the next run carries on where this one stopped
+
+
 def main():
+    t0 = time.time()
     queries = json.load(open(QUERIES, encoding="utf-8"))
     try:
         found = json.load(open(OUT, encoding="utf-8"))
@@ -112,10 +116,14 @@ def main():
             local = f"assets/photos/item-{slug}-{n}.jpg"
             old = page.get(item)
             want_file = q.get("file")
+            if time.time() - t0 > BUDGET:
+                print("time budget used; the next run carries on")
+                break
             if old and old.get("query") == q["q"] and (not want_file or old.get("file") == want_file) \
                     and old.get("file") not in set(q.get("not", [])) \
                     and old.get("local") == local and os.path.exists(os.path.join(ROOT, local)):
                 used.add(old["file"])
+                old["en"], old["ja"] = q["en"], q["ja"]
                 continue
             skip = set(q.get("not", []))
             cands = []

@@ -36,12 +36,15 @@
    ]
   },
   "🏯 Summary of Mount Takao’s History": {
-   "q": "Yakuoin Takao",
+   "q": "Takaosan Yakuoin",
    "en": "Yakuo-in Temple, Mount Takao",
    "ja": "高尾山薬王院",
    "more": [
-    "Yakuoin",
-    "Yakuo-in Temple, Mount Takao"
+    "Mount Takao temple",
+    "Takaosan"
+   ],
+   "not": [
+    "File:Deva gate of the Yakuoin temple (Mito city, Ibaraki, Japan).jpg"
    ]
   }
  },
@@ -55,12 +58,15 @@
    ]
   },
   "YOSAKOI Soran Festival": {
-   "q": "YOSAKOI Soran Festival Sapporo",
+   "q": "Yosakoi Soran parade",
    "en": "YOSAKOI Soran Festival",
    "ja": "YOSAKOIソーラン祭り",
    "more": [
-    "YOSAKOI Soran",
-    "YOSAKOI Soran Festival"
+    "YOSAKOI dance parade",
+    "Yosakoi dancers"
+   ],
+   "not": [
+    "File:Yosakoi Soran dance festival performers, Odori Park, Sapporo, Hokkaido, Japan.jpg"
    ]
   },
   "Oudon Cafe Hozuki": {
@@ -204,8 +210,8 @@
   },
   "Tokoname ware": {
    "q": "Tokoname ware teapot",
-   "en": "Tokoname ware",
-   "ja": "常滑焼",
+   "en": "Tokoname ware jar, Heian period",
+   "ja": "常滑焼の壺（平安時代）",
    "more": [
     "Tokoname ware"
    ]
@@ -264,12 +270,15 @@
    ]
   },
   "Suehiro Ramen Honpo（末廣ラーメン本舗）": {
-   "q": "shoyu ramen",
+   "q": "Akita ramen",
    "en": "Soy sauce ramen (example photo)",
    "ja": "醤油ラーメン（イメージ）",
    "more": [
-    "shoyu",
-    "Soy sauce ramen"
+    "shoyu ramen bowl",
+    "soy sauce ramen"
+   ],
+   "not": [
+    "File:Vite Ramen, Vegan White Miso & Roasted Soy Sauce Chicken.jpg"
    ]
   },
   "Iburigakko smoked pickles": {
@@ -397,11 +406,15 @@
    ]
   },
   "Hakata doll": {
-   "q": "Hakata doll",
+   "q": "Hakata ningyo",
    "en": "Hakata doll",
    "ja": "博多人形",
    "more": [
-    "Hakata"
+    "Hakata doll figure",
+    "Hakata dolls"
+   ],
+   "not": [
+    "File:JR Hakata City 2011 Jan.jpg"
    ]
   }
  },
@@ -424,12 +437,15 @@
    ]
   },
   "Marusei Orchard（まるせい果樹園）": {
-   "q": "peach orchard Fukushima",
+   "q": "Fukushima peach orchard",
    "en": "Peach orchard (example photo)",
    "ja": "桃畑（イメージ）",
    "more": [
-    "peach orchard",
-    "Peach orchard"
+    "peach blossoms orchard Japan",
+    "momo peach tree"
+   ],
+   "not": [
+    "File:Peach Orchard, AR 003.jpg"
    ]
   },
   "Kitakata ramen set": {
@@ -546,8 +562,8 @@
   },
   "Takasaki daruma": {
    "q": "Shorinzan Daruma temple",
-   "en": "Daruma dolls at Shorinzan",
-   "ja": "少林山達磨寺のだるま",
+   "en": "Shorinzan Daruma-ji Temple, Takasaki",
+   "ja": "高崎の少林山達磨寺",
    "more": [
     "Shorinzan Daruma",
     "Daruma dolls at Shorinzan"
@@ -643,12 +659,15 @@
    ]
   },
   "Morioka reimen set": {
-   "q": "reimen cold noodles",
+   "q": "Morioka reimen",
    "en": "Cold noodles (example photo)",
    "ja": "冷麺（イメージ）",
    "more": [
-    "reimen cold",
-    "Cold noodles"
+    "reimen",
+    "Morioka cold noodles"
+   ],
+   "not": [
+    "File:Cold noodles at Xinchuan (20170622163023).jpg"
    ]
   },
   "Nambu ironware teapot": {
@@ -742,12 +761,15 @@
    ]
   },
   "Sendai gyutan set": {
-   "q": "gyutan grilled beef tongue",
+   "q": "gyutan",
    "en": "Grilled beef tongue (example photo)",
    "ja": "牛たん焼き（イメージ）",
    "more": [
-    "gyutan grilled",
-    "Grilled beef tongue"
+    "beef tongue grilled Sendai",
+    "Gyutan Sendai"
+   ],
+   "not": [
+    "File:Tail soup.JPG"
    ]
   },
   "Shiogama tuna": {
@@ -862,12 +884,15 @@
    ]
   },
   "Gyokusendo copperware": {
-   "q": "tsuiki copper",
+   "q": "Gyokusendo",
    "en": "Hammered copperware (example photo)",
    "ja": "鎚起銅器（イメージ）",
    "more": [
-    "tsuiki",
-    "Hammered copperware"
+    "tsuiki doki",
+    "hammered copper kettle"
+   ],
+   "not": [
+    "File:Tsuiki airfield aerial photograph.jpg"
    ]
   },
   "Tojiro kitchen knife": {
@@ -946,8 +971,8 @@
   },
   "Chojiya (丁子屋)": {
    "q": "Chojiya Mariko",
-   "en": "Chojiya, Mariko-juku",
-   "ja": "丁子屋（丸子宿）",
+   "en": "Mariko-juku, where Chojiya stands, in a print by Hiroshige",
+   "ja": "丁子屋のある丸子宿（歌川広重の版画）",
    "more": [
     "Chojiya",
     "Chojiya, Mariko-juku"
@@ -958,7 +983,11 @@
    "en": "Shizuoka oden (example photo)",
    "ja": "静岡おでん（イメージ）",
    "more": [
-    "Shizuoka"
+    "oden",
+    "Aoba oden"
+   ],
+   "not": [
+    "File:Shizuoka montage.jpg"
    ]
   },
   "Mariko tea & Shizuoka tea": {
@@ -1163,12 +1192,15 @@
  },
  "cherry-blossoms": {
   "Kyoto – Philosopher's Path and Maruyama Park": {
-   "q": "Philosopher's Walk cherry blossoms",
+   "q": "Tetsugaku-no-michi sakura",
    "en": "Philosopher's Path in spring",
    "ja": "春の哲学の道",
    "more": [
-    "Philosopher's Walk",
-    "Philosopher's Path in spring"
+    "Philosopher's Path Kyoto",
+    "Maruyama Park cherry blossoms"
+   ],
+   "not": [
+    "File:Philosopher's Walk.JPG"
    ]
   },
   "Tokyo – Ueno Park and the Meguro River": {
@@ -1181,8 +1213,8 @@
   },
   "Aomori – Hirosaki Castle Park": {
    "q": "Hirosaki Castle cherry blossoms",
-   "en": "Hirosaki Castle cherry blossoms",
-   "ja": "弘前城の桜",
+   "en": "Hirosaki Castle in spring, woodblock print by Hiroshi Yoshida",
+   "ja": "春の弘前城（吉田博の木版画）",
    "more": [
     "Hirosaki Castle"
    ]
@@ -1223,12 +1255,15 @@
  },
  "snow-winter": {
   "Hokkaido – Sapporo Snow Festival and Niseko skiing": {
-   "q": "Sapporo Snow Festival sculpture",
+   "q": "Sapporo Snow Festival Odori",
    "en": "Sapporo Snow Festival",
    "ja": "さっぽろ雪まつり",
    "more": [
-    "Sapporo Snow",
+    "Sapporo Snow Festival snow sculpture",
     "Sapporo Snow Festival"
+   ],
+   "not": [
+    "File:Sapporo Snow Festival 2025 (8846078).jpg"
    ]
   },
   "Nagano – Hakuba skiing and Jigokudani snow monkeys": {
@@ -1241,12 +1276,15 @@
    ]
   },
   "Niigata – Yuzawa skiing and onsen": {
-   "q": "Echigo-Yuzawa snow",
+   "q": "Yuzawa Niigata ski",
    "en": "Echigo-Yuzawa in winter",
    "ja": "冬の越後湯沢",
    "more": [
-    "Echigo-Yuzawa",
-    "Echigo-Yuzawa in winter"
+    "Gala Yuzawa",
+    "Naeba ski"
+   ],
+   "not": [
+    "File:Echigo-Yuzawa Station 20191209.jpg"
    ]
   },
   "Aomori – Hirosaki Castle snow lanterns": {
@@ -1260,8 +1298,8 @@
   },
   "Yamagata – Ginzan Onsen": {
    "q": "Ginzan Onsen snow",
-   "en": "Ginzan Onsen in snow",
-   "ja": "雪の銀山温泉",
+   "en": "Ginzan Onsen",
+   "ja": "銀山温泉",
    "more": [
     "Ginzan Onsen",
     "Ginzan Onsen in snow"
@@ -1274,6 +1312,44 @@
    "more": [
     "Kusatsu Onsen"
    ]
+  }
+ },
+ "concept": {
+  "hero": {
+   "q": "Japanese craftsman hands workshop",
+   "more": [
+    "Japanese artisan working",
+    "potter wheel Japan"
+   ],
+   "en": "A Japanese craftsperson at work (example photo)",
+   "ja": "日本の職人の手しごと（イメージ）"
+  },
+  "go": {
+   "q": "Japanese pottery workshop kiln",
+   "more": [
+    "Mashiko pottery workshop",
+    "noborigama kiln Japan"
+   ],
+   "en": "A pottery workshop and kiln in Japan",
+   "ja": "日本の窯元の工房"
+  },
+  "keep": {
+   "q": "Japanese lacquerware bowl miso soup",
+   "more": [
+    "urushi bowl",
+    "Japanese tableware set meal"
+   ],
+   "en": "Crafts in everyday use: lacquer bowls on the table",
+   "ja": "暮らしの中で使う工芸：漆の器"
+  },
+  "speak": {
+   "q": "Japanese shop front shopkeeper",
+   "more": [
+    "Nishiki Market shop",
+    "Japanese market stall vendor"
+   ],
+   "en": "A small shop in Japan, where a word in Japanese starts a conversation",
+   "ja": "ひと言の日本語から会話が始まる、日本の小さなお店"
   }
  }
 }
