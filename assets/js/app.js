@@ -290,7 +290,30 @@
         if (seen[p.link]) return; seen[p.link] = 1;
         prefRow.appendChild(el("a", { class: "hero-pref", href: p.link, title: pick(p.name), text: pick(p.prefecture) }));
       });
-      if (prefRow.children.length) caption.appendChild(prefRow);
+      if (prefRow.children.length) {
+        caption.appendChild(prefRow);
+        /* Turn each button into the prefecture's own outline, from the map data. */
+        getJSON("data/japan-map.json").then(function (m) {
+          var bySlug = {};
+          Object.keys(m.prefs || {}).forEach(function (c) { bySlug[m.prefs[c].slug] = m.prefs[c]; });
+          prefRow.querySelectorAll(".hero-pref").forEach(function (a) {
+            var hit = (a.getAttribute("href") || "").match(/sightseeing-([a-z]+)\.html/);
+            var pr = hit && bySlug[hit[1]];
+            if (!pr || !pr.shape) return;
+            var NS = "http://www.w3.org/2000/svg";
+            var svg = document.createElementNS(NS, "svg");
+            svg.setAttribute("viewBox", "0 0 " + pr.shape.w + " " + pr.shape.h);
+            svg.setAttribute("aria-hidden", "true");
+            var path = document.createElementNS(NS, "path");
+            path.setAttribute("d", pr.shape.d);
+            svg.appendChild(path);
+            var name = el("span", { class: "hp-name", text: a.textContent });
+            a.textContent = "";
+            a.classList.add("shape");
+            a.appendChild(svg); a.appendChild(name);
+          });
+        }).catch(function () {});
+      }
       var list = (r[1].places || []).filter(function (p) { return (p.seasons || []).indexOf(key) > -1; }).slice(0, 3);
       list.forEach(function (p) { placesBox.appendChild(placeCard(p)); });
     }).catch(function () { fail(placesBox); });
