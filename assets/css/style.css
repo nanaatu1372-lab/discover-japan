@@ -401,3 +401,4 @@ html.intro-on::after { width: 34vmin; height: 34vmin; left: 50%; top: 50%; margi
 @keyframes intro-bg { 0%, 55% { opacity: 1; } 100% { opacity: 0; visibility: hidden; } }
 html.intro-done::before, html.intro-done::after { display: none; }
 @media (prefers-reduced-motion: reduce) { html.intro-on::before, html.intro-on::after { display: none; } }
+.hero .caption h1 .h1-sub { display: block; font-size: 0.55em; font-weight: 400; margin-top: 0.35em; letter-spacing: -0.01em; }

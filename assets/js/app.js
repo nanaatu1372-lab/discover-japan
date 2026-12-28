@@ -280,8 +280,8 @@
       /* Text over the photo is shown at once, with no writing motion. */
       var caption = el("div", { class: "caption" });
       heroBox.appendChild(caption);
-      caption.appendChild(el("p", { class: "season-tag", text: pick(s.label) }));
-      caption.appendChild(el("h1", { text: pick(s.title) }));
+      /* Two lines: "Japan Winter", then the rest below it. */
+      caption.appendChild(el("h1", {}, [document.createTextNode(pick(s.title)), el("span", { class: "h1-sub", text: pick(s.sub || "") })]));
       caption.appendChild(el("p", { class: "lead", text: pick(s.text) }));
       addCredit(s.credit.replace(/^Photo:\s*/, "").replace(/, via Wikimedia Commons$/, ""), s.credit_url);
       var list = (r[1].places || []).filter(function (p) { return (p.seasons || []).indexOf(key) > -1; }).slice(0, 3);
