@@ -7,9 +7,11 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
 FEEDS = [
-    {"name": "Japan Travel", "url": "https://en.jt2.japantravel.com/feed/latest/en/latest.rss",
+    {"name": "Japan Travel", "urls": ["https://en.japantravel.com/feed/latest/en/latest.rss",
+                                      "https://en.japantravel.com/rss",
+                                      "https://en.jt2.japantravel.com/feed/latest/en/latest.rss"],
      "hosts": ("en.japantravel.com", "japantravel.com")},
-    {"name": "JNTO", "url": "https://www.jnto.go.jp/en/news/rss.xml",
+    {"name": "JNTO", "urls": ["https://www.jnto.go.jp/en/news/rss.xml"],
      "hosts": ("www.jnto.go.jp",)},
 ]
 OUT = "data/news.json"
@@ -30,10 +32,25 @@ def text(el, tag):
     return (n.text or "").strip() if n is not None and n.text else ""
 
 
+def read_feed(feed):
+    """Try each address of a source until one gives a feed."""
+    last = None
+    for url in feed["urls"]:
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=40) as r:
+                root = ET.fromstring(r.read())
+            if root.find(".//item") is not None:
+                return root
+            last = f"{url}: no items"
+        except Exception as e:
+            last = f"{url}: {e}"
+        print("  tried", last, file=sys.stderr)
+    raise RuntimeError(last)
+
+
 def fetch(feed):
-    req = urllib.request.Request(feed["url"], headers=UA)
-    with urllib.request.urlopen(req, timeout=40) as r:
-        root = ET.fromstring(r.read())
+    root = read_feed(feed)
     items = []
     for it in root.iter("item"):
         title = re.sub(r"\s+", " ", text(it, "title"))[:160]
