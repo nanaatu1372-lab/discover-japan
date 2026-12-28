@@ -342,28 +342,40 @@
 
   /* Seasons page: the season items on the wave picture; tap one and a small card with that season's places opens. */
   var SPOTS = { spring: [86.7, 26.5], summer: [72.2, 59.3], autumn: [19, 9.5], winter: [53, 54.5] };
-  var SEASON_MORE = { spring: "cherry-blossoms.html", autumn: "autumn-leaves.html", winter: "snow-winter.html", summer: "japan-travel-guide.html" };
+  var SEASON_MORE = { spring: "japan-in-spring.html", summer: "japan-in-summer.html", autumn: "japan-in-autumn.html", winter: "japan-in-winter.html" };
   var SEASON_EN = { spring: "Spring", summer: "Summer", autumn: "Autumn", winter: "Winter" };
   pages.places = function () {
     var box = document.getElementById("season-spots");
     if (!box) return;
     var stage = box.parentNode;
-    Promise.all([getJSON("data/seasons.json"), getJSON("data/places.json")]).then(function (r) {
-      var cfg = r[0], all = r[1].places || [], cards = {}, buttons = {};
+    Promise.all([getJSON("data/seasons.json"), getJSON("data/season-spots.json")]).then(function (r) {
+      var cfg = r[0], spotsData = r[1].seasons || {}, cards = {}, buttons = {}, current = null;
       function close() {
-        Object.keys(cards).forEach(function (k) { cards[k].hidden = true; cards[k].classList.remove("show"); buttons[k].classList.remove("active"); buttons[k].setAttribute("aria-expanded", "false"); });
+        current = null;
+        Object.keys(cards).forEach(function (k) { cards[k].classList.remove("show"); cards[k].hidden = true; buttons[k].classList.remove("active"); buttons[k].setAttribute("aria-expanded", "false"); });
+      }
+      // Put the card on the picture, beside the item that was pressed, and keep it inside the picture.
+      function place(k) {
+        var card = cards[k];
+        var W = box.offsetWidth, H = box.offsetHeight, gap = 10;
+        card.style.maxHeight = (H - 2 * gap) + "px";
+        var cw = card.offsetWidth, ch = card.offsetHeight;
+        var x = SPOTS[k][0] / 100 * W, y = SPOTS[k][1] / 100 * H, r = buttons[k].offsetWidth / 2;
+        var left = x < W / 2 ? x + r + gap : x - r - gap - cw;
+        left = Math.max(gap, Math.min(W - cw - gap, left));
+        var top = Math.max(gap, Math.min(H - ch - gap, y - ch / 2));
+        card.style.left = left + "px"; card.style.top = top + "px";
       }
       Object.keys(SPOTS).forEach(function (k) {
         var s = cfg.seasons[k]; if (!s) return;
+        var page = SEASON_MORE[k];
         var b = el("button", { class: "spot spot-" + k, type: "button", "aria-expanded": "false", "aria-controls": "season-" + k },
           [el("span", { class: "spot-label", text: SEASON_EN[k] }), el("span", { class: "spot-hit" })]);
         b.style.left = SPOTS[k][0] + "%"; b.style.top = SPOTS[k][1] + "%";
         box.appendChild(b); buttons[k] = b;
         var list = el("ul", { class: "sc-list" });
-        all.filter(function (p) { return (p.seasons || []).indexOf(k) > -1; }).forEach(function (p) {
-          var mq = (p.name && p.name.ja ? p.name.ja : pick(p.name)) + " " + (p.prefecture && p.prefecture.ja ? p.prefecture.ja : pick(p.prefecture));
-          list.appendChild(el("li", {}, [el("a", { href: p.link }, [el("strong", { text: pick(p.name) }), document.createTextNode(" · " + pick(p.prefecture))]),
-            el("a", { class: "btn-map sc-map", href: "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(mq), target: "_blank", rel: "noopener noreferrer", text: (LANG === "ja" ? "Googleマップ" : "Google Maps") + " ↗" })]));
+        (spotsData[k] || []).forEach(function (p) {
+          list.appendChild(el("li", {}, [el("a", { href: page + "#" + p.key }, [el("strong", { text: pick(p.name) }), document.createTextNode(" · " + pick(p.prefecture))])]));
         });
         var closeBtn = el("button", { class: "pc-close", type: "button", "aria-label": LANG === "ja" ? "閉じる" : "Close", text: "×" });
         closeBtn.addEventListener("click", close);
@@ -372,19 +384,22 @@
           el("div", { class: "pc-name", text: pick(s.title) }),
           el("p", { class: "pc-intro", text: pick(s.sub || s.text) }),
           list,
-          el("div", { class: "pc-foot" }, [el("a", { class: "pc-more", href: SEASON_MORE[k], text: (LANG === "ja" ? "もっと見る" : "MORE") + " →" })])
+          el("div", { class: "pc-foot" }, [el("a", { class: "pc-more", href: page, text: (LANG === "ja" ? "もっと見る" : "MORE") + " →" })])
         ]);
         card.hidden = true;
-        stage.appendChild(card); cards[k] = card;
+        box.appendChild(card); cards[k] = card;
         b.addEventListener("click", function () {
-          var open = !card.hidden; close();
+          var open = current === k; close();
           if (open) return;
+          current = k;
           b.classList.add("active"); b.setAttribute("aria-expanded", "true");
-          card.hidden = false; requestAnimationFrame(function () { card.classList.add("show"); });
+          card.hidden = false; place(k);
+          requestAnimationFrame(function () { requestAnimationFrame(function () { card.classList.add("show"); }); });
           history.replaceState(null, "", "#season-" + k);
         });
       });
       document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+      window.addEventListener("resize", function () { if (current) place(current); });
       var m = location.hash.match(/^#season-(\w+)/);
       if (m && buttons[m[1]]) buttons[m[1]].click();
     }).catch(function () { fail(box); });

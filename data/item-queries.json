@@ -1861,14 +1861,17 @@
    "ja": "銀山温泉（山形県）"
   },
   "sapporo-snow": {
-   "q": "Sapporo Snow Festival 2019",
+   "q": "Sapporo Snow Festival sculpture",
    "more": [
-    "Sapporo Snow Festival Odori",
-    "さっぽろ雪まつり",
-    "Sapporo snow sculpture"
+    "Sapporo Snow Festival Odori Park",
+    "さっぽろ雪まつり 雪像",
+    "Sapporo Snow Festival 2018"
    ],
    "en": "Sapporo Snow Festival, Hokkaido",
-   "ja": "さっぽろ雪まつり（北海道）"
+   "ja": "さっぽろ雪まつり（北海道）",
+   "not": [
+    "File:The U.S. 7th Fleet Band performs at the 70th annual Sapporo Snow Festival (46147976845)..jpg"
+   ]
   },
   "zao": {
    "q": "Zao snow monsters",

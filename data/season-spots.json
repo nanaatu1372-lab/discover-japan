@@ -1,0 +1,321 @@
+{
+ "_help_ja": "季節の絵の小窓に出る場所です。make_pages.py の seasons_data.py から作られます。",
+ "seasons": {
+  "spring": [
+   {
+    "key": "yoshino",
+    "name": {
+     "en": "Mount Yoshino",
+     "ja": "吉野山"
+    },
+    "prefecture": {
+     "en": "Nara",
+     "ja": "奈良県"
+    }
+   },
+   {
+    "key": "hirosaki",
+    "name": {
+     "en": "Hirosaki Park",
+     "ja": "弘前公園"
+    },
+    "prefecture": {
+     "en": "Aomori",
+     "ja": "青森県"
+    }
+   },
+   {
+    "key": "chidorigafuchi",
+    "name": {
+     "en": "Chidorigafuchi",
+     "ja": "千鳥ヶ淵"
+    },
+    "prefecture": {
+     "en": "Tokyo",
+     "ja": "東京都"
+    }
+   },
+   {
+    "key": "philosophers-path",
+    "name": {
+     "en": "Philosopher's Path",
+     "ja": "哲学の道"
+    },
+    "prefecture": {
+     "en": "Kyoto",
+     "ja": "京都府"
+    }
+   },
+   {
+    "key": "hitachi",
+    "name": {
+     "en": "Hitachi Seaside Park",
+     "ja": "国営ひたち海浜公園"
+    },
+    "prefecture": {
+     "en": "Ibaraki",
+     "ja": "茨城県"
+    }
+   },
+   {
+    "key": "ashikaga",
+    "name": {
+     "en": "Ashikaga Flower Park",
+     "ja": "あしかがフラワーパーク"
+    },
+    "prefecture": {
+     "en": "Tochigi",
+     "ja": "栃木県"
+    }
+   },
+   {
+    "key": "takato",
+    "name": {
+     "en": "Takato Castle Park",
+     "ja": "高遠城址公園"
+    },
+    "prefecture": {
+     "en": "Nagano",
+     "ja": "長野県"
+    }
+   }
+  ],
+  "summer": [
+   {
+    "key": "furano",
+    "name": {
+     "en": "Furano lavender fields",
+     "ja": "富良野のラベンダー畑"
+    },
+    "prefecture": {
+     "en": "Hokkaido",
+     "ja": "北海道"
+    }
+   },
+   {
+    "key": "kouri",
+    "name": {
+     "en": "Kouri Island",
+     "ja": "古宇利島"
+    },
+    "prefecture": {
+     "en": "Okinawa",
+     "ja": "沖縄県"
+    }
+   },
+   {
+    "key": "nebuta",
+    "name": {
+     "en": "Aomori Nebuta Festival",
+     "ja": "青森ねぶた祭"
+    },
+    "prefecture": {
+     "en": "Aomori",
+     "ja": "青森県"
+    }
+   },
+   {
+    "key": "gion",
+    "name": {
+     "en": "Gion Festival",
+     "ja": "祇園祭"
+    },
+    "prefecture": {
+     "en": "Kyoto",
+     "ja": "京都府"
+    }
+   },
+   {
+    "key": "sumida",
+    "name": {
+     "en": "Sumida River Fireworks",
+     "ja": "隅田川花火大会"
+    },
+    "prefecture": {
+     "en": "Tokyo",
+     "ja": "東京都"
+    }
+   },
+   {
+    "key": "kamikochi",
+    "name": {
+     "en": "Kamikochi",
+     "ja": "上高地"
+    },
+    "prefecture": {
+     "en": "Nagano",
+     "ja": "長野県"
+    }
+   },
+   {
+    "key": "fuji",
+    "name": {
+     "en": "Climbing Mount Fuji",
+     "ja": "富士登山"
+    },
+    "prefecture": {
+     "en": "Yamanashi",
+     "ja": "山梨県"
+    }
+   }
+  ],
+  "autumn": [
+   {
+    "key": "tofukuji",
+    "name": {
+     "en": "Tofuku-ji",
+     "ja": "東福寺"
+    },
+    "prefecture": {
+     "en": "Kyoto",
+     "ja": "京都府"
+    }
+   },
+   {
+    "key": "eikando",
+    "name": {
+     "en": "Eikan-do",
+     "ja": "永観堂"
+    },
+    "prefecture": {
+     "en": "Kyoto",
+     "ja": "京都府"
+    }
+   },
+   {
+    "key": "nikko",
+    "name": {
+     "en": "Nikko and Irohazaka",
+     "ja": "日光・いろは坂"
+    },
+    "prefecture": {
+     "en": "Tochigi",
+     "ja": "栃木県"
+    }
+   },
+   {
+    "key": "oirase",
+    "name": {
+     "en": "Oirase Gorge",
+     "ja": "奥入瀬渓流"
+    },
+    "prefecture": {
+     "en": "Aomori",
+     "ja": "青森県"
+    }
+   },
+   {
+    "key": "korankei",
+    "name": {
+     "en": "Korankei",
+     "ja": "香嵐渓"
+    },
+    "prefecture": {
+     "en": "Aichi",
+     "ja": "愛知県"
+    }
+   },
+   {
+    "key": "daisetsuzan",
+    "name": {
+     "en": "Daisetsuzan",
+     "ja": "大雪山"
+    },
+    "prefecture": {
+     "en": "Hokkaido",
+     "ja": "北海道"
+    }
+   },
+   {
+    "key": "kochia",
+    "name": {
+     "en": "Hitachi Seaside Park kochia",
+     "ja": "ひたち海浜公園のコキア"
+    },
+    "prefecture": {
+     "en": "Ibaraki",
+     "ja": "茨城県"
+    }
+   }
+  ],
+  "winter": [
+   {
+    "key": "shirakawa",
+    "name": {
+     "en": "Shirakawa-go",
+     "ja": "白川郷"
+    },
+    "prefecture": {
+     "en": "Gifu",
+     "ja": "岐阜県"
+    }
+   },
+   {
+    "key": "jigokudani",
+    "name": {
+     "en": "Jigokudani Monkey Park",
+     "ja": "地獄谷野猿公苑"
+    },
+    "prefecture": {
+     "en": "Nagano",
+     "ja": "長野県"
+    }
+   },
+   {
+    "key": "ginzan",
+    "name": {
+     "en": "Ginzan Onsen",
+     "ja": "銀山温泉"
+    },
+    "prefecture": {
+     "en": "Yamagata",
+     "ja": "山形県"
+    }
+   },
+   {
+    "key": "sapporo-snow",
+    "name": {
+     "en": "Sapporo Snow Festival",
+     "ja": "さっぽろ雪まつり"
+    },
+    "prefecture": {
+     "en": "Hokkaido",
+     "ja": "北海道"
+    }
+   },
+   {
+    "key": "zao",
+    "name": {
+     "en": "Zao snow monsters",
+     "ja": "蔵王の樹氷"
+    },
+    "prefecture": {
+     "en": "Yamagata",
+     "ja": "山形県"
+    }
+   },
+   {
+    "key": "nyuto",
+    "name": {
+     "en": "Nyuto Onsen",
+     "ja": "乳頭温泉郷"
+    },
+    "prefecture": {
+     "en": "Akita",
+     "ja": "秋田県"
+    }
+   },
+   {
+    "key": "kenrokuen",
+    "name": {
+     "en": "Kenroku-en in winter",
+     "ja": "冬の兼六園"
+    },
+    "prefecture": {
+     "en": "Ishikawa",
+     "ja": "石川県"
+    }
+   }
+  ]
+ }
+}
