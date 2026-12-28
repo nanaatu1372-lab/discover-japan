@@ -1,43 +1,79 @@
 {
   "_help_ja": "noteの記事一覧です。GitHubにのせると、毎日自動でnoteの新しい記事に入れかわります（.github/workflows/update-notes.yml）。手で足すときは1つの { } をコピーしてください。",
-  "updated": "2026-12-28",
+  "updated": "2026-12-26",
   "profile": "https://note.com/nihongomichi",
   "notes": [
     {
       "title": "「どうぞ」と言わないと日本人はお茶を飲まない？上座・下座のビジネスマナー",
       "url": "https://note.com/nihongomichi/n/nb4043ffc30d8",
-      "image": "https://assets.st-note.com/production/uploads/images/354704997/rectangle_large_type_2_bdfc3082d5cd211bcebc41347583b2f0.jpeg?width=800",
+      "image": "assets/notes/nb4043ffc30d8.jpg",
       "date": "2026-12-26"
     },
     {
       "title": "【講師向け】「敬語は知っているのに会議で固まる」を卒業する。書いて定着させるビジネス日本語ワークブック",
       "url": "https://note.com/nihongomichi/n/n38e45b5e65c0",
-      "image": "https://assets.st-note.com/production/uploads/images/354705460/rectangle_large_type_2_bda06e3c46d7394359a3605d8a1aea5b.jpeg?width=800",
+      "image": "assets/notes/n38e45b5e65c0.jpg",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "【12月31日まで】日本語PDF教材3点が30%オフ｜コード LAUNCH30｜Japanese PDF 30% off",
+      "url": "https://note.com/nihongomichi/n/n787afc62987a",
+      "image": "assets/notes/n787afc62987a.jpg",
       "date": "2026-12-25"
     },
     {
       "title": "JLPT N1でも会議で話せない理由｜年間2000時間以上教えて分かったビジネス日本語",
       "url": "https://note.com/nihongomichi/n/nb864091fa872",
-      "image": "https://assets.st-note.com/production/uploads/images/354705491/rectangle_large_type_2_7192f563ff865612e3702e7533d75c5d.jpeg?width=800",
+      "image": "assets/notes/nb864091fa872.jpg",
       "date": "2026-12-24"
     },
     {
       "title": "日本語の先生へ：会議とメールの日本語を、授業で教えるための学習ページを作りました",
       "url": "https://note.com/nihongomichi/n/nb039b8004443",
-      "image": "https://assets.st-note.com/production/uploads/images/353370237/rectangle_large_type_2_460c2567bda9af3eec35c5edcb67f32c.png?width=800",
+      "image": "assets/notes/nb039b8004443.png",
       "date": "2026-12-21"
     },
     {
-      "title": "ことばにできない日本の職人の技",
-      "url": "https://note.com/nihongomichi/n/nb6c2cb254535",
-      "image": "https://assets.st-note.com/production/uploads/images/347498426/rectangle_large_type_2_03c35680a21ed16e6fcb4be9df1a5d00.png?width=800",
-      "date": "2026-12-10"
+      "title": "写真で覚える語彙ノート　順番に言葉をふやして作文につなげる方法",
+      "url": "https://note.com/nihongomichi/n/nee8041f09937",
+      "image": "assets/notes/nee8041f09937.jpg",
+      "date": "2026-12-19"
     },
     {
-      "title": "【初めての方へ】外国人のための日本語教材・ビジネス日本語・日本文化",
-      "url": "https://note.com/nihongomichi/n/n30bd56a63286",
-      "image": "https://assets.st-note.com/production/uploads/images/341923905/rectangle_large_type_2_29a1d4594ada2c915d25bdec0773ca35.jpeg?width=800",
-      "date": "2026-11-27"
+      "title": "1歳から2歳、子どもの中で何が起きている？ 世界の研究で見る1年間の成長",
+      "url": "https://note.com/nihongomichi/n/n6e5dc3203096",
+      "image": "assets/notes/n6e5dc3203096.jpg",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "子どもの言語発達と日本語学習のもっと効率のいい勉強法は？しかし、効く方法は『地味』だった",
+      "url": "https://note.com/nihongomichi/n/n1abeb41c2986",
+      "image": "assets/notes/n1abeb41c2986.jpg",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "日本人の子どもも使える日本語テキスト。小学1年生から高校生まで、N5〜N1がそろいました",
+      "url": "https://note.com/nihongomichi/n/nc35122276402",
+      "image": "assets/notes/nc35122276402.jpg",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "「どうしようもないイヤイヤ期」の正体心理学と世界の文化から見つめる1〜2歳の自己主張",
+      "url": "https://note.com/nihongomichi/n/n0e7bcf164c6d",
+      "image": "assets/notes/n0e7bcf164c6d.jpg",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "子どもの心を育てる言葉の力　　　　『「痛いの痛いの飛んでいけ」は、本当に効くのか？』おまじないの民俗学から脳科学まで",
+      "url": "https://note.com/nihongomichi/n/ne7609c2ed2b1",
+      "image": "assets/notes/ne7609c2ed2b1.jpg",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "「センス」は才能ではなく科学だった。脳科学・心理学・50年の流行史から紐解く、審美眼の正体と2030年代の美意識",
+      "url": "https://note.com/nihongomichi/n/nc4eaea7dfab8",
+      "image": "assets/notes/nc4eaea7dfab8.jpg",
+      "date": "2026-12-14"
     }
   ]
 }
