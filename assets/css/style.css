@@ -214,7 +214,7 @@ html[lang="en"] [data-lang="ja"], html[lang="ja"] [data-lang="en"] { display: no
 #credits a { display: inline; padding: 0; text-decoration: underline; text-underline-offset: 2px; }
 
 /* ---------- Logo: the O of "Discover" is a red sun (hinomaru) ---------- */
-.brand .sun { display: inline-block; width: 0.74em; height: 0.74em; border-radius: 50%; background: #bc002d; vertical-align: -0.02em; margin: 0 0.02em; }
+.brand .sun { display: inline-block; width: 0.54em; height: 0.54em; border-radius: 50%; background: #bc002d; vertical-align: baseline; margin: 0 0.04em 0 0.03em; }
 
 /* ---------- Text on the photo (top page and article pages) ---------- */
 .hero { position: relative; overflow: hidden; }
