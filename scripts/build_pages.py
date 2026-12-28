@@ -47,7 +47,7 @@ OLD_MAP = {
 }
 
 CSP = ("default-src 'self'; img-src 'self' https://upload.wikimedia.org https://assets.st-note.com "
-       "https://sites.google.com https://*.googleusercontent.com https://commons.wikimedia.org data:; script-src 'self'; style-src 'self'; "
+       "https://sites.google.com https://*.googleusercontent.com https://commons.wikimedia.org https://thumb.wikimedia.org data:; script-src 'self'; style-src 'self'; "
        "connect-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action 'none'; object-src 'none'")
 
 esc = html.escape
@@ -168,6 +168,23 @@ def clean_title(t):
     return t
 
 
+def commons_photo(slug):
+    """Free-licence hero photo for a page, from data/page-photos.json (Wikimedia Commons)."""
+    try:
+        with open(os.path.join(ROOT, "data", "page-photos.json"), encoding="utf-8") as f:
+            ph = json.load(f).get("pages", {}).get(slug)
+    except Exception:
+        return None
+    if not ph:
+        return None
+    name = ph["file"].replace(" ", "_")
+    q = urllib.parse.quote(name)
+    return {"src": f"https://commons.wikimedia.org/wiki/Special:FilePath/{q}?width=1600",
+            "page": f"https://commons.wikimedia.org/wiki/File:{q}",
+            "credit": f"{ph['author']}, {ph['license']}",
+            "alt": ph.get("alt", {}).get("en", "")}
+
+
 def render(page, slugs):
     title = clean_title(page.get("title")) or page["slug"]
     blocks = page.get("blocks", [])
@@ -176,10 +193,16 @@ def render(page, slugs):
     desc = (first_p[:150] + "…") if len(first_p) > 150 else first_p or f"{title}: Discover Japan guide."
     out = [head(title, desc)]
     hero = local_photo(first_img)
+    cp = None if hero else commons_photo(page["slug"])
+    if cp:
+        hero = cp["src"]
     if hero:
-        out.append(f'<section class="hero hero-page"><figure><img src="{esc(hero)}" alt="{esc(title)}" fetchpriority="high" referrerpolicy="no-referrer"></figure>'
+        alt = (cp and cp["alt"]) or title
+        out.append(f'<section class="hero hero-page"><figure><img src="{esc(hero)}" alt="{esc(alt)}" fetchpriority="high" referrerpolicy="no-referrer"></figure>'
                    f'<div class="caption"><h1>{esc(title)}</h1></div></section>\n')
     out.append('<div class="wrap"><article class="prose article">\n')
+    if cp:
+        out.append(f'<p class="credit photo-credit">Photo: <a href="{esc(cp["page"])}" target="_blank" rel="noopener noreferrer">{esc(cp["credit"])}</a>, via Wikimedia Commons</p>\n')
     if not hero:
         out.append(f'<h1 class="page-title">{esc(title)}</h1>\n')
     used_hero = False
@@ -255,13 +278,17 @@ def main():
         with open(os.path.join(ROOT, p["slug"] + ".html"), "w", encoding="utf-8") as fh:
             fh.write(doc)
         if p["slug"].startswith("sightseeing-"):
-            guide.append((p["slug"], title, hero))
+            guide.append((p["slug"], title, hero, commons_photo(p["slug"]) if hero and "Special:FilePath" in hero else None))
     # Travel guide hub, in north-to-south order
     order = {f"sightseeing-{k}": i for i, k in enumerate(PREFS)}
     guide.sort(key=lambda g: order.get(g[0], 99))
     cards = []
-    for slug, title, hero in guide:
+    credits = []
+    for slug, title, hero, cp in guide:
         name = slug.replace("sightseeing-", "").capitalize()
+        if cp:
+            hero = hero.replace("?width=1600", "?width=800")
+            credits.append(f'<a href="{esc(cp["page"])}" target="_blank" rel="noopener noreferrer">{esc(name)}: {esc(cp["credit"])}</a>')
         thumb = f'<img src="{esc(hero)}" alt="{esc(name)}" loading="lazy" referrerpolicy="no-referrer">' if hero else f'<span class="placeholder">{esc(name)}</span>'
         cards.append(f'<a class="card" href="{slug}.html"><div class="thumb">{thumb}</div><div class="meta"><div class="code">{esc(name.upper())}</div><h3 class="name">{esc(title)}</h3></div></a>')
     hub = head("Japan Travel Guide by Prefecture: Best Places to Visit & Local Crafts",
@@ -271,7 +298,9 @@ def main():
             '<p class="lead">Sightseeing, food and local crafts, from Hokkaido to Okinawa.</p></section>'
             '<div class="guide-links"><a class="pill" href="cherry-blossoms.html">Cherry blossoms</a> <a class="pill" href="autumn-leaves.html">Autumn leaves</a> '
             '<a class="pill" href="snow-winter.html">Snow &amp; onsen</a> <a class="pill" href="seasons.html">Seasons</a></div>'
-            '<div class="grid three guide-grid">' + "".join(cards) + "</div></div>\n" + FOOT)
+            '<div class="grid three guide-grid">' + "".join(cards) + "</div>"
+            + ('<p class="credit photo-credits">Photos via Wikimedia Commons: ' + " / ".join(credits) + "</p>" if credits else "")
+            + "</div>\n" + FOOT)
     with open(os.path.join(ROOT, "japan-travel-guide.html"), "w", encoding="utf-8") as fh:
         fh.write(hub)
     import stamp_assets

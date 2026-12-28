@@ -1,0 +1,248 @@
+{
+ "_note": "Hero photos for the guide pages. All from Wikimedia Commons; the credit line is shown under each photo.",
+ "pages": {
+  "sightseeing-hokkaido": {
+   "file": "OtaruCanalPromenade.jpg",
+   "author": "Markus Leupold-Löwenthal",
+   "license": "CC BY-SA 3.0",
+   "alt": {
+    "en": "Otaru Canal, Hokkaido",
+    "ja": "小樽運河（北海道）"
+   }
+  },
+  "sightseeing-aomori": {
+   "file": "Oirase-keiryu.jpg",
+   "author": "MaedaAkihiko",
+   "license": "CC BY-SA 4.0",
+   "alt": {
+    "en": "Oirase Stream, Aomori",
+    "ja": "奥入瀬渓流（青森県）"
+   }
+  },
+  "sightseeing-iwate": {
+   "file": "Konjikido (Chusonji) 01.jpg",
+   "author": "Higa4",
+   "license": "CC0",
+   "alt": {
+    "en": "Konjikido at Chuson-ji, Iwate",
+    "ja": "中尊寺金色堂（岩手県）"
+   }
+  },
+  "sightseeing-akita": {
+   "file": "Kakunodate 488.jpg",
+   "author": "Kmhkmh",
+   "license": "CC BY 3.0",
+   "alt": {
+    "en": "Kakunodate samurai district, Akita",
+    "ja": "角館の武家屋敷（秋田県）"
+   }
+  },
+  "sightseeing-miyagi": {
+   "file": "Matsushima Bay - Matsushima6233.jpg",
+   "author": "lumoplank",
+   "license": "CC0",
+   "alt": {
+    "en": "Matsushima Bay, Miyagi",
+    "ja": "松島湾（宮城県）"
+   }
+  },
+  "sightseeing-fukushima": {
+   "file": "Fukushima-Sakura in Tsuruga Castle, Aizuwakamatsu City-m.jpg",
+   "author": "SQZ",
+   "license": "CC BY 4.0",
+   "alt": {
+    "en": "Tsuruga Castle in cherry blossom season, Fukushima",
+    "ja": "桜の鶴ヶ城（福島県）"
+   }
+  },
+  "sightseeing-yamagata": {
+   "file": "Ginzan Onsen 01.jpg",
+   "author": "indri",
+   "license": "CC BY 2.0",
+   "alt": {
+    "en": "Ginzan Onsen, Yamagata",
+    "ja": "銀山温泉（山形県）"
+   }
+  },
+  "sightseeing-ishikawa": {
+   "file": "Kenrokuen Garden, Kanazawa (53621201294).jpg",
+   "author": "Winniepix",
+   "license": "CC BY 2.0",
+   "alt": {
+    "en": "Kenroku-en Garden, Kanazawa",
+    "ja": "兼六園（石川県金沢市）"
+   }
+  },
+  "sightseeing-nagano": {
+   "file": "Kamikochi - Kamikochi6529.jpg",
+   "author": "lumoplank",
+   "license": "CC0",
+   "alt": {
+    "en": "Kamikochi, Nagano",
+    "ja": "上高地（長野県）"
+   }
+  },
+  "cherry-blossoms": {
+   "file": "Hirosaki-castle Aomori with Sakura blossoms.jpg",
+   "author": "Si-take",
+   "license": "CC BY-SA 3.0",
+   "alt": {
+    "en": "Hirosaki Castle with cherry blossoms",
+    "ja": "桜の弘前城"
+   }
+  },
+  "autumn-leaves": {
+   "file": "Nanzen-ji, Kyoto - Nanzenji7345.jpg",
+   "author": "lumoplank",
+   "license": "CC0",
+   "alt": {
+    "en": "Autumn leaves at Nanzen-ji, Kyoto",
+    "ja": "南禅寺の紅葉（京都）"
+   }
+  },
+  "sightseeing-ibaraki": {
+   "file": "Nemophila and Ferris Wheel in Hitachi Seaside Park.jpg",
+   "author": "Miyuki Meinaka",
+   "license": "CC BY-SA 4.0",
+   "alt": {
+    "en": "Nemophila flowers at Hitachi Seaside Park, Ibaraki",
+    "ja": "ひたち海浜公園のネモフィラ（茨城県）"
+   }
+  },
+  "sightseeing-tochigi": {
+   "file": "Nikko Toshogu Yomeimon Gate 2024.jpg",
+   "author": "Jpatokal",
+   "license": "CC BY-SA 4.0",
+   "alt": {
+    "en": "Yomeimon Gate, Nikko Toshogu, Tochigi",
+    "ja": "日光東照宮の陽明門（栃木県）"
+   }
+  },
+  "sightseeing-gunma": {
+   "file": "251130 Yubatake, Kusatsu 10.jpg",
+   "author": "Aspere",
+   "license": "CC0",
+   "alt": {
+    "en": "Yubatake at Kusatsu Onsen, Gunma",
+    "ja": "草津温泉の湯畑（群馬県）"
+   }
+  },
+  "sightseeing-saitama": {
+   "file": "Kawagoe Toki no Kane 1.jpg",
+   "author": "Zairon",
+   "license": "CC BY-SA 4.0",
+   "alt": {
+    "en": "Toki no Kane bell tower, Kawagoe, Saitama",
+    "ja": "川越の時の鐘（埼玉県）"
+   }
+  },
+  "sightseeing-chiba": {
+   "file": "Park @ Naritasan Shinshoji Temple @ Narita (15242536636).jpg",
+   "author": "Guilhem Vellut",
+   "license": "CC BY 2.0",
+   "alt": {
+    "en": "Naritasan Shinshoji Temple park, Chiba",
+    "ja": "成田山新勝寺の公園（千葉県）"
+   }
+  },
+  "sightseeing-tokyo": {
+   "file": "Kaminarimon, Sensoji (2521999969).jpg",
+   "author": "KimonBerlin",
+   "license": "CC BY-SA 2.0",
+   "alt": {
+    "en": "Kaminarimon Gate, Senso-ji, Asakusa, Tokyo",
+    "ja": "浅草寺の雷門（東京）"
+   }
+  },
+  "sightseeing-kanagawa": {
+   "file": "Daibutsu @ Kotokuin Temple @ Kamakura (13921336524).jpg",
+   "author": "Guilhem Vellut",
+   "license": "CC BY 2.0",
+   "alt": {
+    "en": "Great Buddha of Kamakura, Kanagawa",
+    "ja": "鎌倉大仏（神奈川県）"
+   }
+  },
+  "sightseeing-niigata": {
+   "file": "Hoshitoge no Tanada (14287999165).jpg",
+   "author": "M Murakami",
+   "license": "CC BY-SA 2.0",
+   "alt": {
+    "en": "Hoshitoge rice terraces, Niigata",
+    "ja": "星峠の棚田（新潟県）"
+   }
+  },
+  "sightseeing-toyama": {
+   "file": "Kurobe Dam 20141012 130913.jpg",
+   "author": "Ka23 13",
+   "license": "CC BY-SA 4.0",
+   "alt": {
+    "en": "Kurobe Dam, Toyama",
+    "ja": "黒部ダム（富山県）"
+   }
+  },
+  "sightseeing-fukui": {
+   "file": "Eiheiji Temple (20392813818).jpg",
+   "author": "Tak H.",
+   "license": "CC BY-SA 2.0",
+   "alt": {
+    "en": "Eihei-ji Temple, Fukui",
+    "ja": "永平寺（福井県）"
+   }
+  },
+  "sightseeing-gifu": {
+   "file": "Takayama Old Town (Sanmachi Suji) (35819349621).jpg",
+   "author": "Ankur P",
+   "license": "CC BY 2.0",
+   "alt": {
+    "en": "Sanmachi Suji old town, Takayama, Gifu",
+    "ja": "高山の古い町並み（岐阜県）"
+   }
+  },
+  "sightseeing-aichi": {
+   "file": "Nagoya Castle(Edit2).jpg",
+   "author": "Base64, edit by Noodle snacks",
+   "license": "CC BY-SA 3.0",
+   "alt": {
+    "en": "Nagoya Castle, Aichi",
+    "ja": "名古屋城（愛知県）"
+   }
+  },
+  "sightseeing-fukuoka": {
+   "file": "20100719 Dazaifu Tenmangu Shrine 3328.jpg",
+   "author": "Jakub Hałun",
+   "license": "CC BY-SA 4.0",
+   "alt": {
+    "en": "Dazaifu Tenmangu Shrine, Fukuoka",
+    "ja": "太宰府天満宮（福岡県）"
+   }
+  },
+  "sightseeing-okinawa": {
+   "file": "Nago Okinawa Kouri-Bridge-01.jpg",
+   "author": "CEphoto, Uwe Aranas",
+   "license": "CC BY-SA 3.0",
+   "alt": {
+    "en": "Kouri Bridge, Okinawa",
+    "ja": "古宇利大橋（沖縄県）"
+   }
+  },
+  "snow-winter": {
+   "file": "Shirakawa-go 002.jpg",
+   "author": "tsuda",
+   "license": "CC BY-SA 2.0",
+   "alt": {
+    "en": "Shirakawa-go in the snow",
+    "ja": "雪の白川郷"
+   }
+  },
+  "seasons": {
+   "file": "TofukujiTsutenkyo Koyou.jpg",
+   "author": "＋－",
+   "license": "CC BY-SA 3.0",
+   "alt": {
+    "en": "Autumn leaves at Tofuku-ji, Kyoto",
+    "ja": "東福寺の紅葉（京都）"
+   }
+  }
+ }
+}
