@@ -35,7 +35,7 @@ OLD_MAP = {
     "": "index.html", "home": "index.html", "sightseeing": "japan-travel-guide.html",
     "seasons": "seasons.html", "sakura-spots": "cherry-blossoms.html", "best-beaches": "seasons.html",
     "autumn-leaves": "autumn-leaves.html", 
-    "japanese-language": "japanese-language.html",
+    "crafts-makers": "crafts-makers.html", "japanese-language": "japanese-language.html",
     "japanese-language/0-class": "japanese-0-class.html", "japanese-language/beginner": "japanese-beginner.html",
     "japanese-language/advanced": "japanese-advanced.html", "japanese-language/japanese-for-kids": "japanese-for-kids.html",
     "japanese-culture": "japanese-culture.html", "japanese-culture/book-creator": "book-creator.html",
@@ -343,6 +343,8 @@ def url_label(url, text, heading=""):
         if m:
             k = m.group(1)
             return pair(f"{k.capitalize()} guide", f"{PREF_JA.get(k, k)}のガイド")
+        if url == "crafts-makers.html":
+            return pair("Crafts & Makers", "工芸品と作り手")
         return pair("Open the page", "ページを開く")
     host = urllib.parse.urlparse(url).netloc.lower()
     if host.endswith("amazon.co.jp") or host.endswith("amazon.com"):

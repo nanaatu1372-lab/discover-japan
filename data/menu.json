@@ -44,6 +44,19 @@
     },
     {
       "title": {
+        "en": "Crafts & Makers",
+        "ja": "工芸と作り手"
+      },
+      "items": [
+        {
+          "en": "Crafts & Makers",
+          "ja": "工芸品と作り手",
+          "href": "crafts-makers.html"
+        }
+      ]
+    },
+    {
+      "title": {
         "en": "Learn Japanese",
         "ja": "日本語を学ぶ"
       },
