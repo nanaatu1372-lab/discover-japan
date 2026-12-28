@@ -1,4 +1,4 @@
-"""Build the article pages of Discover Japan from content/*.json.
+"""Build the article pages of Discover Nippon from content/*.json.
 
 Each content file holds one page: {"slug", "title", "blocks": [...]}, where a block is
 {"h": text} | {"p": text} | {"ul": [..]} | {"a": {"text", "url"}} | {"img": {"src", "caption"}} | {"video": url}.
@@ -155,7 +155,7 @@ def head(title, desc):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="{CSP}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>{esc(title)} | Discover Japan</title>
+<title>{esc(title)} | Discover Nippon</title>
 <meta name="description" content="{esc(desc)}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
@@ -177,7 +177,7 @@ FOOT = """</main>
 
 
 def clean_title(t):
-    t = re.sub(r"^Discover Japan\s*[-–|]\s*", "", t or "").strip()
+    t = re.sub(r"^Discover (?:Japan|Nippon)\s*[-–|]\s*", "", t or "").strip()
     return t
 
 
@@ -496,7 +496,7 @@ def render(page, slugs):
     blocks = page.get("blocks", [])
     first_img = next((b["img"]["src"] for b in blocks if "img" in b and b["img"].get("src")), "")
     first_p = next((b["p"] for b in blocks if "p" in b and len(b["p"]) > 40), "")
-    desc = (first_p[:150] + "…") if len(first_p) > 150 else first_p or f"{title}: Discover Japan guide."
+    desc = (first_p[:150] + "…") if len(first_p) > 150 else first_p or f"{title}: Discover Nippon guide."
     out = [head(title, desc)]
     hero = local_photo(first_img)
     cp = None if hero else commons_photo(page["slug"])

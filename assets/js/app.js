@@ -1,4 +1,4 @@
-/* Discover Japan — Nihongo Michi
+/* Discover Nippon — Nihongo Michi
    One small script, no outside libraries.
    Safety: every text from the data files is set with textContent (never as HTML),
    and only https:// or same-site links are allowed. */
@@ -25,7 +25,7 @@
       disclosure: "PR: Some links on this site are affiliate links. If you buy through them, Nihongo Michi may earn a small commission at no extra cost to you.",
       own: "Nihongo Michi", affiliate: "PR", makerDirect: "From the maker",
       photo: "Photo", seasonWinter: "Winter", seasonSpring: "Spring", seasonSummer: "Summer", seasonAutumn: "Autumn",
-      guide: "Area guide", guideTitle: "Japan travel guide by prefecture", aboutTitle: "What is Discover Japan?", notFound: "This item was not found.", back: "Back",
+      guide: "Area guide", guideTitle: "Japan travel guide by prefecture", aboutTitle: "What is Discover Nippon?", notFound: "This item was not found.", back: "Back",
       footAbout: "About", footFollow: "Follow", footContact: "Contact",
       forMakers: "For makers", privacy: "Privacy & affiliate policy",
       loadError: "Sorry, this list could not be loaded."
@@ -45,7 +45,7 @@
       disclosure: "PR：このサイトにはアフィリエイトリンクがあります。リンクから購入されると、Nihongo Michi に紹介料が入ることがあります（お客様の負担は増えません）。",
       own: "Nihongo Michi", affiliate: "PR", makerDirect: "作り手から直接",
       photo: "写真", seasonWinter: "冬", seasonSpring: "春", seasonSummer: "夏", seasonAutumn: "秋",
-      guide: "エリアガイド", guideTitle: "都道府県別の観光ガイド", aboutTitle: "Discover Japanとは", notFound: "この商品は見つかりませんでした。", back: "戻る",
+      guide: "エリアガイド", guideTitle: "都道府県別の観光ガイド", aboutTitle: "Discover Nipponとは", notFound: "この商品は見つかりませんでした。", back: "戻る",
       footAbout: "サイトについて", footFollow: "フォロー", footContact: "お問い合わせ",
       forMakers: "職人・作り手の方へ", privacy: "プライバシーとアフィリエイトについて",
       loadError: "一覧を読みこめませんでした。"
@@ -141,8 +141,8 @@
       tab = el("button", { class: "burger", type: "button", "aria-controls": "drawer", "aria-expanded": "false", "aria-label": t("menu") },
         [el("span"), el("span"), el("span")]);
       header.appendChild(el("div", { class: "bar" }, [
-        el("div", { class: "left" }, [tab, el("a", { class: "brand", href: "index.html", "aria-label": "Discover Japan" },
-          ["Disc", el("span", { class: "sun", "aria-hidden": "true" }), "ver Japan"])]),
+        el("div", { class: "left" }, [tab, el("a", { class: "brand", href: "index.html", "aria-label": "Discover Nippon" },
+          ["Disc", el("span", { class: "sun", "aria-hidden": "true" }), "ver Nippon"])]),
         sw
       ]));
     }
@@ -398,7 +398,7 @@
     getJSON("data/products.json").then(function (d) {
       var p = (d.products || []).filter(function (x) { return x.id === id; })[0];
       if (!p) { box.appendChild(el("p", { text: t("notFound") })); return; }
-      document.title = pick(p.name) + " | Discover Japan";
+      document.title = pick(p.name) + " | Discover Nippon";
       var gallery = el("div", { class: "gallery" }, [p.image ? img(p.image, pick(p.name)) : el("span", { class: "placeholder", text: pick(p.name) })]);
       var accs = [["story", p.story], ["materials", p.materials], ["background", p.background], ["howToBuy", { en: T.en.howToBuyText, ja: T.ja.howToBuyText }]]
         .filter(function (x) { return pick(x[1]); })
