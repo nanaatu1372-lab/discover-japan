@@ -1,31 +1,40 @@
 {
  "concept": {
   "hero": {
-   "q": "Japanese craftsman hands workshop",
+   "q": "Mount Fuji Chureito Pagoda",
    "more": [
-    "Japanese artisan working",
-    "potter wheel Japan"
+    "Arakurayama Sengen Park Fuji",
+    "Mount Fuji pagoda cherry"
    ],
-   "en": "A Japanese craftsperson at work (example photo)",
-   "ja": "日本の職人の手しごと（イメージ）"
+   "en": "Mount Fuji and the Chureito Pagoda",
+   "ja": "富士山と忠霊塔",
+   "not": [
+    "File:Sharpener working on Japanese swords (1915 by Elstner Hilton).jpg"
+   ]
   },
   "go": {
-   "q": "Japanese pottery workshop kiln",
+   "q": "Fushimi Inari Taisha torii path",
    "more": [
-    "Mashiko pottery workshop",
-    "noborigama kiln Japan"
+    "Fushimi Inari senbon torii",
+    "Fushimi Inari-taisha"
    ],
-   "en": "A pottery workshop and kiln in Japan",
-   "ja": "日本の窯元の工房"
+   "en": "Walking through the torii gates of Fushimi Inari, Kyoto",
+   "ja": "京都・伏見稲荷大社の千本鳥居を歩く",
+   "not": [
+    "File:Noborigama.JPG"
+   ]
   },
   "keep": {
-   "q": "Japanese lacquerware bowl miso soup",
+   "q": "Wajima lacquerware",
    "more": [
-    "urushi bowl",
-    "Japanese tableware set meal"
+    "Japanese lacquerware bowls",
+    "Arita porcelain plates"
    ],
-   "en": "Crafts in everyday use: lacquer bowls on the table",
-   "ja": "暮らしの中で使う工芸：漆の器"
+   "en": "Japanese lacquerware made for everyday use",
+   "ja": "毎日の暮らしで使う漆の器",
+   "not": [
+    "File:Kus Urushi.jpg"
+   ]
   },
   "speak": {
    "q": "Japanese shop front shopkeeper",
@@ -33,8 +42,8 @@
     "Nishiki Market shop",
     "Japanese market stall vendor"
    ],
-   "en": "A small shop in Japan, where a word in Japanese starts a conversation",
-   "ja": "ひと言の日本語から会話が始まる、日本の小さなお店"
+   "en": "An oden stall at the market of To-ji, Kyoto, where a word in Japanese starts a conversation",
+   "ja": "京都・東寺の市のおでん屋台。ひと言の日本語から会話が始まる"
   }
  },
  "sightseeing-tokyo": {

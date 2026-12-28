@@ -290,6 +290,7 @@ NOTE_RES = [
     re.compile(r"[^.。!?！？]*[\(（](?:example photo|イメージ写真)[\)）][^.。]*[.。]?", re.I),
     re.compile(r"\s*(?:photo|写真)\s*(?:via|[:：])?\s*(?:via\s*)?wikimedia(?: commons)?[^.。]*[.。]?", re.I),
     re.compile(r"\s*https?://\S+"),
+    re.compile(r"\s*(?:Official (?:web)?site|公式サイト|公式ホームページ)\s*[:：]?\s*$", re.I),
 ]
 
 
