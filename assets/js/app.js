@@ -297,11 +297,11 @@
       strokes.appendChild(p);
       var len = 60;
       try { len = p.getTotalLength() || 60; } catch (e) {}
-      var dur = Math.max(0.45, Math.min(1.4, len * 0.015));
+      var dur = Math.max(0.405, Math.min(1.26, len * 0.0135));
       p.style.setProperty("--len", (len + 2).toFixed(1));
       p.style.setProperty("--d", t.toFixed(2) + "s");
       p.style.setProperty("--dur", dur.toFixed(2) + "s");
-      t += dur + 0.18; /* the brush lifts before the next stroke */
+      t += dur + 0.162; /* the brush lifts before the next stroke */
     });
     full.style.setProperty("--d", (t - 0.1).toFixed(2) + "s");
     return t;
@@ -349,7 +349,9 @@
       var h1 = brush(el("h1"), pick(s.title), start + tag.time + 0.3, LANG === "ja" ? 0.16 : 0.06);
       var lead = el("p", { class: "lead brush-fade", text: pick(s.text) });
       lead.style.setProperty("--d", (start + tag.time + 0.3 + h1.time + 0.3).toFixed(2) + "s");
-      caption.appendChild(tag.node); caption.appendChild(h1.node); caption.appendChild(lead);
+      /* In Japanese the big kanji already says the season, so the small label is left out. */
+      if (!(kanji && LANG === "ja")) caption.appendChild(tag.node);
+      caption.appendChild(h1.node); caption.appendChild(lead);
       addCredit(s.credit.replace(/^Photo:\s*/, "").replace(/, via Wikimedia Commons$/, ""), s.credit_url);
       if (kanji) addCredit(r[2].credit.strokes, r[2].credit.strokes_url);
       var list = (r[1].places || []).filter(function (p) { return (p.seasons || []).indexOf(key) > -1; }).slice(0, 3);

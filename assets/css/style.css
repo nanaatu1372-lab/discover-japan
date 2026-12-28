@@ -269,7 +269,7 @@ html[lang="en"] [data-lang="ja"], html[lang="ja"] [data-lang="en"] { display: no
 }
 
 /* Season kanji written stroke by stroke */
-.hero .kanji { display: block; width: clamp(88px, 12vw, 150px); height: auto; margin: 0 0 12px -6px; fill: #fff; overflow: visible; }
+.hero .kanji { display: block; width: clamp(70px, 9.6vw, 120px); height: auto; margin: 0 0 12px -6px; fill: #fff; overflow: visible; }
 .kanji .kanji-strokes { fill: none; stroke: #fff; stroke-width: 18; stroke-linecap: round; stroke-linejoin: round; }
 .kanji .kstroke { stroke-dasharray: var(--len) var(--len); stroke-dashoffset: var(--len); animation: kanji-draw var(--dur, 0.8s) forwards; animation-delay: var(--d, 0s); }
 /* tome: starts with a press, slows and stops */
