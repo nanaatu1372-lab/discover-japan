@@ -211,3 +211,41 @@ html[lang="en"] [data-lang="ja"], html[lang="ja"] [data-lang="en"] { display: no
 .after-grid { margin-top: 32px; }
 .hero-fallback { height: min(72vh, 680px); background: #dfe3e6; display: flex; align-items: flex-end; padding: 24px var(--pad); color: #5b6168; font-size: 13px; }
 #credits a { display: inline; padding: 0; text-decoration: underline; text-underline-offset: 2px; }
+
+/* ---------- Logo: the O of "Discover" is a red sun (hinomaru) ---------- */
+.brand .sun { display: inline-block; width: 0.74em; height: 0.74em; border-radius: 50%; background: #bc002d; vertical-align: -0.02em; margin: 0 0.02em; }
+
+/* ---------- Text on the photo (top page and article pages) ---------- */
+.hero { position: relative; overflow: hidden; }
+.hero figure { position: relative; }
+.hero figure::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.62) 0%, rgba(0,0,0,0.25) 45%, rgba(0,0,0,0) 70%); pointer-events: none; }
+.hero .caption { position: absolute; left: 0; right: 0; bottom: 0; color: #fff; padding: 0 var(--pad) clamp(24px, 5vw, 56px); max-width: var(--max); margin: 0 auto; }
+.hero .caption h1 { color: #fff; }
+.hero .caption .lead { color: rgba(255,255,255,0.92); }
+.hero .caption .season-tag { color: #fff; }
+.hero.noimg .caption { position: static; color: var(--ink); }
+.hero.noimg .caption h1, .hero.noimg .caption .lead, .hero.noimg .caption .season-tag { color: var(--ink); }
+.hero-page img { height: min(56vh, 520px); }
+
+/* ---------- What is Discover Japan (top page) ---------- */
+.about-band { margin-top: 72px; padding: 56px 0; border-top: 1px solid var(--ink); }
+.about-band h2 { font-size: clamp(24px, 3vw, 34px); }
+.about-band .pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 28px; }
+.about-band .pillars h3 { font-size: 20px; margin-bottom: 6px; }
+.about-band .pillars p { margin: 0; color: #333; }
+
+/* ---------- Article pages moved from the old site ---------- */
+.article { padding-top: 40px; margin: 0; }
+.article .page-title { margin: 8px 0 24px; }
+.article h2 { margin: 44px 0 10px; font-size: 22px; }
+.article .photo { margin: 24px 0; }
+.article .photo img { width: 100%; height: auto; }
+.article figcaption { font-size: 12px; color: var(--muted); margin-top: 6px; }
+.article .video { position: relative; aspect-ratio: 16 / 9; margin: 24px 0; }
+.article .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.link-list { list-style: none; padding: 0; margin: 8px 0 18px; display: flex; flex-wrap: wrap; gap: 8px; }
+.link-list a { display: inline-flex; align-items: center; min-height: 36px; padding: 4px 14px; border: 1px solid #cfcfcf; border-radius: 999px; font-size: 14px; }
+.link-list a:hover { border-color: var(--ink); }
+.link-list a.btn-shop { background: var(--ink); color: #fff; border-color: var(--ink); }
+.guide-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }
+@media (max-width: 760px) { .about-band .pillars { grid-template-columns: 1fr; } }

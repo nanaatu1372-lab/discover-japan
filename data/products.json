@@ -1,9 +1,16 @@
 {
   "_help_ja": "商品の一覧です。1つの { } が1商品です。いちばん下の商品をコピーして、カンマ（,）でつないで足してください。type は affiliate（アフィリエイト）/ own（自分の教材）/ maker（職人さんの直販）のどれか。buy_url が「購入する」ボタンの行き先です。ja の欄は職人さんが日本語で確認できるように、かならず書いてください。",
   "categories": [
-    { "id": "tableware", "en": "Tableware", "ja": "器・食器" },
-    { "id": "tools", "en": "Tools", "ja": "道具" },
-    { "id": "learn", "en": "Learn Japanese", "ja": "日本語を学ぶ" }
+    {
+      "id": "tableware",
+      "en": "Tableware",
+      "ja": "器・食器"
+    },
+    {
+      "id": "tools",
+      "en": "Tools",
+      "ja": "道具"
+    }
   ],
   "products": [
     {
@@ -11,9 +18,18 @@
       "code": "NAGASAKI · HASAMI",
       "category": "tableware",
       "type": "affiliate",
-      "name": { "en": "Hasami ware porcelain", "ja": "波佐見焼の器" },
-      "maker": { "en": "Potteries of Hasami, Nagasaki", "ja": "長崎県波佐見町の窯元" },
-      "price": { "en": "See price at shop", "ja": "価格はショップで確認" },
+      "name": {
+        "en": "Hasami ware porcelain",
+        "ja": "波佐見焼の器"
+      },
+      "maker": {
+        "en": "Potteries of Hasami, Nagasaki",
+        "ja": "長崎県波佐見町の窯元"
+      },
+      "price": {
+        "en": "See price at shop",
+        "ja": "価格はショップで確認"
+      },
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Hasami_porcelain.jpg/960px-Hasami_porcelain.jpg",
       "credit": "Meuse inférieure, CC BY-SA 4.0",
       "credit_url": "https://commons.wikimedia.org/wiki/File:Hasami_porcelain.jpg",
@@ -21,8 +37,14 @@
         "en": "Everyday Japanese porcelain made in Hasami for about 400 years. Light, strong and stackable, made for daily use.",
         "ja": "波佐見で約400年つくられてきた、毎日使うための磁器。軽くて丈夫、重ねてしまえます。"
       },
-      "materials": { "en": "Porcelain. Most pieces are microwave and dishwasher safe; check each item.", "ja": "磁器。電子レンジ・食洗機に対応する物が多いですが、商品ごとに確認してください。" },
-      "background": { "en": "Hasami-yaki grew as the porcelain of ordinary households, divided into many small workshops that each handle one step.", "ja": "波佐見焼は庶民の器として広まり、工程ごとに分かれた小さな工房の分業で作られています。" },
+      "materials": {
+        "en": "Porcelain. Most pieces are microwave and dishwasher safe; check each item.",
+        "ja": "磁器。電子レンジ・食洗機に対応する物が多いですが、商品ごとに確認してください。"
+      },
+      "background": {
+        "en": "Hasami-yaki grew as the porcelain of ordinary households, divided into many small workshops that each handle one step.",
+        "ja": "波佐見焼は庶民の器として広まり、工程ごとに分かれた小さな工房の分業で作られています。"
+      },
       "shop": "Amazon",
       "buy_url": "https://www.amazon.co.jp/s?k=%E6%B3%A2%E4%BD%90%E8%A6%8B%E7%84%BC"
     },
@@ -31,9 +53,18 @@
       "code": "GIFU · MINO",
       "category": "tableware",
       "type": "affiliate",
-      "name": { "en": "Mino ware tableware", "ja": "美濃焼の食器" },
-      "maker": { "en": "Potteries of Tono, Gifu", "ja": "岐阜県東濃地方の窯元" },
-      "price": { "en": "See price at shop", "ja": "価格はショップで確認" },
+      "name": {
+        "en": "Mino ware tableware",
+        "ja": "美濃焼の食器"
+      },
+      "maker": {
+        "en": "Potteries of Tono, Gifu",
+        "ja": "岐阜県東濃地方の窯元"
+      },
+      "price": {
+        "en": "See price at shop",
+        "ja": "価格はショップで確認"
+      },
       "image": "",
       "credit": "",
       "credit_url": "",
@@ -41,8 +72,14 @@
         "en": "Mino ware is the largest ceramic tradition in Japan, from rustic Shino and Oribe to simple modern plates.",
         "ja": "日本でいちばん生産量の多い焼き物。志野・織部から、シンプルな今の器まで。"
       },
-      "materials": { "en": "Stoneware and porcelain.", "ja": "陶器・磁器。" },
-      "background": { "en": "Made in the Tono area of Gifu for over 1,300 years.", "ja": "岐阜県東濃地方で1300年以上つくられています。" },
+      "materials": {
+        "en": "Stoneware and porcelain.",
+        "ja": "陶器・磁器。"
+      },
+      "background": {
+        "en": "Made in the Tono area of Gifu for over 1,300 years.",
+        "ja": "岐阜県東濃地方で1300年以上つくられています。"
+      },
       "shop": "Amazon",
       "buy_url": "https://www.amazon.co.jp/s?k=%E7%BE%8E%E6%BF%83%E7%84%BC+%E9%A3%9F%E5%99%A8"
     },
@@ -51,9 +88,18 @@
       "code": "NIIGATA · TSUBAME-SANJO",
       "category": "tools",
       "type": "affiliate",
-      "name": { "en": "Japanese nail clippers from Tsubame-Sanjo", "ja": "燕三条の爪切り" },
-      "maker": { "en": "Metalworkers of Tsubame-Sanjo, Niigata", "ja": "新潟県燕三条の金物職人" },
-      "price": { "en": "See price at shop", "ja": "価格はショップで確認" },
+      "name": {
+        "en": "Japanese nail clippers from Tsubame-Sanjo",
+        "ja": "燕三条の爪切り"
+      },
+      "maker": {
+        "en": "Metalworkers of Tsubame-Sanjo, Niigata",
+        "ja": "新潟県燕三条の金物職人"
+      },
+      "price": {
+        "en": "See price at shop",
+        "ja": "価格はショップで確認"
+      },
       "image": "",
       "credit": "",
       "credit_url": "",
@@ -61,30 +107,16 @@
         "en": "Hand-finished blades that cut cleanly and last for years. A small, useful gift from Japan.",
         "ja": "手で仕上げた刃で、切り口がなめらか。長く使える、日本からの小さな贈り物。"
       },
-      "materials": { "en": "Steel or stainless steel.", "ja": "鋼・ステンレス。" },
-      "background": { "en": "Tsubame-Sanjo has been a center of Japanese metalwork since the Edo period.", "ja": "燕三条は江戸時代から続く金物の町です。" },
+      "materials": {
+        "en": "Steel or stainless steel.",
+        "ja": "鋼・ステンレス。"
+      },
+      "background": {
+        "en": "Tsubame-Sanjo has been a center of Japanese metalwork since the Edo period.",
+        "ja": "燕三条は江戸時代から続く金物の町です。"
+      },
       "shop": "Amazon",
       "buy_url": "https://www.amazon.co.jp/s?k=%E7%87%95%E4%B8%89%E6%9D%A1+%E7%88%AA%E5%88%87%E3%82%8A"
-    },
-    {
-      "id": "business-japanese-page",
-      "code": "NIHONGO MICHI",
-      "category": "learn",
-      "type": "own",
-      "name": { "en": "Business Japanese online lessons: meetings and email", "ja": "ビジネス日本語の学習ページ（会議・メール）" },
-      "maker": { "en": "Nihongo Michi", "ja": "Nihongo Michi" },
-      "price": { "en": "Lessons 1 and 4 are free", "ja": "第1課と第4課は無料" },
-      "image": "",
-      "credit": "",
-      "credit_url": "",
-      "story": {
-        "en": "Business Japanese for work: meetings, email and keigo (honorific Japanese), with phrases you can use the next day.",
-        "ja": "仕事で使う日本語。会議・メール・敬語を、次の日から使える言い方で練習します。"
-      },
-      "materials": { "en": "Web lessons, level N3–N2.", "ja": "Webレッスン。レベルの目安はN3〜N2。" },
-      "background": { "en": "Made by a Japanese teacher with over 2,000 hours of lessons a year.", "ja": "年間2000時間以上教える日本語講師が作りました。" },
-      "shop": "Nihongo Michi",
-      "buy_url": "https://nanaatu1372-lab.github.io/business-japanese-/"
     }
   ]
 }

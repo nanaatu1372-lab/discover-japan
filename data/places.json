@@ -1,11 +1,19 @@
 {
-  "_help_ja": "行ける場所（観光地）の一覧です。seasons に winter / spring / summer / autumn を入れると、その季節のトップに出ます。link は詳しいページ（今のGoogleサイトのページでもOK）。",
+  "_help_ja": "行ける場所（観光地）の一覧です。seasons に winter / spring / summer / autumn を入れると、その季節のトップに出ます。link は詳しいページ。",
   "places": [
     {
       "id": "shirakawa-go",
-      "seasons": ["winter"],
-      "prefecture": { "en": "Gifu", "ja": "岐阜県" },
-      "name": { "en": "Shirakawa-go", "ja": "白川郷" },
+      "seasons": [
+        "winter"
+      ],
+      "prefecture": {
+        "en": "Gifu",
+        "ja": "岐阜県"
+      },
+      "name": {
+        "en": "Shirakawa-go",
+        "ja": "白川郷"
+      },
       "text": {
         "en": "A UNESCO World Heritage village of thatched gassho-style farmhouses. Snow and warm windows in winter.",
         "ja": "合掌造りの家が並ぶ世界遺産の村。冬は雪と、窓のあかりが美しい。"
@@ -13,13 +21,21 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Shirakawa-go_002.jpg/960px-Shirakawa-go_002.jpg",
       "credit": "tsuda, CC BY-SA 2.0",
       "credit_url": "https://commons.wikimedia.org/wiki/File:Shirakawa-go_002.jpg",
-      "link": "https://sites.google.com/japanproducts-jp.com/learn-japanese-free-discover-j/sightseeing/sightseeing-in-gifu-japan-best-places-to-visit-local-crafts"
+      "link": "sightseeing-gifu.html"
     },
     {
       "id": "jigokudani",
-      "seasons": ["winter"],
-      "prefecture": { "en": "Nagano", "ja": "長野県" },
-      "name": { "en": "Jigokudani Snow Monkey Park", "ja": "地獄谷野猿公苑（スノーモンキー）" },
+      "seasons": [
+        "winter"
+      ],
+      "prefecture": {
+        "en": "Nagano",
+        "ja": "長野県"
+      },
+      "name": {
+        "en": "Jigokudani Snow Monkey Park",
+        "ja": "地獄谷野猿公苑（スノーモンキー）"
+      },
       "text": {
         "en": "Wild Japanese macaques bathing in a hot spring in the snow.",
         "ja": "雪の中、温泉に入る野生のニホンザル。"
@@ -27,13 +43,21 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Snow_Monkeys_at_Jigokudani_Monkey_Park%2C_Japan.jpg/960px-Snow_Monkeys_at_Jigokudani_Monkey_Park%2C_Japan.jpg",
       "credit": "Kelly Drewett, CC BY-SA 4.0",
       "credit_url": "https://commons.wikimedia.org/wiki/File:Snow_Monkeys_at_Jigokudani_Monkey_Park,_Japan.jpg",
-      "link": "https://sites.google.com/japanproducts-jp.com/learn-japanese-free-discover-j/sightseeing/sightseeing-in-nagano-japan-best-places-to-visit-local-crafts"
+      "link": "sightseeing-nagano.html"
     },
     {
       "id": "ginzan-onsen",
-      "seasons": ["winter"],
-      "prefecture": { "en": "Yamagata", "ja": "山形県" },
-      "name": { "en": "Ginzan Onsen", "ja": "銀山温泉" },
+      "seasons": [
+        "winter"
+      ],
+      "prefecture": {
+        "en": "Yamagata",
+        "ja": "山形県"
+      },
+      "name": {
+        "en": "Ginzan Onsen",
+        "ja": "銀山温泉"
+      },
       "text": {
         "en": "A hot spring town of old wooden inns along a river. Best in snow, after dark.",
         "ja": "川沿いに木造の宿が並ぶ温泉街。雪の夜がいちばん美しい。"
@@ -41,13 +65,21 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Ginzan_Onsen_01.jpg/960px-Ginzan_Onsen_01.jpg",
       "credit": "indri, CC BY 2.0",
       "credit_url": "https://commons.wikimedia.org/wiki/File:Ginzan_Onsen_01.jpg",
-      "link": "https://sites.google.com/japanproducts-jp.com/learn-japanese-free-discover-j/sightseeing/sightseeing-in-yamagata-japan-best-places-to-visit-local-crafts"
+      "link": "sightseeing-yamagata.html"
     },
     {
       "id": "hirosaki",
-      "seasons": ["spring"],
-      "prefecture": { "en": "Aomori", "ja": "青森県" },
-      "name": { "en": "Hirosaki Castle", "ja": "弘前城" },
+      "seasons": [
+        "spring"
+      ],
+      "prefecture": {
+        "en": "Aomori",
+        "ja": "青森県"
+      },
+      "name": {
+        "en": "Hirosaki Castle",
+        "ja": "弘前城"
+      },
       "text": {
         "en": "One of the best places to see cherry blossoms in Japan, with petals covering the moat.",
         "ja": "日本有数の桜の名所。お堀が花びらでうまる「花筏」も。"
@@ -55,13 +87,21 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Cherry_blossoms_along_the_moat_of_Hirosaki_Castle_at_night_20260420f.jpg/960px-Cherry_blossoms_along_the_moat_of_Hirosaki_Castle_at_night_20260420f.jpg",
       "credit": "掬茶, CC BY-SA 4.0",
       "credit_url": "https://commons.wikimedia.org/wiki/File:Cherry_blossoms_along_the_moat_of_Hirosaki_Castle_at_night_20260420f.jpg",
-      "link": "https://sites.google.com/japanproducts-jp.com/learn-japanese-free-discover-j/sightseeing/cherry-blossoms-in-japan-best-places-to-see-sakura"
+      "link": "sightseeing-aomori.html"
     },
     {
       "id": "kouri-island",
-      "seasons": ["summer"],
-      "prefecture": { "en": "Okinawa", "ja": "沖縄県" },
-      "name": { "en": "Kouri Island", "ja": "古宇利島" },
+      "seasons": [
+        "summer"
+      ],
+      "prefecture": {
+        "en": "Okinawa",
+        "ja": "沖縄県"
+      },
+      "name": {
+        "en": "Kouri Island",
+        "ja": "古宇利島"
+      },
       "text": {
         "en": "A small island in northern Okinawa, reached by a long bridge over turquoise water.",
         "ja": "沖縄本島北部の小さな島。青い海の上の長い橋でわたります。"
@@ -69,13 +109,21 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Nago_Okinawa_Kouri-Bridge-01.jpg/960px-Nago_Okinawa_Kouri-Bridge-01.jpg",
       "credit": "CEphoto, Uwe Aranas, CC BY-SA 3.0",
       "credit_url": "https://commons.wikimedia.org/wiki/File:Nago_Okinawa_Kouri-Bridge-01.jpg",
-      "link": "https://sites.google.com/japanproducts-jp.com/learn-japanese-free-discover-j/sightseeing"
+      "link": "sightseeing-okinawa.html"
     },
     {
       "id": "tofukuji",
-      "seasons": ["autumn"],
-      "prefecture": { "en": "Kyoto", "ja": "京都府" },
-      "name": { "en": "Tofukuji Temple", "ja": "東福寺" },
+      "seasons": [
+        "autumn"
+      ],
+      "prefecture": {
+        "en": "Kyoto",
+        "ja": "京都府"
+      },
+      "name": {
+        "en": "Tofukuji Temple",
+        "ja": "東福寺"
+      },
       "text": {
         "en": "A Zen temple famous for autumn leaves seen from the Tsutenkyo bridge.",
         "ja": "通天橋から見る紅葉で知られる禅寺。"
@@ -83,13 +131,22 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/TofukujiTsutenkyo_Koyou.jpg/960px-TofukujiTsutenkyo_Koyou.jpg",
       "credit": "＋－, CC BY-SA 3.0",
       "credit_url": "https://commons.wikimedia.org/wiki/File:TofukujiTsutenkyo_Koyou.jpg",
-      "link": "https://sites.google.com/japanproducts-jp.com/learn-japanese-free-discover-j/sightseeing/autumn-leaves-in-japan-best-places-for-fall-colors"
+      "link": "autumn-leaves.html"
     },
     {
       "id": "kegon-falls",
-      "seasons": ["spring", "autumn"],
-      "prefecture": { "en": "Tochigi", "ja": "栃木県" },
-      "name": { "en": "Kegon Falls, Nikko", "ja": "華厳の滝（日光）" },
+      "seasons": [
+        "spring",
+        "autumn"
+      ],
+      "prefecture": {
+        "en": "Tochigi",
+        "ja": "栃木県"
+      },
+      "name": {
+        "en": "Kegon Falls, Nikko",
+        "ja": "華厳の滝（日光）"
+      },
       "text": {
         "en": "A 97-meter waterfall from Lake Chuzenji, strongest in spring and autumn.",
         "ja": "中禅寺湖から落ちる高さ97mの滝。春と秋の水量が多い季節に。"
@@ -97,7 +154,7 @@
       "image": "",
       "credit": "",
       "credit_url": "",
-      "link": "https://sites.google.com/japanproducts-jp.com/learn-japanese-free-discover-j/sightseeing/sightseeing-in-tochigi-japan-best-places-to-visit-local-crafts"
+      "link": "sightseeing-tochigi.html"
     }
   ]
 }

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://upload.wikimedia.org https://assets.st-note.com data:; script-src 'self'; style-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://upload.wikimedia.org https://commons.wikimedia.org https://assets.st-note.com https://sites.google.com https://*.googleusercontent.com data:; script-src 'self'; style-src 'self'; connect-src 'self'; font-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Discover Japan | Japan Travel by Season, Traditional Crafts & Learn Japanese | 日本の観光・伝統工芸</title>
 <meta name="claude:search" content="Bilingual (English and Japanese) website for Discover Japan. A seasonal photo of a place in Japan at the top, then cards for places to visit, Japanese crafts with buy links, and articles. Simple white layout with a three-line menu button and an EN/JA switch.">
@@ -25,25 +25,30 @@
   <section class="section" aria-labelledby="h-places">
     <div class="section-head">
       <h2 id="h-places" data-t="placesTitle">Places to go this season</h2>
-      <a class="more" href="places.html" data-t="viewAll">View all</a>
+      <a class="more" href="japan-travel-guide.html" data-t="viewAll">View all</a>
     </div>
     <div class="grid three" id="home-places"></div>
   </section>
 
-  <section class="section" aria-labelledby="h-shop">
-    <div class="section-head">
-      <h2 id="h-shop" data-t="shopTitle">Japanese crafts &amp; makers</h2>
-      <a class="more" href="shop.html" data-t="viewAll">View all</a>
+  <section class="about-band" aria-labelledby="h-about">
+    <h2 id="h-about" data-t="aboutTitle">What is Discover Japan?</h2>
+    <div data-lang="en">
+      <p class="lead"><strong>Go. Keep. Speak.</strong> A guide to Japan for people who want more than sightseeing: places to visit each season, the traditional crafts made there, and the Japanese words to talk with the people who make them.</p>
+      <div class="pillars">
+        <div><h3>Go</h3><p>Places you can visit now, chosen by season, with a guide to every prefecture.</p></div>
+        <div><h3>Keep</h3><p>Japanese crafts made to last, with the story of where and how they are made.</p></div>
+        <div><h3>Speak</h3><p>Japanese words and lessons to greet a maker and say thank you.</p></div>
+      </div>
     </div>
-    <div class="grid three" id="home-shop"></div>
-  </section>
-
-  <section class="section" aria-labelledby="h-notes">
-    <div class="section-head">
-      <h2 id="h-notes" data-t="notesTitle">Journal</h2>
-      <a class="more" href="journal.html" data-t="viewAll">View all</a>
+    <div data-lang="ja">
+      <p class="lead"><strong>行く。使う。話す。</strong> 観光の一歩先へ行きたい人のための日本のガイドです。季節ごとに行ける場所、そこで生まれた伝統工芸、作り手と話すための日本語を届けます。</p>
+      <div class="pillars">
+        <div><h3>行く</h3><p>季節で選んだ、今行ける場所。都道府県ごとのガイドもあります。</p></div>
+        <div><h3>使う</h3><p>長く使える日本の工芸品を、作られる場所と方法の話といっしょに。</p></div>
+        <div><h3>話す</h3><p>作り手にあいさつし、お礼を言うための日本語。</p></div>
+      </div>
     </div>
-    <div class="grid three" id="home-notes"></div>
+    <p><a class="more" href="concept.html" data-t="concept">Concept</a></p>
   </section>
 </div>
 </main>

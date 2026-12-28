@@ -1,49 +1,179 @@
 {
-  "_help_ja": "左の MENU の中身です。グループ（groups）ごとに並びます。まだ新しいサイトにないページは、今のGoogleサイトのページへリンクしています（external: true）。",
+  "_help_ja": "左上の三本線メニューの中身です。グループ（groups）ごとに、押すと開きます。上から順に表示されます。",
   "groups": [
     {
-      "title": { "en": "Discover Japan", "ja": "Discover Japan" },
+      "title": {
+        "en": "Discover Japan",
+        "ja": "Discover Japan"
+      },
       "items": [
-        { "en": "Home", "ja": "ホーム", "href": "index.html" },
-        { "en": "Concept", "ja": "コンセプト", "href": "concept.html" },
-        { "en": "Places to go this season", "ja": "今の季節に行ける場所", "href": "places.html" }
+        {
+          "en": "Home",
+          "ja": "ホーム",
+          "href": "index.html"
+        },
+        {
+          "en": "Concept",
+          "ja": "コンセプト",
+          "href": "concept.html"
+        },
+        {
+          "en": "Places to go this season",
+          "ja": "今の季節に行ける場所",
+          "href": "places.html"
+        }
       ]
     },
     {
-      "title": { "en": "Crafts & Makers", "ja": "工芸と作り手" },
+      "title": {
+        "en": "Sightseeing",
+        "ja": "観光"
+      },
       "items": [
-        { "en": "Shop Japanese crafts", "ja": "日本の工芸品を見る", "href": "shop.html" },
-        { "en": "Tableware", "ja": "器・食器", "href": "shop.html?cat=tableware" },
-        { "en": "Tools", "ja": "道具", "href": "shop.html?cat=tools" },
-        { "en": "Food", "ja": "食べ物", "href": "https://sites.google.com/japanproducts-jp.com/learn-japanese-free-discover-j/food", "external": true },
-        { "en": "Objects to Keep", "ja": "長く使えるもの", "href": "https://sites.google.com/japanproducts-jp.com/learn-japanese-free-discover-j/objects-to-keep", "external": true }
+        {
+          "en": "Japan travel guide by prefecture",
+          "ja": "都道府県別の観光ガイド",
+          "href": "japan-travel-guide.html"
+        },
+        {
+          "en": "Seasons",
+          "ja": "季節",
+          "href": "seasons.html"
+        },
+        {
+          "en": "Cherry blossoms",
+          "ja": "桜",
+          "href": "cherry-blossoms.html"
+        },
+        {
+          "en": "Autumn leaves",
+          "ja": "紅葉",
+          "href": "autumn-leaves.html"
+        },
+        {
+          "en": "Snow & onsen",
+          "ja": "雪と温泉",
+          "href": "snow-winter.html"
+        }
       ]
     },
     {
-      "title": { "en": "Sightseeing", "ja": "観光" },
+      "title": {
+        "en": "Crafts & Makers",
+        "ja": "工芸と作り手"
+      },
       "items": [
-        { "en": "Japan travel guide by prefecture", "ja": "都道府県別の観光ガイド", "href": "https://sites.google.com/japanproducts-jp.com/learn-japanese-free-discover-j/sightseeing", "external": true },
-        { "en": "Cherry blossoms", "ja": "桜", "href": "https://sites.google.com/japanproducts-jp.com/learn-japanese-free-discover-j/sightseeing/cherry-blossoms-in-japan-best-places-to-see-sakura", "external": true },
-        { "en": "Autumn leaves", "ja": "紅葉", "href": "https://sites.google.com/japanproducts-jp.com/learn-japanese-free-discover-j/sightseeing/autumn-leaves-in-japan-best-places-for-fall-colors", "external": true },
-        { "en": "Snow & onsen", "ja": "雪と温泉", "href": "https://sites.google.com/japanproducts-jp.com/learn-japanese-free-discover-j/sightseeing/snow-winter-in-japan-best-places-for-snow-and-onsen", "external": true }
+        {
+          "en": "Shop Japanese crafts",
+          "ja": "日本の工芸品を見る",
+          "href": "shop.html"
+        },
+        {
+          "en": "Crafts & makers",
+          "ja": "工芸と作り手",
+          "href": "crafts-makers.html"
+        },
+        {
+          "en": "Tableware",
+          "ja": "器・食器",
+          "href": "shop.html?cat=tableware"
+        },
+        {
+          "en": "Tools",
+          "ja": "道具",
+          "href": "shop.html?cat=tools"
+        },
+        {
+          "en": "Food",
+          "ja": "食べ物",
+          "href": "food.html"
+        }
       ]
     },
     {
-      "title": { "en": "Learn Japanese", "ja": "日本語を学ぶ" },
+      "title": {
+        "en": "Learn Japanese",
+        "ja": "日本語を学ぶ"
+      },
       "items": [
-        { "en": "Japanese for beginners", "ja": "初心者の日本語", "href": "https://sites.google.com/japanproducts-jp.com/learn-japanese-free-discover-j/japanese-language/beginner", "external": true },
-        { "en": "Advanced Japanese", "ja": "上級の日本語", "href": "https://sites.google.com/japanproducts-jp.com/learn-japanese-free-discover-j/japanese-language/advanced", "external": true },
-        { "en": "Japanese for kids", "ja": "子どもの日本語", "href": "https://sites.google.com/japanproducts-jp.com/learn-japanese-free-discover-j/japanese-language/japanese-for-kids", "external": true },
-        { "en": "Business Japanese", "ja": "ビジネス日本語", "href": "shop.html?cat=learn" },
-        { "en": "Journal (note)", "ja": "読みもの（note）", "href": "journal.html" }
+        {
+          "en": "Japanese language",
+          "ja": "日本語について",
+          "href": "japanese-language.html"
+        },
+        {
+          "en": "Japanese class 0",
+          "ja": "0からの日本語",
+          "href": "japanese-0-class.html"
+        },
+        {
+          "en": "Japanese for beginners",
+          "ja": "初心者の日本語",
+          "href": "japanese-beginner.html"
+        },
+        {
+          "en": "Advanced Japanese",
+          "ja": "上級の日本語",
+          "href": "japanese-advanced.html"
+        },
+        {
+          "en": "Japanese for kids",
+          "ja": "子どもの日本語",
+          "href": "japanese-for-kids.html"
+        },
+        {
+          "en": "Japanese culture",
+          "ja": "日本の文化",
+          "href": "japanese-culture.html"
+        },
+        {
+          "en": "Book Creator",
+          "ja": "Book Creator",
+          "href": "book-creator.html"
+        },
+        {
+          "en": "Wordwall",
+          "ja": "Wordwall",
+          "href": "wordwall.html"
+        },
+        {
+          "en": "Useful websites for learning Japanese",
+          "ja": "日本語学習に役立つサイト",
+          "href": "useful-websites-for-learning-japanese.html"
+        },
+        {
+          "en": "Journal (note)",
+          "ja": "読みもの（note）",
+          "href": "journal.html"
+        }
       ]
     },
     {
-      "title": { "en": "Living in Japan", "ja": "日本で暮らす" },
+      "title": {
+        "en": "Living in Japan",
+        "ja": "日本で暮らす"
+      },
       "items": [
-        { "en": "Searching for property", "ja": "家さがし", "href": "https://sites.google.com/japanproducts-jp.com/learn-japanese-free-discover-j/searching-for-property-in-japan", "external": true },
-        { "en": "Job search in Japan", "ja": "仕事さがし", "href": "https://sites.google.com/japanproducts-jp.com/learn-japanese-free-discover-j/job-search-in-japan", "external": true },
-        { "en": "Helpful information", "ja": "役立つ情報", "href": "https://sites.google.com/japanproducts-jp.com/learn-japanese-free-discover-j/helpful-information-about-japan", "external": true }
+        {
+          "en": "Searching for property",
+          "ja": "家さがし",
+          "href": "property-in-japan.html"
+        },
+        {
+          "en": "Job search in Japan",
+          "ja": "仕事さがし",
+          "href": "job-search-in-japan.html"
+        },
+        {
+          "en": "Helpful information",
+          "ja": "役立つ情報",
+          "href": "helpful-information.html"
+        },
+        {
+          "en": "Special pages",
+          "ja": "特集ページ",
+          "href": "special-pages.html"
+        }
       ]
     }
   ]
