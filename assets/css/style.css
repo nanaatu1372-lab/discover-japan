@@ -249,3 +249,18 @@ html[lang="en"] [data-lang="ja"], html[lang="ja"] [data-lang="en"] { display: no
 .link-list a.btn-shop { background: var(--ink); color: #fff; border-color: var(--ink); }
 .guide-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }
 @media (max-width: 760px) { .about-band .pillars { grid-template-columns: 1fr; } }
+
+/* Hero text written one letter at a time, like a brush stroke */
+.brush .w { display: inline-block; white-space: nowrap; }
+.brush .w.cjk { display: inline; white-space: normal; }
+.brush .ch { display: inline-block; opacity: 0; clip-path: inset(0 100% 100% 0); animation: brush-in 0.5s cubic-bezier(.3,.6,.3,1) forwards; animation-delay: var(--d, 0s); }
+.brush-fade { opacity: 0; animation: brush-fade 0.8s ease-out forwards; animation-delay: var(--d, 0s); }
+@keyframes brush-in {
+  0% { opacity: 0; clip-path: inset(0 100% 100% 0); filter: blur(3px); }
+  40% { opacity: 1; }
+  100% { opacity: 1; clip-path: inset(0 0 0 0); filter: blur(0); }
+}
+@keyframes brush-fade { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .brush .ch, .brush-fade { animation: none; opacity: 1; clip-path: none; filter: none; }
+}

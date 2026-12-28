@@ -266,6 +266,26 @@
   /* ---------- Pages ---------- */
   var pages = {};
 
+  /* Hero text that appears one letter at a time, like a brush writing it. */
+  function brush(node, text, start, step) {
+    node.appendChild(el("span", { class: "sr-only", text: text }));
+    var t = start, words = String(text).split(/(\s+)/);
+    words.forEach(function (w) {
+      if (!w) return;
+      if (/^\s+$/.test(w)) { node.appendChild(document.createTextNode(" ")); t += step; return; }
+      var cjk = /[\u3000-\u9fff\uff00-\uffef]/.test(w);
+      var word = el("span", { class: cjk ? "w cjk" : "w", "aria-hidden": "true" });
+      Array.from(w).forEach(function (c) {
+        var ch = el("span", { class: "ch", text: c });
+        ch.style.setProperty("--d", t.toFixed(2) + "s");
+        word.appendChild(ch);
+        t += step;
+      });
+      node.appendChild(word);
+    });
+    return { node: node, time: t - start };
+  }
+
   pages.home = function () {
     var heroBox = document.getElementById("hero");
     var placesBox = document.getElementById("home-places");
@@ -277,11 +297,11 @@
       var heroImg = el("img", { src: s.image, alt: pick(s.alt), fetchpriority: "high", referrerpolicy: "no-referrer" });
       heroImg.addEventListener("error", function () { heroBox.classList.add("noimg"); heroImg.replaceWith(el("div", { class: "hero-fallback", text: pick(s.alt) })); });
       heroBox.appendChild(el("figure", {}, [heroImg]));
-      heroBox.appendChild(el("div", { class: "caption" }, [
-        el("p", { class: "season-tag", text: pick(s.label) }),
-        el("h1", { text: pick(s.title) }),
-        el("p", { class: "lead", text: pick(s.text) })
-      ]));
+      var tag = brush(el("p", { class: "season-tag" }), pick(s.label), 0.3, 0.12);
+      var h1 = brush(el("h1"), pick(s.title), 0.3 + tag.time + 0.2, LANG === "ja" ? 0.09 : 0.035);
+      var lead = el("p", { class: "lead brush-fade", text: pick(s.text) });
+      lead.style.setProperty("--d", (0.3 + tag.time + 0.2 + h1.time + 0.2).toFixed(2) + "s");
+      heroBox.appendChild(el("div", { class: "caption brush" }, [tag.node, h1.node, lead]));
       addCredit(s.credit.replace(/^Photo:\s*/, "").replace(/, via Wikimedia Commons$/, ""), s.credit_url);
       var list = (r[1].places || []).filter(function (p) { return (p.seasons || []).indexOf(key) > -1; }).slice(0, 3);
       list.forEach(function (p) { placesBox.appendChild(placeCard(p)); });
