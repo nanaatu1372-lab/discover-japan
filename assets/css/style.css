@@ -521,3 +521,4 @@ html.intro-done::before, html.intro-done::after { content: none; display: none; 
 .spot-pref { margin: 0 0 8px; font-size: 13px; color: var(--muted, #6b6b6b); font-weight: 600; }
 .season-links { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 16px; }
 .season-links a { font-weight: 700; }
+#season-spots .season-card { z-index: 5; } #season-spots .spot { z-index: 1; }
