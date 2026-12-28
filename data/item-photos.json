@@ -2306,6 +2306,21 @@
     "File:Awa Island and Mount Fuji.JPG",
     "File:Mt.Fuji from Viewo - panoramio.jpg"
    ]
+  },
+  "kokomae": {
+   "query": "Kamakurakokomae Station",
+   "file": "File:Enoden-EN08-Kamakura-koko-mae-station-building-20200315-134942.jpg",
+   "author": "LERK",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-anime-8.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AEnoden-EN08-Kamakura-koko-mae-station-building-20200315-134942.jpg",
+   "en": "Enoden by the sea near Kamakura-Kokomae, Kanagawa",
+   "ja": "神奈川県・鎌倉高校前付近の海沿いを走る江ノ電",
+   "others": [
+    "File:Kamakurakokomae station 2020 8 21.jpg",
+    "File:Kamakurakokomae station alt 2020 8 21.jpg",
+    "File:Kamakurakokomae Station from a distance - 2022 June 13 various.jpeg"
+   ]
   }
  }
 }
