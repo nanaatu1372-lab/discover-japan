@@ -454,3 +454,13 @@ html.intro-done::before, html.intro-done::after { display: none; }
 .spot { width: 9%; }
 .smap-stage .season-card { left: 16px; right: auto; top: auto; bottom: 16px; transform: none; }
 @media (max-width: 700px) { .spot { width: 12%; } .smap-stage .season-card { position: static; } }
+/* Prefecture buttons under the hero text */
+.hero-prefs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.hero-pref { display: inline-block; padding: 6px 14px; border: 1px solid rgba(255,255,255,.85); border-radius: 999px; color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; }
+.hero-pref:hover, .hero-pref:focus-visible { background: #bc002d; border-color: #bc002d; }
+.hero.noimg .hero-pref { color: var(--ink); border-color: var(--ink); }
+/* Seasons page fixes: the season buttons sit over the picture only, and the close button stays inside its card */
+#season-spots { position: absolute; left: 0; top: 0; width: 100%; aspect-ratio: 1600 / 1100; pointer-events: none; }
+#season-spots .spot { pointer-events: auto; }
+.smap-stage .season-card { position: absolute; }
+@media (max-width: 700px) { .smap-stage .season-card { position: relative; left: auto; bottom: auto; } }

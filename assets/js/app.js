@@ -284,6 +284,13 @@
       caption.appendChild(el("h1", {}, [document.createTextNode(pick(s.title)), el("span", { class: "h1-sub", text: pick(s.sub || "") })]));
       caption.appendChild(el("p", { class: "lead", text: pick(s.text) }));
       addCredit(s.credit.replace(/^Photo:\s*/, "").replace(/, via Wikimedia Commons$/, ""), s.credit_url);
+      /* Framed buttons under the hero text: the prefectures of this season's places, each opening its guide. */
+      var seen = {}, prefRow = el("div", { class: "hero-prefs" });
+      (r[1].places || []).filter(function (p) { return (p.seasons || []).indexOf(key) > -1 && p.link; }).forEach(function (p) {
+        if (seen[p.link]) return; seen[p.link] = 1;
+        prefRow.appendChild(el("a", { class: "hero-pref", href: p.link, title: pick(p.name), text: pick(p.prefecture) }));
+      });
+      if (prefRow.children.length) caption.appendChild(prefRow);
       var list = (r[1].places || []).filter(function (p) { return (p.seasons || []).indexOf(key) > -1; }).slice(0, 3);
       list.forEach(function (p) { placesBox.appendChild(placeCard(p)); });
     }).catch(function () { fail(placesBox); });
