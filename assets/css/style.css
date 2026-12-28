@@ -410,3 +410,4 @@ html.intro-done::before, html.intro-done::after { display: none; }
 .jmap-stage .jmap-modes { position: absolute; right: 4%; bottom: 6%; flex-direction: column; align-items: flex-start; gap: 6px; margin: 0; }
 .jmap-svg.zoomed ~ .jmap-modes { display: none; }
 @media (max-width: 700px) { .jmap-stage .jmap-modes .mode { font-size: 16px; padding: 4px 0; } .jmap-modes .bars { width: 22px; height: 16px; } }
+.anime-spot { margin: 28px 0 36px; } .anime-spot h3 { margin-bottom: 10px; } .anime .note { color: var(--muted); font-size: 14px; }

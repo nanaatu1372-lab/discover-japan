@@ -1365,5 +1365,77 @@
     "Kusatsu Onsen"
    ]
   }
+ },
+ "anime": {
+  "hero": {
+   "q": "Washinomiya Shrine torii",
+   "more": [
+    "Washinomiya Jinja"
+   ],
+   "en": "Washinomiya Shrine, Saitama",
+   "ja": "埼玉県の鷲宮神社"
+  },
+  "washinomiya": {
+   "q": "Washinomiya Shrine",
+   "more": [
+    "Washinomiya Jinja Kuki"
+   ],
+   "en": "Washinomiya Shrine, Saitama",
+   "ja": "鷲宮神社（埼玉県）"
+  },
+  "chichibu": {
+   "q": "Chichibu Shrine",
+   "more": [
+    "Chichibu Saitama town",
+    "Chichibu night festival"
+   ],
+   "en": "Chichibu, Saitama",
+   "ja": "埼玉県の秩父"
+  },
+  "suga": {
+   "q": "Suga Shrine Yotsuya stairs",
+   "more": [
+    "Suga Jinja Shinjuku",
+    "Suga Shrine Shinjuku"
+   ],
+   "en": "The steps of Suga Shrine, Yotsuya, Tokyo",
+   "ja": "東京・四谷の須賀神社の階段"
+  },
+  "hida": {
+   "q": "Hida-Furukawa Seto River",
+   "more": [
+    "Hida-Furukawa",
+    "Hida Furukawa canal carp"
+   ],
+   "en": "Hida-Furukawa, Gifu",
+   "ja": "岐阜県の飛騨古川"
+  },
+  "oarai": {
+   "q": "Oarai Isosaki Shrine torii",
+   "more": [
+    "Kamiiso no torii Oarai",
+    "Oarai Ibaraki"
+   ],
+   "en": "The torii on the rocks at Oarai, Ibaraki",
+   "ja": "茨城県大洗の岩の上の鳥居"
+  },
+  "numazu": {
+   "q": "Numazu port Mount Fuji",
+   "more": [
+    "Numazu Shizuoka harbor",
+    "Numazu Senbonhama"
+   ],
+   "en": "Numazu, Shizuoka",
+   "ja": "静岡県の沼津"
+  },
+  "kokomae": {
+   "q": "Kamakura-Kokomae Station",
+   "more": [
+    "Enoden Kamakura Kokomae",
+    "Enoshima Electric Railway sea"
+   ],
+   "en": "Enoden by the sea at Kamakura-Kokomae, Kanagawa",
+   "ja": "神奈川県・鎌倉高校前の海沿いを走る江ノ電"
+  }
  }
 }
