@@ -266,6 +266,47 @@
   /* ---------- Pages ---------- */
   var pages = {};
 
+  /* The season's kanji, written stroke by stroke in stroke order like a brush:
+     a short press at the start, then the stroke runs and ends in a stop (tome),
+     a flick (hane) or a sweep that speeds up as it leaves (harai). */
+  var SVGNS = "http://www.w3.org/2000/svg";
+  function svgEl(tag, attrs) {
+    var n = document.createElementNS(SVGNS, tag);
+    Object.keys(attrs || {}).forEach(function (k) { n.setAttribute(k, attrs[k]); });
+    return n;
+  }
+  function strokeKind(type) {
+    if (/[㇒㇏㇓㇀㇋㇇]/.test(type)) return "harai";
+    if (/[㇚㇆㇁㇂㇄㇟㇉㇈㇙]/.test(type)) return "hane";
+    return "tome";
+  }
+  function writeKanji(parent, k, label, start) {
+    var box = svgEl("svg", { viewBox: "0 0 109 109", class: "kanji", role: "img", "aria-label": k.char + " (" + label + ")" });
+    var mask = svgEl("mask", { id: "kanji-mask", maskUnits: "userSpaceOnUse", x: "-20", y: "-20", width: "150", height: "150" });
+    var strokes = svgEl("g", { class: "kanji-strokes" });
+    mask.appendChild(strokes);
+    var defs = svgEl("defs"); defs.appendChild(mask); box.appendChild(defs);
+    var full = svgEl("path", { d: k.glyph, transform: "matrix(" + k.matrix.join(" ") + ")", class: "kanji-full" });
+    var ink = svgEl("g", { mask: "url(#kanji-mask)" });
+    ink.appendChild(svgEl("path", { d: k.glyph, transform: "matrix(" + k.matrix.join(" ") + ")" }));
+    box.appendChild(full); box.appendChild(ink);
+    parent.appendChild(box);
+    var t = start;
+    k.strokes.forEach(function (st) {
+      var p = svgEl("path", { d: st.d, class: "kstroke " + strokeKind(st.type) });
+      strokes.appendChild(p);
+      var len = 60;
+      try { len = p.getTotalLength() || 60; } catch (e) {}
+      var dur = Math.max(0.45, Math.min(1.4, len * 0.015));
+      p.style.setProperty("--len", (len + 2).toFixed(1));
+      p.style.setProperty("--d", t.toFixed(2) + "s");
+      p.style.setProperty("--dur", dur.toFixed(2) + "s");
+      t += dur + 0.18; /* the brush lifts before the next stroke */
+    });
+    full.style.setProperty("--d", (t - 0.1).toFixed(2) + "s");
+    return t;
+  }
+
   /* Hero text that appears one letter at a time, like a brush writing it. */
   function brush(node, text, start, step) {
     node.appendChild(el("span", { class: "sr-only", text: text }));
@@ -292,17 +333,25 @@
     var shopBox = document.getElementById("home-shop");
     var notesBox = document.getElementById("home-notes");
 
-    Promise.all([getJSON("data/seasons.json"), getJSON("data/places.json")]).then(function (r) {
+    Promise.all([getJSON("data/seasons.json"), getJSON("data/places.json"), getJSON("data/brush.json").catch(function () { return null; })]).then(function (r) {
       var cfg = r[0], key = seasonOf(cfg), s = cfg.seasons[key];
       var heroImg = el("img", { src: s.image, alt: pick(s.alt), fetchpriority: "high", referrerpolicy: "no-referrer" });
       heroImg.addEventListener("error", function () { heroBox.classList.add("noimg"); heroImg.replaceWith(el("div", { class: "hero-fallback", text: pick(s.alt) })); });
       heroBox.appendChild(el("figure", {}, [heroImg]));
-      var tag = brush(el("p", { class: "season-tag" }), pick(s.label), 0.3, 0.12);
-      var h1 = brush(el("h1"), pick(s.title), 0.3 + tag.time + 0.2, LANG === "ja" ? 0.09 : 0.035);
+      var caption = el("div", { class: "caption brush" });
+      heroBox.appendChild(caption);
+      var start = 0.4;
+      var kanji = r[2] && r[2].chars && r[2].chars[key];
+      if (kanji) {
+        start = writeKanji(caption, kanji, pick(s.label), 0.4) + 0.2;
+      }
+      var tag = brush(el("p", { class: "season-tag" }), pick(s.label), start, 0.16);
+      var h1 = brush(el("h1"), pick(s.title), start + tag.time + 0.3, LANG === "ja" ? 0.16 : 0.06);
       var lead = el("p", { class: "lead brush-fade", text: pick(s.text) });
-      lead.style.setProperty("--d", (0.3 + tag.time + 0.2 + h1.time + 0.2).toFixed(2) + "s");
-      heroBox.appendChild(el("div", { class: "caption brush" }, [tag.node, h1.node, lead]));
+      lead.style.setProperty("--d", (start + tag.time + 0.3 + h1.time + 0.3).toFixed(2) + "s");
+      caption.appendChild(tag.node); caption.appendChild(h1.node); caption.appendChild(lead);
       addCredit(s.credit.replace(/^Photo:\s*/, "").replace(/, via Wikimedia Commons$/, ""), s.credit_url);
+      if (kanji) addCredit(r[2].credit.strokes, r[2].credit.strokes_url);
       var list = (r[1].places || []).filter(function (p) { return (p.seasons || []).indexOf(key) > -1; }).slice(0, 3);
       list.forEach(function (p) { placesBox.appendChild(placeCard(p)); });
     }).catch(function () { fail(placesBox); });

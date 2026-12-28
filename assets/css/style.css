@@ -256,7 +256,7 @@ html[lang="en"] [data-lang="ja"], html[lang="ja"] [data-lang="en"] { display: no
 /* Hero text written one letter at a time, like a brush stroke */
 .brush .w { display: inline-block; white-space: nowrap; }
 .brush .w.cjk { display: inline; white-space: normal; }
-.brush .ch { display: inline-block; opacity: 0; clip-path: inset(0 100% 100% 0); animation: brush-in 0.5s cubic-bezier(.3,.6,.3,1) forwards; animation-delay: var(--d, 0s); }
+.brush .ch { display: inline-block; opacity: 0; clip-path: inset(0 100% 100% 0); animation: brush-in 0.9s cubic-bezier(.3,.6,.3,1) forwards; animation-delay: var(--d, 0s); }
 .brush-fade { opacity: 0; animation: brush-fade 0.8s ease-out forwards; animation-delay: var(--d, 0s); }
 @keyframes brush-in {
   0% { opacity: 0; clip-path: inset(0 100% 100% 0); filter: blur(3px); }
@@ -266,4 +266,23 @@ html[lang="en"] [data-lang="ja"], html[lang="ja"] [data-lang="en"] { display: no
 @keyframes brush-fade { to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) {
   .brush .ch, .brush-fade { animation: none; opacity: 1; clip-path: none; filter: none; }
+}
+
+/* Season kanji written stroke by stroke */
+.hero .kanji { display: block; width: clamp(88px, 12vw, 150px); height: auto; margin: 0 0 12px -6px; fill: #fff; overflow: visible; }
+.kanji .kanji-strokes { fill: none; stroke: #fff; stroke-width: 18; stroke-linecap: round; stroke-linejoin: round; }
+.kanji .kstroke { stroke-dasharray: var(--len) var(--len); stroke-dashoffset: var(--len); animation: kanji-draw var(--dur, 0.8s) forwards; animation-delay: var(--d, 0s); }
+/* tome: starts with a press, slows and stops */
+.kanji .kstroke.tome { animation-timing-function: cubic-bezier(.55, 0, .25, 1); }
+/* hane: steady, then a quick flick at the end */
+.kanji .kstroke.hane { animation-timing-function: cubic-bezier(.6, .1, .7, .55); }
+/* harai: slow start, speeding up as the brush leaves the paper */
+.kanji .kstroke.harai { animation-timing-function: cubic-bezier(.6, 0, .95, .65); }
+.kanji .kanji-full { opacity: 0; animation: brush-fade 0.5s ease-out forwards; animation-delay: var(--d, 0s); }
+@keyframes kanji-draw { to { stroke-dashoffset: 0; } }
+.hero.noimg .kanji { fill: var(--ink); }
+.hero.noimg .kanji .kanji-strokes { stroke: #fff; }
+@media (prefers-reduced-motion: reduce) {
+  .kanji .kstroke { animation: none; stroke-dashoffset: 0; }
+  .kanji .kanji-full { animation: none; opacity: 1; }
 }
