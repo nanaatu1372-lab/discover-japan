@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths:
       - "content/**"
+      - "data/item-queries.json"
+      - "data/page-photos.json"
+      - "scripts/find_item_photos.py"
       - "scripts/build_pages.py"
       - "scripts/stamp_assets.py"
       - "assets/css/**"
@@ -21,6 +24,8 @@ jobs:
         with:
           python-version: "3.12"
       # Copies pictures from the old Google Site into assets/photos, then builds the pages
+      # Finds a free-licence Commons photo for each shop, dish and place in data/item-queries.json
+      - run: python scripts/find_item_photos.py
       - run: python scripts/build_pages.py --images
       - name: Save changes
         run: |

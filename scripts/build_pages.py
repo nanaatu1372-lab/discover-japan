@@ -199,6 +199,32 @@ def inline_photos(slug):
     return [commons_item(x, f"{PHOTO_DIR}/commons-{slug}-{i + 1}.jpg") for i, x in enumerate(ph.get("inline", []))]
 
 
+ITEM_PHOTOS = None
+ORPHAN_CAPTION = re.compile(r"^(photo\b.{0,120}wikimedia commons\.?|[^.]{0,70}\. photo via wikimedia commons\.?|[^.()]{0,70} \(wikimedia commons\))$", re.I)
+
+
+def item_photo(slug, text):
+    """A free-licence photo found for one item (a shop, a dish, a place)."""
+    global ITEM_PHOTOS
+    if ITEM_PHOTOS is None:
+        try:
+            with open(os.path.join(ROOT, "data", "item-photos.json"), encoding="utf-8") as f:
+                ITEM_PHOTOS = json.load(f)
+        except Exception:
+            ITEM_PHOTOS = {}
+    x = (ITEM_PHOTOS.get(slug) or {}).get(text)
+    if not x or not os.path.exists(os.path.join(ROOT, x.get("local", ""))):
+        return None
+    return x
+
+
+def item_figure(x, cls="photo item"):
+    return (f'<figure class="{cls}"><img src="{esc(x["local"])}" alt="{esc(x["en"])}" loading="lazy">'
+            f'<figcaption><span data-lang="en">{esc(x["en"])}</span><span data-lang="ja">{esc(x["ja"])}</span>'
+            f' · <a href="{esc(x["page"])}" target="_blank" rel="noopener noreferrer">{esc(x["author"])}, {esc(x["license"])}</a>'
+            f'</figcaption></figure>\n')
+
+
 def commons_photo(slug):
     """Free-licence hero photo for a page, from data/page-photos.json (Wikimedia Commons)."""
     try:
@@ -371,11 +397,20 @@ def render(page, slugs):
             last_h = b["h"]
             since_h = 0
             out.append(f"<h2>{bi(b['h'])}</h2>\n")
+            ip = item_photo(page["slug"], b["h"])
+            if ip:
+                out.append(item_figure(ip))
         elif "p" in b:
+            if ORPHAN_CAPTION.match(b["p"].strip()):
+                continue    # caption of an old Google Sites picture that is no longer shown
             if b["p"].strip():
                 out.append(f"<p>{bi(b['p'])}</p>\n")
         elif "ul" in b:
             out.append("<ul>" + "".join(f"<li>{bi(i)}</li>" for i in b["ul"]) + "</ul>\n")
+            grid = [item_photo(page["slug"], i) for i in b["ul"]]
+            grid = [g for g in grid if g]
+            if grid:
+                out.append('<div class="photo-grid">' + "".join(item_figure(g, "photo") for g in grid) + "</div>\n")
         elif "img" in b:
             src = (b["img"] or {}).get("src", "")
             if not src or (src == first_img and not used_hero and hero):
