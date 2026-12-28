@@ -179,10 +179,29 @@ def commons_photo(slug):
         return None
     name = ph["file"].replace(" ", "_")
     q = urllib.parse.quote(name)
-    return {"src": f"https://commons.wikimedia.org/wiki/Special:FilePath/{q}?width=1600",
+    local = f"{PHOTO_DIR}/commons-{slug}.jpg"
+    src = local if os.path.exists(os.path.join(ROOT, local)) else f"https://commons.wikimedia.org/wiki/Special:FilePath/{q}?width=1280"
+    return {"src": src, "remote": f"https://commons.wikimedia.org/wiki/Special:FilePath/{q}?width=1280", "local": local,
             "page": f"https://commons.wikimedia.org/wiki/File:{q}",
             "credit": f"{ph['author']}, {ph['license']}",
             "alt": ph.get("alt", {}).get("en", "")}
+
+
+def save_commons(url, local):
+    """Keep a copy of a Wikimedia Commons photo in the site, so it loads fast and never breaks."""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "DiscoverJapanSite/1.0 (https://github.com/nanaatu1372-lab/discover-japan)"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            data = r.read()
+        if len(data) > 4_000_000 or data[:3] != b"\xff\xd8\xff":
+            print("commons photo skipped (not a JPEG):", url)
+            return
+        os.makedirs(os.path.dirname(os.path.join(ROOT, local)), exist_ok=True)
+        with open(os.path.join(ROOT, local), "wb") as f:
+            f.write(data)
+        print("saved", local)
+    except Exception as e:
+        print("commons photo skipped:", url, e)
 
 
 def render(page, slugs):
@@ -271,6 +290,11 @@ def main():
             for b in p.get("blocks", []):
                 if "img" in b and (b["img"] or {}).get("src"):
                     download(b["img"]["src"])
+    if want_images:
+        for p in pages:
+            cp = commons_photo(p["slug"])
+            if cp and not os.path.exists(os.path.join(ROOT, cp["local"])):
+                save_commons(cp["remote"], cp["local"])
     slugs = {p["slug"] for p in pages}
     guide = []
     for p in pages:
@@ -287,7 +311,7 @@ def main():
     for slug, title, hero, cp in guide:
         name = slug.replace("sightseeing-", "").capitalize()
         if cp:
-            hero = hero.replace("?width=1600", "?width=800")
+            pass
             credits.append(f'<a href="{esc(cp["page"])}" target="_blank" rel="noopener noreferrer">{esc(name)}: {esc(cp["credit"])}</a>')
         thumb = f'<img src="{esc(hero)}" alt="{esc(name)}" loading="lazy" referrerpolicy="no-referrer">' if hero else f'<span class="placeholder">{esc(name)}</span>'
         cards.append(f'<a class="card" href="{slug}.html"><div class="thumb">{thumb}</div><div class="meta"><div class="code">{esc(name.upper())}</div><h3 class="name">{esc(title)}</h3></div></a>')
