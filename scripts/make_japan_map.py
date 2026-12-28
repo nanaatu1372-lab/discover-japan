@@ -126,7 +126,7 @@ def path(rings):
 
 def keep_poly(code, lon, lat):
     if code == "47":
-        return True
+        return lon < 130.0   # leave out the far Daito islands so the Okinawa box stays small
     if lat < 30.0:          # Amami, Ogasawara and other far islands stay off the main map
         return False
     if code == "13" and lat < 34.0:

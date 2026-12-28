@@ -6,7 +6,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def stamp():
-    for asset in ("assets/css/style.css", "assets/js/app.js"):
+    for asset in ("assets/css/style.css", "assets/js/app.js", "assets/js/intro.js"):
         with open(os.path.join(ROOT, asset), "rb") as f:
             v = hashlib.sha1(f.read()).hexdigest()[:8]
         pat = re.compile(re.escape(asset) + r'(\?v=[0-9a-f]+)?"')

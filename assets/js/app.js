@@ -266,94 +266,24 @@
   /* ---------- Pages ---------- */
   var pages = {};
 
-  /* The season's kanji, written stroke by stroke in stroke order like a brush:
-     a short press at the start, then the stroke runs and ends in a stop (tome),
-     a flick (hane) or a sweep that speeds up as it leaves (harai). */
-  var SVGNS = "http://www.w3.org/2000/svg";
-  function svgEl(tag, attrs) {
-    var n = document.createElementNS(SVGNS, tag);
-    Object.keys(attrs || {}).forEach(function (k) { n.setAttribute(k, attrs[k]); });
-    return n;
-  }
-  function strokeKind(type) {
-    if (/[㇒㇏㇓㇀㇋㇇]/.test(type)) return "harai";
-    if (/[㇚㇆㇁㇂㇄㇟㇉㇈㇙]/.test(type)) return "hane";
-    return "tome";
-  }
-  function writeKanji(parent, k, label, start) {
-    var box = svgEl("svg", { viewBox: "0 0 109 109", class: "kanji", role: "img", "aria-label": k.char + " (" + label + ")" });
-    var mask = svgEl("mask", { id: "kanji-mask", maskUnits: "userSpaceOnUse", x: "-20", y: "-20", width: "150", height: "150" });
-    var strokes = svgEl("g", { class: "kanji-strokes" });
-    mask.appendChild(strokes);
-    var defs = svgEl("defs"); defs.appendChild(mask); box.appendChild(defs);
-    var full = svgEl("path", { d: k.glyph, transform: "matrix(" + k.matrix.join(" ") + ")", class: "kanji-full" });
-    var ink = svgEl("g", { mask: "url(#kanji-mask)" });
-    ink.appendChild(svgEl("path", { d: k.glyph, transform: "matrix(" + k.matrix.join(" ") + ")" }));
-    box.appendChild(full); box.appendChild(ink);
-    parent.appendChild(box);
-    var t = start;
-    k.strokes.forEach(function (st) {
-      var p = svgEl("path", { d: st.d, class: "kstroke " + strokeKind(st.type) });
-      strokes.appendChild(p);
-      var len = 60;
-      try { len = p.getTotalLength() || 60; } catch (e) {}
-      var dur = Math.max(0.405, Math.min(1.26, len * 0.0135));
-      p.style.setProperty("--len", (len + 2).toFixed(1));
-      p.style.setProperty("--d", t.toFixed(2) + "s");
-      p.style.setProperty("--dur", dur.toFixed(2) + "s");
-      t += dur + 0.162; /* the brush lifts before the next stroke */
-    });
-    full.style.setProperty("--d", (t - 0.1).toFixed(2) + "s");
-    return t;
-  }
-
-  /* Hero text that appears one letter at a time, like a brush writing it. */
-  function brush(node, text, start, step) {
-    node.appendChild(el("span", { class: "sr-only", text: text }));
-    var t = start, words = String(text).split(/(\s+)/);
-    words.forEach(function (w) {
-      if (!w) return;
-      if (/^\s+$/.test(w)) { node.appendChild(document.createTextNode(" ")); t += step; return; }
-      var cjk = /[\u3000-\u9fff\uff00-\uffef]/.test(w);
-      var word = el("span", { class: cjk ? "w cjk" : "w", "aria-hidden": "true" });
-      Array.from(w).forEach(function (c) {
-        var ch = el("span", { class: "ch", text: c });
-        ch.style.setProperty("--d", t.toFixed(2) + "s");
-        word.appendChild(ch);
-        t += step;
-      });
-      node.appendChild(word);
-    });
-    return { node: node, time: t - start };
-  }
-
   pages.home = function () {
     var heroBox = document.getElementById("hero");
     var placesBox = document.getElementById("home-places");
     var shopBox = document.getElementById("home-shop");
     var notesBox = document.getElementById("home-notes");
 
-    Promise.all([getJSON("data/seasons.json"), getJSON("data/places.json"), getJSON("data/brush.json").catch(function () { return null; })]).then(function (r) {
+    Promise.all([getJSON("data/seasons.json"), getJSON("data/places.json")]).then(function (r) {
       var cfg = r[0], key = seasonOf(cfg), s = cfg.seasons[key];
       var heroImg = el("img", { src: s.image, alt: pick(s.alt), fetchpriority: "high", referrerpolicy: "no-referrer" });
       heroImg.addEventListener("error", function () { heroBox.classList.add("noimg"); heroImg.replaceWith(el("div", { class: "hero-fallback", text: pick(s.alt) })); });
       heroBox.appendChild(el("figure", {}, [heroImg]));
-      var caption = el("div", { class: "caption brush" });
+      /* Text over the photo is shown at once, with no writing motion. */
+      var caption = el("div", { class: "caption" });
       heroBox.appendChild(caption);
-      var start = 0.4;
-      var kanji = r[2] && r[2].chars && r[2].chars[key];
-      if (kanji) {
-        start = writeKanji(caption, kanji, pick(s.label), 0.4) + 0.2;
-      }
-      var tag = brush(el("p", { class: "season-tag" }), pick(s.label), start, 0.16);
-      var h1 = brush(el("h1"), pick(s.title), start + tag.time + 0.3, LANG === "ja" ? 0.16 : 0.06);
-      var lead = el("p", { class: "lead brush-fade", text: pick(s.text) });
-      lead.style.setProperty("--d", (start + tag.time + 0.3 + h1.time + 0.3).toFixed(2) + "s");
-      /* In Japanese the big kanji already says the season, so the small label is left out. */
-      if (!(kanji && LANG === "ja")) caption.appendChild(tag.node);
-      caption.appendChild(h1.node); caption.appendChild(lead);
+      caption.appendChild(el("p", { class: "season-tag", text: pick(s.label) }));
+      caption.appendChild(el("h1", { text: pick(s.title) }));
+      caption.appendChild(el("p", { class: "lead", text: pick(s.text) }));
       addCredit(s.credit.replace(/^Photo:\s*/, "").replace(/, via Wikimedia Commons$/, ""), s.credit_url);
-      if (kanji) addCredit(r[2].credit.strokes, r[2].credit.strokes_url);
       var list = (r[1].places || []).filter(function (p) { return (p.seasons || []).indexOf(key) > -1; }).slice(0, 3);
       list.forEach(function (p) { placesBox.appendChild(placeCard(p)); });
     }).catch(function () { fail(placesBox); });
@@ -475,7 +405,7 @@
     var full = svg.getAttribute("data-full").split(" ").map(Number);
     var back = document.querySelector(".jmap-back");
     var hint = document.querySelector(".jmap-hint");
-    var panels = document.querySelectorAll(".pref-panel");
+    var panels = document.querySelectorAll(".pref-card");
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var current = full.slice();
     var anim = null;
@@ -504,6 +434,8 @@
       var ratio = full[2] / full[3];          // keep the map's shape so nothing is stretched
       if (w / h > ratio) { var nh = w / ratio; y -= (nh - h) / 2; h = nh; }
       else { var nw = h * ratio; x -= (nw - w) / 2; w = nw; }
+      // leave room for the card: on the right on wide screens, at the bottom on phones
+      if (window.innerWidth <= 700) y += h * 0.22; else x += w * 0.22;
       return [x, y, w, h];
     }
     function open(slug, push) {
@@ -517,9 +449,8 @@
       // the prefecture turns red first, then the map zooms in
       setTimeout(function () { svg.classList.add("zoomed"); zoomTo(boxFor(a)); }, reduce ? 0 : 280);
       if (push !== false && history.replaceState) history.replaceState(null, "", "#pref-" + slug);
-      if (window.innerWidth < 860) {
-        setTimeout(function () { panel.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" }); }, reduce ? 0 : 680);
-      }
+      Array.prototype.forEach.call(panels, function (p) { p.classList.remove("show"); });
+      setTimeout(function () { panel.classList.add("show"); }, reduce ? 0 : 700);
     }
     function closeAll() {
       Array.prototype.forEach.call(svg.querySelectorAll("a.pref"), function (x) { x.classList.remove("active"); });
@@ -538,6 +469,7 @@
       open(a.getAttribute("data-pref"));
     });
     back.addEventListener("click", closeAll);
+    Array.prototype.forEach.call(document.querySelectorAll(".pc-close"), function (b) { b.addEventListener("click", closeAll); });
     // 5G / No Signal: show only the big-city or only the countryside prefectures in red
     var modes = document.querySelectorAll(".jmap-modes .mode");
     Array.prototype.forEach.call(modes, function (b) {
@@ -553,6 +485,15 @@
     if (m) open(m[1], false);
   }
 
+  function initIntro() {
+    var root = document.documentElement;
+    if (!root.classList.contains("intro-on")) return;
+    function done() { root.classList.add("intro-done"); }
+    document.addEventListener("click", done, { once: true });
+    document.addEventListener("keydown", done, { once: true });
+    setTimeout(done, 1600);
+  }
+
   /* ---------- Start ---------- */
   var started = false;
   function start() {
@@ -562,6 +503,7 @@
     var page = document.body.getAttribute("data-page");
     if (pages[page]) pages[page]();
     initMap();
+    initIntro();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();

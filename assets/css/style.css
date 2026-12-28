@@ -262,35 +262,6 @@ html[lang="en"] [data-lang="ja"], html[lang="ja"] [data-lang="en"] { display: no
 .guide-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }
 @media (max-width: 760px) { .about-band .pillars { grid-template-columns: 1fr; } }
 
-/* Hero text written one letter at a time, like a brush stroke */
-.brush .w { display: inline-block; white-space: nowrap; }
-.brush .w.cjk { display: inline; white-space: normal; }
-.brush .ch { display: inline-block; opacity: 0; clip-path: inset(0 100% 100% 0); animation: brush-in 0.9s cubic-bezier(.3,.6,.3,1) forwards; animation-delay: var(--d, 0s); }
-.brush-fade { opacity: 0; animation: brush-fade 0.8s ease-out forwards; animation-delay: var(--d, 0s); }
-@keyframes brush-in {
-  0% { opacity: 0; clip-path: inset(0 100% 100% 0); filter: blur(3px); }
-  40% { opacity: 1; }
-  100% { opacity: 1; clip-path: inset(0 0 0 0); filter: blur(0); }
-}
-@keyframes brush-fade { to { opacity: 1; } }
-@media (prefers-reduced-motion: reduce) {
-  .brush .ch, .brush-fade { animation: none; opacity: 1; clip-path: none; filter: none; }
-}
-
-/* Season kanji written stroke by stroke */
-.hero .kanji { display: block; width: clamp(70px, 9.6vw, 120px); height: auto; margin: 0 0 12px -6px; fill: #fff; overflow: visible; }
-.kanji .kanji-strokes { fill: none; stroke: #fff; stroke-width: 18; stroke-linecap: round; stroke-linejoin: round; }
-.kanji .kstroke { stroke-dasharray: var(--len) var(--len); stroke-dashoffset: var(--len); animation: kanji-draw var(--dur, 0.8s) forwards; animation-delay: var(--d, 0s); }
-/* tome: starts with a press, slows and stops */
-.kanji .kstroke.tome { animation-timing-function: cubic-bezier(.55, 0, .25, 1); }
-/* hane: steady, then a quick flick at the end */
-.kanji .kstroke.hane { animation-timing-function: cubic-bezier(.6, .1, .7, .55); }
-/* harai: slow start, speeding up as the brush leaves the paper */
-.kanji .kstroke.harai { animation-timing-function: cubic-bezier(.6, 0, .95, .65); }
-.kanji .kanji-full { opacity: 0; animation: brush-fade 0.5s ease-out forwards; animation-delay: var(--d, 0s); }
-@keyframes kanji-draw { to { stroke-dashoffset: 0; } }
-.hero.noimg .kanji { fill: var(--ink); }
-.hero.noimg .kanji .kanji-strokes { stroke: #fff; }
 @media (prefers-reduced-motion: reduce) {
   .kanji .kstroke { animation: none; stroke-dashoffset: 0; }
   .kanji .kanji-full { animation: none; opacity: 1; }
@@ -381,3 +352,52 @@ html[lang="en"] [data-lang="ja"], html[lang="ja"] [data-lang="en"] { display: no
 .p-sun { display: inline-block; position: relative; width: 0.6em; height: 0.54em; vertical-align: baseline; margin: 0 0.02em 0 0.04em; }
 .p-sun::before { content: ""; position: absolute; left: 0; top: 0; width: 0.11em; height: 0.76em; background: currentColor; border-radius: 0.02em; }
 .p-sun::after { content: ""; position: absolute; left: 0.05em; top: 0; width: 0.54em; height: 0.54em; border-radius: 50%; background: #bc002d; }
+.jmap-svg { max-height: 76vh; }
+.jmap-svg.zoomed .inset { display: none; }
+
+/* Map only page: the map fills the width, a small card opens over it */
+.wrap-map { padding-top: 24px; }
+.jmap .jmap-stage { max-width: 980px; margin: 0 auto; }
+.jmap-svg { max-height: 80vh; margin: 0 auto; }
+.pref-card { position: absolute; right: 16px; top: 50%; transform: translateY(-50%); width: min(380px, calc(100% - 32px));
+  background: #fff; border: 1px solid #dedad3; border-radius: 14px; padding: 16px 16px 12px; opacity: 0; transition: opacity .25s ease-out; }
+.pref-card.show { opacity: 1; }
+.pref-card[hidden] { display: none; }
+.pc-close { position: absolute; top: 10px; right: 10px; width: 26px; height: 26px; border: 1px solid #dedad3; border-radius: 50%;
+  background: #fff; color: var(--ink); font-size: 15px; line-height: 1; cursor: pointer; }
+.pc-close:hover { color: #bc002d; border-color: #bc002d; }
+.pc-body { display: grid; grid-template-columns: 96px 1fr; gap: 14px; padding-right: 22px; }
+.pc-thumb { width: 96px; height: 96px; border-radius: 8px; overflow: hidden; background: var(--soft); display: flex; align-items: center; justify-content: center; }
+.pc-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.pc-thumb svg { width: 84%; height: 84%; }
+.pc-thumb .land { fill: #d6d2ca; } .pc-thumb .cap { fill: #bc002d; }
+.pc-name { font-size: 18px; font-weight: 700; line-height: 1.25; }
+.pc-meta { display: flex; align-items: center; gap: 6px; font-size: 12px; letter-spacing: .04em; color: var(--muted); margin-top: 6px; }
+.pc-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #bc002d; }
+.pc-cap { font-size: 13px; margin-top: 4px; }
+.pc-label { font-size: 11px; letter-spacing: .06em; color: var(--muted); margin-right: 4px; }
+.pc-intro { font-size: 13px; line-height: 1.6; margin: 8px 0 0; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.pc-foot { display: flex; align-items: center; justify-content: space-between; margin-top: 12px; padding-top: 10px; border-top: 1px solid #eeebe6; }
+.pc-code { font-size: 11px; letter-spacing: .08em; color: var(--muted); }
+.pc-more { display: inline-flex; align-items: center; gap: 4px; padding: 6px 14px; border: 1px solid #cfcac0; border-radius: 999px; font-size: 13px; font-weight: 600; color: var(--ink); }
+.pc-more:hover { border-color: #bc002d; color: #bc002d; }
+.pc-soon { font-size: 12px; color: var(--muted); }
+.jmap:not(.js) .pref-card { position: static; transform: none; opacity: 1; margin: 12px auto; }
+@media (max-width: 700px) {
+  .pref-card { top: auto; bottom: 12px; right: 12px; left: 12px; width: auto; transform: none; }
+  .jmap-svg { max-height: 70vh; }
+}
+/* long words and addresses never push the page wider than the phone */
+.article, .prose { overflow-wrap: anywhere; word-break: normal; }
+.article img, .article svg, .article iframe { max-width: 100%; }
+.link-list a { max-width: 100%; white-space: normal; }
+
+/* First-visit opening: a hinomaru on white fades as it zooms in, then the site shows. */
+html.intro-on::before, html.intro-on::after { content: ""; position: fixed; z-index: 1000; pointer-events: auto; cursor: pointer; }
+html.intro-on::before { inset: 0; background: #fff; animation: intro-bg 1.5s ease-in forwards; }
+html.intro-on::after { width: 34vmin; height: 34vmin; left: 50%; top: 50%; margin: -17vmin 0 0 -17vmin; border-radius: 50%; background: #bc002d;
+  animation: intro-sun 1.5s cubic-bezier(.6,0,.4,1) forwards; }
+@keyframes intro-sun { 0%, 35% { transform: scale(1); opacity: 1; } 100% { transform: scale(9); opacity: 0; visibility: hidden; } }
+@keyframes intro-bg { 0%, 55% { opacity: 1; } 100% { opacity: 0; visibility: hidden; } }
+html.intro-done::before, html.intro-done::after { display: none; }
+@media (prefers-reduced-motion: reduce) { html.intro-on::before, html.intro-on::after { display: none; } }
