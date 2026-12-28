@@ -191,9 +191,9 @@
       w.appendChild(el("div", {}, [
         el("h3", { text: t("footFollow") }),
         extLink({ href: "https://note.com/nihongomichi", text: "note" }),
-        extLink({ href: "https://www.instagram.com/nihongo_michi00/", text: "Instagram" }),
-        extLink({ href: "https://www.tiktok.com/@nihongomichi00", text: "TikTok" }),
-        extLink({ href: SUBSCRIBE_URL, text: "Newsletter" })
+        extLink({ href: "https://www.instagram.com/nihongo_michi3/", text: "Instagram" }),
+        extLink({ href: "https://www.tiktok.com/@nihongomichi3", text: "TikTok" }),
+        extLink({ href: SUBSCRIBE_URL, text: t("newsletter") })
       ]));
       w.appendChild(el("div", {}, [
         el("h3", { text: t("footContact") }),

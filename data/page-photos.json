@@ -243,6 +243,35 @@
     "en": "Autumn leaves at Tofuku-ji, Kyoto",
     "ja": "東福寺の紅葉（京都）"
    }
+  },
+  "property-in-japan": {
+   "file": "Residential by Zenpukuji River in Horinouchi, Suginami, Tokyo, Japan, 2024 May.jpg",
+   "author": "Ximonic (Simo Räsänen)",
+   "license": "CC BY-SA 4.0",
+   "alt": {
+    "en": "A quiet residential area in Suginami, Tokyo",
+    "ja": "東京・杉並の静かな住宅街"
+   },
+   "inline": [
+    {
+     "file": "Enomoto Mansion 2024-10-30.jpg",
+     "author": "Asanagi",
+     "license": "CC0",
+     "alt": {
+      "en": "An apartment building (mansion) in Japan",
+      "ja": "日本のマンション"
+     }
+    },
+    {
+     "file": "Low residential next to Wadabori Park in Omiya, Suginami, Tokyo, Japan, 2024 May.jpg",
+     "author": "Ximonic (Simo Räsänen)",
+     "license": "CC BY-SA 4.0",
+     "alt": {
+      "en": "Houses next to a park in Tokyo",
+      "ja": "東京の公園そばの住宅"
+     }
+    }
+   ]
   }
  }
 }

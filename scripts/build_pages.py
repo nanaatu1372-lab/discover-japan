@@ -173,6 +173,24 @@ def clean_title(t):
     return t
 
 
+def commons_item(ph, local):
+    name = ph["file"].replace(" ", "_")
+    q = urllib.parse.quote(name)
+    src = local if os.path.exists(os.path.join(ROOT, local)) else f"https://commons.wikimedia.org/wiki/Special:FilePath/{q}?width=1280"
+    return {"src": src, "remote": f"https://commons.wikimedia.org/wiki/Special:FilePath/{q}?width=1280", "local": local,
+            "page": f"https://commons.wikimedia.org/wiki/File:{q}", "credit": f"{ph['author']}, {ph['license']}",
+            "alt": ph.get("alt", {}).get("en", ""), "alt_ja": ph.get("alt", {}).get("ja", "")}
+
+
+def inline_photos(slug):
+    try:
+        with open(os.path.join(ROOT, "data", "page-photos.json"), encoding="utf-8") as f:
+            ph = json.load(f).get("pages", {}).get(slug) or {}
+    except Exception:
+        return []
+    return [commons_item(x, f"{PHOTO_DIR}/commons-{slug}-{i + 1}.jpg") for i, x in enumerate(ph.get("inline", []))]
+
+
 def commons_photo(slug):
     """Free-licence hero photo for a page, from data/page-photos.json (Wikimedia Commons)."""
     try:
@@ -232,6 +250,34 @@ def bi(text):
     return f'<span data-lang="en">{esc(text)}</span><span data-lang="ja">{esc(ja)}</span>'
 
 
+def pair(en, ja):
+    return f'<span data-lang="en">{esc(en)}</span><span data-lang="ja">{esc(ja)}</span>'
+
+
+def url_label(url, text):
+    """A readable label when the old page used a bare address as the link text."""
+    t = text.strip()
+    if not (t.startswith("http") or t.startswith("/") or "japanproducts-jp.com" in t):
+        return None
+    if url.endswith(".html"):
+        m = re.match(r"sightseeing-([a-z]+)\.html$", url)
+        if m:
+            k = m.group(1)
+            return pair(f"{k.capitalize()} guide", f"{PREF_JA.get(k, k)}のガイド")
+        if url == "crafts-makers.html":
+            return pair("Crafts & Makers", "工芸品と作り手")
+        return pair("Open the page", "ページを開く")
+    host = urllib.parse.urlparse(url).netloc.lower()
+    if host.endswith("amazon.co.jp") or host.endswith("amazon.com"):
+        return pair("See on Amazon", "Amazonで見る")
+    if host.endswith("note.com"):
+        return pair("Read on note", "noteで読む")
+    if host.endswith("youtube.com") or host == "youtu.be":
+        return pair("Watch on YouTube", "YouTubeで見る")
+    h = host[4:] if host.startswith("www.") else host
+    return pair(f"Official site ({h})", f"公式サイト（{h}）")
+
+
 def render(page, slugs):
     load_ja(page["slug"])
     title = clean_title(page.get("title")) or page["slug"]
@@ -254,6 +300,7 @@ def render(page, slugs):
     if not hero:
         out.append(f'<h1 class="page-title">{bi(title)}</h1>\n')
     used_hero = False
+    extra = inline_photos(page["slug"])
     links = []
     def flush_links():
         if links:
@@ -270,7 +317,8 @@ def render(page, slugs):
             attrs = ' target="_blank" rel="noopener noreferrer' + (' sponsored nofollow"' if is_shop(url) else '"') if ext else ""
             cls = "btn-shop" if is_shop(url) else ""
             label = text.replace(CONTACT, CONTACT) if not url.startswith("mailto:") else CONTACT
-            links.append(f'<li><a class="{cls}" href="{esc(url)}"{attrs}>{bi(label)}{" ↗" if ext else " →"}</a></li>')
+            shown = url_label(url, label) or bi(label)
+            links.append(f'<li><a class="{cls}" href="{esc(url)}"{attrs}>{shown}{" ↗" if ext else " →"}</a></li>')
             continue
         flush_links()
         if "h" in b:
@@ -287,6 +335,11 @@ def render(page, slugs):
                 continue
             cap = (b["img"] or {}).get("caption", "")
             if not local_photo(src):
+                if extra:
+                    x = extra.pop(0)
+                    out.append(f'<figure class="photo"><img src="{esc(x["src"])}" alt="{esc(x["alt"])}" loading="lazy" referrerpolicy="no-referrer">'
+                               f'<figcaption><span data-lang="en">{esc(x["alt"])}</span><span data-lang="ja">{esc(x["alt_ja"])}</span>'
+                               f' · <a href="{esc(x["page"])}" target="_blank" rel="noopener noreferrer">{esc(x["credit"])}</a></figcaption></figure>\n')
                 continue
             out.append(f'<figure class="photo"><img src="{esc(local_photo(src))}" alt="{esc(cap or title)}" loading="lazy" referrerpolicy="no-referrer">'
                        + (f"<figcaption>{bi(cap)}</figcaption>" if cap else "") + "</figure>\n")
@@ -324,6 +377,9 @@ def main():
             cp = commons_photo(p["slug"])
             if cp and not os.path.exists(os.path.join(ROOT, cp["local"])):
                 save_commons(cp["remote"], cp["local"])
+            for x in inline_photos(p["slug"]):
+                if not os.path.exists(os.path.join(ROOT, x["local"])):
+                    save_commons(x["remote"], x["local"])
     slugs = {p["slug"] for p in pages}
     guide = []
     for p in pages:
