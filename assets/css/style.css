@@ -210,3 +210,4 @@ details.acc .acc-body { padding: 0 0 16px; color: #333; font-size: 14px; }
 html[lang="en"] [data-lang="ja"], html[lang="ja"] [data-lang="en"] { display: none !important; }
 .after-grid { margin-top: 32px; }
 .hero-fallback { height: min(72vh, 680px); background: #dfe3e6; display: flex; align-items: flex-end; padding: 24px var(--pad); color: #5b6168; font-size: 13px; }
+#credits a { display: inline; padding: 0; text-decoration: underline; text-underline-offset: 2px; }

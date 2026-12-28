@@ -11,7 +11,7 @@
   /* ---------- Words used on every page ---------- */
   var T = {
     en: {
-      menu: "MENU", close: "Close menu", concept: "CONCEPT", shop: "SHOP",
+      menu: "Menu", close: "Close menu", concept: "Concept", shop: "Shop",
       newsletter: "Newsletter", newsTitle: "Get seasonal picks from Japan", newsSub: "(Free, about once a month)",
       closeNews: "Close newsletter",
       placesTitle: "Places to go this season", placesLead: "Things to do in Japan right now, with links to each area's guide.",
@@ -80,6 +80,7 @@
     if (u === "mailto:" + CONTACT) return u;
     if (/^https:\/\//i.test(u)) return u;
     if (/^[a-z0-9_\-]+\.html(\?[a-z0-9=&_\-%]*)?(#[a-z0-9_\-]*)?$/i.test(u)) return u;
+    if (/^assets\/(notes|photos)\/[a-z0-9_\-]+\.(jpg|jpeg|png|webp)$/i.test(u)) return u;
     return "";
   }
   function el(tag, attrs, children) {
@@ -253,7 +254,7 @@
   }
   function noteCard(n) {
     return extLink({ class: "card note-card", href: n.url }, [
-      el("div", { class: "thumb" }, [n.image ? img(n.image, "") : el("span", { class: "placeholder", text: n.title })]),
+      el("div", { class: "thumb" }, [n.image ? img(n.image, "", "note") : el("span", { class: "placeholder", text: "note" })]),
       el("div", { class: "meta" }, [
         el("div", { class: "date", text: n.date || "" }),
         el("h3", { class: "name", text: n.title })
