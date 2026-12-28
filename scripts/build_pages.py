@@ -94,6 +94,11 @@ def local_photo(src):
         p = f"{PHOTO_DIR}/{name}{ext}"
         if os.path.exists(os.path.join(ROOT, p)):
             return p
+    # Old Google Sites pictures can't be loaded from other sites, so leave
+    # them out until a copy is saved in assets/photos.
+    host = urllib.parse.urlparse(src).netloc
+    if host == "sites.google.com" or host.endswith(".googleusercontent.com"):
+        return ""
     return src
 
 
@@ -210,6 +215,8 @@ def render(page, slugs):
                 used_hero = True
                 continue
             cap = (b["img"] or {}).get("caption", "")
+            if not local_photo(src):
+                continue
             out.append(f'<figure class="photo"><img src="{esc(local_photo(src))}" alt="{esc(cap or title)}" loading="lazy" referrerpolicy="no-referrer">'
                        + (f"<figcaption>{esc(cap)}</figcaption>" if cap else "") + "</figure>\n")
         elif "video" in b:
