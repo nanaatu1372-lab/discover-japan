@@ -274,6 +274,8 @@ def main():
             '<div class="grid three guide-grid">' + "".join(cards) + "</div></div>\n" + FOOT)
     with open(os.path.join(ROOT, "japan-travel-guide.html"), "w", encoding="utf-8") as fh:
         fh.write(hub)
+    import stamp_assets
+    stamp_assets.stamp()
     print(f"Built {len(pages)} pages + japan-travel-guide.html")
 
 

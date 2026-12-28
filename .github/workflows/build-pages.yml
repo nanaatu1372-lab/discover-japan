@@ -5,6 +5,9 @@ on:
     paths:
       - "content/**"
       - "scripts/build_pages.py"
+      - "scripts/stamp_assets.py"
+      - "assets/css/**"
+      - "assets/js/**"
       - ".github/workflows/build-pages.yml"
   workflow_dispatch: {}
 permissions:
