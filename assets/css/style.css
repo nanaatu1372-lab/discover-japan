@@ -250,7 +250,10 @@ html[lang="en"] [data-lang="ja"], html[lang="ja"] [data-lang="en"] { display: no
 .link-list { list-style: none; padding: 0; margin: 8px 0 18px; display: flex; flex-wrap: wrap; gap: 8px; }
 .link-list a { display: inline-flex; align-items: center; min-height: 36px; padding: 4px 14px; border: 1px solid #cfcfcf; border-radius: 999px; font-size: 14px; }
 .link-list a:hover { border-color: var(--ink); }
-.link-list a.btn-shop { background: var(--ink); color: #fff; border-color: var(--ink); }
+.link-list a.btn-shop,
+.link-list a.btn-out { background: var(--ink); color: #fff; border-color: var(--ink); font-weight: 600; }
+.link-list a.btn-shop:hover,
+.link-list a.btn-out:hover { background: #bc002d; border-color: #bc002d; }
 .guide-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }
 @media (max-width: 760px) { .about-band .pillars { grid-template-columns: 1fr; } }
 

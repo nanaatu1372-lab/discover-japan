@@ -258,11 +258,17 @@ def bi(text):
     return f'<span data-lang="en">{esc(text)}</span><span data-lang="ja">{esc(ja)}</span>'
 
 
+def short(name):
+    """A name without its bracketed explanation, for button labels."""
+    out = re.sub(r"\s*[（(][^）)]*[）)]\s*$", "", name.strip())
+    return out or name.strip()
+
+
 def pair(en, ja):
     return f'<span data-lang="en">{esc(en)}</span><span data-lang="ja">{esc(ja)}</span>'
 
 
-def url_label(url, text):
+def url_label(url, text, heading=""):
     """A readable label when the old page used a bare address as the link text."""
     t = text.strip()
     if not (t.startswith("http") or t.startswith("/") or "japanproducts-jp.com" in t):
@@ -283,7 +289,24 @@ def url_label(url, text):
     if host.endswith("youtube.com") or host == "youtu.be":
         return pair("Watch on YouTube", "YouTubeで見る")
     h = host[4:] if host.startswith("www.") else host
+    hd = (heading or "").strip()
+    if hd and len(hd) <= 60:
+        hj = JA.get(hd, hd)
+        return pair(f"{short(hd)}: official site", f"{short(hj)}の公式サイト")
     return pair(f"Official site ({h})", f"公式サイト（{h}）")
+
+
+SEARCH_PAGES = {"property-in-japan", "job-search-in-japan"}
+
+
+def name_label(url, text, slug):
+    """On the house and job pages, a bare site name becomes 'Search on …'."""
+    t = text.strip()
+    if slug not in SEARCH_PAGES or not url.startswith("https://") or url.lower().endswith(".pdf"):
+        return None
+    if re.search(r"template|resume|@", t, re.I):
+        return None
+    return pair(f"Search on {short(t)}", f"{short(JA.get(t, t))}で探す")
 
 
 def render(page, slugs):
@@ -310,11 +333,23 @@ def render(page, slugs):
     used_hero = False
     extra = inline_photos(page["slug"])
     links = []
+    last_h = ""
+    since_h = 99
     def flush_links():
         if links:
             out.append('<ul class="link-list">' + "".join(links) + "</ul>\n")
             links.clear()
-    for b in blocks:
+    run = [0] * len(blocks)          # how many links stand together in each run
+    j = 0
+    while j < len(blocks):
+        k = j
+        while k < len(blocks) and "a" in blocks[k]:
+            k += 1
+        for m in range(j, k):
+            run[m] = k - j
+        j = max(k, j + 1)
+    GENERIC_H = re.compile(r"meet the makers|where to|related|history|highlights|places to|crafts|local secrets|only in|souvenir|recommended", re.I)
+    for bi_, b in enumerate(blocks):
         if "a" in b:
             a = b["a"] or {}
             url = new_link(clean_url(a.get("url", "")), slugs)
@@ -325,11 +360,16 @@ def render(page, slugs):
             attrs = ' target="_blank" rel="noopener noreferrer' + (' sponsored nofollow"' if is_shop(url) else '"') if ext else ""
             cls = "btn-shop" if is_shop(url) else ""
             label = text.replace(CONTACT, CONTACT) if not url.startswith("mailto:") else CONTACT
-            shown = url_label(url, label) or bi(label)
+            shown = url_label(url, label, last_h if since_h <= 1 and run[bi_] == 1 and not GENERIC_H.search(last_h) else "") or name_label(url, label, page["slug"]) or bi(label)
+            if ext and not cls:
+                cls = "btn-out"
             links.append(f'<li><a class="{cls}" href="{esc(url)}"{attrs}>{shown}{" ↗" if ext else " →"}</a></li>')
             continue
         flush_links()
+        since_h += 1
         if "h" in b:
+            last_h = b["h"]
+            since_h = 0
             out.append(f"<h2>{bi(b['h'])}</h2>\n")
         elif "p" in b:
             if b["p"].strip():
