@@ -21,6 +21,11 @@ SKIP = {"sightseeing-tokyo", "sakura-spots", "objects-to-keep"}
 # The old "sightseeing" page holds the Tokyo guide
 RENAME = {"sightseeing": "sightseeing-tokyo"}
 
+PREF_JA = {"hokkaido": "北海道", "aomori": "青森県", "akita": "秋田県", "iwate": "岩手県", "miyagi": "宮城県", "yamagata": "山形県",
+           "fukushima": "福島県", "ibaraki": "茨城県", "tochigi": "栃木県", "gunma": "群馬県", "saitama": "埼玉県", "chiba": "千葉県",
+           "tokyo": "東京都", "kanagawa": "神奈川県", "niigata": "新潟県", "toyama": "富山県", "ishikawa": "石川県", "fukui": "福井県",
+           "nagano": "長野県", "gifu": "岐阜県", "shizuoka": "静岡県", "aichi": "愛知県", "mie": "三重県", "shiga": "滋賀県",
+           "fukuoka": "福岡県", "okinawa": "沖縄県"}
 PREFS = ["hokkaido", "aomori", "akita", "iwate", "miyagi", "yamagata", "fukushima", "ibaraki", "tochigi",
          "gunma", "saitama", "chiba", "tokyo", "kanagawa", "niigata", "toyama", "ishikawa", "fukui", "nagano",
          "gifu", "shizuoka", "aichi", "mie", "shiga", "fukuoka", "okinawa"]
@@ -150,7 +155,7 @@ def head(title, desc):
 <script src="assets/js/app.js" defer></script>
 </head>
 <body data-page="article">
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
 <header class="site-header" id="site-header"></header>
 <main id="main">
 """
@@ -204,7 +209,31 @@ def save_commons(url, local):
         print("commons photo skipped:", url, e)
 
 
+JA = {}
+
+
+def load_ja(slug):
+    """Japanese text for a page: content-ja/<slug>.json maps each English text to its Japanese."""
+    JA.clear()
+    for name in ("_common", slug):
+        try:
+            with open(os.path.join(ROOT, "content-ja", name + ".json"), encoding="utf-8") as f:
+                JA.update(json.load(f))
+        except FileNotFoundError:
+            pass
+
+
+def bi(text):
+    """English and Japanese side by side; the language switch shows one of them."""
+    text = str(text)
+    ja = JA.get(text.strip())
+    if not ja or ja == text:
+        return esc(text)
+    return f'<span data-lang="en">{esc(text)}</span><span data-lang="ja">{esc(ja)}</span>'
+
+
 def render(page, slugs):
+    load_ja(page["slug"])
     title = clean_title(page.get("title")) or page["slug"]
     blocks = page.get("blocks", [])
     first_img = next((b["img"]["src"] for b in blocks if "img" in b and b["img"].get("src")), "")
@@ -218,12 +247,12 @@ def render(page, slugs):
     if hero:
         alt = (cp and cp["alt"]) or title
         out.append(f'<section class="hero hero-page"><figure><img src="{esc(hero)}" alt="{esc(alt)}" fetchpriority="high" referrerpolicy="no-referrer"></figure>'
-                   f'<div class="caption"><h1>{esc(title)}</h1></div></section>\n')
+                   f'<div class="caption"><h1>{bi(title)}</h1></div></section>\n')
     out.append('<div class="wrap"><article class="prose article">\n')
     if cp:
-        out.append(f'<p class="credit photo-credit">Photo: <a href="{esc(cp["page"])}" target="_blank" rel="noopener noreferrer">{esc(cp["credit"])}</a>, via Wikimedia Commons</p>\n')
+        out.append(f'<p class="credit photo-credit"><span data-lang="en">Photo</span><span data-lang="ja">写真</span>: <a href="{esc(cp["page"])}" target="_blank" rel="noopener noreferrer">{esc(cp["credit"])}</a>, via Wikimedia Commons</p>\n')
     if not hero:
-        out.append(f'<h1 class="page-title">{esc(title)}</h1>\n')
+        out.append(f'<h1 class="page-title">{bi(title)}</h1>\n')
     used_hero = False
     links = []
     def flush_links():
@@ -241,16 +270,16 @@ def render(page, slugs):
             attrs = ' target="_blank" rel="noopener noreferrer' + (' sponsored nofollow"' if is_shop(url) else '"') if ext else ""
             cls = "btn-shop" if is_shop(url) else ""
             label = text.replace(CONTACT, CONTACT) if not url.startswith("mailto:") else CONTACT
-            links.append(f'<li><a class="{cls}" href="{esc(url)}"{attrs}>{esc(label)}{" ↗" if ext else " →"}</a></li>')
+            links.append(f'<li><a class="{cls}" href="{esc(url)}"{attrs}>{bi(label)}{" ↗" if ext else " →"}</a></li>')
             continue
         flush_links()
         if "h" in b:
-            out.append(f"<h2>{esc(b['h'])}</h2>\n")
+            out.append(f"<h2>{bi(b['h'])}</h2>\n")
         elif "p" in b:
             if b["p"].strip():
-                out.append(f"<p>{esc(b['p'])}</p>\n")
+                out.append(f"<p>{bi(b['p'])}</p>\n")
         elif "ul" in b:
-            out.append("<ul>" + "".join(f"<li>{esc(str(i))}</li>" for i in b["ul"]) + "</ul>\n")
+            out.append("<ul>" + "".join(f"<li>{bi(i)}</li>" for i in b["ul"]) + "</ul>\n")
         elif "img" in b:
             src = (b["img"] or {}).get("src", "")
             if not src or (src == first_img and not used_hero and hero):
@@ -260,17 +289,17 @@ def render(page, slugs):
             if not local_photo(src):
                 continue
             out.append(f'<figure class="photo"><img src="{esc(local_photo(src))}" alt="{esc(cap or title)}" loading="lazy" referrerpolicy="no-referrer">'
-                       + (f"<figcaption>{esc(cap)}</figcaption>" if cap else "") + "</figure>\n")
+                       + (f"<figcaption>{bi(cap)}</figcaption>" if cap else "") + "</figure>\n")
         elif "video" in b:
             v = yt(b["video"])
             if v:
                 out.append(f'<div class="video"><iframe src="{esc(v)}" title="YouTube video" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>\n')
     flush_links()
     if any(is_shop(new_link(clean_url((b.get("a") or {}).get("url", "")), slugs)) for b in blocks if "a" in b):
-        out.append('<p class="disclosure">PR: Some links on this page are affiliate links.</p>\n')
+        out.append('<p class="disclosure"><span data-lang="en">PR: Some links on this page are affiliate links.</span><span data-lang="ja">PR：このページにはアフィリエイトリンクがあります。</span></p>\n')
     out.append("</article></div>\n")
     out.append(FOOT)
-    return "".join(out), title, hero
+    return "".join(out), bi(title), hero
 
 
 def main():
@@ -314,16 +343,20 @@ def main():
             pass
             credits.append(f'<a href="{esc(cp["page"])}" target="_blank" rel="noopener noreferrer">{esc(name)}: {esc(cp["credit"])}</a>')
         thumb = f'<img src="{esc(hero)}" alt="{esc(name)}" loading="lazy" referrerpolicy="no-referrer">' if hero else f'<span class="placeholder">{esc(name)}</span>'
-        cards.append(f'<a class="card" href="{slug}.html"><div class="thumb">{thumb}</div><div class="meta"><div class="code">{esc(name.upper())}</div><h3 class="name">{esc(title)}</h3></div></a>')
+        pja = PREF_JA.get(slug.replace("sightseeing-", ""), name)
+        code = f'<span data-lang="en">{esc(name.upper())}</span><span data-lang="ja">{esc(pja)}</span>'
+        cards.append(f'<a class="card" href="{slug}.html"><div class="thumb">{thumb}</div><div class="meta"><div class="code">{code}</div><h3 class="name">{title}</h3></div></a>')
     hub = head("Japan Travel Guide by Prefecture: Best Places to Visit & Local Crafts",
                "Japan travel guide by prefecture: sightseeing, food and local crafts from Hokkaido to Okinawa. 都道府県別の日本の観光ガイド。")
+    def b2(en, ja):
+        return f'<span data-lang="en">{en}</span><span data-lang="ja">{ja}</span>'
     hub += ('<div class="wrap"><section class="section"><p class="eyebrow">Japan travel guide · 都道府県別の観光ガイド</p>'
             '<h1 data-t="guideTitle">Japan travel guide by prefecture</h1>'
-            '<p class="lead">Sightseeing, food and local crafts, from Hokkaido to Okinawa.</p></section>'
-            '<div class="guide-links"><a class="pill" href="cherry-blossoms.html">Cherry blossoms</a> <a class="pill" href="autumn-leaves.html">Autumn leaves</a> '
-            '<a class="pill" href="snow-winter.html">Snow &amp; onsen</a> <a class="pill" href="seasons.html">Seasons</a></div>'
+            '<p class="lead">' + b2("Sightseeing, food and local crafts, from Hokkaido to Okinawa.", "北海道から沖縄まで、観光・食・伝統工芸を都道府県ごとに紹介します。") + '</p></section>'
+            '<div class="guide-links"><a class="pill" href="cherry-blossoms.html">' + b2("Cherry blossoms", "桜") + '</a> <a class="pill" href="autumn-leaves.html">' + b2("Autumn leaves", "紅葉") + '</a> '
+            '<a class="pill" href="snow-winter.html">' + b2("Snow &amp; onsen", "雪と温泉") + '</a> <a class="pill" href="seasons.html">' + b2("Seasons", "季節") + '</a></div>'
             '<div class="grid three guide-grid">' + "".join(cards) + "</div>"
-            + ('<p class="credit photo-credits">Photos via Wikimedia Commons: ' + " / ".join(credits) + "</p>" if credits else "")
+            + ('<p class="credit photo-credits"><span data-lang="en">Photos via Wikimedia Commons</span><span data-lang="ja">写真（Wikimedia Commons）</span>: ' + " / ".join(credits) + "</p>" if credits else "")
             + "</div>\n" + FOOT)
     with open(os.path.join(ROOT, "japan-travel-guide.html"), "w", encoding="utf-8") as fh:
         fh.write(hub)

@@ -17,7 +17,7 @@
       placesTitle: "Places to go this season", placesLead: "Things to do in Japan right now, with links to each area's guide.",
       shopTitle: "Japanese crafts & makers", shopLead: "Traditional Japanese crafts made to use every day. Each item links to a shop you can buy from.",
       notesTitle: "Journal", notesLead: "Notes on Japanese language and culture, from note.",
-      learnTitle: "Learn Japanese", viewAll: "View all", newsTitle: "Travel news", videoTitle: "Watch", watchOnYouTube: "Watch on YouTube", readOnNote: "Read on note",
+      learnTitle: "Learn Japanese", skip: "Skip to content", viewAll: "View all", newsTitle: "Travel news", videoTitle: "Watch", watchOnYouTube: "Watch on YouTube", readOnNote: "Read on note",
       all: "All", sort: "Sort", sortDefault: "Recommended", sortName: "Name A–Z",
       buy: "Buy at", visit: "Open", price: "PRICE", maker: "Maker",
       story: "Story", materials: "Materials & care", background: "Background", howToBuy: "How to buy",
@@ -37,7 +37,7 @@
       placesTitle: "今の季節に行ける場所", placesLead: "今、日本でできること。各地のガイドにつながります。",
       shopTitle: "日本の工芸と作り手", shopLead: "毎日使うための日本の伝統工芸。各商品から、買えるお店のページへ進めます。",
       notesTitle: "読みもの", notesLead: "日本語と日本文化についての記事（note）。",
-      learnTitle: "日本語を学ぶ", viewAll: "すべて見る", newsTitle: "旅行ニュース（英語の記事）", videoTitle: "動画", watchOnYouTube: "YouTubeで見る", readOnNote: "noteで読む",
+      learnTitle: "日本語を学ぶ", skip: "本文へ移動", viewAll: "すべて見る", newsTitle: "旅行ニュース（英語の記事）", videoTitle: "動画", watchOnYouTube: "YouTubeで見る", readOnNote: "noteで読む",
       all: "すべて", sort: "並び替え", sortDefault: "おすすめ順", sortName: "名前順",
       buy: "購入する：", visit: "ひらく", price: "価格", maker: "作り手",
       story: "ストーリー", materials: "素材・お手入れ", background: "背景", howToBuy: "購入方法",
@@ -247,7 +247,7 @@
     return el("a", { class: "card", href: "product.html?id=" + encodeURIComponent(p.id) }, [
       el("div", { class: "thumb" }, [p.image ? img(p.image, pick(p.name)) : el("span", { class: "placeholder", text: pick(p.name) })]),
       el("div", { class: "meta" }, [
-        el("div", { class: "code", text: (p.code || "") + (p.type === "affiliate" ? " · PR" : "") }),
+        el("div", { class: "code", text: pick(p.code || "") + (p.type === "affiliate" ? " · PR" : "") }),
         el("h3", { class: "name", text: pick(p.name) }),
         el("div", { class: "sub", text: pick(p.maker) })
       ])
@@ -445,7 +445,7 @@
           return dEl;
         });
       var info = el("div", { class: "info" }, [
-        el("div", { class: "code", text: p.code || "" }),
+        el("div", { class: "code", text: pick(p.code || "") }),
         el("h1", { text: pick(p.name) }),
         el("p", { class: "price" }, [el("span", { text: t("price") }), pick(p.price)]),
         el("p", { class: "where", text: t("maker") + ": " + pick(p.maker) }),

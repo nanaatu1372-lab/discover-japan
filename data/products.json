@@ -15,7 +15,10 @@
   "products": [
     {
       "id": "hasami-ware",
-      "code": "NAGASAKI · HASAMI",
+      "code": {
+        "en": "NAGASAKI · HASAMI",
+        "ja": "長崎・波佐見"
+      },
       "category": "tableware",
       "type": "affiliate",
       "name": {
@@ -50,7 +53,10 @@
     },
     {
       "id": "mino-ware",
-      "code": "GIFU · MINO",
+      "code": {
+        "en": "GIFU · MINO",
+        "ja": "岐阜・美濃"
+      },
       "category": "tableware",
       "type": "affiliate",
       "name": {
@@ -85,7 +91,10 @@
     },
     {
       "id": "sanjo-nail-clipper",
-      "code": "NIIGATA · TSUBAME-SANJO",
+      "code": {
+        "en": "NIIGATA · TSUBAME-SANJO",
+        "ja": "新潟・燕三条"
+      },
       "category": "tools",
       "type": "affiliate",
       "name": {
