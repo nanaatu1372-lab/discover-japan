@@ -155,6 +155,44 @@
       "credit": "",
       "credit_url": "",
       "link": "sightseeing-tochigi.html"
+    },
+    {
+      "id": "furano",
+      "seasons": [
+        "summer"
+      ],
+      "prefecture": {
+        "en": "Hokkaido",
+        "ja": "北海道"
+      },
+      "name": {
+        "en": "Furano lavender fields",
+        "ja": "富良野のラベンダー畑"
+      },
+      "text": {
+        "en": "Purple lavender fields under a wide sky, best in July.",
+        "ja": "広い空の下に広がる紫のラベンダー畑。見頃は7月。"
+      },
+      "link": "sightseeing-hokkaido.html"
+    },
+    {
+      "id": "sumida-fireworks",
+      "seasons": [
+        "summer"
+      ],
+      "prefecture": {
+        "en": "Tokyo",
+        "ja": "東京都"
+      },
+      "name": {
+        "en": "Sumida River Fireworks",
+        "ja": "隅田川花火大会"
+      },
+      "text": {
+        "en": "One of Tokyo's biggest summer fireworks festivals, in late July.",
+        "ja": "7月下旬に開かれる、東京でも有数の夏の花火大会。"
+      },
+      "link": "sightseeing-tokyo.html"
     }
   ]
 }

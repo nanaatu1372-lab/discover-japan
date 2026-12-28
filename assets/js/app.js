@@ -310,25 +310,51 @@
     }).catch(function () { fail(notesBox); });
   };
 
+  /* Seasons page: the season items on the wave picture; tap one and a small card with that season's places opens. */
+  var SPOTS = { spring: [87, 26], summer: [72, 62], autumn: [20, 11.5], winter: [53, 57] };
+  var SEASON_MORE = { spring: "cherry-blossoms.html", autumn: "autumn-leaves.html", winter: "snow-winter.html", summer: "japan-travel-guide.html" };
+  var SEASON_EN = { spring: "Spring", summer: "Summer", autumn: "Autumn", winter: "Winter" };
   pages.places = function () {
-    var box = document.getElementById("places-grid");
-    var bar = document.getElementById("season-filter");
+    var box = document.getElementById("season-spots");
+    if (!box) return;
+    var stage = box.parentNode;
     Promise.all([getJSON("data/seasons.json"), getJSON("data/places.json")]).then(function (r) {
-      var cfg = r[0], all = r[1].places || [];
-      var current = new URLSearchParams(location.search).get("season") || seasonOf(cfg);
-      function render(key) {
-        box.textContent = "";
-        all.filter(function (p) { return key === "all" || (p.seasons || []).indexOf(key) > -1; })
-           .forEach(function (p) { box.appendChild(placeCard(p)); });
-        bar.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.key === key)); });
+      var cfg = r[0], all = r[1].places || [], cards = {}, buttons = {};
+      function close() {
+        Object.keys(cards).forEach(function (k) { cards[k].hidden = true; cards[k].classList.remove("show"); buttons[k].classList.remove("active"); buttons[k].setAttribute("aria-expanded", "false"); });
       }
-      ["all"].concat(Object.keys(cfg.seasons)).forEach(function (k) {
-        var b = el("button", { class: "pill", type: "button", text: k === "all" ? t("all") : pick(cfg.seasons[k].label) });
-        b.dataset.key = k;
-        b.addEventListener("click", function () { render(k); });
-        bar.appendChild(b);
+      Object.keys(SPOTS).forEach(function (k) {
+        var s = cfg.seasons[k]; if (!s) return;
+        var b = el("button", { class: "spot spot-" + k, type: "button", "aria-expanded": "false", "aria-controls": "season-" + k },
+          [el("span", { class: "spot-label", text: SEASON_EN[k] }), el("span", { class: "spot-hit" })]);
+        b.style.left = SPOTS[k][0] + "%"; b.style.top = SPOTS[k][1] + "%";
+        box.appendChild(b); buttons[k] = b;
+        var list = el("ul", { class: "sc-list" });
+        all.filter(function (p) { return (p.seasons || []).indexOf(k) > -1; }).forEach(function (p) {
+          list.appendChild(el("li", {}, [el("a", { href: p.link }, [el("strong", { text: pick(p.name) }), document.createTextNode(" · " + pick(p.prefecture))])]));
+        });
+        var closeBtn = el("button", { class: "pc-close", type: "button", "aria-label": LANG === "ja" ? "閉じる" : "Close", text: "×" });
+        closeBtn.addEventListener("click", close);
+        var card = el("div", { class: "pref-card season-card", id: "season-" + k, role: "dialog", "aria-label": SEASON_EN[k] }, [
+          closeBtn,
+          el("div", { class: "pc-name", text: pick(s.title) }),
+          el("p", { class: "pc-intro", text: pick(s.sub || s.text) }),
+          list,
+          el("div", { class: "pc-foot" }, [el("a", { class: "pc-more", href: SEASON_MORE[k], text: (LANG === "ja" ? "もっと見る" : "MORE") + " →" })])
+        ]);
+        card.hidden = true;
+        stage.appendChild(card); cards[k] = card;
+        b.addEventListener("click", function () {
+          var open = !card.hidden; close();
+          if (open) return;
+          b.classList.add("active"); b.setAttribute("aria-expanded", "true");
+          card.hidden = false; requestAnimationFrame(function () { card.classList.add("show"); });
+          history.replaceState(null, "", "#season-" + k);
+        });
       });
-      render(current);
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+      var m = location.hash.match(/^#season-(\w+)/);
+      if (m && buttons[m[1]]) buttons[m[1]].click();
     }).catch(function () { fail(box); });
   };
 
@@ -435,7 +461,7 @@
       if (w / h > ratio) { var nh = w / ratio; y -= (nh - h) / 2; h = nh; }
       else { var nw = h * ratio; x -= (nw - w) / 2; w = nw; }
       // leave room for the card: on the right on wide screens, at the bottom on phones
-      if (window.innerWidth <= 700) y += h * 0.22; else x += w * 0.22;
+      if (window.innerWidth <= 700) y += h * 0.12; else x += w * 0.22;
       return [x, y, w, h];
     }
     function open(slug, push) {

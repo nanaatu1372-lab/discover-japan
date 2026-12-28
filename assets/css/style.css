@@ -411,3 +411,46 @@ html.intro-done::before, html.intro-done::after { display: none; }
 .jmap-svg.zoomed ~ .jmap-modes { display: none; }
 @media (max-width: 700px) { .jmap-stage .jmap-modes .mode { font-size: 16px; padding: 4px 0; } .jmap-modes .bars { width: 22px; height: 16px; } }
 .anime-spot { margin: 28px 0 36px; } .anime-spot h3 { margin-bottom: 10px; } .anime .note { color: var(--muted); font-size: 14px; }
+
+/* Smaller prefecture card on phones, so the chosen prefecture and the map around it stay in view */
+@media (max-width: 700px) {
+  .pref-card { bottom: 8px; left: 8px; right: 8px; padding: 10px 12px 8px; border-radius: 12px; }
+  .pc-body { grid-template-columns: 56px 1fr; gap: 10px; padding-right: 26px; }
+  .pc-thumb { width: 56px; height: 56px; border-radius: 6px; }
+  .pc-name { font-size: 16px; }
+  .pc-meta { margin-top: 2px; }
+  .pc-cap { font-size: 12px; margin-top: 2px; }
+  .pc-intro { -webkit-line-clamp: 1; font-size: 12px; margin-top: 4px; }
+  .pc-foot { margin-top: 6px; padding-top: 6px; border-top: 0; justify-content: flex-end; }
+  .pc-code { display: none; }
+  .pc-more { padding: 4px 12px; font-size: 12px; }
+  .pc-close { top: 8px; right: 8px; width: 24px; height: 24px; font-size: 13px; }
+}
+.pc-code { display: none; }
+.pc-foot { justify-content: flex-end; }
+
+/* Seasons page: the wave picture with a button on each season item */
+.smap { margin: 8px 0 40px; }
+.smap-stage { position: relative; max-width: 1100px; margin: 0 auto; }
+.smap-art { display: block; width: 100%; height: auto; }
+.spot { position: absolute; transform: translate(-50%, -50%); width: 12%; aspect-ratio: 1; border: 0; padding: 0; background: none; cursor: pointer; border-radius: 50%; }
+.spot-hit { position: absolute; inset: 0; border-radius: 50%; transition: box-shadow .25s, background .25s; }
+.spot:hover .spot-hit, .spot:focus-visible .spot-hit { background: rgba(188, 0, 45, .12); }
+.spot.active .spot-hit { background: rgba(188, 0, 45, .18); box-shadow: 0 0 0 3px #bc002d; }
+.spot:focus { outline: none; }
+.spot-label { position: absolute; left: 50%; bottom: 100%; transform: translateX(-50%); margin-bottom: 2px; font-size: clamp(11px, 1.6vw, 16px); font-weight: 700; letter-spacing: -0.01em; color: var(--ink); white-space: nowrap; }
+.spot.active .spot-label { color: #bc002d; }
+.season-card .pc-name { padding-right: 30px; }
+.season-card .pc-intro { -webkit-line-clamp: 2; }
+.sc-list { list-style: none; margin: 8px 0 0; padding: 0; font-size: 13px; line-height: 1.7; }
+.sc-list a { color: var(--ink); }
+.sc-list a:hover strong { color: #bc002d; }
+@media (max-width: 700px) {
+  .smap-stage .season-card { position: static; margin: 12px 0 0; width: auto; }
+  .spot { width: 16%; }
+}
+@media (prefers-reduced-motion: reduce) { .spot-hit, .pref-card { transition: none; } }
+.smap { margin-top: 32px; }
+.spot { width: 9%; }
+.smap-stage .season-card { left: 16px; right: auto; top: auto; bottom: 16px; transform: none; }
+@media (max-width: 700px) { .spot { width: 12%; } .smap-stage .season-card { position: static; } }
