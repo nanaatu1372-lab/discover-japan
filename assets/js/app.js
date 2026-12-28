@@ -17,7 +17,7 @@
       placesTitle: "Places to go this season", placesLead: "Things to do in Japan right now, with links to each area's guide.",
       shopTitle: "Japanese crafts & makers", shopLead: "Traditional Japanese crafts made to use every day. Each item links to a shop you can buy from.",
       notesTitle: "Journal", notesLead: "Notes on Japanese language and culture, from note.",
-      learnTitle: "Learn Japanese", viewAll: "View all", videoTitle: "Watch", watchOnYouTube: "Watch on YouTube", readOnNote: "Read on note",
+      learnTitle: "Learn Japanese", viewAll: "View all", newsTitle: "Travel news", videoTitle: "Watch", watchOnYouTube: "Watch on YouTube", readOnNote: "Read on note",
       all: "All", sort: "Sort", sortDefault: "Recommended", sortName: "Name A–Z",
       buy: "Buy at", visit: "Open", price: "PRICE", maker: "Maker",
       story: "Story", materials: "Materials & care", background: "Background", howToBuy: "How to buy",
@@ -37,7 +37,7 @@
       placesTitle: "今の季節に行ける場所", placesLead: "今、日本でできること。各地のガイドにつながります。",
       shopTitle: "日本の工芸と作り手", shopLead: "毎日使うための日本の伝統工芸。各商品から、買えるお店のページへ進めます。",
       notesTitle: "読みもの", notesLead: "日本語と日本文化についての記事（note）。",
-      learnTitle: "日本語を学ぶ", viewAll: "すべて見る", videoTitle: "動画", watchOnYouTube: "YouTubeで見る", readOnNote: "noteで読む",
+      learnTitle: "日本語を学ぶ", viewAll: "すべて見る", newsTitle: "旅行ニュース（英語の記事）", videoTitle: "動画", watchOnYouTube: "YouTubeで見る", readOnNote: "noteで読む",
       all: "すべて", sort: "並び替え", sortDefault: "おすすめ順", sortName: "名前順",
       buy: "購入する：", visit: "ひらく", price: "価格", maker: "作り手",
       story: "ストーリー", materials: "素材・お手入れ", background: "背景", howToBuy: "購入方法",
@@ -355,6 +355,19 @@
       var list = (r[1].places || []).filter(function (p) { return (p.seasons || []).indexOf(key) > -1; }).slice(0, 3);
       list.forEach(function (p) { placesBox.appendChild(placeCard(p)); });
     }).catch(function () { fail(placesBox); });
+
+    var newsBox = document.getElementById("home-news");
+    if (newsBox) getJSON("data/news.json").then(function (d) {
+      var list = document.getElementById("news-list");
+      (d.items || []).slice(0, 6).forEach(function (n) {
+        var a = extLink({ href: n.link }, [
+          el("span", { class: "news-meta", text: (n.date || "") + " · " + (n.source || "") }),
+          el("span", { class: "news-head", text: n.title })
+        ]);
+        if (a.getAttribute("href")) list.appendChild(el("li", {}, [a]));
+      });
+      if (list.children.length) newsBox.hidden = false;
+    }).catch(function () {});
 
     if (shopBox) getJSON("data/products.json").then(function (d) {
       (d.products || []).slice(0, 3).forEach(function (p) { shopBox.appendChild(productCard(p)); });
