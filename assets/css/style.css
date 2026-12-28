@@ -478,3 +478,8 @@ html.intro-done::before, html.intro-done::after { display: none; }
 /* Never let anything make the page wider than the phone (in-app browsers too) */
 html, body { overflow-x: clip; max-width: 100%; }
 html.intro-done::before, html.intro-done::after { content: none; display: none; }
+/* Seasons page: the line drawing fills the page width like the map, on white with no frame, and is never cut off */
+.smap { margin: 24px calc(50% - 50vw) 32px; }
+.smap-stage { width: min(100vw, calc((100vh - 120px) * 1.4545)); max-width: none; margin: 0 auto; }
+#season-spots { aspect-ratio: 2000 / 1375; }
+@media (max-width: 700px) { .smap { margin-top: 28px; } .smap-stage .season-card { margin: 12px; } }

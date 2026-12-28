@@ -341,7 +341,7 @@
   };
 
   /* Seasons page: the season items on the wave picture; tap one and a small card with that season's places opens. */
-  var SPOTS = { spring: [87, 26], summer: [72, 62], autumn: [20, 11.5], winter: [53, 57] };
+  var SPOTS = { spring: [86.7, 26.5], summer: [72.2, 59.3], autumn: [19, 9.5], winter: [53, 54.5] };
   var SEASON_MORE = { spring: "cherry-blossoms.html", autumn: "autumn-leaves.html", winter: "snow-winter.html", summer: "japan-travel-guide.html" };
   var SEASON_EN = { spring: "Spring", summer: "Summer", autumn: "Autumn", winter: "Winter" };
   pages.places = function () {
