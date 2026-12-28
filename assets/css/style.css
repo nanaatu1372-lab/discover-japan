@@ -93,7 +93,8 @@ a:focus-visible, button:focus-visible, select:focus-visible {
 }
 body.menu-open .drawer { transform: translateX(0); }
 body.menu-open .drawer-backdrop { display: block; }
-.drawer .close { border: 0; background: none; font-size: 22px; cursor: pointer; padding: 0; margin-bottom: 18px; }
+.drawer .close { border: 0; background: none; font-size: 22px; cursor: pointer; padding: 0; margin-bottom: 18px; color: #bc002d; -webkit-appearance: none; appearance: none; -webkit-tap-highlight-color: transparent; }
+.drawer .close:hover, .drawer .close:focus, .drawer .close:active { color: #bc002d; }
 .drawer .group { margin-bottom: 6px; }
 .drawer summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 10px; padding: 10px 0; font-size: 16px; }
 .drawer summary::-webkit-details-marker { display: none; }
