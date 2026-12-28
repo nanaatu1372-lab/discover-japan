@@ -34,7 +34,7 @@ PREFS = ["hokkaido", "aomori", "akita", "iwate", "miyagi", "yamagata", "fukushim
 OLD_MAP = {
     "": "index.html", "home": "index.html", "sightseeing": "japan-travel-guide.html",
     "seasons": "seasons.html", "sakura-spots": "cherry-blossoms.html", "best-beaches": "seasons.html",
-    "autumn-leaves": "autumn-leaves.html", "food": "food.html", "objects-to-keep": "shop.html",
+    "autumn-leaves": "autumn-leaves.html", 
     "japanese-language": "japanese-language.html",
     "japanese-language/0-class": "japanese-0-class.html", "japanese-language/beginner": "japanese-beginner.html",
     "japanese-language/advanced": "japanese-advanced.html", "japanese-language/japanese-for-kids": "japanese-for-kids.html",

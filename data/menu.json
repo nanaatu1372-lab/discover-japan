@@ -59,34 +59,6 @@
     },
     {
       "title": {
-        "en": "Crafts & Makers",
-        "ja": "工芸と作り手"
-      },
-      "items": [
-        {
-          "en": "Shop Japanese crafts",
-          "ja": "日本の工芸品を見る",
-          "href": "shop.html"
-        },
-        {
-          "en": "Tableware",
-          "ja": "器・食器",
-          "href": "shop.html?cat=tableware"
-        },
-        {
-          "en": "Tools",
-          "ja": "道具",
-          "href": "shop.html?cat=tools"
-        },
-        {
-          "en": "Food",
-          "ja": "食べ物",
-          "href": "food.html"
-        }
-      ]
-    },
-    {
-      "title": {
         "en": "Learn Japanese",
         "ja": "日本語を学ぶ"
       },
