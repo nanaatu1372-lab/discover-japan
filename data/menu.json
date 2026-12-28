@@ -52,6 +52,21 @@
           "en": "Crafts & Makers",
           "ja": "工芸品と作り手",
           "href": "crafts-makers.html"
+        },
+        {
+          "en": "Shop Japanese crafts",
+          "ja": "日本の工芸品を見る",
+          "href": "shop.html"
+        },
+        {
+          "en": "Tableware",
+          "ja": "器・食器",
+          "href": "shop.html?cat=tableware"
+        },
+        {
+          "en": "Tools",
+          "ja": "道具",
+          "href": "shop.html?cat=tools"
         }
       ]
     },
