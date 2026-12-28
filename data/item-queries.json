@@ -1441,5 +1441,214 @@
     "File:YZ108 westbound tram passing Hongda South Rd (20230417115451).jpg"
    ]
   }
+ },
+ "pref-hero": {
+  "yamanashi": {
+   "q": "Lake Kawaguchi",
+   "more": [
+    "Lake Kawaguchi Yamanashi",
+    "Yamanashi Japan"
+   ],
+   "en": "Lake Kawaguchi, Yamanashi",
+   "ja": "河口湖（山梨県）"
+  },
+  "mie": {
+   "q": "Ise Jingu",
+   "more": [
+    "Ise Jingu Mie",
+    "Mie Japan"
+   ],
+   "en": "Ise Jingu, Mie",
+   "ja": "伊勢神宮（三重県）"
+  },
+  "shiga": {
+   "q": "Lake Biwa",
+   "more": [
+    "Lake Biwa Shiga",
+    "Shiga Japan"
+   ],
+   "en": "Lake Biwa, Shiga",
+   "ja": "琵琶湖（滋賀県）"
+  },
+  "kyoto": {
+   "q": "Fushimi Inari Taisha",
+   "more": [
+    "Fushimi Inari Taisha Kyoto",
+    "Kyoto Japan"
+   ],
+   "en": "Fushimi Inari Taisha, Kyoto",
+   "ja": "伏見稲荷大社（京都府）"
+  },
+  "osaka": {
+   "q": "Osaka Castle",
+   "more": [
+    "Osaka Castle Osaka",
+    "Osaka Japan"
+   ],
+   "en": "Osaka Castle, Osaka",
+   "ja": "大阪城（大阪府）"
+  },
+  "hyogo": {
+   "q": "Himeji Castle",
+   "more": [
+    "Himeji Castle Hyogo",
+    "Hyogo Japan"
+   ],
+   "en": "Himeji Castle, Hyogo",
+   "ja": "姫路城（兵庫県）"
+  },
+  "nara": {
+   "q": "Todai-ji",
+   "more": [
+    "Todai-ji Nara",
+    "Nara Japan"
+   ],
+   "en": "Todai-ji, Nara",
+   "ja": "東大寺（奈良県）"
+  },
+  "wakayama": {
+   "q": "Koyasan",
+   "more": [
+    "Koyasan Wakayama",
+    "Wakayama Japan"
+   ],
+   "en": "Koyasan, Wakayama",
+   "ja": "高野山（和歌山県）"
+  },
+  "tottori": {
+   "q": "Tottori Sand Dunes",
+   "more": [
+    "Tottori Sand Dunes Tottori",
+    "Tottori Japan"
+   ],
+   "en": "Tottori Sand Dunes, Tottori",
+   "ja": "鳥取砂丘（鳥取県）"
+  },
+  "shimane": {
+   "q": "Izumo Taisha",
+   "more": [
+    "Izumo Taisha Shimane",
+    "Shimane Japan"
+   ],
+   "en": "Izumo Taisha, Shimane",
+   "ja": "出雲大社（島根県）"
+  },
+  "okayama": {
+   "q": "Korakuen",
+   "more": [
+    "Korakuen Okayama",
+    "Okayama Japan"
+   ],
+   "en": "Korakuen, Okayama",
+   "ja": "後楽園（岡山県）"
+  },
+  "hiroshima": {
+   "q": "Hiroshima Peace Memorial Park",
+   "more": [
+    "Hiroshima Peace Memorial Park Hiroshima",
+    "Hiroshima Japan"
+   ],
+   "en": "Hiroshima Peace Memorial Park, Hiroshima",
+   "ja": "平和記念公園（広島県）"
+  },
+  "yamaguchi": {
+   "q": "Kintaikyo Bridge",
+   "more": [
+    "Kintaikyo Bridge Yamaguchi",
+    "Yamaguchi Japan"
+   ],
+   "en": "Kintaikyo Bridge, Yamaguchi",
+   "ja": "錦帯橋（山口県）"
+  },
+  "tokushima": {
+   "q": "Naruto Whirlpools",
+   "more": [
+    "Naruto Whirlpools Tokushima",
+    "Tokushima Japan"
+   ],
+   "en": "Naruto Whirlpools, Tokushima",
+   "ja": "鳴門の渦潮（徳島県）"
+  },
+  "kagawa": {
+   "q": "Ritsurin Garden",
+   "more": [
+    "Ritsurin Garden Kagawa",
+    "Kagawa Japan"
+   ],
+   "en": "Ritsurin Garden, Kagawa",
+   "ja": "栗林公園（香川県）"
+  },
+  "ehime": {
+   "q": "Dogo Onsen",
+   "more": [
+    "Dogo Onsen Ehime",
+    "Ehime Japan"
+   ],
+   "en": "Dogo Onsen, Ehime",
+   "ja": "道後温泉（愛媛県）"
+  },
+  "kochi": {
+   "q": "Kochi Castle",
+   "more": [
+    "Kochi Castle Kochi",
+    "Kochi Japan"
+   ],
+   "en": "Kochi Castle, Kochi",
+   "ja": "高知城（高知県）"
+  },
+  "saga": {
+   "q": "Arita",
+   "more": [
+    "Arita Saga",
+    "Saga Japan"
+   ],
+   "en": "Arita, Saga",
+   "ja": "有田（佐賀県）"
+  },
+  "nagasaki": {
+   "q": "Glover Garden",
+   "more": [
+    "Glover Garden Nagasaki",
+    "Nagasaki Japan"
+   ],
+   "en": "Glover Garden, Nagasaki",
+   "ja": "グラバー園（長崎県）"
+  },
+  "kumamoto": {
+   "q": "Kumamoto Castle",
+   "more": [
+    "Kumamoto Castle Kumamoto",
+    "Kumamoto Japan"
+   ],
+   "en": "Kumamoto Castle, Kumamoto",
+   "ja": "熊本城（熊本県）"
+  },
+  "oita": {
+   "q": "Beppu Jigoku",
+   "more": [
+    "Beppu Jigoku Oita",
+    "Oita Japan"
+   ],
+   "en": "Beppu Jigoku, Oita",
+   "ja": "別府地獄めぐり（大分県）"
+  },
+  "miyazaki": {
+   "q": "Takachiho Gorge",
+   "more": [
+    "Takachiho Gorge Miyazaki",
+    "Miyazaki Japan"
+   ],
+   "en": "Takachiho Gorge, Miyazaki",
+   "ja": "高千穂峡（宮崎県）"
+  },
+  "kagoshima": {
+   "q": "Sakurajima",
+   "more": [
+    "Sakurajima Kagoshima",
+    "Kagoshima Japan"
+   ],
+   "en": "Sakurajima, Kagoshima",
+   "ja": "桜島（鹿児島県）"
+  }
  }
 }

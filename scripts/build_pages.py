@@ -26,6 +26,13 @@ PREF_JA = {"hokkaido": "北海道", "aomori": "青森県", "akita": "秋田県",
            "tokyo": "東京都", "kanagawa": "神奈川県", "niigata": "新潟県", "toyama": "富山県", "ishikawa": "石川県", "fukui": "福井県",
            "nagano": "長野県", "gifu": "岐阜県", "shizuoka": "静岡県", "aichi": "愛知県", "mie": "三重県", "shiga": "滋賀県",
            "fukuoka": "福岡県", "okinawa": "沖縄県"}
+try:
+    _M = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "japan-map.json"), encoding="utf-8"))
+    for _c in sorted(_M.get("prefs", {})):
+        PREF_JA.setdefault(_M["prefs"][_c]["slug"], _M["prefs"][_c]["ja"])
+    _ALL_PREFS = [_M["prefs"][_c]["slug"] for _c in sorted(_M.get("prefs", {}))]
+except Exception:
+    _ALL_PREFS = []
 PREFS = ["hokkaido", "aomori", "akita", "iwate", "miyagi", "yamagata", "fukushima", "ibaraki", "tochigi",
          "gunma", "saitama", "chiba", "tokyo", "kanagawa", "niigata", "toyama", "ishikawa", "fukui", "nagano",
          "gifu", "shizuoka", "aichi", "mie", "shiga", "fukuoka", "okinawa"]
@@ -490,6 +497,50 @@ def map_section(guide_pages):
             '</section>')
 
 
+INTRO = None
+INTRO_LABELS = [("Overview", "概要"), ("History and culture", "歴史と文化"), ("Food", "名物・食べもの"),
+                ("Traditional crafts", "伝統工芸"), ("Best time to visit", "行きやすい季節"), ("Getting there", "アクセス")]
+
+
+def pref_intro_data(key):
+    global INTRO
+    if INTRO is None:
+        try:
+            with open(os.path.join(ROOT, "data", "pref-intro.json"), encoding="utf-8") as f:
+                INTRO = json.load(f)
+        except Exception:
+            INTRO = {}
+    return INTRO.get(key)
+
+
+def maps_link(query):
+    """A button that opens Google Maps on a search for the place (no API key needed)."""
+    url = "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote(query)
+    return (f'<a class="btn-map" href="{esc(url)}" target="_blank" rel="noopener noreferrer">'
+            f'<span data-lang="en">Open in Google Maps</span><span data-lang="ja">Googleマップで見る</span> ↗</a>')
+
+
+def pref_intro(key):
+    d = pref_intro_data(key)
+    if not d:
+        return ""
+    en_name = key.replace("-", " ").title()
+    ja_name = PREF_JA.get(key, en_name)
+    short_ja = ja_name[:-1] if ja_name[-1:] in "県府" and len(ja_name) > 2 else ja_name
+    h = (f'<h2><span data-lang="en">Things to do in {esc(en_name)}: {esc(en_name)} travel guide</span>'
+         f'<span data-lang="ja">{esc(short_ja)}観光ガイド：見どころ・名物・アクセス</span></h2>')
+    rows = []
+    for i, (le, lj) in enumerate(INTRO_LABELS):
+        rows.append(f'<div class="pi-row"><dt><span data-lang="en">{le}</span><span data-lang="ja">{lj}</span></dt>'
+                    f'<dd><span data-lang="en">{esc(d["en"][i])}</span><span data-lang="ja">{esc(d["ja"][i])}</span></dd></div>')
+        if i == 3:
+            items = "".join(f'<li><span class="pi-sight"><span data-lang="en">{esc(en)}</span><span data-lang="ja">{esc(ja)}</span></span>'
+                            f'{maps_link(ja + " " + ja_name)}</li>' for en, ja in d["sights"])
+            rows.append(f'<div class="pi-row"><dt><span data-lang="en">Top sights</span><span data-lang="ja">主な見どころ</span></dt>'
+                        f'<dd><ul class="pi-sights">{items}</ul></dd></div>')
+    return f'<section class="pref-intro">{h}<dl>{"".join(rows)}</dl></section>\n'
+
+
 def render(page, slugs):
     load_ja(page["slug"])
     title = clean_title(page.get("title")) or page["slug"]
@@ -502,6 +553,11 @@ def render(page, slugs):
     cp = None if hero else commons_photo(page["slug"])
     if cp:
         hero = cp["src"]
+    if not hero and page["slug"].startswith("sightseeing-"):
+        ph = item_photo("pref-hero", page["slug"][12:])
+        if ph:
+            hero = ph["local"]
+            cp = {"alt": ph["en"], "page": ph["page"], "credit": f'{ph["author"]}, {ph["license"]}'}
     if hero:
         alt = (cp and cp["alt"]) or title
         out.append(f'<section class="hero hero-page"><figure><img src="{esc(hero)}" alt="{esc(alt)}" fetchpriority="high" referrerpolicy="no-referrer"></figure>'
@@ -514,6 +570,8 @@ def render(page, slugs):
     pc, px = pref_of(page["slug"]) if page["slug"].startswith("sightseeing-") else (None, None)
     if px:
         out.append(pref_shape(px, "pref-shape page-shape") + "\n")
+    if page["slug"].startswith("sightseeing-"):
+        out.append(pref_intro(page["slug"][12:]))
     used_hero = False
     extra = inline_photos(page["slug"])
     links = []
@@ -532,6 +590,23 @@ def render(page, slugs):
         for m in range(j, k):
             run[m] = k - j
         j = max(k, j + 1)
+    # Shops and places with their own photo get a Google Maps button (not products sold on Amazon).
+    pref_key = page["slug"][12:] if page["slug"].startswith("sightseeing-") else ""
+    map_for = {}
+    for hi, hb in enumerate(blocks):
+        if "h" not in hb or not pref_key or not item_photo(page["slug"], hb["h"]):
+            continue
+        nxt = next((x for x in range(hi + 1, len(blocks)) if "h" in blocks[x]), len(blocks))
+        sect = [blocks[x] for x in range(hi + 1, nxt)]
+        if any("amazon." in ((x.get("a") or {}).get("url") or "") for x in sect):
+            continue
+        if not any("a" in x for x in sect):
+            continue
+        hname = hb["h"].strip()
+        m = re.search(r"[（(]([^）)]+)[）)]", hname)
+        q = m.group(1) if m else (JA.get(hname) or hname)
+        map_for[hi] = q + " " + PREF_JA.get(pref_key, "")
+    pending_map = [None]
     GENERIC_H = re.compile(r"meet the makers|where to|related|history|highlights|places to|crafts|local secrets|only in|souvenir|recommended", re.I)
     for bi_, b in enumerate(blocks):
         if "a" in b:
@@ -549,9 +624,13 @@ def render(page, slugs):
                 cls = "btn-out"
             links.append(f'<li><a class="{cls}" href="{esc(url)}"{attrs}>{shown}{" ↗" if ext else " →"}</a></li>')
             continue
+        if "h" in b and pending_map[0]:
+            links.append(f'<li>{maps_link(pending_map[0])}</li>')
+            pending_map[0] = None
         flush_links()
         since_h += 1
         if "h" in b:
+            pending_map[0] = map_for.get(bi_)
             last_h = b["h"]
             since_h = 0
             out.append(f"<h2>{bi(b['h'])}</h2>\n")
@@ -588,6 +667,8 @@ def render(page, slugs):
             v = yt(b["video"])
             if v:
                 out.append(f'<div class="video"><iframe src="{esc(v)}" title="YouTube video" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>\n')
+    if pending_map[0]:
+        links.append(f'<li>{maps_link(pending_map[0])}</li>')
     flush_links()
     if any(is_shop(new_link(clean_url((b.get("a") or {}).get("url", "")), slugs)) for b in blocks if "a" in b):
         out.append('<p class="disclosure"><span data-lang="en">PR: Some links on this page are affiliate links.</span><span data-lang="ja">PR：このページにはアフィリエイトリンクがあります。</span></p>\n')
@@ -631,7 +712,10 @@ def main():
         if p["slug"].startswith("sightseeing-"):
             load_ja(p["slug"])
             fp = next((b["p"] for b in p.get("blocks", []) if "p" in b and len(b["p"]) > 60 and not ORPHAN_CAPTION.match(b["p"].strip())), "")
-            guide_info[p["slug"]] = {"hero": hero, "intro": bi(fp) if fp else ""}
+            pi = pref_intro_data(p["slug"][12:])
+            intro = (f'<span data-lang="en">{esc(pi["en"][0])}</span><span data-lang="ja">{esc(pi["ja"][0])}</span>' if pi
+                     else (bi(fp) if fp else ""))
+            guide_info[p["slug"]] = {"hero": hero, "intro": intro}
             guide.append((p["slug"], title, hero, commons_photo(p["slug"]) if hero and "Special:FilePath" in hero else None))
     # Travel guide hub, in north-to-south order
     order = {f"sightseeing-{k}": i for i, k in enumerate(PREFS)}

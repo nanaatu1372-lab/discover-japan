@@ -1,0 +1,1910 @@
+{
+ "hokkaido": {
+  "en": [
+   "Japan's northernmost and largest prefecture, with wide farmland, volcanoes, lakes and long snowy winters; summers are cool and dry.",
+   "Home of the Ainu, the Indigenous people of the north; Japanese settlement grew from the 1870s, when Sapporo was laid out in a grid.",
+   "Fresh seafood (crab, sea urchin, salmon roe), miso ramen, soup curry, Genghis Khan lamb barbecue and dairy sweets.",
+   "Ainu wood carving and embroidery, and Otaru glass.",
+   "Summer (June to August) for flowers and hiking; winter (December to February) for powder snow and the Snow Festival.",
+   "New Chitose Airport near Sapporo has flights from across Japan; the Hokkaido Shinkansen runs from Tokyo to Shin-Hakodate-Hokuto."
+  ],
+  "ja": [
+   "日本の最北で最大の都道府県。広い畑、火山、湖があり、冬は長く雪が多く、夏は涼しく乾いています。",
+   "北の先住民族アイヌの土地で、1870年代から本州からの開拓が進み、札幌は碁盤の目の街として作られました。",
+   "カニ・ウニ・いくらなどの海の幸、みそラーメン、スープカレー、ジンギスカン、乳製品のお菓子。",
+   "アイヌの木彫りや刺しゅう、小樽のガラス。",
+   "花とハイキングの夏（6〜8月）と、パウダースノーと雪まつりの冬（12〜2月）。",
+   "札幌近くの新千歳空港に全国から便があり、北海道新幹線は東京から新函館北斗まで走ります。"
+  ],
+  "sights": [
+   [
+    "Sapporo",
+    "札幌"
+   ],
+   [
+    "Otaru Canal",
+    "小樽運河"
+   ],
+   [
+    "Farm Tomita, Furano",
+    "ファーム富田（富良野）"
+   ],
+   [
+    "Biei",
+    "美瑛"
+   ],
+   [
+    "Shiretoko",
+    "知床"
+   ],
+   [
+    "Noboribetsu Onsen",
+    "登別温泉"
+   ]
+  ]
+ },
+ "aomori": {
+  "en": [
+   "The northern tip of Honshu, facing the sea on three sides, with the Hakkoda mountains and heavy winter snow.",
+   "Home of Sannai-Maruyama, one of Japan's largest Jomon-period settlements, and of the Nebuta summer festival.",
+   "Apples (Japan's top producer), scallops, tuna from Oma and garlic.",
+   "Tsugaru-nuri lacquerware, kogin-zashi embroidery and Tsugaru shamisen music.",
+   "Late April to early May for Hirosaki's cherry blossoms, early August for Nebuta, October for autumn leaves.",
+   "The Tohoku Shinkansen runs from Tokyo to Shin-Aomori; Aomori Airport has flights from Tokyo and Osaka."
+  ],
+  "ja": [
+   "本州の北の端で、三方を海に囲まれ、八甲田の山々と冬の大雪が特徴です。",
+   "縄文時代の大きな集落跡・三内丸山遺跡と、夏のねぶた祭で知られます。",
+   "りんご（生産量日本一）、ホタテ、大間のマグロ、にんにく。",
+   "津軽塗、こぎん刺し、津軽三味線。",
+   "弘前の桜の4月下旬〜5月上旬、ねぶたの8月上旬、紅葉の10月。",
+   "東北新幹線で東京から新青森へ。青森空港には東京・大阪から便があります。"
+  ],
+  "sights": [
+   [
+    "Hirosaki Castle",
+    "弘前城"
+   ],
+   [
+    "Oirase Stream",
+    "奥入瀬渓流"
+   ],
+   [
+    "Lake Towada",
+    "十和田湖"
+   ],
+   [
+    "Hakkoda",
+    "八甲田"
+   ],
+   [
+    "Nebuta Museum Wa Rasse",
+    "ねぶたの家 ワ・ラッセ"
+   ],
+   [
+    "Sannai-Maruyama Site",
+    "三内丸山遺跡"
+   ]
+  ]
+ },
+ "iwate": {
+  "en": [
+   "Japan's second-largest prefecture, with mountains inland and the rugged Sanriku coast on the Pacific.",
+   "Hiraizumi was the golden capital of the northern Fujiwara clan; Tono is famous for folk tales collected in the Tono Monogatari.",
+   "Wanko soba served in tiny bowls, Morioka reimen cold noodles, jajamen and Maesawa beef.",
+   "Nambu ironware (tetsubin kettles) and Hidehira-nuri lacquer.",
+   "Spring and autumn for mild weather; August for the Sansa Odori dance in Morioka.",
+   "The Tohoku Shinkansen stops at Ichinoseki and Morioka; Hanamaki Airport has domestic flights."
+  ],
+  "ja": [
+   "全国で2番目に広い県で、内陸は山、太平洋側は険しい三陸海岸です。",
+   "平泉は奥州藤原氏の黄金の都、遠野は『遠野物語』の民話で知られます。",
+   "わんこそば、盛岡冷麺、じゃじゃ麺、前沢牛。",
+   "南部鉄器（鉄瓶）、秀衡塗。",
+   "おだやかな春と秋、盛岡さんさ踊りの8月。",
+   "東北新幹線の一ノ関・盛岡駅、花巻空港。"
+  ],
+  "sights": [
+   [
+    "Chuson-ji",
+    "中尊寺"
+   ],
+   [
+    "Motsu-ji",
+    "毛越寺"
+   ],
+   [
+    "Morioka",
+    "盛岡"
+   ],
+   [
+    "Tono",
+    "遠野"
+   ],
+   [
+    "Jodogahama",
+    "浄土ヶ浜"
+   ]
+  ]
+ },
+ "miyagi": {
+  "en": [
+   "The gateway to Tohoku on the Pacific side, with the city of Sendai, the bay of Matsushima and the Zao mountains.",
+   "Sendai grew as the castle town of the warlord Date Masamune in the early 1600s.",
+   "Grilled beef tongue (gyutan), zunda (sweet edamame paste), oysters and sasa-kamaboko fish cakes.",
+   "Naruko kokeshi dolls and Sendai tansu chests.",
+   "Early August for the Sendai Tanabata festival; February for Zao's snow monsters; autumn leaves at Naruko Gorge.",
+   "The Tohoku Shinkansen runs from Tokyo to Sendai; Sendai Airport has domestic and some international flights."
+  ],
+  "ja": [
+   "太平洋側の東北の玄関口で、仙台、松島湾、蔵王の山々があります。",
+   "仙台は1600年代はじめ、伊達政宗の城下町として発展しました。",
+   "牛たん焼き、ずんだ、牡蠣、笹かまぼこ。",
+   "鳴子こけし、仙台箪笥。",
+   "仙台七夕まつりの8月上旬、蔵王の樹氷の2月、鳴子峡の紅葉。",
+   "東北新幹線で東京から仙台へ。仙台空港には国内線と一部の国際線があります。"
+  ],
+  "sights": [
+   [
+    "Matsushima",
+    "松島"
+   ],
+   [
+    "Zuihoden",
+    "瑞鳳殿"
+   ],
+   [
+    "Zao Onsen",
+    "蔵王温泉"
+   ],
+   [
+    "Naruko Onsen",
+    "鳴子温泉"
+   ],
+   [
+    "Naruko Gorge",
+    "鳴子峡"
+   ]
+  ]
+ },
+ "akita": {
+  "en": [
+   "On the Sea of Japan side of Tohoku, with deep snow, rice fields and the Shirakami mountains, a beech forest on the World Heritage list.",
+   "Known for samurai houses in Kakunodate, the Kanto lantern festival and the namahage, masked figures of New Year's Eve.",
+   "Kiritanpo (pounded rice on sticks) in hot pot, Inaniwa udon, iburigakko smoked pickles and Akita rice and sake.",
+   "Kabazaiku cherry-bark crafts and Akita cedar bentwood boxes.",
+   "Late April for Kakunodate's weeping cherries, early August for the Kanto festival, winter for snowy onsen.",
+   "The Akita Shinkansen runs from Tokyo via Kakunodate to Akita; Akita Airport has flights from Tokyo."
+  ],
+  "ja": [
+   "東北の日本海側で、雪が深く、田んぼと世界遺産のブナの森・白神山地があります。",
+   "角館の武家屋敷、竿燈まつり、大みそかのなまはげで知られます。",
+   "きりたんぽ鍋、稲庭うどん、いぶりがっこ、秋田の米と日本酒。",
+   "樺細工、秋田杉の曲げわっぱ。",
+   "角館のしだれ桜の4月下旬、竿燈まつりの8月上旬、雪見の温泉の冬。",
+   "秋田新幹線で東京から角館・秋田へ。秋田空港には東京から便があります。"
+  ],
+  "sights": [
+   [
+    "Kakunodate",
+    "角館"
+   ],
+   [
+    "Lake Tazawa",
+    "田沢湖"
+   ],
+   [
+    "Nyuto Onsen",
+    "乳頭温泉郷"
+   ],
+   [
+    "Oga Peninsula",
+    "男鹿半島"
+   ],
+   [
+    "Shirakami-Sanchi",
+    "白神山地"
+   ]
+  ]
+ },
+ "yamagata": {
+  "en": [
+   "A mountainous prefecture on the Sea of Japan side, with the Mogami River, the Zao volcano and snowy winters.",
+   "The three sacred mountains of Dewa Sanzan have drawn pilgrims for over a thousand years; the poet Basho visited Yamadera.",
+   "Cherries (Japan's top producer), Yonezawa beef, imoni stew, ita-soba and hiyashi ramen.",
+   "Yamagata cast iron, Tendo shogi pieces and Yonezawa textiles.",
+   "June to July for cherries, autumn for imoni parties, January to February for Zao's snow monsters.",
+   "The Yamagata Shinkansen runs from Tokyo to Yamagata; Yamagata and Shonai airports have flights from Tokyo."
+  ],
+  "ja": [
+   "日本海側の山の多い県で、最上川、蔵王の火山、雪の冬があります。",
+   "出羽三山は千年以上、参拝者を集めてきました。松尾芭蕉も山寺を訪れています。",
+   "さくらんぼ（生産量日本一）、米沢牛、芋煮、板そば、冷やしラーメン。",
+   "山形鋳物、天童の将棋駒、米沢織。",
+   "さくらんぼの6〜7月、芋煮会の秋、蔵王の樹氷の1〜2月。",
+   "山形新幹線で東京から山形へ。山形空港・庄内空港には東京から便があります。"
+  ],
+  "sights": [
+   [
+    "Ginzan Onsen",
+    "銀山温泉"
+   ],
+   [
+    "Yamadera (Risshaku-ji)",
+    "山寺（立石寺）"
+   ],
+   [
+    "Zao Onsen",
+    "蔵王温泉"
+   ],
+   [
+    "Haguro-san",
+    "羽黒山"
+   ]
+  ]
+ },
+ "fukushima": {
+  "en": [
+   "Japan's third-largest prefecture, from the Pacific coast across mountains to the Aizu basin, with lakes and many onsen.",
+   "Aizu-Wakamatsu was a samurai stronghold; Ouchi-juku keeps the look of an Edo-period post town.",
+   "Peaches and other fruit, Kitakata ramen, wappa-meshi steamed in bentwood boxes, and Aizu sake.",
+   "Aizu lacquerware, akabeko red cow toys and Okitaagari-koboshi daruma.",
+   "Spring for cherry blossoms at Miharu's Takizakura, summer for peaches, autumn leaves on the Bandai-Azuma roads.",
+   "The Tohoku Shinkansen stops at Fukushima and Koriyama; Fukushima Airport has domestic flights."
+  ],
+  "ja": [
+   "全国で3番目に広い県で、太平洋の海岸から山を越えて会津盆地まで続き、湖と温泉が多くあります。",
+   "会津若松は武士の拠点で、大内宿は江戸時代の宿場町の姿を残しています。",
+   "桃などの果物、喜多方ラーメン、わっぱめし、会津の日本酒。",
+   "会津塗、赤べこ、起き上がり小法師。",
+   "三春の滝桜の春、桃の夏、磐梯吾妻の紅葉の秋。",
+   "東北新幹線の福島駅・郡山駅、福島空港。"
+  ],
+  "sights": [
+   [
+    "Tsuruga Castle",
+    "鶴ヶ城"
+   ],
+   [
+    "Ouchi-juku",
+    "大内宿"
+   ],
+   [
+    "Lake Inawashiro",
+    "猪苗代湖"
+   ],
+   [
+    "Goshiki-numa",
+    "五色沼"
+   ],
+   [
+    "Miharu Takizakura",
+    "三春滝桜"
+   ],
+   [
+    "Kitakata",
+    "喜多方"
+   ]
+  ]
+ },
+ "ibaraki": {
+  "en": [
+   "North-east of Tokyo on the Pacific, with flat farmland, Lake Kasumigaura and Mount Tsukuba; mild winters.",
+   "Mito was ruled by a branch of the Tokugawa family; Kairakuen is one of Japan's three great gardens.",
+   "Natto, dried sweet potato (hoshi-imo), melons, anglerfish hot pot (anko nabe).",
+   "Kasama ware pottery and Yuki-tsumugi silk.",
+   "Spring and autumn for flowers at Hitachi Seaside Park; February to March for Kairakuen's plum blossoms.",
+   "Trains run from Tokyo (Ueno) to Mito; Ibaraki Airport has some domestic and Asian flights."
+  ],
+  "ja": [
+   "東京の北東、太平洋側にあり、平らな畑、霞ヶ浦、筑波山があり、冬はおだやかです。",
+   "水戸は徳川家の一族が治めた地で、偕楽園は日本三名園のひとつです。",
+   "納豆、干し芋、メロン、あんこう鍋。",
+   "笠間焼、結城紬。",
+   "ひたち海浜公園の花の春と秋、偕楽園の梅の2〜3月。",
+   "東京（上野）から水戸へ電車で。茨城空港には国内線と一部のアジア便があります。"
+  ],
+  "sights": [
+   [
+    "Hitachi Seaside Park",
+    "国営ひたち海浜公園"
+   ],
+   [
+    "Kairakuen",
+    "偕楽園"
+   ],
+   [
+    "Mount Tsukuba",
+    "筑波山"
+   ],
+   [
+    "Fukuroda Falls",
+    "袋田の滝"
+   ],
+   [
+    "Oarai Isosaki Shrine",
+    "大洗磯前神社"
+   ]
+  ]
+ },
+ "tochigi": {
+  "en": [
+   "Inland, north of Tokyo, from the plains up to the mountains and lakes of Nikko and Nasu.",
+   "Nikko's shrines and temples, built for the first Tokugawa shogun, are on the World Heritage list.",
+   "Strawberries (Japan's top producer), Utsunomiya gyoza, yuba tofu skin in Nikko.",
+   "Mashiko ware pottery.",
+   "October for autumn leaves in Nikko, January to February for strawberries and frozen waterfalls.",
+   "The Tohoku Shinkansen stops at Utsunomiya and Nasushiobara; Tobu trains run from Asakusa to Nikko."
+  ],
+  "ja": [
+   "東京の北の内陸で、平野から日光・那須の山と湖まで広がります。",
+   "初代将軍・徳川家康をまつる日光の社寺は世界遺産です。",
+   "いちご（生産量日本一）、宇都宮餃子、日光のゆば。",
+   "益子焼。",
+   "日光の紅葉の10月、いちごと氷瀑の1〜2月。",
+   "東北新幹線の宇都宮・那須塩原駅、浅草から日光へ東武線。"
+  ],
+  "sights": [
+   [
+    "Nikko Toshogu",
+    "日光東照宮"
+   ],
+   [
+    "Lake Chuzenji",
+    "中禅寺湖"
+   ],
+   [
+    "Kegon Falls",
+    "華厳の滝"
+   ],
+   [
+    "Nasu",
+    "那須"
+   ],
+   [
+    "Mashiko",
+    "益子"
+   ]
+  ]
+ },
+ "gunma": {
+  "en": [
+   "Inland, north-west of Tokyo, ringed by mountains and full of hot springs.",
+   "Tomioka Silk Mill (World Heritage) shows how Japan modernised silk making from 1872.",
+   "Mizusawa udon, yaki-manju grilled buns, konnyaku from Shimonita.",
+   "Takasaki daruma dolls and Kiryu textiles.",
+   "Winter for snowy onsen, autumn for leaves; Kusatsu is good all year.",
+   "The Joetsu and Hokuriku Shinkansen stop at Takasaki; buses run to Kusatsu."
+  ],
+  "ja": [
+   "東京の北西の内陸で、山に囲まれ温泉がとても多い県です。",
+   "世界遺産の富岡製糸場は、1872年からの日本の製糸の近代化を伝えます。",
+   "水沢うどん、焼きまんじゅう、下仁田こんにゃく。",
+   "高崎だるま、桐生織。",
+   "雪見温泉の冬、紅葉の秋。草津は一年中楽しめます。",
+   "上越・北陸新幹線の高崎駅から。草津へはバスがあります。"
+  ],
+  "sights": [
+   [
+    "Kusatsu Onsen",
+    "草津温泉"
+   ],
+   [
+    "Ikaho Onsen",
+    "伊香保温泉"
+   ],
+   [
+    "Tomioka Silk Mill",
+    "富岡製糸場"
+   ],
+   [
+    "Minakami",
+    "みなかみ"
+   ],
+   [
+    "Shorinzan Daruma-ji",
+    "少林山達磨寺"
+   ]
+  ]
+ },
+ "saitama": {
+  "en": [
+   "Just north of Tokyo, mostly suburbs and plains, with the Chichibu mountains in the west.",
+   "Kawagoe was a busy trading town supplying Edo, and kept its clay-walled storehouses (kurazukuri).",
+   "Sweet potato sweets in Kawagoe, soba in Chichibu, unagi in Urawa.",
+   "Iwatsuki dolls and Ogawa washi paper (part of Japan's UNESCO-listed washi).",
+   "Spring for moss phlox at Hitsujiyama Park, autumn and December for the Chichibu Night Festival.",
+   "Trains from Tokyo reach Kawagoe and Omiya in under an hour; Seibu trains run to Chichibu."
+  ],
+  "ja": [
+   "東京のすぐ北で、多くは住宅地と平野、西に秩父の山々があります。",
+   "川越は江戸に物を運ぶ商いの町として栄え、蔵造りの町並みを残しています。",
+   "川越のさつまいものお菓子、秩父のそば、浦和のうなぎ。",
+   "岩槻人形、小川和紙（ユネスコ無形文化遺産の和紙のひとつ）。",
+   "羊山公園の芝桜の春、秩父夜祭の12月。",
+   "東京から川越・大宮へは電車で1時間以内。秩父へは西武線。"
+  ],
+  "sights": [
+   [
+    "Kawagoe",
+    "川越"
+   ],
+   [
+    "Chichibu Shrine",
+    "秩父神社"
+   ],
+   [
+    "Hitsujiyama Park",
+    "羊山公園"
+   ],
+   [
+    "Nagatoro",
+    "長瀞"
+   ],
+   [
+    "Railway Museum, Omiya",
+    "鉄道博物館"
+   ]
+  ]
+ },
+ "chiba": {
+  "en": [
+   "East of Tokyo, the Boso Peninsula surrounded by the Pacific and Tokyo Bay; warm and flat.",
+   "Narita-san Shinsho-ji has welcomed pilgrims for over a thousand years; Sawara was a busy canal town.",
+   "Peanuts, loquats, fresh seafood, and namero chopped fish.",
+   "Boshu uchiwa fans.",
+   "Spring for flowers on the Boso coast, summer for beaches.",
+   "Narita Airport and Tokyo trains connect easily; Tokyo Bay Aqua-Line buses cross to Kisarazu."
+  ],
+  "ja": [
+   "東京の東にある房総半島で、太平洋と東京湾に囲まれ、暖かく平らです。",
+   "成田山新勝寺は千年以上参拝者を迎え、佐原は水運で栄えた町です。",
+   "落花生、びわ、新鮮な魚介、なめろう。",
+   "房州うちわ。",
+   "房総の花の春、海水浴の夏。",
+   "成田空港と東京からの電車が便利。東京湾アクアラインのバスで木更津へ。"
+  ],
+  "sights": [
+   [
+    "Naritasan Shinshoji",
+    "成田山新勝寺"
+   ],
+   [
+    "Sawara",
+    "佐原"
+   ],
+   [
+    "Nokogiriyama",
+    "鋸山"
+   ],
+   [
+    "Kamogawa",
+    "鴨川"
+   ],
+   [
+    "Kujukuri Beach",
+    "九十九里浜"
+   ]
+  ]
+ },
+ "tokyo": {
+  "en": [
+   "Japan's capital on Tokyo Bay, a huge city of many neighbourhoods, with mountains in the west and islands far to the south.",
+   "Edo became the shogun's capital in 1603 and was renamed Tokyo in 1868, when the emperor moved here.",
+   "Sushi, monjayaki, soba, tempura and every kind of food from across Japan.",
+   "Edo kiriko cut glass, Edo-style wind chimes and Tokyo dyeing.",
+   "Late March to early April for cherry blossoms, autumn for clear days and ginkgo leaves.",
+   "Haneda and Narita airports, and Shinkansen lines from all over Japan meet at Tokyo Station."
+  ],
+  "ja": [
+   "日本の首都で、東京湾に面した大都市。西には山、南には遠い島々があります。",
+   "江戸は1603年に将軍の都となり、1868年に天皇が移って東京になりました。",
+   "すし、もんじゃ焼き、そば、天ぷら、そして全国の味。",
+   "江戸切子、江戸風鈴、東京染小紋。",
+   "桜の3月下旬〜4月上旬、晴れた日とイチョウの秋。",
+   "羽田・成田空港と、全国からの新幹線が集まる東京駅。"
+  ],
+  "sights": [
+   [
+    "Senso-ji, Asakusa",
+    "浅草寺"
+   ],
+   [
+    "Meiji Jingu",
+    "明治神宮"
+   ],
+   [
+    "Shibuya Crossing",
+    "渋谷スクランブル交差点"
+   ],
+   [
+    "Tokyo Skytree",
+    "東京スカイツリー"
+   ],
+   [
+    "Mount Takao",
+    "高尾山"
+   ],
+   [
+    "Shinjuku Gyoen",
+    "新宿御苑"
+   ]
+  ]
+ },
+ "kanagawa": {
+  "en": [
+   "South of Tokyo, with the port city of Yokohama, the old capital Kamakura, Enoshima and the Hakone mountains.",
+   "Kamakura was the seat of Japan's first samurai government (1185–1333); Yokohama opened as a port to the world in 1859.",
+   "Chinatown food in Yokohama, shirasu (whitebait) in Shonan, kamaboko from Odawara.",
+   "Hakone yosegi marquetry and Kamakura-bori carved lacquer.",
+   "June for hydrangeas in Kamakura, autumn for leaves in Hakone.",
+   "Trains from Tokyo reach Yokohama and Kamakura in under an hour; Odakyu Romancecar goes to Hakone."
+  ],
+  "ja": [
+   "東京の南にあり、港町・横浜、古都・鎌倉、江の島、箱根の山があります。",
+   "鎌倉は日本で最初の武家政権（1185〜1333年）の地で、横浜は1859年に世界へ港を開きました。",
+   "横浜中華街の料理、湘南のしらす、小田原のかまぼこ。",
+   "箱根寄木細工、鎌倉彫。",
+   "鎌倉のあじさいの6月、箱根の紅葉の秋。",
+   "東京から横浜・鎌倉へ電車で1時間以内。箱根へは小田急ロマンスカー。"
+  ],
+  "sights": [
+   [
+    "Kamakura Great Buddha",
+    "鎌倉大仏"
+   ],
+   [
+    "Tsurugaoka Hachimangu",
+    "鶴岡八幡宮"
+   ],
+   [
+    "Enoshima",
+    "江の島"
+   ],
+   [
+    "Yokohama Chinatown",
+    "横浜中華街"
+   ],
+   [
+    "Hakone",
+    "箱根"
+   ],
+   [
+    "Odawara Castle",
+    "小田原城"
+   ]
+  ]
+ },
+ "niigata": {
+  "en": [
+   "A long prefecture on the Sea of Japan, with wide rice fields, heavy mountain snow and Sado Island offshore.",
+   "Sado was a place of exile and later a major gold mine; the Sado gold mines are on the World Heritage list.",
+   "Koshihikari rice, sake (one of Japan's top sake regions), hegi soba and fresh seafood.",
+   "Tsubame-Sanjo metalwork (cutlery, knives, copperware) and Ojiya chijimi linen.",
+   "Winter for skiing at Yuzawa and Myoko, autumn for the rice harvest and leaves at Kiyotsu Gorge.",
+   "The Joetsu Shinkansen runs from Tokyo to Echigo-Yuzawa and Niigata; ferries go to Sado."
+  ],
+  "ja": [
+   "日本海に沿って長く、広い田んぼ、山の大雪があり、沖に佐渡島があります。",
+   "佐渡は流刑の地で、のちに大きな金山となり、佐渡金山は世界遺産です。",
+   "コシヒカリ、日本酒（全国有数の酒どころ）、へぎそば、新鮮な魚介。",
+   "燕三条の金物（カトラリー・包丁・銅器）、小千谷縮。",
+   "湯沢・妙高のスキーの冬、新米と清津峡の紅葉の秋。",
+   "上越新幹線で東京から越後湯沢・新潟へ。佐渡へはフェリー。"
+  ],
+  "sights": [
+   [
+    "Sado Island",
+    "佐渡島"
+   ],
+   [
+    "Kiyotsu Gorge",
+    "清津峡"
+   ],
+   [
+    "Yahiko Shrine",
+    "彌彦神社"
+   ],
+   [
+    "Echigo-Yuzawa",
+    "越後湯沢"
+   ],
+   [
+    "Tsubame-Sanjo",
+    "燕三条"
+   ]
+  ]
+ },
+ "toyama": {
+  "en": [
+   "Between the Sea of Japan and the 3,000-metre Tateyama mountains; deep winter snow.",
+   "Toyama medicine sellers travelled all of Japan from the Edo period; Gokayama keeps old gassho-style houses (World Heritage).",
+   "White shrimp, firefly squid, yellowtail in winter, and Toyama black ramen.",
+   "Takaoka copperware and Inami wood carving.",
+   "April to June for the Snow Wall on the Tateyama Kurobe Alpine Route, winter for yellowtail.",
+   "The Hokuriku Shinkansen runs from Tokyo to Toyama; Toyama Airport has flights from Tokyo."
+  ],
+  "ja": [
+   "日本海と標高3,000mの立山連峰にはさまれ、冬は雪が深い県です。",
+   "富山の薬売りは江戸時代から全国をまわり、五箇山には合掌造りの集落（世界遺産）が残ります。",
+   "白えび、ホタルイカ、冬のブリ、富山ブラック。",
+   "高岡銅器、井波彫刻。",
+   "立山黒部アルペンルートの雪の大谷の4〜6月、寒ブリの冬。",
+   "北陸新幹線で東京から富山へ。富山空港には東京から便があります。"
+  ],
+  "sights": [
+   [
+    "Tateyama Kurobe Alpine Route",
+    "立山黒部アルペンルート"
+   ],
+   [
+    "Gokayama",
+    "五箇山"
+   ],
+   [
+    "Kurobe Gorge",
+    "黒部峡谷"
+   ],
+   [
+    "Toyama Bay",
+    "富山湾"
+   ]
+  ]
+ },
+ "ishikawa": {
+  "en": [
+   "On the Sea of Japan, with the city of Kanazawa and the long Noto Peninsula.",
+   "Kanazawa was the castle town of the wealthy Maeda clan, who supported crafts, tea and the arts.",
+   "Snow crab in winter, nodoguro fish, jibu-ni stew and gold-leaf sweets.",
+   "Kutani ware, Wajima lacquer, Kaga yuzen dyeing and Kanazawa gold leaf (almost all of Japan's gold leaf).",
+   "November to March for crab, spring for cherry blossoms at Kenrokuen.",
+   "The Hokuriku Shinkansen runs from Tokyo to Kanazawa; Komatsu and Noto airports have domestic flights."
+  ],
+  "ja": [
+   "日本海に面し、金沢の街と長い能登半島があります。",
+   "金沢は前田家の城下町で、工芸や茶の湯、芸術を大切にしてきました。",
+   "冬のズワイガニ、のどぐろ、治部煮、金箔のお菓子。",
+   "九谷焼、輪島塗、加賀友禅、金沢箔（日本の金箔のほとんど）。",
+   "カニの11〜3月、兼六園の桜の春。",
+   "北陸新幹線で東京から金沢へ。小松空港・能登空港に国内線があります。"
+  ],
+  "sights": [
+   [
+    "Kenrokuen",
+    "兼六園"
+   ],
+   [
+    "Higashi Chaya District",
+    "ひがし茶屋街"
+   ],
+   [
+    "21st Century Museum of Contemporary Art, Kanazawa",
+    "金沢21世紀美術館"
+   ],
+   [
+    "Wajima",
+    "輪島"
+   ],
+   [
+    "Yamanaka Onsen",
+    "山中温泉"
+   ]
+  ]
+ },
+ "fukui": {
+  "en": [
+   "On the Sea of Japan, with the cliffs of Tojinbo, quiet mountains and a long coastline.",
+   "Eihei-ji, founded in 1244, is a head temple of Soto Zen; Ichijodani keeps the ruins of a Sengoku-era castle town.",
+   "Echizen crab, oroshi soba, sauce katsu-don and Wakasa mackerel.",
+   "Echizen washi, Echizen lacquer, Echizen knives and Sabae glasses frames.",
+   "November to March for Echizen crab, spring for cherry blossoms along the Asuwa River.",
+   "The Hokuriku Shinkansen now reaches Fukui and Tsuruga from Tokyo; trains run from Kyoto and Osaka."
+  ],
+  "ja": [
+   "日本海に面し、東尋坊の断崖、静かな山、長い海岸があります。",
+   "1244年に開かれた永平寺は曹洞宗の大本山で、一乗谷には戦国時代の城下町の跡が残ります。",
+   "越前がに、おろしそば、ソースカツ丼、若狭のさば。",
+   "越前和紙、越前漆器、越前打刃物、鯖江のめがね。",
+   "越前がにの11〜3月、足羽川の桜の春。",
+   "北陸新幹線が東京から福井・敦賀まで通り、京都・大阪からも電車があります。"
+  ],
+  "sights": [
+   [
+    "Tojinbo",
+    "東尋坊"
+   ],
+   [
+    "Eiheiji",
+    "永平寺"
+   ],
+   [
+    "Ichijodani Asakura Family Historic Ruins",
+    "一乗谷朝倉氏遺跡"
+   ],
+   [
+    "Fukui Prefectural Dinosaur Museum",
+    "福井県立恐竜博物館"
+   ],
+   [
+    "Maruoka Castle",
+    "丸岡城"
+   ]
+  ]
+ },
+ "yamanashi": {
+  "en": [
+   "Inland, west of Tokyo, in a basin ringed by mountains, with the Fuji Five Lakes on its southern edge.",
+   "Takeda Shingen, a famous Sengoku-era warlord, ruled from Kofu.",
+   "Grapes and peaches (Japan's top producer of both), wine, and hoto noodle stew.",
+   "Koshu inden deerskin crafts and Kai-kiyomizu crystal and jewellery.",
+   "Spring for peach blossoms and cherry blossoms with Mount Fuji, late summer for fruit, autumn for wine.",
+   "Express trains run from Shinjuku to Kofu; buses run from Tokyo to Kawaguchiko."
+  ],
+  "ja": [
+   "東京の西の内陸で、山に囲まれた盆地にあり、南に富士五湖があります。",
+   "戦国大名・武田信玄が甲府から治めました。",
+   "ぶどうと桃（どちらも生産量日本一）、ワイン、ほうとう。",
+   "甲州印伝、水晶・宝飾品。",
+   "桃の花と富士山と桜の春、果物の夏の終わり、ワインの秋。",
+   "新宿から甲府へ特急、東京から河口湖へバス。"
+  ],
+  "sights": [
+   [
+    "Lake Kawaguchi",
+    "河口湖"
+   ],
+   [
+    "Chureito Pagoda",
+    "忠霊塔"
+   ],
+   [
+    "Oshino Hakkai",
+    "忍野八海"
+   ],
+   [
+    "Shosenkyo",
+    "昇仙峡"
+   ],
+   [
+    "Takeda Shrine",
+    "武田神社"
+   ]
+  ]
+ },
+ "nagano": {
+  "en": [
+   "Deep in central Japan among the Japan Alps, with many peaks over 3,000 metres, highland lakes and cold, snowy winters.",
+   "Zenko-ji in Nagano city has drawn pilgrims for centuries; the 1998 Winter Olympics were held here.",
+   "Shinshu soba, oyaki dumplings, apples, miso and wasabi from Azumino.",
+   "Kiso lacquer, Matsumoto furniture and Nagiso woodwork.",
+   "Winter for skiing (Hakuba, Nozawa Onsen) and snow monkeys, summer for alpine hiking at Kamikochi.",
+   "The Hokuriku Shinkansen runs from Tokyo to Nagano; express trains run from Shinjuku to Matsumoto."
+  ],
+  "ja": [
+   "日本アルプスにかこまれた中部の内陸で、3,000m級の山、高原の湖、寒く雪の多い冬があります。",
+   "長野市の善光寺は昔から参拝者を集め、1998年には冬季オリンピックが開かれました。",
+   "信州そば、おやき、りんご、みそ、安曇野のわさび。",
+   "木曽漆器、松本家具、南木曽の木工。",
+   "白馬・野沢温泉のスキーとスノーモンキーの冬、上高地の登山の夏。",
+   "北陸新幹線で東京から長野へ。新宿から松本へ特急。"
+  ],
+  "sights": [
+   [
+    "Zenko-ji",
+    "善光寺"
+   ],
+   [
+    "Matsumoto Castle",
+    "松本城"
+   ],
+   [
+    "Kamikochi",
+    "上高地"
+   ],
+   [
+    "Jigokudani Monkey Park",
+    "地獄谷野猿公苑"
+   ],
+   [
+    "Hakuba",
+    "白馬"
+   ],
+   [
+    "Tsumago-juku",
+    "妻籠宿"
+   ]
+  ]
+ },
+ "gifu": {
+  "en": [
+   "Inland central Japan, from the Nobi plain up to the Hida mountains.",
+   "Shirakawa-go's gassho-style farmhouses are on the World Heritage list; Sekigahara was the site of the 1600 battle that unified Japan.",
+   "Hida beef, Takayama ramen, hoba-miso grilled on a magnolia leaf, and ayu sweetfish.",
+   "Mino washi, Mino ware ceramics, Seki knives and Hida furniture.",
+   "Winter for snowy Shirakawa-go, spring and autumn for the Takayama festivals, summer for cormorant fishing on the Nagara River.",
+   "Trains run from Nagoya to Gifu and Takayama; buses connect Takayama and Shirakawa-go."
+  ],
+  "ja": [
+   "中部の内陸で、濃尾平野から飛騨の山々まで広がります。",
+   "白川郷の合掌造りは世界遺産で、関ケ原は1600年の天下分け目の戦いの地です。",
+   "飛騨牛、高山ラーメン、朴葉みそ、鮎。",
+   "美濃和紙、美濃焼、関の刃物、飛騨の家具。",
+   "雪の白川郷の冬、高山祭の春と秋、長良川の鵜飼の夏。",
+   "名古屋から岐阜・高山へ電車。高山と白川郷はバスでつながります。"
+  ],
+  "sights": [
+   [
+    "Shirakawa-go",
+    "白川郷"
+   ],
+   [
+    "Takayama Old Town",
+    "高山 古い町並"
+   ],
+   [
+    "Gujo Hachiman",
+    "郡上八幡"
+   ],
+   [
+    "Gifu Castle",
+    "岐阜城"
+   ],
+   [
+    "Gero Onsen",
+    "下呂温泉"
+   ]
+  ]
+ },
+ "shizuoka": {
+  "en": [
+   "A long prefecture on the Pacific, with Mount Fuji, the Izu Peninsula and mild weather.",
+   "Tokugawa Ieyasu spent his last years in Sunpu (Shizuoka city); the Tokaido road ran along its coast.",
+   "Green tea (Japan's largest producer), sakura shrimp, unagi from Lake Hamana, and Shizuoka oden.",
+   "Suruga bamboo crafts and Suruga lacquer.",
+   "Winter for the clearest views of Mount Fuji, spring for cherry blossoms in Izu, May for new tea.",
+   "The Tokaido Shinkansen stops at Atami, Mishima, Shizuoka and Hamamatsu."
+  ],
+  "ja": [
+   "太平洋に沿って長く、富士山と伊豆半島があり、気候はおだやかです。",
+   "徳川家康は晩年を駿府（静岡市）で過ごし、海沿いに東海道が通っていました。",
+   "緑茶（生産量日本一）、桜えび、浜名湖のうなぎ、静岡おでん。",
+   "駿河竹千筋細工、駿河漆器。",
+   "富士山がいちばんよく見える冬、伊豆の桜の春、新茶の5月。",
+   "東海道新幹線の熱海・三島・静岡・浜松駅。"
+  ],
+  "sights": [
+   [
+    "Miho no Matsubara",
+    "三保松原"
+   ],
+   [
+    "Shuzenji",
+    "修善寺"
+   ],
+   [
+    "Atami",
+    "熱海"
+   ],
+   [
+    "Kunozan Toshogu",
+    "久能山東照宮"
+   ],
+   [
+    "Lake Hamana",
+    "浜名湖"
+   ]
+  ]
+ },
+ "aichi": {
+  "en": [
+   "In central Japan on the Pacific, centred on the big city of Nagoya; a leading region for industry and cars.",
+   "The home region of the three unifiers of Japan: Oda Nobunaga, Toyotomi Hideyoshi and Tokugawa Ieyasu.",
+   "Miso katsu, hitsumabushi grilled eel, tebasaki chicken wings and kishimen noodles.",
+   "Seto and Tokoname pottery and Arimatsu shibori dyeing.",
+   "Spring for cherry blossoms at Nagoya Castle, autumn for leaves at Korankei.",
+   "The Tokaido Shinkansen stops at Nagoya; Chubu Centrair Airport has domestic and international flights."
+  ],
+  "ja": [
+   "中部の太平洋側で、大都市・名古屋を中心に、ものづくりと車の一大産地です。",
+   "織田信長・豊臣秀吉・徳川家康の三英傑のふるさとです。",
+   "みそかつ、ひつまぶし、手羽先、きしめん。",
+   "瀬戸焼、常滑焼、有松絞り。",
+   "名古屋城の桜の春、香嵐渓の紅葉の秋。",
+   "東海道新幹線の名古屋駅、中部国際空港（セントレア）。"
+  ],
+  "sights": [
+   [
+    "Nagoya Castle",
+    "名古屋城"
+   ],
+   [
+    "Atsuta Jingu",
+    "熱田神宮"
+   ],
+   [
+    "Inuyama Castle",
+    "犬山城"
+   ],
+   [
+    "Korankei",
+    "香嵐渓"
+   ],
+   [
+    "Toyota Commemorative Museum",
+    "トヨタ産業技術記念館"
+   ]
+  ]
+ },
+ "mie": {
+  "en": [
+   "On the Pacific side of the Kii Peninsula, from Ise Bay down to the rocky Kumano coast; mild climate.",
+   "Ise Jingu, Japan's most sacred Shinto shrine, has been rebuilt every 20 years for over 1,300 years.",
+   "Ise lobster, Matsusaka beef, Ise udon, akafuku rice cakes and pearls from Ago Bay.",
+   "Iga kumihimo braided cords, Iga ware and Yokkaichi Banko ware.",
+   "Spring and autumn for walking the Kumano Kodo and visiting Ise; New Year for shrine visits.",
+   "Kintetsu trains run from Nagoya and Osaka to Ise; JR trains run from Nagoya."
+  ],
+  "ja": [
+   "紀伊半島の太平洋側で、伊勢湾から熊野の岩の海岸まで続き、気候はおだやかです。",
+   "日本でもっとも大切な神社・伊勢神宮は、1,300年以上、20年ごとに建て替えられてきました。",
+   "伊勢えび、松阪牛、伊勢うどん、赤福、英虞湾の真珠。",
+   "伊賀くみひも、伊賀焼、四日市萬古焼。",
+   "熊野古道歩きと伊勢参りの春と秋、初詣のお正月。",
+   "名古屋・大阪から伊勢へ近鉄、名古屋からJR。"
+  ],
+  "sights": [
+   [
+    "Ise Jingu",
+    "伊勢神宮"
+   ],
+   [
+    "Okage Yokocho",
+    "おかげ横丁"
+   ],
+   [
+    "Meoto Iwa",
+    "夫婦岩"
+   ],
+   [
+    "Ago Bay",
+    "英虞湾"
+   ],
+   [
+    "Iga Ninja Museum",
+    "伊賀流忍者博物館"
+   ]
+  ]
+ },
+ "shiga": {
+  "en": [
+   "Around Lake Biwa, Japan's largest lake, ringed by mountains, just east of Kyoto.",
+   "Enryaku-ji on Mount Hiei was the great center of Tendai Buddhism; Hikone Castle is one of Japan's original castles.",
+   "Omi beef, funazushi fermented fish, and freshwater fish from the lake.",
+   "Shigaraki ware pottery and Omi hemp cloth.",
+   "Spring for cherry blossoms at Kaizu-Osaki, autumn for leaves at temples around the lake.",
+   "The Tokaido Shinkansen stops at Maibara; trains run from Kyoto to Otsu in about 10 minutes."
+  ],
+  "ja": [
+   "京都のすぐ東、日本最大の湖・琵琶湖のまわりに広がり、山に囲まれています。",
+   "比叡山延暦寺は天台宗の大きな中心で、彦根城は昔のまま残る天守のひとつです。",
+   "近江牛、鮒寿司、湖の魚。",
+   "信楽焼、近江上布。",
+   "海津大崎の桜の春、湖のまわりのお寺の紅葉の秋。",
+   "東海道新幹線の米原駅、京都から大津へ電車で約10分。"
+  ],
+  "sights": [
+   [
+    "Lake Biwa",
+    "琵琶湖"
+   ],
+   [
+    "Hikone Castle",
+    "彦根城"
+   ],
+   [
+    "Enryaku-ji",
+    "比叡山延暦寺"
+   ],
+   [
+    "Omi-Hachiman",
+    "近江八幡"
+   ],
+   [
+    "Miho Museum",
+    "MIHO MUSEUM"
+   ]
+  ]
+ },
+ "kyoto": {
+  "en": [
+   "Inland Kansai, with the city of Kyoto in a basin ringed by hills, and a northern coast on the Sea of Japan; hot summers, cold winters.",
+   "Japan's capital for over 1,000 years (794–1869); its temples and shrines are on the World Heritage list.",
+   "Kyo-ryori and kaiseki, yudofu, matcha sweets from Uji, and Kyoto pickles.",
+   "Kiyomizu ware, Nishijin weaving, Kyo-yuzen dyeing and Kyoto fans.",
+   "Late March to early April for cherry blossoms, November for autumn leaves, July for the Gion Festival.",
+   "The Tokaido Shinkansen stops at Kyoto; the Haruka express connects Kansai Airport."
+  ],
+  "ja": [
+   "関西の内陸で、山に囲まれた盆地に京都市があり、北は日本海に面しています。夏は暑く、冬は寒いです。",
+   "794年から1869年まで千年以上の都で、社寺は世界遺産です。",
+   "京料理と懐石、湯豆腐、宇治の抹茶のお菓子、京漬物。",
+   "清水焼、西陣織、京友禅、京扇子。",
+   "桜の3月下旬〜4月上旬、紅葉の11月、祇園祭の7月。",
+   "東海道新幹線の京都駅、関西空港から特急はるか。"
+  ],
+  "sights": [
+   [
+    "Fushimi Inari Taisha",
+    "伏見稲荷大社"
+   ],
+   [
+    "Kiyomizu-dera",
+    "清水寺"
+   ],
+   [
+    "Kinkaku-ji",
+    "金閣寺"
+   ],
+   [
+    "Arashiyama",
+    "嵐山"
+   ],
+   [
+    "Gion",
+    "祇園"
+   ],
+   [
+    "Amanohashidate",
+    "天橋立"
+   ]
+  ]
+ },
+ "osaka": {
+  "en": [
+   "A compact, busy prefecture around Osaka Bay, the business and food capital of western Japan.",
+   "A merchant city for centuries; Toyotomi Hideyoshi built Osaka Castle in 1583.",
+   "Takoyaki, okonomiyaki, kushikatsu and the eat-till-you-drop culture called kuidaore.",
+   "Sakai knives and Osaka Naniwa pewter.",
+   "Spring for cherry blossoms at the castle, summer for the Tenjin Matsuri in July.",
+   "Kansai Airport and the Tokaido Shinkansen (Shin-Osaka) connect Osaka to Japan and the world."
+  ],
+  "ja": [
+   "大阪湾のまわりのコンパクトでにぎやかな府で、西日本の商いと食の中心です。",
+   "昔から商人の町で、豊臣秀吉が1583年に大阪城を築きました。",
+   "たこ焼き、お好み焼き、串カツ、「食い倒れ」の文化。",
+   "堺打刃物、大阪浪華錫器。",
+   "大阪城の桜の春、天神祭の7月。",
+   "関西空港と東海道新幹線（新大阪）で国内外とつながります。"
+  ],
+  "sights": [
+   [
+    "Osaka Castle",
+    "大阪城"
+   ],
+   [
+    "Dotonbori",
+    "道頓堀"
+   ],
+   [
+    "Shitennoji",
+    "四天王寺"
+   ],
+   [
+    "Sumiyoshi Taisha",
+    "住吉大社"
+   ],
+   [
+    "Mozu Kofun (Daisen Kofun)",
+    "大仙古墳"
+   ]
+  ]
+ },
+ "hyogo": {
+  "en": [
+   "A large prefecture stretching from the Seto Inland Sea to the Sea of Japan, with Kobe, Himeji and Awaji Island.",
+   "Himeji Castle is Japan's finest original castle (World Heritage); Kobe opened as an international port in 1868.",
+   "Kobe beef, akashiyaki, sake from Nada, and crab from the Sea of Japan coast.",
+   "Banshu abacuses, Tamba ware and Toyooka bags.",
+   "Spring for cherry blossoms at Himeji Castle, November to March for crab at Kinosaki Onsen.",
+   "The Sanyo Shinkansen stops at Shin-Kobe and Himeji; Kobe Airport has domestic flights."
+  ],
+  "ja": [
+   "瀬戸内海から日本海まで広がる大きな県で、神戸、姫路、淡路島があります。",
+   "姫路城は日本でいちばん美しい現存天守（世界遺産）で、神戸は1868年に開港しました。",
+   "神戸牛、明石焼き、灘の日本酒、日本海のカニ。",
+   "播州そろばん、丹波焼、豊岡かばん。",
+   "姫路城の桜の春、城崎温泉のカニの11〜3月。",
+   "山陽新幹線の新神戸・姫路駅、神戸空港。"
+  ],
+  "sights": [
+   [
+    "Himeji Castle",
+    "姫路城"
+   ],
+   [
+    "Kinosaki Onsen",
+    "城崎温泉"
+   ],
+   [
+    "Arima Onsen",
+    "有馬温泉"
+   ],
+   [
+    "Kobe Harborland",
+    "神戸ハーバーランド"
+   ],
+   [
+    "Awaji Island",
+    "淡路島"
+   ]
+  ]
+ },
+ "nara": {
+  "en": [
+   "Inland Kii Peninsula, with the Nara basin in the north and deep forests and mountains in the south.",
+   "Japan's capital in the 8th century (Heijo-kyo); its temples, including Todai-ji with its Great Buddha, are World Heritage.",
+   "Kakinoha-zushi wrapped in persimmon leaves, Miwa somen noodles and Nara pickles.",
+   "Nara brushes and ink, Takayama tea whisks and Akahada ware.",
+   "Spring for cherry blossoms at Yoshino, autumn for leaves in Nara Park.",
+   "Kintetsu and JR trains run from Kyoto and Osaka in under an hour."
+  ],
+  "ja": [
+   "紀伊半島の内陸で、北に奈良盆地、南に深い森と山があります。",
+   "8世紀の都・平城京があり、大仏のある東大寺などの社寺は世界遺産です。",
+   "柿の葉寿司、三輪そうめん、奈良漬。",
+   "奈良筆と奈良墨、高山茶筌、赤膚焼。",
+   "吉野の桜の春、奈良公園の紅葉の秋。",
+   "京都・大阪から近鉄・JRで1時間以内。"
+  ],
+  "sights": [
+   [
+    "Todai-ji",
+    "東大寺"
+   ],
+   [
+    "Nara Park",
+    "奈良公園"
+   ],
+   [
+    "Kasuga Taisha",
+    "春日大社"
+   ],
+   [
+    "Horyu-ji",
+    "法隆寺"
+   ],
+   [
+    "Yoshinoyama",
+    "吉野山"
+   ]
+  ]
+ },
+ "wakayama": {
+  "en": [
+   "The south-west of the Kii Peninsula, with steep forested mountains, a long Pacific coast and a warm climate.",
+   "The sacred sites and pilgrimage routes of the Kii Mountains, including Koyasan and the Kumano Kodo, are World Heritage.",
+   "Mandarin oranges and ume plums (Japan's top producer of both), Wakayama ramen and tuna from Katsuura.",
+   "Kishu lacquer and Kishu binchotan charcoal.",
+   "Spring and autumn for walking the Kumano Kodo, February for plum blossoms, summer for Shirahama's beaches.",
+   "Trains run from Osaka to Wakayama and Shirahama; Nankai trains run from Osaka to Koyasan."
+  ],
+  "ja": [
+   "紀伊半島の南西部で、急な森の山、長い太平洋の海岸、暖かい気候です。",
+   "高野山や熊野古道など、紀伊山地の霊場と参詣道は世界遺産です。",
+   "みかんと梅（どちらも生産量日本一）、和歌山ラーメン、勝浦のマグロ。",
+   "紀州漆器、紀州備長炭。",
+   "熊野古道の春と秋、梅の花の2月、白浜の海の夏。",
+   "大阪から和歌山・白浜へ電車、大阪から高野山へ南海線。"
+  ],
+  "sights": [
+   [
+    "Koyasan",
+    "高野山"
+   ],
+   [
+    "Kumano Hongu Taisha",
+    "熊野本宮大社"
+   ],
+   [
+    "Nachi Falls",
+    "那智の滝"
+   ],
+   [
+    "Shirahama",
+    "白浜"
+   ],
+   [
+    "Wakayama Castle",
+    "和歌山城"
+   ]
+  ]
+ },
+ "tottori": {
+  "en": [
+   "On the Sea of Japan in western Honshu, Japan's least populated prefecture, with the Tottori Sand Dunes and Mount Daisen.",
+   "Mitokusan's Nageire-do hall, built into a cliff, is one of Japan's most daring temple buildings.",
+   "Snow crab (matsuba-gani), nijisseiki pears and rakkyo pickled shallots.",
+   "Inshu washi paper and Yumigahama-gasuri textiles.",
+   "November to March for snow crab, summer and autumn for the dunes and Daisen.",
+   "Tottori and Yonago airports have flights from Tokyo; express trains run from Osaka and Okayama."
+  ],
+  "ja": [
+   "本州西部の日本海側で、人口がいちばん少ない県です。鳥取砂丘と大山があります。",
+   "三徳山の投入堂は、崖に建てられたとても大胆なお堂です。",
+   "松葉ガニ、二十世紀梨、らっきょう。",
+   "因州和紙、弓浜絣。",
+   "松葉ガニの11〜3月、砂丘と大山の夏と秋。",
+   "鳥取・米子空港に東京から便。大阪・岡山から特急。"
+  ],
+  "sights": [
+   [
+    "Tottori Sand Dunes",
+    "鳥取砂丘"
+   ],
+   [
+    "Mount Daisen",
+    "大山"
+   ],
+   [
+    "Mitokusan Sanbutsu-ji",
+    "三徳山三佛寺"
+   ],
+   [
+    "Kurayoshi Shirakabe Dozogun",
+    "倉吉白壁土蔵群"
+   ],
+   [
+    "Mizuki Shigeru Road",
+    "水木しげるロード"
+   ]
+  ]
+ },
+ "shimane": {
+  "en": [
+   "A long prefecture on the Sea of Japan, with Lake Shinji, the Oki Islands and quiet countryside.",
+   "Izumo, the land of myths, where Japan's gods are said to gather each October; the Iwami Ginzan silver mine is World Heritage.",
+   "Izumo soba, shijimi clams from Lake Shinji, and Nodoguro fish.",
+   "Iwami ware, Izumo stone lanterns and Sekishu washi (UNESCO-listed).",
+   "Autumn for Izumo's gods' month and sunsets over Lake Shinji, spring for Matsue Castle's cherry blossoms.",
+   "Izumo and Hagi-Iwami airports have flights from Tokyo; express trains run from Okayama."
+  ],
+  "ja": [
+   "日本海に沿って長い県で、宍道湖、隠岐の島、静かな田舎があります。",
+   "神話の国・出雲には、毎年10月に全国の神さまが集まるといわれます。石見銀山は世界遺産です。",
+   "出雲そば、宍道湖のしじみ、のどぐろ。",
+   "石見焼、出雲石燈ろう、石州和紙（ユネスコ無形文化遺産）。",
+   "神在月と宍道湖の夕日の秋、松江城の桜の春。",
+   "出雲・萩石見空港に東京から便。岡山から特急。"
+  ],
+  "sights": [
+   [
+    "Izumo Taisha",
+    "出雲大社"
+   ],
+   [
+    "Matsue Castle",
+    "松江城"
+   ],
+   [
+    "Iwami Ginzan",
+    "石見銀山"
+   ],
+   [
+    "Adachi Museum of Art",
+    "足立美術館"
+   ],
+   [
+    "Lake Shinji",
+    "宍道湖"
+   ]
+  ]
+ },
+ "okayama": {
+  "en": [
+   "On the Seto Inland Sea, known as the 'land of sunshine' for its many clear days and mild weather.",
+   "Okayama is linked to the Momotaro (Peach Boy) folk tale; Kurashiki was a merchant town for rice and cotton.",
+   "White peaches, Muscat grapes, kibi-dango sweets and barazushi.",
+   "Bizen ware pottery and Kojima denim jeans.",
+   "Spring for cherry blossoms at Korakuen, summer for peaches, autumn for grapes.",
+   "The Sanyo Shinkansen stops at Okayama; trains continue to Kurashiki in about 15 minutes."
+  ],
+  "ja": [
+   "瀬戸内海に面し、晴れの日が多くおだやかな「晴れの国」です。",
+   "岡山は桃太郎の昔話のゆかりの地で、倉敷は米と綿の商いで栄えた町です。",
+   "白桃、マスカット、きびだんご、ばらずし。",
+   "備前焼、児島のジーンズ。",
+   "後楽園の桜の春、桃の夏、ぶどうの秋。",
+   "山陽新幹線の岡山駅。倉敷へは電車で約15分。"
+  ],
+  "sights": [
+   [
+    "Korakuen",
+    "後楽園"
+   ],
+   [
+    "Okayama Castle",
+    "岡山城"
+   ],
+   [
+    "Kurashiki Bikan Historical Quarter",
+    "倉敷美観地区"
+   ],
+   [
+    "Bizen",
+    "備前"
+   ],
+   [
+    "Hiruzen Highlands",
+    "蒜山高原"
+   ]
+  ]
+ },
+ "hiroshima": {
+  "en": [
+   "On the Seto Inland Sea, with the city of Hiroshima, the island of Miyajima and many small islands.",
+   "Hiroshima was destroyed by the atomic bomb in 1945; the Peace Memorial (Genbaku Dome) and Itsukushima Shrine are World Heritage.",
+   "Hiroshima-style okonomiyaki, oysters, momiji manju and lemons from the islands.",
+   "Kumano brushes, Miyajima wooden rice scoops and Fukuyama koto.",
+   "Spring and autumn for mild weather; November for maple leaves on Miyajima.",
+   "The Sanyo Shinkansen stops at Hiroshima; ferries run from Miyajimaguchi to Miyajima."
+  ],
+  "ja": [
+   "瀬戸内海に面し、広島市、宮島、たくさんの小さな島があります。",
+   "広島は1945年に原爆で壊され、原爆ドームと厳島神社は世界遺産です。",
+   "広島お好み焼き、牡蠣、もみじ饅頭、島のレモン。",
+   "熊野筆、宮島しゃもじ、福山琴。",
+   "おだやかな春と秋、宮島の紅葉の11月。",
+   "山陽新幹線の広島駅、宮島口から宮島へフェリー。"
+  ],
+  "sights": [
+   [
+    "Hiroshima Peace Memorial Park",
+    "平和記念公園"
+   ],
+   [
+    "Itsukushima Shrine",
+    "厳島神社"
+   ],
+   [
+    "Onomichi",
+    "尾道"
+   ],
+   [
+    "Tomonoura",
+    "鞆の浦"
+   ],
+   [
+    "Shimanami Kaido",
+    "しまなみ海道"
+   ]
+  ]
+ },
+ "yamaguchi": {
+  "en": [
+   "The western tip of Honshu, between the Sea of Japan and the Seto Inland Sea.",
+   "Hagi was the home of many leaders of the Meiji Restoration; Shimonoseki faced the famous Battle of Dan-no-ura.",
+   "Fugu (pufferfish) from Shimonoseki, kawara soba and Hagi's summer oranges.",
+   "Hagi ware pottery and Ouchi lacquer.",
+   "Spring for cherry blossoms at Kintaikyo, autumn for leaves at Rurikoji.",
+   "The Sanyo Shinkansen stops at Shin-Iwakuni, Shin-Yamaguchi and Shin-Shimonoseki."
+  ],
+  "ja": [
+   "本州の西の端で、日本海と瀬戸内海にはさまれています。",
+   "萩は明治維新の多くの志士のふるさとで、下関は壇ノ浦の戦いの地です。",
+   "下関のふぐ、瓦そば、萩の夏みかん。",
+   "萩焼、大内塗。",
+   "錦帯橋の桜の春、瑠璃光寺の紅葉の秋。",
+   "山陽新幹線の新岩国・新山口・新下関駅。"
+  ],
+  "sights": [
+   [
+    "Kintaikyo Bridge",
+    "錦帯橋"
+   ],
+   [
+    "Motonosumi Shrine",
+    "元乃隅神社"
+   ],
+   [
+    "Akiyoshido Cave",
+    "秋芳洞"
+   ],
+   [
+    "Hagi Castle Town",
+    "萩城下町"
+   ],
+   [
+    "Tsunoshima Bridge",
+    "角島大橋"
+   ]
+  ]
+ },
+ "tokushima": {
+  "en": [
+   "Eastern Shikoku, with the Yoshino River, deep valleys of Iya and the Naruto whirlpools.",
+   "Starting point of the 88-temple Shikoku Pilgrimage; famous for the Awa Odori dance festival.",
+   "Sudachi citrus, Tokushima ramen, naruto wakame seaweed and Awa beef.",
+   "Awa indigo dyeing (aizome) and Otani ware.",
+   "Mid-August for Awa Odori, autumn for leaves in the Iya Valley.",
+   "Tokushima Airport has flights from Tokyo; highway buses run from Osaka and Kobe across Awaji Island."
+  ],
+  "ja": [
+   "四国の東部で、吉野川、祖谷の深い谷、鳴門の渦潮があります。",
+   "四国八十八ヶ所巡りのはじまりの地で、阿波おどりで知られます。",
+   "すだち、徳島ラーメン、鳴門わかめ、阿波牛。",
+   "阿波藍の藍染、大谷焼。",
+   "阿波おどりの8月中旬、祖谷の紅葉の秋。",
+   "徳島空港に東京から便。大阪・神戸から淡路島経由の高速バス。"
+  ],
+  "sights": [
+   [
+    "Naruto Whirlpools",
+    "鳴門の渦潮"
+   ],
+   [
+    "Iya Valley Kazurabashi",
+    "祖谷のかずら橋"
+   ],
+   [
+    "Oboke Gorge",
+    "大歩危"
+   ],
+   [
+    "Ryozenji",
+    "霊山寺"
+   ],
+   [
+    "Otsuka Museum of Art",
+    "大塚国際美術館"
+   ]
+  ]
+ },
+ "kagawa": {
+  "en": [
+   "Japan's smallest prefecture, on the Seto Inland Sea, with many islands and a dry, mild climate.",
+   "Kotohira-gu (Konpira-san) has been a shrine for sea travellers for centuries; Ritsurin Garden was a lord's garden.",
+   "Sanuki udon (the 'udon prefecture'), honetsuki-dori grilled chicken and olives from Shodoshima.",
+   "Marugame fans (uchiwa) and Kagawa lacquerware.",
+   "Spring and autumn for island hopping; the Setouchi Triennale art festival is held every three years.",
+   "Takamatsu Airport has flights from Tokyo; trains cross the Seto Ohashi bridge from Okayama."
+  ],
+  "ja": [
+   "日本でいちばん小さい県で、瀬戸内海に面し、島が多く、雨が少なくおだやかです。",
+   "金刀比羅宮（こんぴらさん）は昔から海の旅人の神社で、栗林公園は殿さまの庭園でした。",
+   "讃岐うどん（「うどん県」）、骨付鳥、小豆島のオリーブ。",
+   "丸亀うちわ、香川漆器。",
+   "島めぐりの春と秋。3年ごとに瀬戸内国際芸術祭が開かれます。",
+   "高松空港に東京から便。岡山から瀬戸大橋を渡る電車。"
+  ],
+  "sights": [
+   [
+    "Ritsurin Garden",
+    "栗林公園"
+   ],
+   [
+    "Kotohira-gu",
+    "金刀比羅宮"
+   ],
+   [
+    "Naoshima",
+    "直島"
+   ],
+   [
+    "Shodoshima",
+    "小豆島"
+   ],
+   [
+    "Zenigata Sand Art",
+    "銭形砂絵"
+   ]
+  ]
+ },
+ "ehime": {
+  "en": [
+   "North-west Shikoku on the Seto Inland Sea, with mountains, terraced orchards and the city of Matsuyama.",
+   "Dogo Onsen is one of Japan's oldest hot springs; the novel Botchan by Natsume Soseki is set in Matsuyama.",
+   "Mikan and other citrus, tai-meshi sea bream rice, and jakoten fish cakes.",
+   "Tobe ware porcelain and Imabari towels.",
+   "Spring and autumn for cycling the Shimanami Kaido, winter for citrus.",
+   "Matsuyama Airport has flights from Tokyo; the Shimanami Kaido links Imabari to Onomichi in Hiroshima."
+  ],
+  "ja": [
+   "四国の北西、瀬戸内海に面し、山と段々畑のみかん、松山の街があります。",
+   "道後温泉は日本で最も古い温泉のひとつで、夏目漱石の『坊っちゃん』の舞台が松山です。",
+   "みかんなどの柑橘、鯛めし、じゃこ天。",
+   "砥部焼、今治タオル。",
+   "しまなみ海道のサイクリングの春と秋、柑橘の冬。",
+   "松山空港に東京から便。しまなみ海道で今治と広島県尾道がつながります。"
+  ],
+  "sights": [
+   [
+    "Dogo Onsen",
+    "道後温泉"
+   ],
+   [
+    "Matsuyama Castle",
+    "松山城"
+   ],
+   [
+    "Uchiko",
+    "内子"
+   ],
+   [
+    "Shimanami Kaido",
+    "しまなみ海道"
+   ],
+   [
+    "Imabari Castle",
+    "今治城"
+   ]
+  ]
+ },
+ "kochi": {
+  "en": [
+   "Southern Shikoku facing the Pacific, with steep mountains, clear rivers and a warm, rainy climate.",
+   "Home of Sakamoto Ryoma, a hero of the Meiji Restoration; Kochi Castle keeps its original keep.",
+   "Katsuo no tataki seared bonito, yuzu, and lively food stalls at Hirome Market.",
+   "Tosa washi paper and Tosa knives.",
+   "August for the Yosakoi dance festival, spring and autumn for the Shimanto River.",
+   "Kochi Ryoma Airport has flights from Tokyo and Osaka; express trains run from Okayama."
+  ],
+  "ja": [
+   "四国の南で太平洋に面し、急な山、きれいな川、暖かく雨の多い気候です。",
+   "明治維新の志士・坂本龍馬のふるさとで、高知城は昔のままの天守を残しています。",
+   "かつおのたたき、ゆず、にぎやかなひろめ市場。",
+   "土佐和紙、土佐打刃物。",
+   "よさこい祭りの8月、四万十川の春と秋。",
+   "高知龍馬空港に東京・大阪から便。岡山から特急。"
+  ],
+  "sights": [
+   [
+    "Kochi Castle",
+    "高知城"
+   ],
+   [
+    "Katsurahama",
+    "桂浜"
+   ],
+   [
+    "Shimanto River",
+    "四万十川"
+   ],
+   [
+    "Hirome Market",
+    "ひろめ市場"
+   ],
+   [
+    "Cape Muroto",
+    "室戸岬"
+   ]
+  ]
+ },
+ "fukuoka": {
+  "en": [
+   "Northern Kyushu, facing Korea and China across the sea, with the lively city of Fukuoka (Hakata).",
+   "For centuries the gateway for trade with the Asian mainland; Dazaifu was the government seat for Kyushu.",
+   "Hakata tonkotsu ramen, mentaiko, motsunabe, and yatai food stalls along the river.",
+   "Hakata dolls, Hakata-ori weaving and Koishiwara ware.",
+   "Spring and autumn for mild weather; July for the Hakata Gion Yamakasa festival.",
+   "Fukuoka Airport is minutes from the city center by subway; the Sanyo Shinkansen ends at Hakata."
+  ],
+  "ja": [
+   "九州の北部で、海の向こうに朝鮮半島と中国があり、にぎやかな福岡市（博多）があります。",
+   "昔からアジアとの交易の玄関口で、太宰府は九州を治める役所の地でした。",
+   "博多とんこつラーメン、明太子、もつ鍋、川沿いの屋台。",
+   "博多人形、博多織、小石原焼。",
+   "おだやかな春と秋、博多祇園山笠の7月。",
+   "福岡空港から都心まで地下鉄ですぐ。山陽新幹線の終点が博多です。"
+  ],
+  "sights": [
+   [
+    "Dazaifu Tenmangu",
+    "太宰府天満宮"
+   ],
+   [
+    "Nakasu Yatai",
+    "中洲 屋台"
+   ],
+   [
+    "Kushida Shrine",
+    "櫛田神社"
+   ],
+   [
+    "Yanagawa",
+    "柳川"
+   ],
+   [
+    "Mojiko Retro",
+    "門司港レトロ"
+   ]
+  ]
+ },
+ "saga": {
+  "en": [
+   "North-west Kyushu between Fukuoka and Nagasaki, with rice fields, the Ariake Sea and a pottery tradition.",
+   "Japanese porcelain was first made in Arita in the early 1600s; Yoshinogari is a large Yayoi-period site.",
+   "Saga beef, Yobuko squid, and nori seaweed from the Ariake Sea.",
+   "Arita ware, Imari ware and Karatsu ware.",
+   "Early November for the Saga International Balloon Fiesta, spring and autumn for pottery fairs.",
+   "Saga Airport has flights from Tokyo; trains run from Hakata in under an hour."
+  ],
+  "ja": [
+   "九州の北西、福岡と長崎の間にあり、田んぼ、有明海、焼き物の伝統があります。",
+   "1600年代はじめに有田で日本の磁器が初めて作られ、吉野ヶ里は弥生時代の大きな遺跡です。",
+   "佐賀牛、呼子のイカ、有明海の海苔。",
+   "有田焼、伊万里焼、唐津焼。",
+   "佐賀インターナショナルバルーンフェスタの11月上旬、陶器市の春と秋。",
+   "佐賀空港に東京から便。博多から電車で1時間以内。"
+  ],
+  "sights": [
+   [
+    "Arita",
+    "有田"
+   ],
+   [
+    "Yoshinogari Historical Park",
+    "吉野ヶ里歴史公園"
+   ],
+   [
+    "Yutoku Inari Shrine",
+    "祐徳稲荷神社"
+   ],
+   [
+    "Karatsu Castle",
+    "唐津城"
+   ],
+   [
+    "Takeo Onsen",
+    "武雄温泉"
+   ]
+  ]
+ },
+ "nagasaki": {
+  "en": [
+   "Western Kyushu, with a long, ragged coastline and many islands, including Goto and Tsushima.",
+   "Japan's window to Europe and China during the isolation period (Dejima); hidden Christian sites are World Heritage. Nagasaki was hit by the atomic bomb in 1945.",
+   "Champon noodles, sara udon, castella cake and Turkish rice.",
+   "Hasami ware pottery and Nagasaki tortoiseshell-style crafts.",
+   "Winter for the Lantern Festival (Chinese New Year), spring and autumn for walking the hilly city.",
+   "Nagasaki Airport has domestic flights; the Nishi-Kyushu Shinkansen links Nagasaki to Takeo-Onsen."
+  ],
+  "ja": [
+   "九州の西部で、入り組んだ長い海岸と、五島・対馬など多くの島があります。",
+   "鎖国の時代にヨーロッパと中国への窓口（出島）で、潜伏キリシタン関連遺産は世界遺産です。1945年に原爆が落とされました。",
+   "ちゃんぽん、皿うどん、カステラ、トルコライス。",
+   "波佐見焼、長崎べっ甲細工。",
+   "ランタンフェスティバルの冬（旧正月）、坂の街歩きの春と秋。",
+   "長崎空港に国内線。西九州新幹線が武雄温泉と長崎を結びます。"
+  ],
+  "sights": [
+   [
+    "Glover Garden",
+    "グラバー園"
+   ],
+   [
+    "Dejima",
+    "出島"
+   ],
+   [
+    "Oura Church",
+    "大浦天主堂"
+   ],
+   [
+    "Nagasaki Peace Park",
+    "平和公園"
+   ],
+   [
+    "Huis Ten Bosch",
+    "ハウステンボス"
+   ],
+   [
+    "Unzen",
+    "雲仙"
+   ]
+  ]
+ },
+ "kumamoto": {
+  "en": [
+   "Central Kyushu, with the huge Aso caldera, clear springs and the Amakusa islands.",
+   "Kumamoto Castle was built by Kato Kiyomasa around 1607 and is being restored after the 2016 earthquake.",
+   "Basashi horse sashimi, Kumamoto ramen with garlic oil, karashi renkon and Aso beef.",
+   "Higo inlay (zogan) and Shodai ware.",
+   "Spring for the green grasslands of Aso, autumn for leaves at Kikuchi Gorge.",
+   "The Kyushu Shinkansen stops at Kumamoto; Aso Kumamoto Airport has domestic and some Asian flights."
+  ],
+  "ja": [
+   "九州の中部で、巨大な阿蘇のカルデラ、きれいな湧き水、天草の島々があります。",
+   "熊本城は1607年ごろ加藤清正が築き、2016年の地震のあと修復が進んでいます。",
+   "馬刺し、マー油の熊本ラーメン、からし蓮根、あか牛。",
+   "肥後象がん、小代焼。",
+   "阿蘇の緑の草原の春、菊池渓谷の紅葉の秋。",
+   "九州新幹線の熊本駅、阿蘇くまもと空港に国内線と一部のアジア便。"
+  ],
+  "sights": [
+   [
+    "Kumamoto Castle",
+    "熊本城"
+   ],
+   [
+    "Mount Aso",
+    "阿蘇山"
+   ],
+   [
+    "Kurokawa Onsen",
+    "黒川温泉"
+   ],
+   [
+    "Suizenji Jojuen",
+    "水前寺成趣園"
+   ],
+   [
+    "Amakusa",
+    "天草"
+   ]
+  ]
+ },
+ "oita": {
+  "en": [
+   "North-east Kyushu, with more hot springs than anywhere in Japan, around Beppu and Yufuin.",
+   "The Kunisaki Peninsula has a unique blend of Buddhism and local Shinto faith; Usa Jingu heads Japan's Hachiman shrines.",
+   "Toriten chicken tempura, dango-jiru soup, seki-saba mackerel and kabosu citrus.",
+   "Beppu bamboo crafts and Onta ware pottery.",
+   "Autumn and winter for onsen; spring for Yufuin's morning mist.",
+   "Oita Airport has flights from Tokyo and Osaka; ferries arrive from Osaka and Kobe."
+  ],
+  "ja": [
+   "九州の北東部で、別府・湯布院を中心に温泉の数が日本一です。",
+   "国東半島には仏教と神道が交わった独自の信仰があり、宇佐神宮は全国の八幡宮の総本宮です。",
+   "とり天、だんご汁、関さば、かぼす。",
+   "別府竹細工、小鹿田焼。",
+   "温泉の秋と冬、湯布院の朝霧の春。",
+   "大分空港に東京・大阪から便。大阪・神戸からフェリー。"
+  ],
+  "sights": [
+   [
+    "Beppu Jigoku",
+    "別府地獄めぐり"
+   ],
+   [
+    "Yufuin",
+    "湯布院"
+   ],
+   [
+    "Usa Jingu",
+    "宇佐神宮"
+   ],
+   [
+    "Kunisaki Peninsula",
+    "国東半島"
+   ],
+   [
+    "Usuki Stone Buddhas",
+    "臼杵石仏"
+   ]
+  ]
+ },
+ "miyazaki": {
+  "en": [
+   "South-east Kyushu on the Pacific, warm and sunny, with palm-lined coasts and mountain gorges.",
+   "Takachiho is linked to Japan's founding myths, including the sun goddess hiding in a cave.",
+   "Chicken nanban, Miyazaki beef, jidori charcoal chicken and mangoes.",
+   "Miyakonojo bows and Takachiho kagura masks.",
+   "Spring and autumn for Takachiho Gorge, winter for clear skies and surfing.",
+   "Miyazaki Airport has flights from Tokyo and Osaka; buses run to Takachiho from Kumamoto and Nobeoka."
+  ],
+  "ja": [
+   "九州の南東部で太平洋に面し、暖かく日差しが強く、ヤシの並ぶ海岸と山の峡谷があります。",
+   "高千穂は天岩戸など、日本の建国の神話と結びついた地です。",
+   "チキン南蛮、宮崎牛、地鶏の炭火焼き、マンゴー。",
+   "都城大弓、高千穂の神楽面。",
+   "高千穂峡の春と秋、澄んだ空とサーフィンの冬。",
+   "宮崎空港に東京・大阪から便。高千穂へは熊本・延岡からバス。"
+  ],
+  "sights": [
+   [
+    "Takachiho Gorge",
+    "高千穂峡"
+   ],
+   [
+    "Amano Iwato Shrine",
+    "天岩戸神社"
+   ],
+   [
+    "Aoshima Shrine",
+    "青島神社"
+   ],
+   [
+    "Udo Jingu",
+    "鵜戸神宮"
+   ],
+   [
+    "Obi",
+    "飫肥"
+   ]
+  ]
+ },
+ "kagoshima": {
+  "en": [
+   "Southern Kyushu, with the active volcano Sakurajima across the bay and islands that reach far to the south.",
+   "The Satsuma domain was a leader of the Meiji Restoration; Yakushima's ancient cedar forests are World Heritage.",
+   "Kurobuta black pork, shochu, satsuma-age fish cakes and shirokuma shaved ice.",
+   "Satsuma ware, Satsuma kiriko cut glass and Amami Oshima tsumugi silk.",
+   "Spring and autumn for Yakushima hikes, winter for sand baths at Ibusuki.",
+   "The Kyushu Shinkansen ends at Kagoshima-Chuo; Kagoshima Airport has flights to the islands."
+  ],
+  "ja": [
+   "九州の南部で、湾の向こうに活火山・桜島があり、島々ははるか南まで続きます。",
+   "薩摩藩は明治維新を導き、屋久島の古い杉の森は世界遺産です。",
+   "黒豚、焼酎、さつま揚げ、しろくま（かき氷）。",
+   "薩摩焼、薩摩切子、大島紬。",
+   "屋久島の登山の春と秋、指宿の砂むし風呂の冬。",
+   "九州新幹線の終点・鹿児島中央駅、鹿児島空港から島々へ便。"
+  ],
+  "sights": [
+   [
+    "Sakurajima",
+    "桜島"
+   ],
+   [
+    "Sengan-en",
+    "仙巌園"
+   ],
+   [
+    "Yakushima",
+    "屋久島"
+   ],
+   [
+    "Ibusuki",
+    "指宿"
+   ],
+   [
+    "Chiran Samurai Residence",
+    "知覧武家屋敷"
+   ]
+  ]
+ },
+ "okinawa": {
+  "en": [
+   "Japan's southernmost prefecture, a chain of subtropical islands with coral reefs and warm weather all year.",
+   "The Ryukyu Kingdom ruled here for about 450 years; Shuri Castle and other Ryukyu sites are World Heritage.",
+   "Goya champuru, Okinawa soba, taco rice, rafute pork and awamori.",
+   "Bingata dyeing, Ryukyu glass and Tsuboya pottery.",
+   "April to June and October for warm seas with fewer crowds; the rainy season is in May and June.",
+   "Naha Airport has flights from all over Japan and Asia; small planes and ferries go to the outer islands."
+  ],
+  "ja": [
+   "日本の最南端で、サンゴ礁に囲まれた亜熱帯の島々が続き、一年中暖かい県です。",
+   "約450年続いた琉球王国の地で、首里城などの琉球の遺産は世界遺産です。",
+   "ゴーヤーチャンプルー、沖縄そば、タコライス、ラフテー、泡盛。",
+   "紅型、琉球ガラス、壺屋焼。",
+   "人が少なく海が暖かい4〜6月と10月。梅雨は5〜6月です。",
+   "那覇空港に全国とアジアから便。離島へは小型機とフェリー。"
+  ],
+  "sights": [
+   [
+    "Shuri Castle",
+    "首里城"
+   ],
+   [
+    "Okinawa Churaumi Aquarium",
+    "沖縄美ら海水族館"
+   ],
+   [
+    "Kokusai-dori",
+    "国際通り"
+   ],
+   [
+    "Kouri Island",
+    "古宇利島"
+   ],
+   [
+    "Ishigaki Island",
+    "石垣島"
+   ],
+   [
+    "Taketomi Island",
+    "竹富島"
+   ]
+  ]
+ }
+}

@@ -361,7 +361,9 @@
         box.appendChild(b); buttons[k] = b;
         var list = el("ul", { class: "sc-list" });
         all.filter(function (p) { return (p.seasons || []).indexOf(k) > -1; }).forEach(function (p) {
-          list.appendChild(el("li", {}, [el("a", { href: p.link }, [el("strong", { text: pick(p.name) }), document.createTextNode(" · " + pick(p.prefecture))])]));
+          var mq = (p.name && p.name.ja ? p.name.ja : pick(p.name)) + " " + (p.prefecture && p.prefecture.ja ? p.prefecture.ja : pick(p.prefecture));
+          list.appendChild(el("li", {}, [el("a", { href: p.link }, [el("strong", { text: pick(p.name) }), document.createTextNode(" · " + pick(p.prefecture))]),
+            el("a", { class: "btn-map sc-map", href: "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(mq), target: "_blank", rel: "noopener noreferrer", text: (LANG === "ja" ? "Googleマップ" : "Google Maps") + " ↗" })]));
         });
         var closeBtn = el("button", { class: "pc-close", type: "button", "aria-label": LANG === "ja" ? "閉じる" : "Close", text: "×" });
         closeBtn.addEventListener("click", close);

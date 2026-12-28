@@ -483,3 +483,19 @@ html.intro-done::before, html.intro-done::after { content: none; display: none; 
 .smap-stage { width: min(100vw, calc((100vh - 120px) * 1.4545)); max-width: none; margin: 0 auto; }
 #season-spots { aspect-ratio: 2000 / 1375; }
 @media (max-width: 700px) { .smap { margin-top: 28px; } .smap-stage .season-card { margin: 12px; } }
+
+/* Prefecture introduction under the outline map */
+.pref-intro { margin: 8px 0 36px; }
+.pref-intro h2 { margin-top: 8px; }
+.pref-intro dl { margin: 0; }
+.pi-row { padding: 12px 0; border-top: 1px solid #eeebe6; }
+.pi-row dt { font-weight: 700; font-size: 14px; margin-bottom: 4px; }
+.pi-row dd { margin: 0; line-height: 1.7; }
+.pi-sights { list-style: none; margin: 0; padding: 0; }
+.pi-sights li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; padding: 6px 0; }
+.pi-sight { font-weight: 600; }
+/* Small framed Google Maps button */
+.btn-map { display: inline-block; padding: 4px 12px; border: 1px solid #cfcac0; border-radius: 999px; font-size: 12px; font-weight: 600; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.btn-map:hover, .btn-map:focus-visible { border-color: #bc002d; color: #bc002d; }
+.link-list .btn-map { padding: 6px 14px; font-size: 13px; }
+.sc-list li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 10px; } .sc-map { padding: 2px 10px; font-size: 11px; } .spot-links { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
