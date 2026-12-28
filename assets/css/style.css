@@ -464,3 +464,6 @@ html.intro-done::before, html.intro-done::after { display: none; }
 #season-spots .spot { pointer-events: auto; }
 .smap-stage .season-card { position: absolute; }
 @media (max-width: 700px) { .smap-stage .season-card { position: relative; left: auto; bottom: auto; } }
+/* The whole wave picture fits on screen, on phones and computers */
+.smap-stage { width: min(100%, calc((100vh - 170px) * 1.4545)); max-width: 1100px; }
+.smap-art { width: 100%; height: auto; object-fit: contain; }
