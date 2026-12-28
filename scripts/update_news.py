@@ -10,7 +10,9 @@ FEEDS = [
     {"name": "Japan Travel", "urls": ["https://en.japantravel.com/feed/latest/en/latest.rss",
                                       "https://en.japantravel.com/rss",
                                       "https://en.jt2.japantravel.com/feed/latest/en/latest.rss"],
-     "hosts": ("en.japantravel.com", "japantravel.com")},
+     "hosts": ("en.japantravel.com", "japantravel.com"),
+     # The feed's address has had a broken certificate; then read the public news list page instead.
+     "page": "https://en.japantravel.com/news?type=news"},
     {"name": "JNTO", "urls": ["https://www.jnto.go.jp/en/news/rss.xml"],
      "hosts": ("www.jnto.go.jp",)},
 ]
@@ -49,6 +51,30 @@ def read_feed(feed):
     raise RuntimeError(last)
 
 
+def from_page(feed, old_items):
+    """Read titles and links from the source's public news list page.
+    The page shows no dates, so each item keeps the date it was first seen."""
+    import html
+    req = urllib.request.Request(feed["page"], headers=UA)
+    with urllib.request.urlopen(req, timeout=40) as r:
+        page = r.read().decode("utf-8", "replace")
+    seen = {i["link"]: i["date"] for i in old_items if i.get("source") == feed["name"]}
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    items, links = [], set()
+    pat = re.compile(r'<a[^>]+href="(https://en\.japantravel\.com/[a-z0-9\-]+/[a-z0-9\-]+/(\d+))"[^>]*>\s*<h3[^>]*>(.*?)</h3>', re.S | re.I)
+    for m in pat.finditer(page):
+        link, num, raw = m.group(1), int(m.group(2)), m.group(3)
+        title = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", raw))).strip()[:160]
+        if not title or link in links or DARK.search(title):
+            continue
+        links.add(link)
+        items.append({"title": title, "link": link, "date": seen.get(link, today),
+                      "source": feed["name"], "_t": num})
+    if not items:
+        raise RuntimeError("news page: no items found")
+    return items[:20]
+
+
 def fetch(feed):
     root = read_feed(feed)
     items = []
@@ -78,7 +104,13 @@ def main():
     items, ok = [], 0
     for feed in FEEDS:
         try:
-            got = fetch(feed)
+            try:
+                got = fetch(feed)
+            except Exception as e:
+                if not feed.get("page"):
+                    raise
+                print(f"{feed['name']}: feed failed ({e}); reading the news page", file=sys.stderr)
+                got = from_page(feed, old.get("items", []))
             items += got
             ok += 1
             print(f"{feed['name']}: {len(got)} items")
