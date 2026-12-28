@@ -87,6 +87,14 @@ def clean_url(url):
     url = re.sub(r"([?&])tag=naomi[^&]*&?", r"\1", url).rstrip("?&")   # no personal name in links
     if url.startswith("mailto:"):
         return "mailto:" + CONTACT
+    # drop ad-click tracking left over from copied links
+    if "?" in url:
+        base, q = url.split("?", 1)
+        frag = ""
+        if "#" in q:
+            q, frag = q.split("#", 1)
+        keep = [kv for kv in q.split("&") if kv and not re.match(r"(utm_|gad_|gclid|gbraid|wbraid|gclsrc|fbclid|vos=|cmp_id|_ga=|si=)", kv)]
+        url = base + ("?" + "&".join(keep) if keep else "") + ("#" + frag if frag else "")
     return url
 
 
