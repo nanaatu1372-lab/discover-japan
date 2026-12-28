@@ -25,10 +25,23 @@ BAD_TITLE = re.compile(r"logo|map|diagram|flag|emblem|icon|chart|sign\b|menu", r
 
 
 def get(params):
+    """Ask Commons, waiting and trying again when it is busy."""
     url = API + "?" + urllib.parse.urlencode(params)
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read().decode("utf-8"))
+    data = {}
+    for wait in (0, 5, 15, 40):
+        time.sleep(wait)
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                data = json.loads(r.read().decode("utf-8"))
+        except Exception as e:
+            print("  retry after error:", e)
+            continue
+        if "error" in data:
+            print("  retry after api error:", data["error"].get("code"))
+            continue
+        return data
+    return data
 
 
 def plain(s):
@@ -116,7 +129,7 @@ def main():
                 pick = next((c for c in cands if want_file or acceptable(c, used, skip)), None)
                 if pick:
                     break
-                time.sleep(0.5)
+                time.sleep(1.5)
             if not pick:
                 why = "; ".join(f'{c["file"][5:40]} {c["mime"]} {c["width"]} {c["license"]} {c["restrictions"][:20]}' for c in cands[:3])
                 print("no photo:", slug, item, "|", q["q"], "|", len(cands), "results |", why)
@@ -134,7 +147,7 @@ def main():
                           "en": q["en"], "ja": q["ja"],
                           "others": [c["file"] for c in cands if c is not pick and acceptable(c, used, skip)][:3]}
             print("ok:", slug, item, "->", pick["file"], "|", pick["license"])
-            time.sleep(0.5)
+            time.sleep(1.5)
         for item in list(page):
             if item not in items:
                 page.pop(item)
