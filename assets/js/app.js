@@ -468,6 +468,91 @@
     }).catch(function () { fail(box); });
   };
 
+  /* ---------- Prefecture map: tap a prefecture, the map zooms in and its guide opens ---------- */
+  function initMap() {
+    var svg = document.querySelector(".jmap-svg");
+    if (!svg) return;
+    var full = svg.getAttribute("data-full").split(" ").map(Number);
+    var back = document.querySelector(".jmap-back");
+    var hint = document.querySelector(".jmap-hint");
+    var panels = document.querySelectorAll(".pref-panel");
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var current = full.slice();
+    var anim = null;
+    Array.prototype.forEach.call(panels, function (p) { p.hidden = true; });
+    document.querySelector(".jmap").classList.add("js");
+
+    function setBox(b) { current = b; svg.setAttribute("viewBox", b.map(function (v) { return v.toFixed(1); }).join(" ")); }
+    function zoomTo(b) {
+      if (anim) cancelAnimationFrame(anim);
+      if (reduce) { setBox(b); return; }
+      var from = current.slice(), t0 = null, dur = 650;
+      function step(ts) {
+        if (t0 === null) t0 = ts;
+        var k = Math.min(1, (ts - t0) / dur);
+        var e = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+        setBox(from.map(function (v, i) { return v + (b[i] - v) * e; }));
+        if (k < 1) anim = requestAnimationFrame(step);
+      }
+      anim = requestAnimationFrame(step);
+    }
+    function boxFor(a) {
+      var bb = a.getAttribute("data-bbox").split(",").map(Number);
+      var w = bb[2] - bb[0], h = bb[3] - bb[1];
+      var pad = Math.max(w, h) * 0.35 + 20;
+      var x = bb[0] - pad, y = bb[1] - pad; w += pad * 2; h += pad * 2;
+      var ratio = full[2] / full[3];          // keep the map's shape so nothing is stretched
+      if (w / h > ratio) { var nh = w / ratio; y -= (nh - h) / 2; h = nh; }
+      else { var nw = h * ratio; x -= (nw - w) / 2; w = nw; }
+      return [x, y, w, h];
+    }
+    function open(slug, push) {
+      var a = svg.querySelector('a[data-pref="' + slug + '"]');
+      var panel = document.getElementById("pref-" + slug);
+      if (!a || !panel) return;
+      Array.prototype.forEach.call(svg.querySelectorAll("a.pref"), function (x) { x.classList.toggle("active", x === a); });
+      Array.prototype.forEach.call(panels, function (p) { p.hidden = p !== panel; });
+      if (hint) hint.hidden = true;
+      back.hidden = false;
+      // the prefecture turns red first, then the map zooms in
+      setTimeout(function () { svg.classList.add("zoomed"); zoomTo(boxFor(a)); }, reduce ? 0 : 280);
+      if (push !== false && history.replaceState) history.replaceState(null, "", "#pref-" + slug);
+      if (window.innerWidth < 860) {
+        setTimeout(function () { panel.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" }); }, reduce ? 0 : 680);
+      }
+    }
+    function closeAll() {
+      Array.prototype.forEach.call(svg.querySelectorAll("a.pref"), function (x) { x.classList.remove("active"); });
+      Array.prototype.forEach.call(panels, function (p) { p.hidden = true; });
+      svg.classList.remove("zoomed");
+      if (hint) hint.hidden = false;
+      back.hidden = true;
+      zoomTo(full.slice());
+      if (history.replaceState) history.replaceState(null, "", location.pathname + location.search);
+    }
+    svg.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest("a.pref");
+      if (!a) return;
+      e.preventDefault();
+      if (a.classList.contains("active")) { closeAll(); return; }
+      open(a.getAttribute("data-pref"));
+    });
+    back.addEventListener("click", closeAll);
+    // 5G / No Signal: show only the big-city or only the countryside prefectures in red
+    var modes = document.querySelectorAll(".jmap-modes .mode");
+    Array.prototype.forEach.call(modes, function (b) {
+      b.addEventListener("click", function () {
+        var on = b.getAttribute("aria-pressed") !== "true";
+        Array.prototype.forEach.call(modes, function (o) { o.setAttribute("aria-pressed", "false"); });
+        svg.classList.remove("mode-city", "mode-country");
+        if (on) { b.setAttribute("aria-pressed", "true"); svg.classList.add("mode-" + b.getAttribute("data-mode")); }
+      });
+    });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !back.hidden) closeAll(); });
+    var m = /^#pref-([a-z]+)$/.exec(location.hash);
+    if (m) open(m[1], false);
+  }
+
   /* ---------- Start ---------- */
   var started = false;
   function start() {
@@ -476,6 +561,7 @@
     buildChrome();
     var page = document.body.getAttribute("data-page");
     if (pages[page]) pages[page]();
+    initMap();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();

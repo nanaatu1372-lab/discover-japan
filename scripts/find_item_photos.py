@@ -98,7 +98,7 @@ def download(url, path):
         f.write(data)
 
 
-BUDGET = 9 * 60   # seconds per run; the next run carries on where this one stopped
+BUDGET = 25 * 60   # seconds per run; the next run carries on where this one stopped
 
 
 def main():

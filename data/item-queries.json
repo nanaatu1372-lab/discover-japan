@@ -1,4 +1,42 @@
 {
+ "concept": {
+  "hero": {
+   "q": "Japanese craftsman hands workshop",
+   "more": [
+    "Japanese artisan working",
+    "potter wheel Japan"
+   ],
+   "en": "A Japanese craftsperson at work (example photo)",
+   "ja": "日本の職人の手しごと（イメージ）"
+  },
+  "go": {
+   "q": "Japanese pottery workshop kiln",
+   "more": [
+    "Mashiko pottery workshop",
+    "noborigama kiln Japan"
+   ],
+   "en": "A pottery workshop and kiln in Japan",
+   "ja": "日本の窯元の工房"
+  },
+  "keep": {
+   "q": "Japanese lacquerware bowl miso soup",
+   "more": [
+    "urushi bowl",
+    "Japanese tableware set meal"
+   ],
+   "en": "Crafts in everyday use: lacquer bowls on the table",
+   "ja": "暮らしの中で使う工芸：漆の器"
+  },
+  "speak": {
+   "q": "Japanese shop front shopkeeper",
+   "more": [
+    "Nishiki Market shop",
+    "Japanese market stall vendor"
+   ],
+   "en": "A small shop in Japan, where a word in Japanese starts a conversation",
+   "ja": "ひと言の日本語から会話が始まる、日本の小さなお店"
+  }
+ },
  "sightseeing-tokyo": {
   "Tempura Asakusa SAKURA": {
    "q": "tempura Japanese food",
@@ -37,8 +75,8 @@
   },
   "🏯 Summary of Mount Takao’s History": {
    "q": "Takaosan Yakuoin",
-   "en": "Yakuo-in Temple, Mount Takao",
-   "ja": "高尾山薬王院",
+   "en": "Fire-walking festival at Yakuo-in, Mount Takao",
+   "ja": "高尾山薬王院の火渡り祭",
    "more": [
     "Mount Takao temple",
     "Takaosan"
@@ -130,11 +168,12 @@
    "en": "Steak (example photo)",
    "ja": "ステーキ（イメージ）",
    "not": [
-    "File:Wagyu Steak Sandwich.jpg"
+    "File:Wagyu Steak Sandwich.jpg",
+    "File:Teppanyaki-Steak.jpg"
    ],
    "more": [
-    "beef steak Japan",
-    "teppanyaki steak"
+    "steak plate",
+    "beef steak"
    ]
   },
   "Hokkaido Ski Resorts": {
@@ -349,8 +388,11 @@
    "en": "Hand-blown glass (example photo)",
    "ja": "手吹きガラス（イメージ）",
    "more": [
-    "Japanese hand",
-    "Hand-blown glass"
+    "glassblowing Japan",
+    "handmade glass cups"
+   ],
+   "not": [
+    "File:Kraam van een rondreizende snoepverkoper. Itinerant candy seller, RP-F-2001-7-1557A-11.jpg"
    ]
   },
   "Chiba peanuts": {
@@ -410,11 +452,12 @@
    "en": "Hakata doll",
    "ja": "博多人形",
    "more": [
-    "Hakata doll figure",
-    "Hakata dolls"
+    "Hakata ningyo doll",
+    "Hakata dolls museum"
    ],
    "not": [
-    "File:JR Hakata City 2011 Jan.jpg"
+    "File:JR Hakata City 2011 Jan.jpg",
+    "File:Ôsaka-ten'man-gû Shintô Shrine - Figurines06 - Benevolent rule in Sanuki Province2.jpg"
    ]
   }
  },
@@ -1312,44 +1355,6 @@
    "more": [
     "Kusatsu Onsen"
    ]
-  }
- },
- "concept": {
-  "hero": {
-   "q": "Japanese craftsman hands workshop",
-   "more": [
-    "Japanese artisan working",
-    "potter wheel Japan"
-   ],
-   "en": "A Japanese craftsperson at work (example photo)",
-   "ja": "日本の職人の手しごと（イメージ）"
-  },
-  "go": {
-   "q": "Japanese pottery workshop kiln",
-   "more": [
-    "Mashiko pottery workshop",
-    "noborigama kiln Japan"
-   ],
-   "en": "A pottery workshop and kiln in Japan",
-   "ja": "日本の窯元の工房"
-  },
-  "keep": {
-   "q": "Japanese lacquerware bowl miso soup",
-   "more": [
-    "urushi bowl",
-    "Japanese tableware set meal"
-   ],
-   "en": "Crafts in everyday use: lacquer bowls on the table",
-   "ja": "暮らしの中で使う工芸：漆の器"
-  },
-  "speak": {
-   "q": "Japanese shop front shopkeeper",
-   "more": [
-    "Nishiki Market shop",
-    "Japanese market stall vendor"
-   ],
-   "en": "A small shop in Japan, where a word in Japanese starts a conversation",
-   "ja": "ひと言の日本語から会話が始まる、日本の小さなお店"
   }
  }
 }

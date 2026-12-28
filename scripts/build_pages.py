@@ -335,6 +335,102 @@ def name_label(url, text, slug):
     return pair(f"Search on {short(t)}", f"{short(JA.get(t, t))}で探す")
 
 
+JMAP = None
+# "5G": big-city prefectures; everything else is "No Signal" countryside (a first proposal to confirm)
+CITY_PREFS = {"11", "12", "13", "14", "23", "26", "27", "28", "40"}
+# capitals shown as red dots in 5G mode: the city prefectures plus the big regional cities
+CITY_DOTS = CITY_PREFS | {"01", "04", "34"}
+
+
+def japan_map():
+    global JMAP
+    if JMAP is None:
+        try:
+            with open(os.path.join(ROOT, "data", "japan-map.json"), encoding="utf-8") as f:
+                JMAP = json.load(f)
+        except Exception:
+            JMAP = {}
+    return JMAP
+
+
+def pref_of(slug):
+    """The map entry for a prefecture page (sightseeing-<name>)."""
+    name = slug.replace("sightseeing-", "")
+    for code, x in (japan_map().get("prefs") or {}).items():
+        if x["slug"] == name:
+            return code, x
+    return None, None
+
+
+def pref_shape(x, cls="pref-shape"):
+    """The prefecture's outline, with its capital as a small red circle and its name."""
+    sh, cap = x["shape"], x["cap"]
+    w, h = sh["w"], sh["h"]
+    right = sh["cx"] > w * 0.62
+    tx = sh["cx"] - 12 if right else sh["cx"] + 12
+    anchor = "end" if right else "start"
+    ty = sh["cy"] + 5
+    return (f'<figure class="{cls}"><svg viewBox="0 0 {w} {h}" role="img" aria-label="{esc(x["en"])}: {esc(cap["en"])}">'
+            f'<path class="land" d="{sh["d"]}"/>'
+            f'<circle class="cap" cx="{sh["cx"]}" cy="{sh["cy"]}" r="7"/>'
+            f'<text data-lang="en" x="{tx}" y="{ty}" text-anchor="{anchor}">{esc(cap["en"])}</text>'
+            f'<text data-lang="ja" x="{tx}" y="{ty}" text-anchor="{anchor}">{esc(cap["ja"])}</text>'
+            f'</svg><figcaption><span data-lang="en">Capital: {esc(cap["en"])}</span><span data-lang="ja">県庁所在地：{esc(cap["ja"])}</span></figcaption></figure>')
+
+
+def map_section(guide_pages):
+    """The prefecture map for the travel guide, with one detail panel per prefecture."""
+    m = japan_map()
+    if not m.get("prefs"):
+        return ""
+    vb = " ".join(str(v) for v in m["viewBox"])
+    ins = m.get("inset")
+    shapes, panels = [], []
+    for code, x in m["prefs"].items():
+        slug = "sightseeing-" + x["slug"]
+        info = guide_pages.get(slug)
+        cls = ("pref has-page" if info else "pref") + (" city" if code in CITY_PREFS else " country")
+        b = ",".join(str(v) for v in x["bbox"])
+        shapes.append(f'<a class="{cls}" href="#pref-{x["slug"]}" data-pref="{x["slug"]}" data-bbox="{b}">'
+                      f'<title>{esc(x["en"])} / {esc(x["ja"])}</title><path d="{x["d"]}"/></a>')
+        name = f'<span data-lang="en">{esc(x["en"])}</span><span data-lang="ja">{esc(x["ja"])}</span>'
+        body = ""
+        if info:
+            if info.get("hero"):
+                body += f'<img class="pref-photo" src="{esc(info["hero"])}" alt="{esc(x["en"])}" loading="lazy">'
+            if info.get("intro"):
+                body += f'<p>{info["intro"]}</p>'
+            body += (f'<p><a class="btn" href="{slug}.html"><span data-lang="en">Open the {esc(x["en"])} guide</span>'
+                     f'<span data-lang="ja">{esc(x["ja"])}のガイドを見る</span> →</a></p>')
+        else:
+            body += (f'<p class="soon"><span data-lang="en">A guide to {esc(x["en"])} is coming soon.</span>'
+                     f'<span data-lang="ja">{esc(x["ja"])}のガイドは準備中です。</span></p>')
+        panels.append(f'<section class="pref-panel" id="pref-{x["slug"]}" data-pref="{x["slug"]}">'
+                      f'<h2>{name}</h2>{pref_shape(x)}{body}</section>')
+    dots = "".join(f'<circle class="city-dot" cx="{x["cap"]["x"]}" cy="{x["cap"]["y"]}" r="5"><title>{esc(x["cap"]["en"])} / {esc(x["cap"]["ja"])}</title></circle>'
+                   for code, x in m["prefs"].items() if code in CITY_DOTS)
+    bars = lambda: ('<svg class="bars" viewBox="0 0 22 16" aria-hidden="true">'
+                    '<rect x="0" y="11" width="3.4" height="5" rx="1"/><rect x="6" y="7.5" width="3.4" height="8.5" rx="1"/>'
+                    '<rect x="12" y="4" width="3.4" height="12" rx="1"/><rect x="18" y="0" width="3.4" height="16" rx="1"/></svg>')
+    modes = ('<div class="jmap-modes" role="group" aria-label="Map view">'
+             f'<button type="button" class="mode mode-5g" data-mode="city" aria-pressed="false">{bars()}<span>5G</span></button>'
+             f'<button type="button" class="mode mode-ns" data-mode="country" aria-pressed="false">{bars()}<span>No Signal</span></button>'
+             '</div>')
+    frame = ""
+    if ins:
+        frame = f'<rect class="inset" x="{ins[0]}" y="{ins[1]}" width="{ins[2] - ins[0]}" height="{ins[3] - ins[1]}"/>'
+    return ('<section class="jmap" aria-label="Map of Japan">'
+            '<p class="jmap-hint"><span data-lang="en">Tap a prefecture on the map.</span><span data-lang="ja">地図の県を押してください。</span></p>'
+            + modes +
+            '<div class="jmap-layout"><div class="jmap-stage">'
+            f'<svg class="jmap-svg" viewBox="{vb}" data-full="{vb}" role="group" aria-label="Prefectures of Japan">{frame}{"".join(shapes)}<g class="city-dots">{dots}</g></svg>'
+            '<button type="button" class="jmap-back" hidden><span data-lang="en">← All of Japan</span><span data-lang="ja">← 全国の地図へ</span></button>'
+            '</div><div class="jmap-detail" aria-live="polite">' + "".join(panels) + '</div></div>'
+            '<p class="credit"><span data-lang="en">Map data</span><span data-lang="ja">地図データ</span>: '
+            '<a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a> (public domain)</p>'
+            '</section>')
+
+
 def render(page, slugs):
     load_ja(page["slug"])
     title = clean_title(page.get("title")) or page["slug"]
@@ -356,6 +452,9 @@ def render(page, slugs):
         out.append(f'<p class="credit photo-credit"><span data-lang="en">Photo</span><span data-lang="ja">写真</span>: <a href="{esc(cp["page"])}" target="_blank" rel="noopener noreferrer">{esc(cp["credit"])}</a>, via Wikimedia Commons</p>\n')
     if not hero:
         out.append(f'<h1 class="page-title">{bi(title)}</h1>\n')
+    pc, px = pref_of(page["slug"]) if page["slug"].startswith("sightseeing-") else (None, None)
+    if px:
+        out.append(pref_shape(px, "pref-shape page-shape") + "\n")
     used_hero = False
     extra = inline_photos(page["slug"])
     links = []
@@ -465,11 +564,15 @@ def main():
                     save_commons(x["remote"], x["local"])
     slugs = {p["slug"] for p in pages}
     guide = []
+    guide_info = {}
     for p in pages:
         doc, title, hero = render(p, slugs)
         with open(os.path.join(ROOT, p["slug"] + ".html"), "w", encoding="utf-8") as fh:
             fh.write(doc)
         if p["slug"].startswith("sightseeing-"):
+            load_ja(p["slug"])
+            fp = next((b["p"] for b in p.get("blocks", []) if "p" in b and len(b["p"]) > 60 and not ORPHAN_CAPTION.match(b["p"].strip())), "")
+            guide_info[p["slug"]] = {"hero": hero, "intro": bi(fp) if fp else ""}
             guide.append((p["slug"], title, hero, commons_photo(p["slug"]) if hero and "Special:FilePath" in hero else None))
     # Travel guide hub, in north-to-south order
     order = {f"sightseeing-{k}": i for i, k in enumerate(PREFS)}
@@ -494,6 +597,8 @@ def main():
             '<p class="lead">' + b2("Sightseeing, food and local crafts, from Hokkaido to Okinawa.", "北海道から沖縄まで、観光・食・伝統工芸を都道府県ごとに紹介します。") + '</p></section>'
             '<div class="guide-links"><a class="pill" href="cherry-blossoms.html">' + b2("Cherry blossoms", "桜") + '</a> <a class="pill" href="autumn-leaves.html">' + b2("Autumn leaves", "紅葉") + '</a> '
             '<a class="pill" href="snow-winter.html">' + b2("Snow &amp; onsen", "雪と温泉") + '</a> <a class="pill" href="seasons.html">' + b2("Seasons", "季節") + '</a></div>'
+            + map_section(guide_info) +
+            '<h2 class="guide-list-title">' + b2("All prefecture guides", "都道府県のガイド一覧") + '</h2>'
             '<div class="grid three guide-grid">' + "".join(cards) + "</div>"
             + ('<p class="credit photo-credits"><span data-lang="en">Photos via Wikimedia Commons</span><span data-lang="ja">写真（Wikimedia Commons）</span>: ' + " / ".join(credits) + "</p>" if credits else "")
             + "</div>\n" + FOOT)

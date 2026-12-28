@@ -323,3 +323,61 @@ html[lang="en"] [data-lang="ja"], html[lang="ja"] [data-lang="en"] { display: no
 .concept .photo figcaption { font-size: 12px; color: var(--muted); margin-top: 6px; }
 .concept .pillar { margin-top: 40px; }
 .concept .closing { margin-top: 48px; }
+
+/* Prefecture map */
+.jmap { margin: 24px 0 40px; }
+.jmap-hint { color: var(--muted); font-size: 14px; margin: 0 0 8px; }
+.jmap-layout { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 28px; align-items: start; }
+.jmap-stage { position: relative; background: var(--soft); border-radius: 8px; overflow: hidden; }
+.jmap-svg { display: block; width: 100%; height: auto; }
+.jmap-svg .pref path { fill: #dcd9d2; stroke: #fff; stroke-width: 0.8; vector-effect: non-scaling-stroke; transition: fill .2s; }
+.jmap-svg .pref.has-page path { fill: #9c9890; }
+.jmap-svg .pref:hover path, .jmap-svg .pref:focus path { fill: #bc002d; }
+.jmap-svg .pref:focus { outline: none; }
+.jmap-svg.zoomed .pref path { fill: #ebe8e2; }
+.jmap-svg.zoomed .pref.active path { fill: #bc002d; }
+.jmap-svg .inset { fill: none; stroke: #c9c5bd; stroke-width: 1; stroke-dasharray: 4 3; vector-effect: non-scaling-stroke; }
+.jmap-back { position: absolute; left: 12px; top: 12px; padding: 8px 14px; border: 0; border-radius: 999px; background: var(--ink); color: #fff; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.jmap-back:hover { background: #bc002d; }
+.jmap .pref-panel h2 { margin-top: 0; }
+.jmap.js .pref-panel { animation: panel-in .35s ease-out; }
+.jmap:not(.js) .jmap-detail { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 24px; grid-column: 1 / -1; }
+.pref-photo { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 6px; margin: 8px 0; }
+.pref-panel .soon { color: var(--muted); }
+.pref-panel .btn { display: inline-flex; padding: 8px 16px; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 600; }
+.pref-panel .btn:hover { background: #bc002d; }
+.pref-shape { margin: 8px 0 12px; max-width: 220px; }
+.pref-shape svg { display: block; width: 100%; height: auto; max-height: 220px; }
+.pref-shape .land { fill: #d6d2ca; stroke: #fff; stroke-width: 1; }
+.pref-shape .cap { fill: #bc002d; }
+.pref-shape text { font-size: 18px; font-weight: 700; fill: var(--ink); paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; }
+.pref-shape figcaption { font-size: 13px; color: var(--muted); margin-top: 4px; }
+.page-shape { margin-top: 20px; }
+.guide-list-title { margin-top: 40px; }
+@keyframes panel-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (max-width: 860px) { .jmap-layout { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .jmap.js .pref-panel { animation: none; } .jmap-svg .pref path { transition: none; } }
+.jmap-svg .pref.active path { fill: #bc002d; }
+.jmap-svg .city-dots { display: none; }
+.jmap-svg .city-dot { fill: #bc002d; stroke: #fff; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.jmap-svg.mode-city .pref path, .jmap-svg.mode-country .pref path { fill: #fff; stroke: #cfcac0; }
+.jmap-svg.mode-city .pref.city path, .jmap-svg.mode-country .pref.country path { fill: #bc002d; stroke: #fff; }
+.jmap-svg.mode-city .city-dots { display: inline; }
+.jmap-svg.zoomed .city-dots { display: none; }
+.jmap-modes { display: flex; gap: 22px; margin: 4px 0 10px; }
+.jmap-modes .mode { display: inline-flex; align-items: center; gap: 8px; padding: 6px 2px; border: 0; background: none; font: inherit; font-size: 20px; font-weight: 500; letter-spacing: 0; color: var(--ink); cursor: pointer; }
+.jmap-modes .bars { width: 26px; height: 19px; }
+.jmap-modes .mode-5g .bars rect { fill: var(--ink); }
+.jmap-modes .mode-ns .bars rect { fill: #c4c1ba; }
+.jmap-modes .mode[aria-pressed="true"] { color: #bc002d; }
+.jmap-modes .mode-5g[aria-pressed="true"] .bars rect { fill: #bc002d; }
+.jmap-modes .mode:hover span { text-decoration: underline; text-underline-offset: 4px; }
+.jmap-svg .pref.active path { fill: #bc002d !important; stroke: #fff; }
+
+/* Go / Keep / Speak headings: the round part of o and p is a small hinomaru, like the logo */
+.sun-word { white-space: nowrap; }
+.sun-h .h-gap { display: inline-block; width: 0.7em; }
+.o-sun { display: inline-block; width: 0.54em; height: 0.54em; border-radius: 50%; background: #bc002d; vertical-align: baseline; margin: 0 0.03em 0 0.04em; }
+.p-sun { display: inline-block; position: relative; width: 0.6em; height: 0.54em; vertical-align: baseline; margin: 0 0.02em 0 0.04em; }
+.p-sun::before { content: ""; position: absolute; left: 0; top: 0; width: 0.11em; height: 0.76em; background: currentColor; border-radius: 0.02em; }
+.p-sun::after { content: ""; position: absolute; left: 0.05em; top: 0; width: 0.54em; height: 0.54em; border-radius: 50%; background: #bc002d; }
