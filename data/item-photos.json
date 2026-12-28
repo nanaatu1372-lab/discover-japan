@@ -2200,5 +2200,127 @@
     "File:Fruit stall with hanging red grapes pomegranates and oranges Khulna.jpg"
    ]
   }
+ },
+ "anime": {
+  "hero": {
+   "query": "Washinomiya Shrine torii",
+   "file": "File:Washinomiya Shrine 7414 torii from inside.JPG",
+   "author": "Peter Schlömer",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-anime-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AWashinomiya_Shrine_7414_torii_from_inside.JPG",
+   "en": "Washinomiya Shrine, Saitama",
+   "ja": "埼玉県の鷲宮神社",
+   "others": [
+    "File:Washinomiya Shrine - new gate.jpg",
+    "File:Washinomiya Shrine 7460 torii.JPG",
+    "File:Washinomiya-Shrine-Washimiya-Saitama-Japan.jpg"
+   ]
+  },
+  "washinomiya": {
+   "query": "Washinomiya Shrine",
+   "file": "File:Washinomiya Shrine - new gate.jpg",
+   "author": "Lukini",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-anime-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AWashinomiya_Shrine_-_new_gate.jpg",
+   "en": "Washinomiya Shrine, Saitama",
+   "ja": "鷲宮神社（埼玉県）",
+   "others": [
+    "File:Washinomiya Shrine 7412 sandō.JPG",
+    "File:Washinomiya Shrine 7452 small shrine.JPG",
+    "File:Washinomiya Shrine 7456 roof.JPG"
+   ]
+  },
+  "chichibu": {
+   "query": "Chichibu Shrine",
+   "file": "File:Chichibu-Shrine.JPG",
+   "author": "NY066",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-anime-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AChichibu-Shrine.JPG",
+   "en": "Chichibu, Saitama",
+   "ja": "埼玉県の秩父",
+   "others": [
+    "File:Chichibu Shrine - 秩父神社 - panoramio (4).jpg",
+    "File:Chichibu Shrine - 秩父神社 - panoramio (1).jpg",
+    "File:Chichibu Shrine - 秩父神社 - panoramio (5).jpg"
+   ]
+  },
+  "suga": {
+   "query": "Suga Shrine Yotsuya stairs",
+   "file": "File:Suga Shrine, Shinjuku 09.jpg",
+   "author": "Higa4",
+   "license": "CC0",
+   "local": "assets/photos/item-anime-4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ASuga_Shrine%2C_Shinjuku_09.jpg",
+   "en": "The steps of Suga Shrine, Yotsuya, Tokyo",
+   "ja": "東京・四谷の須賀神社の階段",
+   "others": [
+    "File:Suga Shrine, Shinjuku 12.jpg",
+    "File:Suga Shrine, Shinjuku 02.jpg",
+    "File:Suga Shrine, Shinjuku 08.jpg"
+   ]
+  },
+  "hida": {
+   "query": "Hida-Furukawa Seto River",
+   "file": "File:Hida Furukawa Seto river ac.jpg",
+   "author": "Asturio Cantabrio",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-anime-5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AHida_Furukawa_Seto_river_ac.jpg",
+   "en": "Hida-Furukawa, Gifu",
+   "ja": "岐阜県の飛騨古川",
+   "others": [
+    "File:Setogawa River flowing near Hida-Furukawa Festival Hall.JPG",
+    "File:鯉のエサ Hida Furukawa (4042053513).jpg",
+    "File:瀬戸川の鯉.jpg"
+   ]
+  },
+  "oarai": {
+   "query": "Oarai Isosaki Shrine torii",
+   "file": "File:Oarai Isosaki Shrine 01.jpg",
+   "author": "Σ64",
+   "license": "CC BY 3.0",
+   "local": "assets/photos/item-anime-6.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AOarai_Isosaki_Shrine_01.jpg",
+   "en": "The torii on the rocks at Oarai, Ibaraki",
+   "ja": "茨城県大洗の岩の上の鳥居",
+   "others": [
+    "File:Oarai Isosaki Shrine 02.jpg",
+    "File:Oarai Isosaki Shrine stairs at night.jpg",
+    "File:Prefectural road 173 south of Oarai Isosaki Shrine - Feb 3, 2023.jpg"
+   ]
+  },
+  "numazu": {
+   "query": "Numazu port Mount Fuji",
+   "file": "File:Mount Fuji and Awashima Island (36597945924).jpg",
+   "author": "Kanesue",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-anime-7.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AMount_Fuji_and_Awashima_Island_%2836597945924%29.jpg",
+   "en": "Numazu, Shizuoka",
+   "ja": "静岡県の沼津",
+   "others": [
+    "File:Uri Island and Mount Fuji.jpg",
+    "File:Awa Island and Mount Fuji.JPG",
+    "File:Mt.Fuji from Viewo - panoramio.jpg"
+   ]
+  },
+  "kokomae": {
+   "query": "Kamakura-Kokomae Station",
+   "file": "File:YZ108 westbound tram passing Hongda South Rd (20230417115451).jpg",
+   "author": "N509FZ",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-anime-8.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AYZ108_westbound_tram_passing_Hongda_South_Rd_%2820230417115451%29.jpg",
+   "en": "Enoden by the sea at Kamakura-Kokomae, Kanagawa",
+   "ja": "神奈川県・鎌倉高校前の海沿いを走る江ノ電",
+   "others": [
+    "File:YZ118 westbound tram passing Hongda South Rd (20230417113821).jpg",
+    "File:YZ108 eastbound tram passing Hongda South Rd (20230417111701).jpg",
+    "File:YZ113 westbound tram passing Hongda South Rd (20230417112404).jpg"
+   ]
+  }
  }
 }
