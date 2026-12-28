@@ -1670,9 +1670,11 @@
    "ja": "弘前公園（青森県）"
   },
   "chidorigafuchi": {
-   "q": "Chidorigafuchi cherry blossoms",
+   "q": "Chidorigafuchi",
    "more": [
-    "Chidorigafuchi sakura boats"
+    "Chidori-ga-fuchi cherry",
+    "千鳥ヶ淵",
+    "Chidorigafuchi moat"
    ],
    "en": "Chidorigafuchi, Tokyo",
    "ja": "千鳥ヶ淵（東京都）"
@@ -1702,12 +1704,17 @@
    "ja": "あしかがフラワーパーク（栃木県）"
   },
   "takato": {
-   "q": "Takato Castle Park cherry blossoms",
+   "q": "Takato Castle Ruins Park",
    "more": [
-    "Takato castle sakura"
+    "Takato Kohigan cherry",
+    "高遠城址公園",
+    "Takato castle"
    ],
    "en": "Takato Castle Park, Nagano",
-   "ja": "高遠城址公園（長野県）"
+   "ja": "高遠城址公園（長野県）",
+   "not": [
+    "File:源八橋から大阪城 - Flickr - m-louis.jpg"
+   ]
   }
  },
  "season-summer": {
@@ -1845,25 +1852,30 @@
    "ja": "地獄谷野猿公苑（長野県）"
   },
   "ginzan": {
-   "q": "Ginzan Onsen snow",
+   "q": "Ginzan Onsen",
    "more": [
-    "Ginzan Onsen winter"
+    "銀山温泉",
+    "Ginzan hot spring Obanazawa"
    ],
    "en": "Ginzan Onsen, Yamagata",
    "ja": "銀山温泉（山形県）"
   },
   "sapporo-snow": {
-   "q": "Sapporo Snow Festival",
+   "q": "Sapporo Snow Festival 2019",
    "more": [
-    "Sapporo Yuki Matsuri"
+    "Sapporo Snow Festival Odori",
+    "さっぽろ雪まつり",
+    "Sapporo snow sculpture"
    ],
    "en": "Sapporo Snow Festival, Hokkaido",
    "ja": "さっぽろ雪まつり（北海道）"
   },
   "zao": {
-   "q": "Zao juhyo snow monsters",
+   "q": "Zao snow monsters",
    "more": [
-    "Zao Onsen ski resort juhyo"
+    "Juhyo Zao",
+    "樹氷 蔵王",
+    "Zao juhyo"
    ],
    "en": "Zao snow monsters, Yamagata",
    "ja": "蔵王の樹氷（山形県）"
