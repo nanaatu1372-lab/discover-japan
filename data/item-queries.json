@@ -1398,8 +1398,8 @@
     "Suga Jinja Shinjuku",
     "Suga Shrine Shinjuku"
    ],
-   "en": "The steps of Suga Shrine, Yotsuya, Tokyo",
-   "ja": "東京・四谷の須賀神社の階段"
+   "en": "Suga Shrine, Yotsuya, Tokyo",
+   "ja": "東京・四谷の須賀神社"
   },
   "hida": {
    "q": "Hida-Furukawa Seto River",
@@ -1416,8 +1416,8 @@
     "Kamiiso no torii Oarai",
     "Oarai Ibaraki"
    ],
-   "en": "The torii on the rocks at Oarai, Ibaraki",
-   "ja": "茨城県大洗の岩の上の鳥居"
+   "en": "Oarai Isosaki Shrine, Ibaraki",
+   "ja": "茨城県の大洗磯前神社"
   },
   "numazu": {
    "q": "Numazu port Mount Fuji",
@@ -1425,17 +1425,21 @@
     "Numazu Shizuoka harbor",
     "Numazu Senbonhama"
    ],
-   "en": "Numazu, Shizuoka",
-   "ja": "静岡県の沼津"
+   "en": "Mount Fuji and Awashima Island, Numazu",
+   "ja": "沼津の淡島と富士山"
   },
   "kokomae": {
-   "q": "Kamakura-Kokomae Station",
+   "q": "Kamakurakokomae Station",
    "more": [
-    "Enoden Kamakura Kokomae",
-    "Enoshima Electric Railway sea"
+    "Kamakura-kōkōmae Station",
+    "Enoden Shichirigahama",
+    "Enoshima Electric Railway Shichirigahama"
    ],
-   "en": "Enoden by the sea at Kamakura-Kokomae, Kanagawa",
-   "ja": "神奈川県・鎌倉高校前の海沿いを走る江ノ電"
+   "en": "Enoden by the sea near Kamakura-Kokomae, Kanagawa",
+   "ja": "神奈川県・鎌倉高校前付近の海沿いを走る江ノ電",
+   "not": [
+    "File:YZ108 westbound tram passing Hongda South Rd (20230417115451).jpg"
+   ]
   }
  }
 }

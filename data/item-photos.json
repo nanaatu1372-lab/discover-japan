@@ -2254,8 +2254,8 @@
    "license": "CC0",
    "local": "assets/photos/item-anime-4.jpg",
    "page": "https://commons.wikimedia.org/wiki/File%3ASuga_Shrine%2C_Shinjuku_09.jpg",
-   "en": "The steps of Suga Shrine, Yotsuya, Tokyo",
-   "ja": "東京・四谷の須賀神社の階段",
+   "en": "Suga Shrine, Yotsuya, Tokyo",
+   "ja": "東京・四谷の須賀神社",
    "others": [
     "File:Suga Shrine, Shinjuku 12.jpg",
     "File:Suga Shrine, Shinjuku 02.jpg",
@@ -2284,8 +2284,8 @@
    "license": "CC BY 3.0",
    "local": "assets/photos/item-anime-6.jpg",
    "page": "https://commons.wikimedia.org/wiki/File%3AOarai_Isosaki_Shrine_01.jpg",
-   "en": "The torii on the rocks at Oarai, Ibaraki",
-   "ja": "茨城県大洗の岩の上の鳥居",
+   "en": "Oarai Isosaki Shrine, Ibaraki",
+   "ja": "茨城県の大洗磯前神社",
    "others": [
     "File:Oarai Isosaki Shrine 02.jpg",
     "File:Oarai Isosaki Shrine stairs at night.jpg",
@@ -2299,27 +2299,12 @@
    "license": "CC BY 2.0",
    "local": "assets/photos/item-anime-7.jpg",
    "page": "https://commons.wikimedia.org/wiki/File%3AMount_Fuji_and_Awashima_Island_%2836597945924%29.jpg",
-   "en": "Numazu, Shizuoka",
-   "ja": "静岡県の沼津",
+   "en": "Mount Fuji and Awashima Island, Numazu",
+   "ja": "沼津の淡島と富士山",
    "others": [
     "File:Uri Island and Mount Fuji.jpg",
     "File:Awa Island and Mount Fuji.JPG",
     "File:Mt.Fuji from Viewo - panoramio.jpg"
-   ]
-  },
-  "kokomae": {
-   "query": "Kamakura-Kokomae Station",
-   "file": "File:YZ108 westbound tram passing Hongda South Rd (20230417115451).jpg",
-   "author": "N509FZ",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-anime-8.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AYZ108_westbound_tram_passing_Hongda_South_Rd_%2820230417115451%29.jpg",
-   "en": "Enoden by the sea at Kamakura-Kokomae, Kanagawa",
-   "ja": "神奈川県・鎌倉高校前の海沿いを走る江ノ電",
-   "others": [
-    "File:YZ118 westbound tram passing Hongda South Rd (20230417113821).jpg",
-    "File:YZ108 eastbound tram passing Hongda South Rd (20230417111701).jpg",
-    "File:YZ113 westbound tram passing Hongda South Rd (20230417112404).jpg"
    ]
   }
  }
