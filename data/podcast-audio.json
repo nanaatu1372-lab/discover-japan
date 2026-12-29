@@ -286,5 +286,53 @@
   "bytes": 2575488,
   "seconds": 322,
   "made": "2026-12-29"
+ },
+ "japanese-baseball": {
+  "hash": "aff7140d9d27",
+  "bytes": 2219340,
+  "seconds": 277,
+  "made": "2026-12-29"
+ },
+ "litter-pickup-culture": {
+  "hash": "f71eefde1713",
+  "bytes": 2035614,
+  "seconds": 254,
+  "made": "2026-12-29"
+ },
+ "sashiko": {
+  "hash": "feac74c60a2b",
+  "bytes": 1872972,
+  "seconds": 234,
+  "made": "2026-12-29"
+ },
+ "tenugui": {
+  "hash": "9cd27c908a94",
+  "bytes": 2202843,
+  "seconds": 275,
+  "made": "2026-12-29"
+ },
+ "japanese-suit-culture": {
+  "hash": "0eeafe4c2fe6",
+  "bytes": 3739791,
+  "seconds": 467,
+  "made": "2026-12-29"
+ },
+ "crime-in-japan": {
+  "hash": "200ffa8e1fc1",
+  "bytes": 1606690,
+  "seconds": 201,
+  "made": "2026-12-29"
+ },
+ "hinkaku-dignity": {
+  "hash": "168802e07455",
+  "bytes": 2847198,
+  "seconds": 356,
+  "made": "2026-12-29"
+ },
+ "ama-divers": {
+  "hash": "afa539bd5790",
+  "bytes": 2411545,
+  "seconds": 301,
+  "made": "2026-12-29"
  }
 }
