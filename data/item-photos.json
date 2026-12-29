@@ -3579,6 +3579,309 @@
    "en": "Ama divers at sea in Toba, Mie",
    "ja": "三重県鳥羽の海女",
    "others": []
+  },
+  "tea-ceremony": {
+   "query": "Japanese tea ceremony matcha chawan chasen",
+   "file": "File:Matcha tea in bowl.jpg",
+   "author": "Pinnaclematcha",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AMatcha_tea_in_bowl.jpg",
+   "en": "Matcha tea in a chawan bowl with a bamboo whisk",
+   "ja": "茶わんに入った抹茶と茶せん",
+   "others": [
+    "File:Ceremonial matcha.jpg",
+    "File:Matcha (5026245674).jpg",
+    "File:Handmade Matcha ice cream - Rawlab.jpg"
+   ]
+  },
+  "mothers-day": {
+   "query": "red carnations bouquet Mother's Day",
+   "file": "File:Van Gogh - Vase mit Gladiolen und Nelken1.jpeg",
+   "author": "Vincent van Gogh",
+   "license": "Public domain",
+   "local": "assets/photos/item-culture-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AVan_Gogh_-_Vase_mit_Gladiolen_und_Nelken1.jpeg",
+   "en": "A bouquet of red carnations",
+   "ja": "赤いカーネーションの花束",
+   "others": [
+    "File:Vincent van gogh, vaso con gladioli rossi e mattiole bianche, 1886.jpg",
+    "File:Red Carnations flower.jpg",
+    "File:Red Carnation Flower.jpg"
+   ]
+  },
+  "traditional-japanese-houses": {
+   "query": "Japanese washitsu tatami room shoji",
+   "file": "File:Okugame minka.jpg",
+   "author": "ThermostatMan2",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-6.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AOkugame_minka.jpg",
+   "en": "A tatami room with shoji sliding doors",
+   "ja": "障子のある畳の部屋（和室）",
+   "others": [
+    "File:KawaseHasuiFarmhouseUnderSnowyTrees.jpg"
+   ]
+  },
+  "japanese-wedding": {
+   "query": "Shinto wedding Japan shrine shiromuku",
+   "file": "File:Shinto wedding ceremony.jpg",
+   "author": "Etsuma.W",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-10.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AShinto_wedding_ceremony.jpg",
+   "en": "A Shinto wedding procession at a shrine",
+   "ja": "神社での神前式の花嫁行列",
+   "others": [
+    "File:Japanese Shinto Wedding (45926150572).jpg",
+    "File:Shinto wedding procession at Meiji Shrine, Japan; April 2006.jpg",
+    "File:2009-05-09 Shinto wedding ceremony at Meiji Jingu.jpg"
+   ]
+  },
+  "ninja": {
+   "query": "Iga-ryu Ninja Museum Iga Ueno",
+   "file": "File:Iga Ueno Castle, 伊賀上野城 - panoramio (18).jpg",
+   "author": "z tanuki",
+   "license": "CC BY 3.0",
+   "local": "assets/photos/item-culture-19.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AIga_Ueno_Castle%2C_%E4%BC%8A%E8%B3%80%E4%B8%8A%E9%87%8E%E5%9F%8E_-_panoramio_%2818%29.jpg",
+   "en": "The Iga-ryu Ninja Museum in Iga, Mie",
+   "ja": "三重県伊賀市の伊賀流忍者博物館",
+   "others": [
+    "File:Iga Ueno Castle, 伊賀上野城 - panoramio (8).jpg",
+    "File:Iga Ueno Castle, 伊賀上野城 - panoramio (20).jpg",
+    "File:伊賀上野城2 Iga Ueno Castle - panoramio.jpg"
+   ]
+  },
+  "kagura": {
+   "query": "Hiroshima kagura performance orochi",
+   "file": "File:A scene of a shinto shrine dance, kagura.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "local": "assets/photos/item-culture-21.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AA_scene_of_a_shinto_shrine_dance%2C_kagura.jpg",
+   "en": "A Hiroshima kagura performance",
+   "ja": "広島神楽の舞台",
+   "others": [
+    "File:Hatsutenjin ritual dance Aruka Shrine 02.jpg",
+    "File:Hatsutenjin ritual dance Aruka Shrine 01.jpg",
+    "File:Kagura-den at Kenkun Jinja Spring 2010.JPG"
+   ]
+  },
+  "kenrokuen-garden": {
+   "query": "Kenrokuen Kotoji-toro lantern Kasumigaike",
+   "file": "File:Kenroku-en with wedding couple.jpg",
+   "author": "SOHAFun",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-25.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKenroku-en_with_wedding_couple.jpg",
+   "en": "Kotoji-toro lantern by Kasumigaike Pond, Kenrokuen",
+   "ja": "兼六園の霞ヶ池とことじ灯籠",
+   "others": [
+    "File:Kenroku-en, Kanazawa (3809945611).jpg",
+    "File:20131007 06 Kanazawa - Kenroku-en Garden (10477193144).jpg",
+    "File:Kanazawa, Kenroku-en gardens.jpg"
+   ]
+  },
+  "japanese-funeral": {
+   "query": "Japanese Buddhist funeral altar incense",
+   "file": "File:Buddhist temple with many supplicants in Japan 2.jpg",
+   "author": "Savannah Rivka",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-32.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ABuddhist_temple_with_many_supplicants_in_Japan_2.jpg",
+   "en": "A Buddhist altar with incense for a Japanese funeral",
+   "ja": "お葬式の祭壇とお線香",
+   "others": [
+    "File:Views in April 2019 around the Buddhist temple Sensō-ji in Asakusa, Tokyo, Japan 18.jpg",
+    "File:Views in April 2019 around the Buddhist temple Sensō-ji in Asakusa, Tokyo, Japan 19.jpg",
+    "File:Japanese - Cabinet for Storing Incense Wood - Walters 6760 - Interior.jpg"
+   ]
+  },
+  "tatari-masakado": {
+   "query": "Masakado Kubizuka Otemachi Tokyo",
+   "file": "File:Taira no Masakado Kubizuka.jpg",
+   "author": "菊竹若狭",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-33.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATaira_no_Masakado_Kubizuka.jpg",
+   "en": "The Masakado Kubizuka mound in Otemachi, Tokyo",
+   "ja": "東京・大手町の将門塚",
+   "others": []
+  },
+  "summer-vacation": {
+   "query": "Japanese summer festival yukata fireworks",
+   "file": "File:Fireworks of Japan Rhine summer festival from Daishoji - 2.jpg",
+   "author": "KKPCW",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-34.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AFireworks_of_Japan_Rhine_summer_festival_from_Daishoji_-_2.jpg",
+   "en": "Children in yukata at a Japanese summer festival",
+   "ja": "夏祭りで浴衣を着た子どもたち",
+   "others": [
+    "File:Fireworks of Japan Rhine summer festival from Daishoji - 1.jpg",
+    "File:Summer Fireworks Festival in Fukuoka, Japan, July 2025.jpg",
+    "File:Yakata-bune for watching Fireworks of Japan Rhine summer festival.jpg"
+   ]
+  },
+  "natto-origins": {
+   "query": "natto fermented soybeans straw wara",
+   "file": "File:Natto-kake gohan4.jpg",
+   "author": "ノボホショコロトソ",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-40.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ANatto-kake_gohan4.jpg",
+   "en": "Natto (fermented soybeans) wrapped in rice straw",
+   "ja": "ワラに包まれたわら納豆",
+   "others": [
+    "File:Purchases limited to one natto product per person.jpeg",
+    "File:Natto mixed by Kinchan1.jpg",
+    "File:Selfmade Natto.jpg"
+   ]
+  },
+  "fugu": {
+   "query": "fugu sashimi tessa plate",
+   "file": "File:Pufferfish lanterns in Shimonoseki Station.jpg",
+   "author": "そらみみ",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-41.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3APufferfish_lanterns_in_Shimonoseki_Station.jpg",
+   "en": "Thinly sliced fugu sashimi (tessa)",
+   "ja": "ふぐのさしみ（てっさ）",
+   "others": [
+    "File:Japanese pufferfish diving into the sand.jpg",
+    "File:下関駅・ふく天うどん (1515536151).jpg"
+   ]
+  },
+  "nachi-fire-festival": {
+   "query": "Nachi Fire Festival torches Nachi Falls",
+   "file": "File:Kumano Nachi Taisha 201908-2.jpg",
+   "author": "Suikotei",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-42.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKumano_Nachi_Taisha_201908-2.jpg",
+   "en": "Giant torches at the Nachi Fire Festival",
+   "ja": "那智の火祭りの大松明",
+   "others": [
+    "File:Kumano Nachi Taisha 201908-3.jpg",
+    "File:Kumano-nachi-taisha Shrine - Enmei-no-mizu.jpg",
+    "File:Kumano-Nachi Taisha (51928795142).jpg"
+   ]
+  },
+  "shukkeien-garden": {
+   "query": "Shukkeien garden Hiroshima pond bridge",
+   "file": "File:20100722 Hiroshima Shukkeien 4387.jpg",
+   "author": "Jakub Hałun",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-46.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A20100722_Hiroshima_Shukkeien_4387.jpg",
+   "en": "The pond and arched stone bridge of Shukkeien Garden",
+   "ja": "縮景園の池とアーチの石橋",
+   "others": [
+    "File:Hiroshima Shukkeien hdsr Koi S5 04.jpg",
+    "File:Hiroshima Shukkeien hdsr Garden S5 06.jpg",
+    "File:Hiroshima Shukkeien hdsr Garden S5 36.jpg"
+   ]
+  },
+  "conversation-covid-times": {
+   "query": "Tokyo commuters wearing face masks train station 2020",
+   "file": "File:DART unit 8616 at Clontarf Road railway station - June 2021.jpg",
+   "author": "Cityswift",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-culture-48.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ADART_unit_8616_at_Clontarf_Road_railway_station_-_June_2021.jpg",
+   "en": "Masked commuters at a Tokyo station during the pandemic",
+   "ja": "コロナの時、マスクをして駅を歩く人たち",
+   "others": []
+  },
+  "japanese-baseball": {
+   "query": "Koshien Stadium baseball game crowd",
+   "file": "File:Tokyo Dome 3.jpg",
+   "author": "Syced",
+   "license": "CC0",
+   "local": "assets/photos/item-culture-50.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATokyo_Dome_3.jpg",
+   "en": "A baseball game at Koshien Stadium",
+   "ja": "甲子園球場の野球の試合",
+   "others": [
+    "File:Tokyo Dome 2015.jpg",
+    "File:Tokyo Dome 2015-5-12.JPG",
+    "File:Yomiuri Giants Baseball - Tokyo Dome (17382444161).jpg"
+   ]
+  },
+  "tenugui": {
+   "query": "tenugui Japanese cotton towel patterns",
+   "file": "File:Ase o fuku onna2.jpg",
+   "author": "Kitagawa Utamaro",
+   "license": "Public domain",
+   "local": "assets/photos/item-culture-53.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AAse_o_fuku_onna2.jpg",
+   "en": "Tenugui cloths with traditional patterns",
+   "ja": "伝統的なもようの手ぬぐい",
+   "others": [
+    "File:Toshimana dancing with a tenugui.jpg",
+    "File:NDL-DC 1306850 Utagawa Kuniyoshi crd.jpg",
+    "File:NDL-DC 1311340-Utagawa Kunisada Kunihisa-江戸名所百人美女 しのはづ弁天-安政4-crd.jpg"
+   ]
+  },
+  "japanese-suit-culture": {
+   "query": "Tokyo salarymen business suits street",
+   "file": "File:Snooze (4734852327).jpg",
+   "author": "istolethetv",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-culture-54.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ASnooze_%284734852327%29.jpg",
+   "en": "Office workers in suits on a Tokyo street",
+   "ja": "東京の通りを歩くスーツ姿の会社員",
+   "others": [
+    "File:七三分け (9648009035).jpg",
+    "File:Announcement of New Era 'Reiwa' at Shibuya Station (49316990612).jpg"
+   ]
+  },
+  "crime-in-japan": {
+   "query": "bicycles parked locked Tokyo bicycle parking",
+   "file": "File:Koban (police box) from Sudo-cho.jpg",
+   "author": "MichaelMaggs",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-culture-55.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKoban_%28police_box%29_from_Sudo-cho.jpg",
+   "en": "Locked bicycles parked in Tokyo",
+   "ja": "鍵をかけて止めた東京の自転車",
+   "others": [
+    "File:Chūō Police Station Yakuin Police Box 17-1 Yakuin-4-chōme Chūō-ku Fukuoka City 20230427.jpg",
+    "File:Higashi Police Station Kasumigaoka Police Box 1-3 Kasumigaoka 6-chōme Higashi-ku Fukuoka 20230109.jpg",
+    "File:Ropponmatsu Police Box 14-15 Ropponmatsu 2-chōme Chūō-ku Fukuoka City 20230523.jpg"
+   ]
+  },
+  "hinkaku-dignity": {
+   "query": "Japanese tea ceremony matcha bowl tatami",
+   "file": "File:Japan - Tokyo (9980668875).jpg",
+   "author": "Maya-Anaïs Yataghène from Paris, France",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-culture-56.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AJapan_-_Tokyo_%289980668875%29.jpg",
+   "en": "A quiet Japanese tea ceremony",
+   "ja": "静かな茶道のお点前",
+   "others": [
+    "File:Circa 1880 Two women bowing, \"ojigi\" (hand-colored albumen print, Japan).jpg",
+    "File:Japanese-women-standing-at-the-gate-bowing-1962-391749598100.jpg",
+    "File:2008-02-21 elderly female performers from Japan bowing at the 2008 Taiwan Lantern Festival.jpg"
+   ]
+  },
+  "reading-styles-japan-west": {
+   "query": "Japanese elementary school classroom students reading",
+   "file": "File:Reference books in Sanko Library 2.jpg",
+   "author": "Eugene Ormandy",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-58.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AReference_books_in_Sanko_Library_2.jpg",
+   "en": "Children reading in a Japanese classroom",
+   "ja": "日本の教室で本を読む子どもたち",
+   "others": [
+    "File:Reference books in Sanko Library 1.jpg",
+    "File:Books in Sanko Library.jpg",
+    "File:201906 Section of Donated Japanese Books at Wuxi Library.jpg"
+   ]
   }
  },
  "culture-tea-ceremony": {},
@@ -4302,21 +4605,6 @@
    "en": "Tessa: thinly sliced fugu sashimi",
    "ja": "てっさ（ふぐのさしみ）",
    "others": []
-  },
-  "img1": {
-   "query": "Takifugu rubripes pufferfish",
-   "file": "File:Japanese pufferfish diving into the sand.jpg",
-   "author": "要塞騎士",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-culture-fugu-1.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AJapanese_pufferfish_diving_into_the_sand.jpg",
-   "en": "A pufferfish (fugu)",
-   "ja": "フグ",
-   "others": [
-    "File:FuguSaleOsaka.JPG",
-    "File:Fugu.Tsukiji.CR.jpg",
-    "File:Korean cuisine-Bokkeopdegi muchim.jpg"
-   ]
   }
  },
  "culture-nachi-fire-festival": {},
@@ -4334,21 +4622,6 @@
     "File:Hot spring system in Yuzawa 2.jpg",
     "File:Kusatsu Onsen, Gunma Prefecture; November 2018 (16).jpg",
     "File:Kusatsu Onsen, Gunma Prefecture; November 2018 (05).jpg"
-   ]
-  },
-  "img2": {
-   "query": "Japanese cedar forest",
-   "file": "File:Sugi plantation along the Yoneshiro River, Akita Pref, Japan.jpg",
-   "author": "掬茶",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-culture-unusual-taxes-2.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ASugi_plantation_along_the_Yoneshiro_River%2C_Akita_Pref%2C_Japan.jpg",
-   "en": "A forest in Japan",
-   "ja": "日本の森",
-   "others": [
-    "File:OKU - Main approach through cedar forest at Okunoin, Koyasan, Japan, 2015.jpg",
-    "File:Tsukuba's cedar forest (53667839474).jpg",
-    "File:Japanese cedar (52931353529).jpg"
    ]
   }
  },
