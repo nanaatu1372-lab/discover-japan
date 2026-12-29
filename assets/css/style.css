@@ -900,3 +900,5 @@ article.culture h3 { font-size: 19px; margin: 32px 0 10px; }
 @media (prefers-reduced-motion: reduce) { .lx-photo img { animation: none; } }
 @media print { .lx-hero { display: block; padding: 0; } .lx-photo img { max-height: 50mm; width: auto; border-radius: 0; animation: none; } .lx-body { display: block; padding: 0; } .lx-title { font-size: 26pt; } .lx-meta, .lx-progress { display: none !important; } .article.culture .jline { background: none; padding: 0 0 0 3mm; } }
 @media (min-width: 961px) { .lx-side .lesson-tools { gap: 6px; } .lx-side .lesson-tools .tool { padding: 8px 14px; font-size: 14px; border-width: 1.5px; } }
+.lx-body .prose { margin-top: 0; padding-top: 0; }
+@media (max-width: 960px) { .lx-body { gap: 14px; } .lx-hero { gap: 18px; padding-top: 16px; } }
