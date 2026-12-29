@@ -1,0 +1,581 @@
+{
+ "_help_ja": "Spotify番組の各回の一覧（自動生成）。音声は assets/podcast/audio/ に入ります。",
+ "episodes": [
+  {
+   "n": 1,
+   "slug": "tea-ceremony",
+   "title": "Tea Ceremony",
+   "title_ja": "茶道",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-tea-ceremony.html",
+   "summary": "Everyone bows to enter the tea room's small door, and so everyone becomes equal."
+  },
+  {
+   "n": 2,
+   "slug": "mothers-day",
+   "title": "Mother’s Day",
+   "title_ja": "母の日",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-mothers-day.html",
+   "summary": "In Japan, Mother’s Day is the second Sunday of May — a day to say “thank you,” often with red carnations."
+  },
+  {
+   "n": 3,
+   "slug": "enma-and-ojizo",
+   "title": "Enma-sama and Ojizo-sama",
+   "title_ja": "えんま様とお地蔵さん",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-enma-and-ojizo.html",
+   "summary": "“If you lie, Enma-sama will pull out your tongue,” Japanese children are told — so they try to speak honestly."
+  },
+  {
+   "n": 4,
+   "slug": "your-name-in-kanji",
+   "title": "How Would Your Name Be Written in Kanji?",
+   "title_ja": "あなたの名前を漢字で書くと？",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-your-name-in-kanji.html",
+   "summary": "In Japan a name is not just a label — each kanji carries the parents’ wishes for their child."
+  },
+  {
+   "n": 5,
+   "slug": "animal-name-origins",
+   "title": "Origins of Animal Names",
+   "title_ja": "動物の名前の由来",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-animal-name-origins.html",
+   "summary": "Is “neko” from a cat’s “nee, nee” — or from “neru ko,” the child who sleeps? Discover where animal names come from."
+  },
+  {
+   "n": 6,
+   "slug": "tengu",
+   "title": "Tengu",
+   "title_ja": "天狗",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-tengu.html",
+   "summary": "A red face, a very tall nose and big wings: meet the tengu, the mysterious mountain creature of Japanese folktales."
+  },
+  {
+   "n": 7,
+   "slug": "kangaroo-name-story",
+   "title": "Kangaroo",
+   "title_ja": "カンガルー（名前のおもしろい話）",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-kangaroo-name-story.html",
+   "summary": "Do you know where the name \"kangaroo\" comes from? There is an interesting story about it."
+  },
+  {
+   "n": 8,
+   "slug": "warikan-split-the-bill",
+   "title": "Don’t They Split the Bill?",
+   "title_ja": "割り勘しないの？",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-warikan-split-the-bill.html",
+   "summary": "In Japan friends usually \"split the bill\" (warikan). Abroad, people often take turns treating everyone."
+  },
+  {
+   "n": 9,
+   "slug": "transportation-in-japan",
+   "title": "Transportation in Japan",
+   "title_ja": "日本の交通",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-transportation-in-japan.html",
+   "summary": "Japan's trains and buses are world-famous for their punctuality – even one minute late can mean a delay certificate."
+  },
+  {
+   "n": 10,
+   "slug": "cherry-blossoms",
+   "title": "Cherry Blossoms",
+   "title_ja": "桜（さくら）",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-cherry-blossoms.html",
+   "summary": "Spring in Japan now means cherry blossoms, but in the past it was different."
+  },
+  {
+   "n": 11,
+   "slug": "natto-origins",
+   "title": "The Origins of Natto",
+   "title_ja": "納豆の始まり",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-natto-origins.html",
+   "summary": "Boiled soybeans left in straw for a few days became sticky—and tasty. Natto is a food that was born by chance."
+  },
+  {
+   "n": 12,
+   "slug": "traditional-japanese-houses",
+   "title": "Traditional Japanese Houses",
+   "title_ja": "日本の伝統的な家",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-traditional-japanese-houses.html",
+   "summary": "The best thing about Japanese houses is that you can live together with the four seasons."
+  },
+  {
+   "n": 13,
+   "slug": "japanese-money",
+   "title": "About Japanese Money",
+   "title_ja": "日本のお金について",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-japanese-money.html",
+   "summary": "Why do the 5- and 50-yen coins have holes? Japanese money is designed so that anyone can tell it apart."
+  },
+  {
+   "n": 14,
+   "slug": "recycling-in-japan",
+   "title": "Recycling in Japan",
+   "title_ja": "日本のリサイクル",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-recycling-in-japan.html",
+   "summary": "Since the Edo period, Japan has had “mottainai” — the wish to use things with care. It lives on in today’s recycling."
+  },
+  {
+   "n": 15,
+   "slug": "kimono",
+   "title": "Kimono",
+   "title_ja": "着物",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-kimono.html",
+   "summary": "A kimono can take months — even over a year — to make, and its crest carries a family’s memory."
+  },
+  {
+   "n": 16,
+   "slug": "japanese-wedding",
+   "title": "Japanese Wedding",
+   "title_ja": "日本の結婚式",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-japanese-wedding.html",
+   "summary": "From a Shinto shrine ceremony to opening a sake barrel at the reception — learn the words of a Japanese wedding."
+  },
+  {
+   "n": 17,
+   "slug": "itsukushima-shrine",
+   "title": "Itsukushima Shrine",
+   "title_ja": "厳島神社",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-itsukushima-shrine.html",
+   "summary": "At high tide, the shrine and its great red torii seem to float on the sea — a sacred island of the gods."
+  },
+  {
+   "n": 18,
+   "slug": "kintai-bridge",
+   "title": "Iwakuni Kintai Bridge",
+   "title_ja": "岩国の錦帯橋",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-kintai-bridge.html",
+   "summary": "A lord vowed to build a bridge that floods could never wash away. What does “30,000 koku” mean — and what is it in yen?"
+  },
+  {
+   "n": 19,
+   "slug": "beauty-and-food-culture",
+   "title": "Japanese Sense of Beauty and Food Culture",
+   "title_ja": "日本の美意識と食文化",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-beauty-and-food-culture.html",
+   "summary": "Why does a Japanese plate look like a garden? And why did dashi begin when eating meat was banned?"
+  },
+  {
+   "n": 20,
+   "slug": "ainu-culture",
+   "title": "The Ainu and Their Cultural Heritage",
+   "title_ja": "アイヌ民族とその文化",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-ainu-culture.html",
+   "summary": "Sapporo, Shiretoko, shishamo, rakko — many words you know come from the Ainu language."
+  },
+  {
+   "n": 21,
+   "slug": "maamaa-mazumazu-sokosoko",
+   "title": "Words with Similar Meanings: Maamaa, Mazumazu, Sokosoko",
+   "title_ja": "似ている言葉：まあまあ・まずまず・そこそこ",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-maamaa-mazumazu-sokosoko.html",
+   "summary": "Not great, not bad — but which one? Learn when to say maamaa, mazumazu or sokosoko."
+  },
+  {
+   "n": 22,
+   "slug": "hotaru-no-hikari",
+   "title": "The song 'Hotaru no Hikari' is played as a signal for closing",
+   "title_ja": "閉店の合図に流れる「蛍の光」",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-hotaru-no-hikari.html",
+   "summary": "Just before closing, Japanese supermarkets and bookstores play \"Hotaru no Hikari\" – and everyone knows it's time to go home."
+  },
+  {
+   "n": 23,
+   "slug": "tanabata",
+   "title": "Star Festival",
+   "title_ja": "七夕（たなばた）",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-tanabata.html",
+   "summary": "Tanabata is a star festival held every year on July 7th, when Orihime and Hikoboshi may meet just once a year."
+  },
+  {
+   "n": 24,
+   "slug": "ninja",
+   "title": "Ninja",
+   "title_ja": "忍者（にんじゃ）",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-ninja.html",
+   "summary": "Black clothes and shuriken? Real ninja were different: they secretly entered enemy lands to gather information."
+  },
+  {
+   "n": 25,
+   "slug": "shrines-and-temples",
+   "title": "Shrines and Temples",
+   "title_ja": "神社とお寺",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-shrines-and-temples.html",
+   "summary": "Shrines belong to Shinto, temples to Buddhism. Learn the torii, temizu and \"two bows, two claps, one bow\" before your visit."
+  },
+  {
+   "n": 26,
+   "slug": "kagura",
+   "title": "Kagura",
+   "title_ja": "神楽（かぐら）",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-kagura.html",
+   "summary": "Kagura began with a myth: the gods danced so the sun goddess Amaterasu would come out of her cave."
+  },
+  {
+   "n": 27,
+   "slug": "korakuen-garden",
+   "title": "Korakuen, One of Japan's Three Great Gardens",
+   "title_ja": "日本三名園・後楽園",
+   "level": "N2",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-korakuen-garden.html",
+   "summary": "An Edo-period garden where nature and politics meet, named after the old teaching \"worry first, enjoy later.\""
+  },
+  {
+   "n": 28,
+   "slug": "kairakuen-garden",
+   "title": "Kairakuen",
+   "title_ja": "偕楽園（水戸）",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-kairakuen-garden.html",
+   "summary": "Kairakuen in Mito is famous for 3,000 plum trees and was open to samurai and citizens alike."
+  },
+  {
+   "n": 29,
+   "slug": "kenrokuen-garden",
+   "title": "Kenrokuen",
+   "title_ja": "兼六園（金沢）",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-kenrokuen-garden.html",
+   "summary": "Kenrokuen means \"Garden of Six Qualities\" – a Kanazawa garden of elegant bridges, streams and the famous Kotoji-toro lantern."
+  },
+  {
+   "n": 30,
+   "slug": "funny-japanese-commercials",
+   "title": "Funny Japanese Commercials",
+   "title_ja": "おもしろい日本のCM",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-funny-japanese-commercials.html",
+   "summary": "\"Don Don Don♪ Donki♪\" – catchy Japanese jingles that get stuck in your head immediately!"
+  },
+  {
+   "n": 31,
+   "slug": "nani-or-nan",
+   "title": "Are there any rules for how to read it?",
+   "title_ja": "「何」の読み方にルールはある？",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-nani-or-nan.html",
+   "summary": "Is 何 read \"nani\" or \"nan\"? The key is the kind of word, its sound and the word order."
+  },
+  {
+   "n": 32,
+   "slug": "kami-hotoke-world-religions",
+   "title": "Japanese Gods, Buddhas and World Religions",
+   "title_ja": "神仏と世界の宗教",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-kami-hotoke-world-religions.html",
+   "summary": "In Japan, kami and hotoke feel close: people visit shrines at New Year and temples at Obon. How is that different from world religions?"
+  },
+  {
+   "n": 33,
+   "slug": "words-from-shinto-buddhism",
+   "title": "Japanese Words Born from Shinto and Buddhism",
+   "title_ja": "神道、仏教からできたことば",
+   "level": "N2",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-words-from-shinto-buddhism.html",
+   "summary": "Why do Japanese people say \"itadakimasu\" and \"okagesama de\"? Many everyday words come from Shinto and Buddhism."
+  },
+  {
+   "n": 34,
+   "slug": "japanese-funeral",
+   "title": "Japanese Funerals (Sōgi)",
+   "title_ja": "葬儀（そうぎ）",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-japanese-funeral.html",
+   "summary": "From the wake (tsuya) to cremation: how Japanese funerals work, what to wear, and what to say to the family."
+  },
+  {
+   "n": 35,
+   "slug": "tatari-masakado",
+   "title": "What Is Tatari? Taira no Masakado and His Head Mound",
+   "title_ja": "祟りとは？平将門と首塚",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-tatari-masakado.html",
+   "summary": "Legend says Masakado's head flew through the night sky. Why do people in Tokyo still fear—and pray at—his small mound?"
+  },
+  {
+   "n": 36,
+   "slug": "summer-vacation",
+   "title": "Summer Vacation for Japanese Elementary and Junior High Students",
+   "title_ja": "日本の小中学生の夏休み",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-summer-vacation.html",
+   "summary": "About 40 days of festivals, fireworks, club practice—and a mountain of homework. How do Japanese kids spend summer?"
+  },
+  {
+   "n": 37,
+   "slug": "school-uniforms",
+   "title": "Japanese School Uniforms",
+   "title_ja": "日本の制服",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-school-uniforms.html",
+   "summary": "From the military-style gakuran to the sailor suit and cute blazers: how Japanese school uniforms changed over 140 years."
+  },
+  {
+   "n": 38,
+   "slug": "gassho-onenju",
+   "title": "The Origin of Gasshō (Joining Hands) and Buddhist Prayer Beads",
+   "title_ja": "合掌の由来とお念珠",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-gassho-onenju.html",
+   "summary": "Why do Japanese people put their palms together? Gassho comes from the Sanskrit añjali, and prayer beads have 108 beads for 108 desires."
+  },
+  {
+   "n": 39,
+   "slug": "japanese-animals-10-6",
+   "title": "Interesting Animals of Japan: No. 10 to No. 6",
+   "title_ja": "日本のおもしろい動物：10位-6位",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-japanese-animals-10-6.html",
+   "summary": "Monkeys that wash their sweet potatoes, squirrels that glide like gliders, bears that hide their food: meet Japan's wild animals."
+  },
+  {
+   "n": 40,
+   "slug": "japanese-animals-5-1",
+   "title": "Interesting Animals of Japan: No. 5 to No. 1",
+   "title_ja": "日本のおもしろい動物：5位-1位",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-japanese-animals-5-1.html",
+   "summary": "A tanuki that plays dead, a serow that stares back, and a tiny dormouse that sleeps for half a year. Who is No. 1?"
+  },
+  {
+   "n": 41,
+   "slug": "hiroshima-peace-park",
+   "title": "Hiroshima Peace Memorial Park",
+   "title_ja": "広島平和公園",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-hiroshima-peace-park.html",
+   "summary": "On August 6, 1945 at 8:15 a.m., one bomb destroyed Hiroshima. This is how the city rebuilt itself as a city of peace."
+  },
+  {
+   "n": 42,
+   "slug": "fugu",
+   "title": "Fugu (Pufferfish): Scary but Delicious",
+   "title_ja": "ふぐ ― こわいけど、おいしい魚",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-fugu.html",
+   "summary": "Fugu has a deadly poison, yet Japanese people have eaten it for 3,000 years. Why is it written \"river pig\" in kanji?"
+  },
+  {
+   "n": 43,
+   "slug": "nachi-fire-festival",
+   "title": "The Nachi Fire Festival",
+   "title_ja": "那智の火祭り",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-nachi-fire-festival.html",
+   "summary": "Every July 14, twelve men carry huge burning torches to send the gods home to Nachi Falls, Japan's most famous waterfall."
+  },
+  {
+   "n": 44,
+   "slug": "sushi",
+   "title": "Sushi: History and Culture",
+   "title_ja": "寿司（すし）",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-sushi.html",
+   "summary": "Sushi began as a way to preserve fish. In the Edo period, nigiri sushi was street fast food for ordinary people."
+  },
+  {
+   "n": 45,
+   "slug": "umeboshi",
+   "title": "Umeboshi: History and Culture of Pickled Plums",
+   "title_ja": "梅干しの歴史と文化",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-umeboshi.html",
+   "summary": "Umeboshi was first used as medicine, then carried by samurai as preserved food. Today it is famous in onigiri and bento."
+  },
+  {
+   "n": 46,
+   "slug": "shukkeien-garden",
+   "title": "Shukkeien Garden, Hiroshima",
+   "title_ja": "広島縮景園（ひろしましゅっけえん）",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-shukkeien-garden.html",
+   "summary": "A garden that gathers small views: walk through Shukkeien and see one beautiful scene after another."
+  },
+  {
+   "n": 47,
+   "slug": "conversation-covid-times",
+   "title": "Conversation: During COVID",
+   "title_ja": "会話：コロナの時",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-conversation-covid-times.html",
+   "summary": "Two friends meet again and talk about life during COVID: masks, telework, and an invitation to an online drinking party."
+  },
+  {
+   "n": 48,
+   "slug": "maiko",
+   "title": "Maiko",
+   "title_ja": "舞子",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-maiko.html",
+   "summary": "Born in Kyoto over 400 years ago, maiko entertain guests with song and dance. Their kimono can cost over one million yen."
+  },
+  {
+   "n": 49,
+   "slug": "japanese-baseball",
+   "title": "Baseball in Japan",
+   "title_ja": "日本の野球",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-japanese-baseball.html",
+   "summary": "From the first game in 1872 to Shohei Ohtani and stadium fight songs: discover why Japan loves baseball."
+  },
+  {
+   "n": 50,
+   "slug": "litter-pickup-culture",
+   "title": "Japan's Culture of Picking Up Trash",
+   "title_ja": "ゴミ拾いの文化",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-litter-pickup-culture.html",
+   "summary": "\"Leave it more beautiful than when you came\": how clean-up days, school cleaning and sports fans keep Japan clean."
+  },
+  {
+   "n": 51,
+   "slug": "sashiko",
+   "title": "Sashiko Stitching",
+   "title_ja": "刺し子",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-sashiko.html",
+   "summary": "Sashiko began in Tohoku as a way to mend and warm clothes. Today it decorates jackets, jeans and even sneakers."
+  },
+  {
+   "n": 52,
+   "slug": "tenugui",
+   "title": "Tenugui: The Japanese Hand Towel",
+   "title_ja": "手ぬぐい",
+   "level": "N4",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-tenugui.html",
+   "summary": "About 90 cm long and made of cotton, the tenugui is a towel, a wrap, a headband and a lucky pattern all in one."
+  },
+  {
+   "n": 53,
+   "slug": "japanese-suit-culture",
+   "title": "Japan's Suit Culture",
+   "title_ja": "日本のスーツ文化",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-japanese-suit-culture.html",
+   "summary": "Why do Japanese people wear suits even in the summer heat? A suit shows respect as well as good manners."
+  },
+  {
+   "n": 54,
+   "slug": "crime-in-japan",
+   "title": "What Is the Most Common Crime in Japan?",
+   "title_ja": "日本で一番多い犯罪は？",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-crime-in-japan.html",
+   "summary": "Japan is called a safe country, yet theft is its most common crime, and bicycles are stolen most of all."
+  },
+  {
+   "n": 55,
+   "slug": "hinkaku-dignity",
+   "title": "Hinkaku: Grace and Dignity in Japan",
+   "title_ja": "品格",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-hinkaku-dignity.html",
+   "summary": "A person with hinkaku is admired not for showing off but for quiet grace, care for others and careful words and actions."
+  },
+  {
+   "n": 56,
+   "slug": "ama-divers",
+   "title": "Ama: Japan's Women Free Divers",
+   "title_ja": "海女（あま）",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-ama-divers.html",
+   "summary": "With only their bodies and breath, ama dive 3 to 10 meters into the sea for shellfish: an ancient way of living with nature."
+  },
+  {
+   "n": 57,
+   "slug": "reading-styles-japan-west",
+   "title": "Reading Comprehension: Japanese vs. Western Styles",
+   "title_ja": "日本と欧米の読解スタイル比較教材",
+   "level": "N3",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-reading-styles-japan-west.html",
+   "summary": "One short story, two ways to read it: Japan asks what the character felt, the West asks what you think and why."
+  },
+  {
+   "n": 58,
+   "slug": "grammar-koso",
+   "title": "N1 Grammar: ~koso",
+   "title_ja": "文法「〜こそ」",
+   "level": "N1",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-grammar-koso.html",
+   "summary": "Four ways to use koso for strong emphasis, with common mistakes, practice and an N1-style reading."
+  },
+  {
+   "n": 59,
+   "slug": "grammar-kurai-nara",
+   "title": "N1 Grammar: ~kurai nara",
+   "title_ja": "文法「〜くらいなら」",
+   "level": "N1",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-grammar-kurai-nara.html",
+   "summary": "Rather than ~, only ~, on the basis that ~, and the rule-book phrase mono to suru."
+  },
+  {
+   "n": 60,
+   "slug": "swallow-nest-law",
+   "title": "Is it illegal to remove a swallow's nest in Japan?",
+   "title_ja": "燕の巣の撤去は違法？",
+   "level": "",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-swallow-nest-law.html",
+   "summary": "Swallows bring good luck, and their nests are protected by law."
+  },
+  {
+   "n": 61,
+   "slug": "japanese-naming-rules",
+   "title": "Japan's family register and baby naming rules",
+   "title_ja": "日本の戸籍と命名ルール",
+   "level": "",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-japanese-naming-rules.html",
+   "summary": "Parents may name their child freely, but not without limits."
+  },
+  {
+   "n": 62,
+   "slug": "honne-tatemae",
+   "title": "Tatemae and honne: what people say and what they mean",
+   "title_ja": "建前と本音",
+   "level": "",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-honne-tatemae.html",
+   "summary": "A conversation between Nancy and Yuki about saying one thing and meaning another."
+  },
+  {
+   "n": 63,
+   "slug": "unusual-taxes",
+   "title": "Unusual taxes in Japan and around the world",
+   "title_ja": "日本と海外の「おもしろい税金」",
+   "level": "",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-unusual-taxes.html",
+   "summary": "A tax for hot springs, a tax for dogs: Japan and other countries have some surprising taxes."
+  },
+  {
+   "n": 64,
+   "slug": "place-names-disaster",
+   "title": "Place names and disaster lessons in Japan",
+   "title_ja": "昔の人が教訓でつけた地名",
+   "level": "",
+   "page": "https://nanaatu1372-lab.github.io/discover-japan/culture-place-names-disaster.html",
+   "summary": "Long ago, people left warnings about earthquakes, floods and landslides in the names of places."
+  }
+ ]
+}

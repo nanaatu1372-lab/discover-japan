@@ -964,3 +964,4 @@ article.culture .mcq .print-ans { display: none; }
 .level-note { margin-top: 28px; font-size: 13px; color: #777; }
 .culture-card .ph-art { border-radius: inherit; }
 @media (max-width: 760px) { .level-switch { margin-left: -20px; margin-right: -20px; padding-left: 20px; padding-right: 20px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .level-switch::-webkit-scrollbar { display: none; } .level-switch .pill { flex: none; } }
+.level-bento .culture-card .thumb { border-radius: 20px; }
