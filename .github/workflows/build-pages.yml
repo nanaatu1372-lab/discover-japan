@@ -18,6 +18,9 @@ on:
       - "assets/js/**"
       - ".github/workflows/build-pages.yml"
   workflow_dispatch: {}
+concurrency:
+  group: build-pages
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
@@ -31,10 +34,10 @@ jobs:
       # Copies pictures from the old Google Site into assets/photos, then builds the pages
       # Prefecture shapes for the map (Natural Earth, public domain); runs once
       - run: python scripts/make_japan_map.py
-      # Finds a free-licence Commons photo for each shop, dish and place in data/item-queries.json
-      - run: python scripts/find_item_photos.py
       # Cover, price and description of each Gumroad product in data/gumroad.json
       - run: python scripts/fetch_gumroad.py || true
+      # Finds a free-licence Commons photo for each shop, dish and place in data/item-queries.json
+      - run: python scripts/find_item_photos.py
       - run: python scripts/build_pages.py --images
       - name: Save changes
         run: |
