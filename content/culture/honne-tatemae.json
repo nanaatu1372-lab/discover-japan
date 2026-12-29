@@ -1,0 +1,115 @@
+{
+ "slug": "honne-tatemae",
+ "notion_id": "233bd3115e1880a492b4e5edf2ac7e07",
+ "home": {
+  "href": "helpful-information.html",
+  "en": "Helpful information about Japan",
+  "ja": "日本の役立つ情報"
+ },
+ "title_en": "Tatemae and honne: what people say and what they mean",
+ "title_ja": "建前と本音",
+ "seo_en": "Tatemae and honne explained with a natural Japanese conversation and English translation: reading the room, harmony and Japanese work culture.",
+ "seo_ja": "建前と本音の違いを会話で学ぶ。空気を読む・和を大切にする日本の文化を、英語訳つきの自然な会話で。",
+ "excerpt_en": "A conversation between Nancy and Yuki about saying one thing and meaning another.",
+ "excerpt_ja": "ナンシーと祐樹の会話で、「建前」と「本音」のちがいを学びます。",
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "会話：「建前と本音って、どう違うの？」",
+   "en": "Conversation: what's the difference between tatemae and honne?",
+   "text_r": "⟦会話|かいわ⟧：「⟦建前|たてまえ⟧と⟦本音|ほんね⟧って、どう⟦違|ちが⟧うの？」"
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/hI0C5OG-2tc"
+  },
+  {
+   "t": "line",
+   "ja": "ナンシー：ねえ祐樹さん、「建前と本音」って、日本語の授業で習ったんだけど、いまいちよく分からなくて。",
+   "en": "Nancy: Hey Yuki, we learned tatemae and honne in Japanese class, but I don't really get it.",
+   "ja_r": "ナンシー：ねえ⟦祐樹|ゆうき⟧さん、「⟦建前|たてまえ⟧と⟦本音|ほんね⟧」って、⟦日本語|にほんご⟧の⟦授業|じゅぎょう⟧で⟦習|なら⟧ったんだけど、いまいちよく⟦分|わ⟧からなくて。"
+  },
+  {
+   "t": "line",
+   "ja": "祐樹：（笑）ああ、それは日本人でも説明が難しいテーマかもね。簡単に言えば、建前は「表向きの発言や態度」、本音は「心の中の本当の気持ち」って感じかな。",
+   "en": "Yuki: (laughs) Even Japanese people find that hard to explain. Simply put, tatemae is what you show outside, and honne is how you really feel inside.",
+   "ja_r": "⟦祐樹|ゆうき⟧：（⟦笑|わらい⟧）ああ、それは⟦日本人|にほんじん⟧でも⟦説明|せつめい⟧が⟦難|むずか⟧しいテーマかもね。⟦簡単|かんたん⟧に⟦言|い⟧えば、⟦建前|たてまえ⟧は「⟦表向|おもてむ⟧きの⟦発言|はつげん⟧や⟦態度|たいど⟧」、⟦本音|ほんね⟧は「⟦心|こころ⟧の中の⟦本当|ほんとう⟧の⟦気持|きも⟧ち」って⟦感|かん⟧じかな。"
+  },
+  {
+   "t": "line",
+   "ja": "ナンシー：なるほど。でもなんで、本音を言わないの？",
+   "en": "Nancy: I see. But why don't people say what they really think?",
+   "ja_r": "ナンシー：なるほど。でもなんで、⟦本音|ほんね⟧を⟦言|い⟧わないの？"
+  },
+  {
+   "t": "line",
+   "ja": "祐樹：うーん、日本では「和を乱さない」ってすごく大切にされてるからね。たとえば、会議で「いい案ですね」って言ってても、実は内心では「ちょっと無理じゃない？」って思ってることもある（笑）",
+   "en": "Yuki: Well, in Japan not disturbing the harmony is really important. In a meeting someone may say \"good idea\" while thinking \"that won't work\". (laughs)",
+   "ja_r": "⟦祐樹|ゆうき⟧：うーん、⟦日本|にほん⟧では「⟦和|わ⟧を⟦乱|みだ⟧さない」ってすごく⟦大切|たいせつ⟧にされてるからね。たとえば、⟦会議|かいぎ⟧で「いい⟦案|あん⟧ですね」って⟦言|い⟧ってても、⟦実|じつ⟧は⟦内心|ないしん⟧では「ちょっと⟦無理|むり⟧じゃない？」って⟦思|おも⟧ってることもある（⟦笑|わらい⟧）"
+  },
+  {
+   "t": "line",
+   "ja": "ナンシー：えーっ！それってちょっと不誠実に感じちゃう。アメリカだったら、意見があればはっきり言うのがマナーって思われるよ。",
+   "en": "Nancy: What! That feels a bit dishonest. In America, saying your opinion clearly is good manners.",
+   "ja_r": "ナンシー：えーっ！それってちょっと⟦不誠実|ふせいじつ⟧に⟦感|かん⟧じちゃう。アメリカだったら、⟦意見|いけん⟧があればはっきり⟦言|い⟧うのがマナーって⟦思|おも⟧われるよ。"
+  },
+  {
+   "t": "line",
+   "ja": "祐樹：わかるよ。でも、日本では「空気を読む」ことがマナーなんだよね。あえて反対しないことで相手を傷つけないようにしてる場合もあるし。",
+   "en": "Yuki: I get it. But in Japan, reading the room is good manners. Sometimes not disagreeing is a way of not hurting the other person.",
+   "ja_r": "⟦祐樹|ゆうき⟧：わかるよ。でも、⟦日本|にほん⟧では「⟦空気|くうき⟧を⟦読|よ⟧む」ことがマナーなんだよね。あえて⟦反対|はんたい⟧しないことで⟦相手|あいて⟧を⟦傷|きず⟧つけないようにしてる⟦場合|ばあい⟧もあるし。"
+  },
+  {
+   "t": "line",
+   "ja": "ナンシー：でも、それじゃ本当のコミュニケーションって難しくない？",
+   "en": "Nancy: But doesn't that make real communication hard?",
+   "ja_r": "ナンシー：でも、それじゃ⟦本当|ほんとう⟧のコミュニケーションって⟦難|むずか⟧しくない？"
+  },
+  {
+   "t": "line",
+   "ja": "祐樹：たしかに。でもね、日本人同士だと、言葉じゃなくて「察する」ことで伝わることも多いんだ。だから、「あ、これは建前だな」って互いに分かってる場合もある。",
+   "en": "Yuki: True. But between Japanese people a lot is understood by sensing, not words. So often both sides know it's tatemae.",
+   "ja_r": "⟦祐樹|ゆうき⟧：たしかに。でもね、⟦日本人|にほんじん⟧同士だと、⟦言葉|ことば⟧じゃなくて「⟦察|さっ⟧する」ことで⟦伝|つた⟧わることも⟦多|おお⟧いんだ。だから、「あ、これは⟦建前|たてまえ⟧だな」って⟦互|たが⟧いに⟦分|わ⟧かってる⟦場合|ばあい⟧もある。"
+  },
+  {
+   "t": "line",
+   "ja": "ナンシー：それってちょっと高度な技術だね（笑）私はたぶん見抜けない…",
+   "en": "Nancy: That's an advanced skill. (laughs) I probably couldn't tell…",
+   "ja_r": "ナンシー：それってちょっと⟦高度|こうど⟧な⟦技術|ぎじゅつ⟧だね（⟦笑|わらい⟧）⟦私|わたくし⟧はたぶん⟦見抜|みぬ⟧けない…"
+  },
+  {
+   "t": "line",
+   "ja": "祐樹：大丈夫、ナンシーの率直なスタイルも新鮮でいいよ。でも日本で働くときは、「本音を言う前にワンクッション置く」ことを意識すると、トラブルが減るかも。",
+   "en": "Yuki: It's fine, your direct style is refreshing. But when working in Japan, adding a soft cushion before your honest opinion may avoid trouble.",
+   "ja_r": "⟦祐樹|ゆうき⟧：⟦大丈夫|だいじょうぶ⟧、ナンシーの⟦率直|そっちょく⟧なスタイルも⟦新鮮|しんせん⟧でいいよ。でも⟦日本|にほん⟧で⟦働|はたら⟧くときは、「⟦本音|ほんね⟧を⟦言|い⟧う前にワンクッション⟦置|お⟧く」ことを⟦意識|いしき⟧すると、トラブルが⟦減|へ⟧るかも。"
+  },
+  {
+   "t": "line",
+   "ja": "ナンシー：わかった、まずは「なるほど、面白いですね〜」って言ってから本音を言うようにする！（笑）",
+   "en": "Nancy: Got it, I'll say \"I see, how interesting\" first, then say what I think! (laughs)",
+   "ja_r": "ナンシー：わかった、まずは「なるほど、⟦面白|おもしろ⟧いですね〜」って⟦言|い⟧ってから⟦本音|ほんね⟧を⟦言|い⟧うようにする！（⟦笑|わらい⟧）"
+  },
+  {
+   "t": "line",
+   "ja": "祐樹：そうそう、それが「建前の技術」ってやつだね（笑）",
+   "en": "Yuki: Exactly, that's the art of tatemae. (laughs)",
+   "ja_r": "⟦祐樹|ゆうき⟧：そうそう、それが「⟦建前|たてまえ⟧の⟦技術|ぎじゅつ⟧」ってやつだね（⟦笑|わらい⟧）"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "あなたは「建前と本音」の文化についてどう思いますか？",
+   "en": "What do you think of tatemae and honne?",
+   "text_r": "あなたは「⟦建前|たてまえ⟧と⟦本音|ほんね⟧」の⟦文化|ぶんか⟧についてどう⟦思|おも⟧いますか？"
+  },
+  {
+   "t": "p",
+   "text": "日本とあなたの国（または知っている国）の違いをふまえて、話してください。",
+   "en": "Talk about it, comparing Japan with your country or a country you know.",
+   "text_r": "⟦日本|にほん⟧とあなたの⟦国|くに⟧（または⟦知|し⟧っている⟦国|くに⟧）の⟦違|ちが⟧いをふまえて、⟦話|はな⟧してください。"
+  }
+ ],
+ "order": 904
+}

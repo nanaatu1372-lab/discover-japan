@@ -105,7 +105,7 @@ def card_of(p, cards):
 
 
 def ordered(cards):
-    ps = pages()
+    ps = [p for p in pages() if not p.get("home")]     # lessons that belong to another page are built on their own
     first = sorted((p for p in ps if card_of(p, cards)), key=lambda p: card_of(p, cards)["seq"])
     rest = [p for p in ps if not card_of(p, cards)]
     return first + rest
@@ -221,9 +221,11 @@ def page_html(p, cards, prev, nxt, h):
     jchars = sum(len(plain(b.get("ja") or b.get("text") or "")) for b in p["blocks"] if b["t"] in ("line", "p", "list"))
     mins = max(3, round(jchars / 280))
     nlines = sum(1 for b in p["blocks"] if b["t"] == "line")
-    eb = "Japanese culture" + (f" · JLPT {lv}" if lv else "")
+    hm = p.get("home")
+    eb = (hm["en"] if hm else "Japanese culture") + (f" · JLPT {lv}" if lv else "")
+    eb_ja = (hm["ja"] if hm else "日本の文化") + (f" · {lv}" if lv else "")
     out.append('<header class="lx-hero wrap"><div class="lx-head">'
-               f'<p class="eyebrow">{B(eb, "日本の文化" + (f" · {lv}" if lv else ""))}</p>'
+               f'<p class="eyebrow">{B(eb, eb_ja)}</p>'
                f'<h1 class="lx-title"><span data-lang="en">{esc(p["title_en"])}</span><span data-lang="ja">{esc(p["title_ja"])}</span></h1>'
                f'<p class="lx-sub" lang="ja"><span data-lang="en">{esc(p["title_ja"])}</span><span data-lang="ja">{esc(p["title_en"])}</span></p>'
                f'<p class="lead">{B(p.get("excerpt_en", ""), p.get("excerpt_ja", ""))}</p>'
@@ -295,6 +297,15 @@ def page_html(p, cards, prev, nxt, h):
                 ens = b.get("rows_en") or [[""] * len(r) for r in rows]
                 body = "".join("<tr>" + "".join(f"<td>{_rich(c)}" + (f'<span class="tr" lang="en">{esc(e)}</span>' if e else "") + "</td>" for c, e in zip(r, er)) + "</tr>" for r, er in zip(rows, ens))
                 out.append(f'<div class="table-wrap"><table>{body}</table></div>\n')
+        elif t == "qa":
+            out.append(f'<div class="qa"><p class="q" lang="ja">{_rich(b.get("q_r") or b["q"])}</p>'
+                       f'<details><summary>{B("Answer", "答え")}</summary><p class="a" lang="ja">{_rich(b.get("a_r") or b["a"])}</p></details></div>\n')
+        elif t == "mcq":
+            opts = b.get("opts_r") or b["opts"]
+            tr = f'<span class="tr" lang="en">{esc(b["en"])}</span>' if b.get("en") else ""
+            out.append(f'<div class="mcq" data-ans="{int(b["ans"])}"><p class="q" lang="ja">{_rich(b.get("q_r") or b["q"])}{tr}</p><ol>'
+                       + "".join(f'<li><button type="button" class="mcq-opt">{_rich(o)}</button></li>' for o in opts)
+                       + f'</ol><p class="mcq-fb" aria-live="polite"></p><details class="print-ans"><summary>{B("Answer", "答え")}</summary><p>{int(b["ans"])}</p></details></div>\n')
         elif t == "hr":
             out.append("<hr>\n")
         elif t == "youtube":
@@ -319,10 +330,13 @@ def page_html(p, cards, prev, nxt, h):
     out.append('<p class="credit kanji-credit">Kanji dictionary: <a href="https://www.edrdg.org/wiki/index.php/KANJIDIC_Project" target="_blank" rel="noopener">KANJIDIC2</a> by the Electronic Dictionary Research and Development Group, used under its '
                '<a href="https://www.edrdg.org/edrdg/licence.html" target="_blank" rel="noopener">licence</a> (CC BY-SA 4.0).</p>\n')
     nav = ['<nav class="culture-nav">']
-    if prev:
+    if hm:
+        nav.append(f'<a class="all" href="{esc(hm["href"])}">← {B("Back to " + hm["en"], hm["ja"] + "にもどる")}</a>')
+    elif prev:
         nav.append(f'<a href="culture-{esc(prev["slug"])}.html">← {B(prev["title_en"], prev["title_ja"])}</a>')
-    nav.append(f'<a class="all" href="japanese-culture.html">{B("All Japanese culture lessons", "日本の文化のレッスン一覧")}</a>')
-    if nxt:
+    if not hm:
+        nav.append(f'<a class="all" href="japanese-culture.html">{B("All Japanese culture lessons", "日本の文化のレッスン一覧")}</a>')
+    if nxt and not hm:
         nav.append(f'<a href="culture-{esc(nxt["slug"])}.html">{B(nxt["title_en"], nxt["title_ja"])} →</a>')
     nav.append("</nav>\n")
     out.append("".join(nav))
@@ -369,6 +383,10 @@ def build(cards, h):
         doc = page_html(p, cards, ps[i - 1] if i else None, ps[i + 1] if i + 1 < len(ps) else None, h)
         with open(os.path.join(ROOT, f'culture-{p["slug"]}.html'), "w", encoding="utf-8") as f:
             f.write(doc)
+    for p in pages():
+        if p.get("home"):
+            with open(os.path.join(ROOT, f'culture-{p["slug"]}.html'), "w", encoding="utf-8") as f:
+                f.write(page_html(p, cards, None, None, h))
     titles = {p["slug"]: [p["title_en"], p["title_ja"]] for p in ps}
     doc = (h["head"]("Print Japanese culture lessons (PDF) | 日本文化レッスンを印刷", "Print several Japanese culture lessons together as one PDF. 日本文化のレッスンをまとめて印刷・PDF保存。")
            + '<main id="main" class="wrap"><article class="prose article print-pack" data-titles=\'' + esc(json.dumps(titles, ensure_ascii=False)) + '\'>'
@@ -460,7 +478,13 @@ def support_box():
             f'<h2>{B("Buy me a matcha", "抹茶で応援")}</h2>'
             f'<p>{B("This site is free. 3 bowls of matcha = 1 new culture page.", "このサイトは無料です。抹茶3杯で、新しいページが1つ増えます。")}</p>'
             f'<a class="btn-buy" href="{esc(cfg["url"])}" target="_blank" rel="noopener">{B("Buy me a matcha", "抹茶で応援する")} <span aria-hidden="true">→</span></a>'
-            '</div></aside>\n' + support_float(cfg))
+            '</div></aside>\n')
+
+
+def float_html():
+    """The floating matcha button for every page (build_pages puts it in the footer)."""
+    cfg = _support_cfg()
+    return support_float(cfg) if cfg else ""
 
 
 def support_float(cfg):

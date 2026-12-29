@@ -904,3 +904,25 @@ article.culture h3 { font-size: 19px; margin: 32px 0 10px; }
 @media (max-width: 960px) { .lx-body { gap: 14px; } .lx-hero { gap: 18px; padding-top: 16px; } }
 .lx-body > *, .lx-hero > * { min-width: 0; }
 .lx-hero:not(:has(.lx-photo)) { grid-template-columns: 1fr; }
+
+/* ---------- Practice: fill-in answers and multiple choice ---------- */
+article.culture .qa { padding: 12px 0; border-bottom: 1px solid #eee; }
+article.culture .qa .q { margin: 0 0 6px; font-size: 17px; line-height: 1.9; }
+article.culture .qa details summary { cursor: pointer; font-size: 14px; font-weight: 700; color: #bc002d; list-style: none; display: inline-block; padding: 3px 12px; border: 1.5px solid #bc002d; border-radius: 999px; }
+article.culture .qa details summary::-webkit-details-marker { display: none; }
+article.culture .qa details[open] summary { background: #bc002d; color: #fff; }
+article.culture .qa .a { margin: 8px 0 0; padding: 10px 14px; background: #faf8f5; border-radius: 12px; font-weight: 700; }
+article.culture .mcq { margin: 18px 0 26px; }
+article.culture .mcq .q { font-weight: 700; font-size: 17px; line-height: 1.9; margin: 0 0 10px; }
+article.culture .mcq .q .tr { display: block; font-weight: 400; }
+article.culture .mcq ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; counter-reset: opt; }
+article.culture .mcq li { counter-increment: opt; }
+article.culture .mcq-opt { width: 100%; text-align: left; font: inherit; font-size: 16px; line-height: 1.8; padding: 10px 14px 10px 44px; position: relative; background: #fff; border: 1.5px solid #ddd; border-radius: 14px; cursor: pointer; transition: border-color .15s, background .15s; }
+article.culture .mcq-opt::before { content: counter(opt); position: absolute; left: 14px; top: 10px; font-weight: 800; color: #999; }
+article.culture .mcq-opt:hover { border-color: #111; }
+article.culture .mcq-opt.right { border-color: #111; background: #111; color: #fff; }
+article.culture .mcq-opt.right rt { color: #ddd; }
+article.culture .mcq-opt.wrong { border-color: #bc002d; color: #bc002d; }
+article.culture .mcq-fb { min-height: 1.4em; margin: 8px 0 0; font-weight: 700; }
+article.culture .mcq .print-ans { display: none; }
+@media print { article.culture .qa details > *, article.culture .qa details { display: block; } article.culture .qa details summary { display: none; } article.culture .mcq-fb { display: none; } article.culture .mcq .print-ans { display: block; } article.culture .mcq .print-ans summary { display: none; } article.culture .mcq .print-ans p::before { content: "Answer: "; } }

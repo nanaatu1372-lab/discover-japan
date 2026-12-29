@@ -177,8 +177,9 @@ def head(title, desc):
 """
 
 
+import culture as _culture
 FOOT = """</main>
-<footer class="site-footer" id="site-footer"></footer>
+""" + _culture.float_html() + """<footer class="site-footer" id="site-footer"></footer>
 </body>
 </html>
 """
@@ -622,6 +623,13 @@ def render(page, slugs):
         if "a" in b:
             a = b["a"] or {}
             url = new_link(clean_url(a.get("url", "")), slugs)
+            if "notion." in url:                       # never send visitors to Notion: use the lesson rebuilt on this site
+                nid = re.search(r"([0-9a-f]{32})", url.replace("-", ""))
+                q = _culture.by_id().get(nid.group(1)) if nid else None
+                if not q:
+                    print("WARNING: Notion link with no page on this site:", page["slug"], url)
+                    continue
+                url = f'culture-{q["slug"]}.html'
             text = (a.get("text") or url).strip()
             if not url or not (url.startswith("https://") or url.startswith("mailto:") or url.endswith(".html")):
                 continue
@@ -758,6 +766,18 @@ def main():
     n_culture = culture.build(culture_cards, {"head": head, "FOOT": FOOT, "local_photo": local_photo,
                                               "item_photo": item_photo, "item_figure": item_figure, "yt": yt})
     print(f"Built {n_culture} culture pages")
+    # The matcha (tip) button on every page, also the hand-made ones (home, seasons, journal ...).
+    fl = _culture.float_html()
+    for fn in glob.glob(os.path.join(ROOT, "*.html")):
+        with open(fn, encoding="utf-8") as fh:
+            doc = fh.read()
+        old = re.search(r'<div class="m-float.*?</div></div>\n', doc, re.S)
+        new = doc.replace(old.group(0), fl) if old else doc.replace('<footer class="site-footer"', fl + '<footer class="site-footer"', 1)
+        if "m-float" in new and "assets/js/learn.js" not in new:     # the button needs learn.js
+            new = re.sub(r'(<script src="assets/js/app\.js[^"]*" defer></script>)', r'\1\n<script src="assets/js/learn.js" defer></script>', new, count=1)
+        if new != doc:
+            with open(fn, "w", encoding="utf-8") as fh:
+                fh.write(new)
     import materials
     materials.page(head, FOOT)
     import stamp_assets

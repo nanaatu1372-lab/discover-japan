@@ -1,235 +1,310 @@
 {
  "slug": "unusual-taxes",
- "notion_id": "242bd3115e1881cf9180c374688b1429",
- "order": 43,
- "emoji": "🌏",
- "level": "",
- "title_en": "Unusual Taxes in Japan and Around the World",
+ "notion_id": "22dbd3115e188097bef2c0b5dc2d28e7",
+ "home": {
+  "href": "helpful-information.html",
+  "en": "Helpful information about Japan",
+  "ja": "日本の役立つ情報"
+ },
+ "title_en": "Unusual taxes in Japan and around the world",
  "title_ja": "日本と海外の「おもしろい税金」",
- "seo_en": "Unusual taxes in Japan and the world in easy Japanese: Japan's onsen bathing tax and forest tax, France's tanning tax, Germany's dog tax and sugar tax.",
- "seo_ja": "日本と世界のおもしろい税金とは？入湯税・森林環境税、フランスの日焼け税、デンマークの砂糖税、ドイツの犬税などをやさしい日本語で紹介。税金 日本文化",
- "excerpt_en": "In Japan you pay a small tax to soak in a hot spring; in Germany you pay tax for owning a dog. Meet the world's unusual taxes.",
- "excerpt_ja": "温泉に入ると税金？犬を飼うと税金？「こんなことにまで税金があるの？」というおもしろい税金を紹介します。",
- "photo_query": "Japanese onsen hot spring outdoor bath",
- "photo_label_en": "An outdoor hot spring (onsen) in Japan",
- "photo_label_ja": "日本の露天風呂（温泉）",
+ "seo_en": "Unusual taxes in Japan and abroad in easy Japanese with furigana and English: onsen bath tax, forest tax, the so-called singles tax, and taxes in France, Denmark, Germany and Korea.",
+ "seo_ja": "日本と海外のおもしろい税金をやさしい日本語で。入湯税・森林環境税・独身税（子ども・子育て支援金）と、フランス・デンマーク・ドイツ・韓国の税金。",
+ "excerpt_en": "A tax for hot springs, a tax for dogs: Japan and other countries have some surprising taxes.",
+ "excerpt_ja": "温泉に入ると税金？犬を飼うと税金？日本と世界のめずらしい税金を紹介します。",
+ "photo_query": "onsen hot spring Japan outdoor bath",
+ "photo_label_en": "An outdoor hot spring bath in Japan",
+ "photo_label_ja": "日本の露天風呂",
  "blocks": [
   {
    "t": "p",
-   "text": "私たちの生活には、いろいろな税金があります。",
-   "style": "plain",
-   "text_r": "⟦私|わたし⟧たちの⟦生活|せいかつ⟧には、いろいろな⟦税金|ぜいきん⟧があります。",
-   "en": "There are many kinds of taxes in our lives."
+   "text": "私（わたし）たちの生活（せいかつ）には、いろいろな税金（ぜいきん）があります。買（か）い物（もの）をするときの消費税（しょうひぜい）や、仕事（しごと）でお金（かね）をもらうときの所得税（しょとくぜい）などです。",
+   "en": "There are many taxes in our daily life, such as consumption tax when we shop and income tax when we are paid for work.",
+   "text_r": "⟦私|わたし⟧たちの⟦生活|せいかつ⟧には、いろいろな⟦税金|ぜいきん⟧があります。⟦買|か⟧い⟦物|もの⟧をするときの⟦消費税|しょうひぜい⟧や、⟦仕事|しごと⟧でお⟦金|かね⟧をもらうときの⟦所得税|しょとくぜい⟧などです。"
   },
   {
    "t": "p",
-   "text": "買い物をするときの消費税（しょうひぜい）や、仕事でお金をもらうときの所得税（しょとくぜい）などです。",
-   "style": "plain",
-   "text_r": "⟦買|か⟧い⟦物|もの⟧をするときの⟦消費税|しょうひぜい⟧や、⟦仕事|しごと⟧でお⟦金|かね⟧をもらうときの⟦所得税|しょとくぜい⟧などです。",
-   "en": "For example, consumption tax when we shop and income tax when we get paid for work."
-  },
-  {
-   "t": "p",
-   "text": "でも、世界には「こんなことにまで税金があるの？」という、おもしろい税金もあります。",
-   "style": "plain",
-   "text_r": "でも、⟦世界|せかい⟧には「こんなことにまで⟦税金|ぜいきん⟧があるの？」という、おもしろい⟦税金|ぜいきん⟧もあります。",
-   "en": "But around the world there are also funny taxes that make you say \"there's a tax even on this?\""
-  },
-  {
-   "t": "p",
-   "text": "ここでは、日本と海外のちょっとめずらしい税金について紹介（しょうかい）します。",
-   "style": "plain",
-   "text_r": "ここでは、⟦日本|にほん⟧と⟦海外|かいがい⟧のちょっとめずらしい⟦税金|ぜいきん⟧について⟦紹介|しょうかい⟧します。",
-   "en": "Here we introduce some slightly unusual taxes in Japan and abroad."
-  },
-  {
-   "t": "hr"
+   "text": "でも、世界（せかい）には「こんなことにまで税金（ぜいきん）があるの？」という、おもしろい税金（ぜいきん）もあります。ここでは、日本（にほん）と海外（かいがい）のちょっと珍（めず）しい税金（ぜいきん）について紹介（しょうかい）します。",
+   "en": "But around the world there are also surprising taxes that make you say \"there's a tax for that?\" Here are some unusual taxes in Japan and abroad.",
+   "text_r": "でも、⟦世界|せかい⟧には「こんなことにまで⟦税金|ぜいきん⟧があるの？」という、おもしろい⟦税金|ぜいきん⟧もあります。ここでは、⟦日本|にほん⟧と⟦海外|かいがい⟧のちょっと⟦珍|めず⟧しい⟦税金|ぜいきん⟧について⟦紹介|しょうかい⟧します。"
   },
   {
    "t": "h2",
-   "text": "🇯🇵 日本のおもしろい税金",
-   "text_r": "🇯🇵 ⟦日本|にほん⟧のおもしろい⟦税金|ぜいきん⟧",
-   "en": "🇯🇵 Interesting taxes in Japan"
+   "text": "日本のおもしろい税金",
+   "en": "Unusual taxes in Japan",
+   "text_r": "⟦日本|にほん⟧のおもしろい⟦税金|ぜいきん⟧"
   },
   {
    "t": "h3",
    "text": "① 入湯税（にゅうとうぜい）",
-   "text_r": "① ⟦入湯税|にゅうとうぜい⟧",
-   "en": "① Bathing tax (nyūtōzei)"
+   "en": "1. Bathing tax",
+   "text_r": "① ⟦入湯税|にゅうとうぜい⟧"
   },
   {
    "t": "p",
-   "text": "温泉（おんせん）に入るとき、1人150円くらいの税金を払います。",
-   "style": "plain",
-   "text_r": "⟦温泉|おんせん⟧に⟦入|はい⟧るとき、1人150円くらいの⟦税金|ぜいきん⟧を⟦払|はら⟧います。",
-   "en": "When you bathe in a hot spring, you pay a tax of about 150 yen per person."
-  },
-  {
-   "t": "p",
-   "text": "これは、温泉地の整備（せいび）や観光（かんこう）のために使われます。",
-   "style": "plain",
-   "text_r": "これは、温泉地の⟦整備|せいび⟧や⟦観光|かんこう⟧のために⟦使|つか⟧われます。",
-   "en": "It is used to maintain hot-spring areas and for tourism."
-  },
-  {
-   "t": "image",
-   "desc_en": "A hot spring (onsen)",
-   "desc_ja": "温泉",
-   "photo_query": "Japanese onsen hot spring"
+   "text": "温泉（おんせん）に入（はい）るとき、1人（ひとり）150円（えん）くらいの税金（ぜいきん）を払（はら）います。これは、温泉地（おんせんち）の整備（せいび）や観光（かんこう）のために使（つか）われます。",
+   "en": "When you bathe at a hot spring, you pay about 150 yen per person. It is used to look after hot spring towns and for tourism.",
+   "text_r": "⟦温泉|おんせん⟧に⟦入|はい⟧るとき、⟦1人|ひとり⟧150⟦円|えん⟧くらいの⟦税金|ぜいきん⟧を⟦払|はら⟧います。これは、⟦温泉地|おんせんち⟧の⟦整備|せいび⟧や⟦観光|かんこう⟧のために⟦使|つか⟧われます。"
   },
   {
    "t": "h3",
    "text": "② 森林環境税（しんりんかんきょうぜい）",
-   "text_r": "② ⟦森林環境税|しんりんかんきょうぜい⟧",
-   "en": "② Forest environment tax"
+   "en": "2. Forest environment tax",
+   "text_r": "② ⟦森林環境税|しんりんかんきょうぜい⟧"
   },
   {
    "t": "p",
-   "text": "2024年からはじまった新しい税金です。毎年、1人1000円を払います。",
-   "style": "plain",
-   "text_r": "2024年からはじまった⟦新|あたら⟧しい⟦税金|ぜいきん⟧です。⟦毎年|まいとし⟧、1人1000円を⟦払|はら⟧います。",
-   "en": "A new tax that started in 2024. Each person pays 1,000 yen every year."
-  },
-  {
-   "t": "p",
-   "text": "森を守るための活動（たとえば木を植える、山の道をなおす）に使われます。",
-   "style": "plain",
-   "text_r": "⟦森|もり⟧を⟦守|まも⟧るための⟦活動|かつどう⟧（たとえば⟦木|き⟧を⟦植|う⟧える、⟦山|やま⟧の道をなおす）に⟦使|つか⟧われます。",
-   "en": "It is used for activities to protect forests (for example, planting trees and repairing mountain paths)."
-  },
-  {
-   "t": "image",
-   "desc_en": "A forest in Japan",
-   "desc_ja": "日本の森",
-   "photo_query": "Japanese cedar forest"
+   "text": "2024年（ねん）から始（はじ）まった新（あたら）しい税金（ぜいきん）です。毎年（まいとし）、1人（ひとり）1000円（えん）を払（はら）います。森（もり）を守（まも）るための活動（かつどう）（たとえば木（き）を植（う）える、山（やま）の道（みち）を直（なお）す）に使（つか）われます。",
+   "en": "A new tax that started in 2024. Each person pays 1,000 yen a year. It is used to protect forests, for example planting trees and repairing mountain paths.",
+   "text_r": "2024⟦年|ねん⟧から⟦始|はじ⟧まった⟦新|あたら⟧しい⟦税金|ぜいきん⟧です。⟦毎年|まいとし⟧、⟦1人|ひとり⟧1000⟦円|えん⟧を⟦払|はら⟧います。⟦森|もり⟧を⟦守|まも⟧るための⟦活動|かつどう⟧（たとえば⟦木|き⟧を⟦植|う⟧える、⟦山|やま⟧の⟦道|みち⟧を⟦直|なお⟧す）に⟦使|つか⟧われます。"
   },
   {
    "t": "hr"
   },
   {
    "t": "h2",
-   "text": "🌍 海外のおもしろい税金",
-   "text_r": "🌍 ⟦海外|かいがい⟧のおもしろい⟦税金|ぜいきん⟧",
-   "en": "🌍 Interesting taxes abroad"
+   "text": "2026年（ねん）から始（はじ）まる「独身税（どくしんぜい）」と呼（よ）ばれる制度（せいど）とは？",
+   "en": "What is the so-called singles tax that starts in 2026?",
+   "text_r": "2026⟦年|ねん⟧から⟦始|はじ⟧まる「⟦独身税|どくしんぜい⟧」と⟦呼|よ⟧ばれる⟦制度|せいど⟧とは？"
+  },
+  {
+   "t": "p",
+   "text": "「独身税（どくしんぜい）」とは俗称（ぞくしょう）で、正式（せいしき）には「子（こ）ども・子育（こそだ）て支援金制度（しえんきんせいど）」と呼（よ）ばれます。",
+   "en": "Singles tax is a nickname. Its official name is the Child and Child-Rearing Support Fund system.",
+   "text_r": "「⟦独身税|どくしんぜい⟧」とは⟦俗称|ぞくしょう⟧で、⟦正式|せいしき⟧には「⟦子|こ⟧ども・⟦子育|こそだ⟧て⟦支援金制度|しえんきんせいど⟧」と⟦呼|よ⟧ばれます。"
   },
   {
    "t": "h3",
-   "text": "🇫🇷 フランス：日焼け税（ひやけぜい）",
-   "text_r": "🇫🇷 フランス：⟦日焼|ひや⟧け⟦税|ぜい⟧",
-   "en": "🇫🇷 France: tanning tax"
+   "text": "制度（せいど）の概要（がいよう）",
+   "en": "Outline",
+   "text_r": "⟦制度|せいど⟧の⟦概要|がいよう⟧"
   },
   {
    "t": "p",
-   "text": "フランスでは、日焼けサロンを使うと税金がかかります。",
-   "style": "plain",
-   "text_r": "フランスでは、⟦日焼|ひや⟧けサロンを⟦使|つか⟧うと⟦税金|ぜいきん⟧がかかります。",
-   "en": "In France, using a tanning salon is taxed."
-  },
-  {
-   "t": "p",
-   "text": "体に悪いことをへらすための税金です。",
-   "style": "plain",
-   "text_r": "⟦体|からだ⟧に⟦悪|わる⟧いことをへらすための⟦税金|ぜいきん⟧です。",
-   "en": "It is a tax to reduce things that are bad for the body."
-  },
-  {
-   "t": "p",
-   "text": "医療（いりょう）の支援にも使われます。",
-   "style": "plain",
-   "text_r": "⟦医療|いりょう⟧の⟦支援|しえん⟧にも⟦使|つか⟧われます。",
-   "en": "It is also used to support health care."
-  },
-  {
-   "t": "image",
-   "desc_en": "A tanning bed at a tanning salon",
-   "desc_ja": "日焼けサロンの日焼けマシン",
-   "photo_query": "tanning bed"
+   "text": "2026年（ねん）4月（がつ）から、すべての公的（こうてき）医療保険（いりょうほけん）加入者（かにゅうしゃ）（独身（どくしん）・既婚（きこん）・子育（こそだ）て世帯（せたい）すべて）を対象（たいしょう）に、医療保険料（いりょうほけんりょう）に上乗（うわの）せされて徴収（ちょうしゅう）される仕組（しく）みです。つまり、税金（ぜいきん）ではなく社会保険料（しゃかいほけんりょう）の一部（いちぶ）です。",
+   "en": "From April 2026, it is added to the health insurance premium of everyone in public health insurance, whether single, married or raising children. So it is not a tax but part of social insurance.",
+   "text_r": "2026⟦年|ねん⟧⟦4月|がつ⟧から、すべての⟦公的|こうてき⟧⟦医療保険|いりょうほけん⟧⟦加入者|かにゅうしゃ⟧（⟦独身|どくしん⟧・⟦既婚|きこん⟧・⟦子育|こそだ⟧て⟦世帯|せたい⟧すべて）を⟦対象|たいしょう⟧に、⟦医療保険料|いりょうほけんりょう⟧に上⟦乗|うわの⟧せされて⟦徴収|ちょうしゅう⟧される⟦仕組|しく⟧みです。つまり、⟦税金|ぜいきん⟧ではなく⟦社会保険料|しゃかいほけんりょう⟧の⟦一部|いちぶ⟧です。"
   },
   {
    "t": "h3",
-   "text": "🇩🇰 デンマーク：砂糖税（さとうぜい）",
-   "text_r": "🇩🇰 デンマーク：⟦砂糖税|さとうぜい⟧",
-   "en": "🇩🇰 Denmark: sugar tax"
+   "text": "なぜ「独身税（どくしんぜい）」と呼（よ）ばれるのか",
+   "en": "Why is it called the singles tax?",
+   "text_r": "なぜ「⟦独身税|どくしんぜい⟧」と⟦呼|よ⟧ばれるのか"
   },
   {
    "t": "p",
-   "text": "砂糖がたくさん入っている飲み物に税金がかかります。これは、太りすぎ（ひまん）をふせぎ、健康を守るための税金です。",
-   "style": "plain",
-   "text_r": "⟦砂糖|さとう⟧がたくさん⟦入|はい⟧っている⟦飲|の⟧み⟦物|もの⟧に⟦税金|ぜいきん⟧がかかります。これは、⟦太|ふと⟧りすぎ（ひまん）をふせぎ、⟦健康|けんこう⟧を⟦守|まも⟧るための⟦税金|ぜいきん⟧です。",
-   "en": "Drinks with a lot of sugar are taxed. This tax is meant to prevent obesity and protect health."
-  },
-  {
-   "t": "image",
-   "desc_en": "Sugary soft drinks",
-   "desc_ja": "砂糖の多い飲み物",
-   "photo_query": "soft drink bottles"
+   "text": "子（こ）どもがいない独身者（どくしんしゃ）や子（こ）なし世帯（せたい）は、制度（せいど）の直接的（ちょくせつてき）な給付（きゅうふ）を受（う）けにくく、負担（ふたん）だけが課（か）される構造（こうぞう）のため、「独身税（どくしんぜい）」「子（こ）なし税（ぜい）」といった呼（よ）び方（かた）が広（ひろ）まりました。",
+   "en": "Single people and households without children get few direct benefits but still pay, so names like singles tax and no-children tax spread.",
+   "text_r": "⟦子|こ⟧どもがいない⟦独身者|どくしんしゃ⟧や⟦子|こ⟧なし⟦世帯|せたい⟧は、⟦制度|せいど⟧の⟦直接的|ちょくせつてき⟧な⟦給付|きゅうふ⟧を⟦受|う⟧けにくく、⟦負担|ふたん⟧だけが⟦課|か⟧される⟦構造|こうぞう⟧のため、「⟦独身税|どくしんぜい⟧」「⟦子|こ⟧なし⟦税|ぜい⟧」といった⟦呼|よ⟧び⟦方|かた⟧が⟦広|ひろ⟧まりました。"
   },
   {
    "t": "h3",
-   "text": "🇩🇪 ドイツ：犬税（いぬぜい）",
-   "text_r": "🇩🇪 ドイツ：⟦犬税|いぬぜい⟧",
-   "en": "🇩🇪 Germany: dog tax"
+   "text": "負担額（ふたんがく）の目安（めやす）",
+   "en": "How much people pay",
+   "text_r": "⟦負担額|ふたんがく⟧の⟦目安|めやす⟧"
   },
   {
-   "t": "p",
-   "text": "ドイツでは、犬を飼うと税金を払います。このお金は、公園の整備やペットマナーの教育に使われます。",
-   "style": "plain",
-   "text_r": "ドイツでは、⟦犬|いぬ⟧を⟦飼|か⟧うと⟦税金|ぜいきん⟧を⟦払|はら⟧います。このお⟦金|かね⟧は、⟦公園|こうえん⟧の⟦整備|せいび⟧やペットマナーの⟦教育|きょういく⟧に⟦使|つか⟧われます。",
-   "en": "In Germany, you pay a tax if you keep a dog. The money is used for park maintenance and teaching pet manners."
-  },
-  {
-   "t": "image",
-   "desc_en": "A dog walking in a park",
-   "desc_ja": "公園を散歩する犬",
-   "photo_query": "dog on leash park Germany"
+   "t": "list",
+   "items": [
+    "2026年度（ねんど）の開始時（かいしじ）は、月額（げつがく）約（やく）250円（えん）程度（ていど）から徴収（ちょうしゅう）が始（はじ）まり、段階的（だんかいてき）に引（ひ）き上（あ）げられていきます。",
+    "2028〜2029年（ねん）には月額（げつがく）450円（えん）程度（ていど）に達（たっ）する見込（みこ）みです。",
+    "年間（ねんかん）では3,000〜5,400円（えん）程度（ていど）の負担増（ふたんぞう）とされ、年収（ねんしゅう）400万円（まんえん）の方（かた）で年間（ねんかん）7,800円（えん）相当（そうとう）という試算（しさん）もあります。",
+    "対象（たいしょう）は医療保険（いりょうほけん）に加入（かにゅう）しているすべての人（ひと）（会社員（かいしゃいん）・自営業者（じえいぎょうしゃ）・国民健康保険（こくみんけんこうほけん）加入者（かにゅうしゃ）など）です。",
+    "給与天引（きゅうよてんび）きや保険料請求（ほけんりょうせいきゅう）に含（ふく）まれ、自分（じぶん）で選（えら）ぶことはできません。",
+    "低所得者（ていしょとくしゃ）や子育（こそだ）て中（ちゅう）の世帯（せたい）などについては、軽減（けいげん）や免除（めんじょ）が検討（けんとう）されています。"
+   ],
+   "items_en": [
+    "From the start in fiscal 2026 it is about 250 yen a month, rising step by step.",
+    "It is expected to reach about 450 yen a month in 2028 to 2029.",
+    "That is about 3,000 to 5,400 yen more a year; one estimate puts it at 7,800 yen a year for an income of 4 million yen.",
+    "Everyone in health insurance pays: company workers, the self-employed and people in national health insurance.",
+    "It is taken from pay or included in the premium bill; you cannot opt out.",
+    "Reductions or exemptions are being considered for low-income and child-raising households."
+   ],
+   "ordered": false,
+   "items_r": [
+    "2026⟦年度|ねんど⟧の⟦開始時|かいしじ⟧は、⟦月額|げつがく⟧⟦約|やく⟧250⟦円|えん⟧⟦程度|ていど⟧から⟦徴収|ちょうしゅう⟧が⟦始|はじ⟧まり、⟦段階的|だんかいてき⟧に⟦引|ひ⟧き⟦上|あ⟧げられていきます。",
+    "2028〜2029⟦年|ねん⟧には⟦月額|げつがく⟧450⟦円|えん⟧⟦程度|ていど⟧に⟦達|たっ⟧する⟦見込|みこ⟧みです。",
+    "⟦年間|ねんかん⟧では3,000〜5,400⟦円|えん⟧⟦程度|ていど⟧の⟦負担増|ふたんぞう⟧とされ、⟦年収|ねんしゅう⟧400⟦万円|まんえん⟧の⟦方|かた⟧で⟦年間|ねんかん⟧7,800⟦円|えん⟧⟦相当|そうとう⟧という⟦試算|しさん⟧もあります。",
+    "⟦対象|たいしょう⟧は⟦医療保険|いりょうほけん⟧に⟦加入|かにゅう⟧しているすべての⟦人|ひと⟧（⟦会社員|かいしゃいん⟧・⟦自営業者|じえいぎょうしゃ⟧・⟦国民健康保険|こくみんけんこうほけん⟧⟦加入者|かにゅうしゃ⟧など）です。",
+    "⟦給与天引|きゅうよてんび⟧きや⟦保険料請求|ほけんりょうせいきゅう⟧に⟦含|ふく⟧まれ、⟦自分|じぶん⟧で⟦選|えら⟧ぶことはできません。",
+    "⟦低所得者|ていしょとくしゃ⟧や⟦子育|こそだ⟧て⟦中|ちゅう⟧の⟦世帯|せたい⟧などについては、⟦軽減|けいげん⟧や⟦免除|めんじょ⟧が⟦検討|けんとう⟧されています。"
+   ]
   },
   {
    "t": "h3",
-   "text": "🇰🇷 韓国：遊興税（ゆうこうぜい）",
-   "text_r": "🇰🇷 ⟦韓国|かんこく⟧：⟦遊興税|ゆうこうぜい⟧",
-   "en": "🇰🇷 South Korea: entertainment tax"
+   "text": "制度（せいど）の目的（もくてき）",
+   "en": "What it is for",
+   "text_r": "⟦制度|せいど⟧の⟦目的|もくてき⟧"
   },
   {
    "t": "p",
-   "text": "韓国では、カラオケやクラブなどの遊びの場所で税金がかかります。",
-   "style": "plain",
-   "text_r": "⟦韓国|かんこく⟧では、カラオケやクラブなどの⟦遊|あそ⟧びの⟦場所|ばしょ⟧で⟦税金|ぜいきん⟧がかかります。",
-   "en": "In South Korea, places of entertainment such as karaoke and clubs are taxed."
+   "text": "この制度（せいど）は、少子化対策（しょうしかたいさく）のための財源（ざいげん）です。児童手当（じどうてあて）の拡充（かくじゅう）、出産育児一時金（しゅっさんいくじいちじきん）の増額（ぞうがく）、保育支援（ほいくしえん）や育休給付（いくきゅうきゅうふ）の拡充（かくじゅう）などに使（つか）われます。政府（せいふ）は「子育（こそだ）て支援（しえん）は社会全体（しゃかいぜんたい）の連帯（れんたい）」として、幅広（はばひろ）い世代（せだい）からの協力（きょうりょく）を求（もと）めています。",
+   "en": "The money helps fight the falling birth rate. It pays for bigger child allowances, a larger childbirth grant, and more childcare and parental-leave support. The government calls child-raising support a shared effort of the whole society and asks all generations to help.",
+   "text_r": "この⟦制度|せいど⟧は、⟦少子化対策|しょうしかたいさく⟧のための⟦財源|ざいげん⟧です。⟦児童手当|じどうてあて⟧の⟦拡充|かくじゅう⟧、⟦出産育児一時金|しゅっさんいくじいちじきん⟧の⟦増額|ぞうがく⟧、⟦保育支援|ほいくしえん⟧や⟦育休給付|いくきゅうきゅうふ⟧の⟦拡充|かくじゅう⟧などに⟦使|つか⟧われます。⟦政府|せいふ⟧は「⟦子育|こそだ⟧て⟦支援|しえん⟧は⟦社会全体|しゃかいぜんたい⟧の⟦連帯|れんたい⟧」として、⟦幅広|はばひろ⟧い⟦世代|せだい⟧からの⟦協力|きょうりょく⟧を⟦求|もと⟧めています。"
   },
   {
-   "t": "p",
-   "text": "このお金は、文化（ぶんか）を守ることや、風俗（ふうぞく）の管理に使われます。",
-   "style": "plain",
-   "text_r": "このお⟦金|かね⟧は、⟦文化|ぶんか⟧を⟦守|まも⟧ることや、⟦風俗|ふうぞく⟧の⟦管理|かんり⟧に⟦使|つか⟧われます。",
-   "en": "The money is used to protect culture and to regulate the entertainment business."
-  },
-  {
-   "t": "image",
-   "desc_en": "A karaoke room",
-   "desc_ja": "カラオケルーム",
-   "photo_query": "karaoke room"
+   "t": "table",
+   "rows": [
+    [
+     "項目",
+     "内容"
+    ],
+    [
+     "制度名",
+     "子ども・子育て支援金制度（通称「独身税」）"
+    ],
+    [
+     "開始時期",
+     "2026年4月から"
+    ],
+    [
+     "対象",
+     "全公的医療保険加入者（子どもの有無に関係なく）"
+    ],
+    [
+     "初年度負担額",
+     "月約250円程度（2028〜29年で450円程度）"
+    ],
+    [
+     "年間負担額",
+     "約3,000〜7,800円程度"
+    ],
+    [
+     "支援対象",
+     "子育て世帯（児童手当・育休など）"
+    ],
+    [
+     "批判点",
+     "恩恵のない世帯への公平性・増税感・説明不足"
+    ]
+   ],
+   "rows_en": [
+    [
+     "Item",
+     "Details"
+    ],
+    [
+     "Name",
+     "Child and Child-Rearing Support Fund (nickname: singles tax)"
+    ],
+    [
+     "Starts",
+     "April 2026"
+    ],
+    [
+     "Who pays",
+     "Everyone in public health insurance, with or without children"
+    ],
+    [
+     "First year",
+     "About 250 yen a month (about 450 yen in 2028 to 2029)"
+    ],
+    [
+     "Per year",
+     "About 3,000 to 7,800 yen"
+    ],
+    [
+     "Who it helps",
+     "Families raising children (child allowance, parental leave)"
+    ],
+    [
+     "Criticism",
+     "Fairness to those who get nothing, feels like a tax rise, poor explanation"
+    ]
+   ],
+   "rows_r": [
+    [
+     "⟦項目|こうもく⟧",
+     "⟦内容|ないよう⟧"
+    ],
+    [
+     "制度名",
+     "⟦子|こ⟧ども・⟦子育|こそだ⟧て⟦支援金|しえんきん⟧⟦制度|せいど⟧（⟦通称|つうしょう⟧「独身税」）"
+    ],
+    [
+     "⟦開始時期|かいしじき⟧",
+     "2026年4月から"
+    ],
+    [
+     "⟦対象|たいしょう⟧",
+     "全公的⟦医療保険|いりょうほけん⟧⟦加入者|かにゅうしゃ⟧（⟦子|こ⟧どもの⟦有無|うむ⟧に⟦関係|かんけい⟧なく）"
+    ],
+    [
+     "⟦初年度|しょねんど⟧⟦負担額|ふたんがく⟧",
+     "月約250円程度（2028〜29年で450円程度）"
+    ],
+    [
+     "⟦年間|ねんかん⟧⟦負担額|ふたんがく⟧",
+     "約3,000〜7,800円程度"
+    ],
+    [
+     "⟦支援|しえん⟧⟦対象|たいしょう⟧",
+     "⟦子育|こそだ⟧て⟦世帯|せたい⟧（⟦児童手当|じどうてあて⟧・⟦育休|いくきゅう⟧など）"
+    ],
+    [
+     "批判点",
+     "⟦恩恵|おんけい⟧のない⟦世帯|せたい⟧への⟦公平性|こうへいせい⟧・増税感・⟦説明|せつめい⟧⟦不足|ふそく⟧"
+    ]
+   ]
   },
   {
    "t": "hr"
   },
   {
    "t": "h2",
-   "text": "✅ まとめ",
-   "en": "✅ Summary"
+   "text": "海外のおもしろい税金",
+   "en": "Unusual taxes abroad",
+   "text_r": "⟦海外|かいがい⟧のおもしろい⟦税金|ぜいきん⟧"
+  },
+  {
+   "t": "h3",
+   "text": "フランス：日焼（ひや）け税（ぜい）",
+   "en": "France: tanning tax",
+   "text_r": "フランス：⟦日焼|ひや⟧け⟦税|ぜい⟧"
   },
   {
    "t": "p",
-   "text": "日本の税金は、温泉や森、観光など自然や地域を守ることが目的です。",
-   "style": "plain",
-   "text_r": "⟦日本|にほん⟧の⟦税金|ぜいきん⟧は、⟦温泉|おんせん⟧や⟦森|もり⟧、⟦観光|かんこう⟧など⟦自然|しぜん⟧や⟦地域|ちいき⟧を⟦守|まも⟧ることが⟦目的|もくてき⟧です。",
-   "en": "Japan's taxes aim to protect nature and local areas, such as hot springs, forests and tourism."
+   "text": "フランスでは、日焼（ひや）けサロンを使（つか）うと税金（ぜいきん）がかかります。体（からだ）の負担（ふたん）を減（へ）らすための税金（ぜいきん）で、医療（いりょう）の支援（しえん）にも使（つか）われます。",
+   "en": "In France, using a tanning salon is taxed. The tax aims to protect people's health and also supports medical care.",
+   "text_r": "フランスでは、⟦日焼|ひや⟧けサロンを⟦使|つか⟧うと⟦税金|ぜいきん⟧がかかります。⟦体|からだ⟧の⟦負担|ふたん⟧を⟦減|へ⟧らすための⟦税金|ぜいきん⟧で、⟦医療|いりょう⟧の⟦支援|しえん⟧にも⟦使|つか⟧われます。"
+  },
+  {
+   "t": "h3",
+   "text": "デンマーク：砂糖税（さとうぜい）",
+   "en": "Denmark: sugar tax",
+   "text_r": "デンマーク：⟦砂糖税|さとうぜい⟧"
   },
   {
    "t": "p",
-   "text": "いっぽう、海外の税金は、健康やマナーを守ることが多いです。たとえば、砂糖をへらす、ペットのマナーをよくするなどです。",
-   "style": "plain",
-   "text_r": "いっぽう、⟦海外|かいがい⟧の⟦税金|ぜいきん⟧は、⟦健康|けんこう⟧やマナーを⟦守|まも⟧ることが⟦多|おお⟧いです。たとえば、⟦砂糖|さとう⟧をへらす、ペットのマナーをよくするなどです。",
-   "en": "Taxes abroad, on the other hand, are often about protecting health and manners, for example cutting sugar or improving pet manners."
+   "text": "砂糖（さとう）がたくさん入（はい）っている飲（の）み物（もの）に税金（ぜいきん）がかかります。肥満（ひまん）を防（ふせ）ぎ、健康（けんこう）を守（まも）るための税金（ぜいきん）です。",
+   "en": "Drinks with a lot of sugar are taxed, to prevent obesity and protect health.",
+   "text_r": "⟦砂糖|さとう⟧がたくさん⟦入|はい⟧っている⟦飲|の⟧み⟦物|もの⟧に⟦税金|ぜいきん⟧がかかります。⟦肥満|ひまん⟧を⟦防|ふせ⟧ぎ、⟦健康|けんこう⟧を⟦守|まも⟧るための⟦税金|ぜいきん⟧です。"
+  },
+  {
+   "t": "h3",
+   "text": "ドイツ：犬税（いぬぜい）",
+   "en": "Germany: dog tax",
+   "text_r": "ドイツ：⟦犬税|いぬぜい⟧"
+  },
+  {
+   "t": "p",
+   "text": "ドイツでは、犬（いぬ）を飼（か）うと税金（ぜいきん）を払（はら）います。公園（こうえん）の整備（せいび）やペットマナーの教育（きょういく）に使（つか）われます。",
+   "en": "In Germany, dog owners pay a tax. It is used to look after parks and teach good pet manners.",
+   "text_r": "ドイツでは、⟦犬|いぬ⟧を⟦飼|か⟧うと⟦税金|ぜいきん⟧を⟦払|はら⟧います。⟦公園|こうえん⟧の⟦整備|せいび⟧やペットマナーの⟦教育|きょういく⟧に⟦使|つか⟧われます。"
+  },
+  {
+   "t": "h3",
+   "text": "韓国：遊興税（ゆうこうぜい）",
+   "en": "Korea: entertainment tax",
+   "text_r": "⟦韓国|かんこく⟧：⟦遊興税|ゆうこうぜい⟧"
+  },
+  {
+   "t": "p",
+   "text": "韓国（かんこく）では、カラオケやクラブなどの娯楽（ごらく）に税金（ぜいきん）がかかります。その税金（ぜいきん）は文化（ぶんか）や風俗（ふうぞく）の管理（かんり）に使（つか）われています。",
+   "en": "In Korea, entertainment such as karaoke and clubs is taxed. The money is used to manage culture and nightlife.",
+   "text_r": "⟦韓国|かんこく⟧では、カラオケやクラブなどの⟦娯楽|ごらく⟧に⟦税金|ぜいきん⟧がかかります。その⟦税金|ぜいきん⟧は⟦文化|ぶんか⟧や⟦風俗|ふうぞく⟧の⟦管理|かんり⟧に⟦使|つか⟧われています。"
   }
- ]
+ ],
+ "order": 905
 }

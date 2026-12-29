@@ -1,0 +1,162 @@
+{
+ "slug": "place-names-disaster",
+ "notion_id": "264bd3115e18809a9219d8b79bda3041",
+ "home": {
+  "href": "helpful-information.html",
+  "en": "Helpful information about Japan",
+  "ja": "日本の役立つ情報"
+ },
+ "title_en": "Place names and disaster lessons in Japan",
+ "title_ja": "昔の人が教訓でつけた地名",
+ "seo_en": "What Japanese place names tell you about flood and landslide risk: Jarakuchi, Jiyugaoka, Numata, Yanaka, color and animal names, in easy Japanese with furigana and English.",
+ "seo_ja": "地名でわかる災害の危険。蛇落地・自由が丘・水神町・沼田・谷中、色や生き物の地名を、やさしい日本語と英語で。防災と引っ越しに役立つ。",
+ "excerpt_en": "Long ago, people left warnings about earthquakes, floods and landslides in the names of places.",
+ "excerpt_ja": "昔の人は、地震や水害の危険を地名に残しました。",
+ "photo_query": "Japanese town hillside houses after rain",
+ "photo_label_en": "Houses on a Japanese hillside",
+ "photo_label_ja": "日本の坂の町",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "日本（にほん）には、たくさんの地名（ちめい）があります。地名（ちめい）は、町（まち）や村（むら）、山（やま）や川（かわ）などの名前（なまえ）です。これらの名前（なまえ）には、昔（むかし）の人（ひと）の知恵（ちえ）や経験（けいけん）がつまっています。",
+   "en": "Japan has many place names: the names of towns, villages, mountains and rivers. They are full of the wisdom and experience of people long ago.",
+   "text_r": "⟦日本|にほん⟧には、たくさんの⟦地名|ちめい⟧があります。⟦地名|ちめい⟧は、⟦町|まち⟧や⟦村|むら⟧、⟦山|やま⟧や⟦川|かわ⟧などの⟦名前|なまえ⟧です。これらの⟦名前|なまえ⟧には、⟦昔|むかし⟧の⟦人|ひと⟧の⟦知恵|ちえ⟧や⟦経験|けいけん⟧がつまっています。"
+  },
+  {
+   "t": "p",
+   "text": "特（とく）に、災害（さいがい）に関係（かんけい）する地名（ちめい）は、とても大切（たいせつ）です。昔（むかし）の人（ひと）は、地震（じしん）や水害（すいがい）、土砂災害（どしゃさいがい）などの危険（きけん）を知（し）っていて、それを地名（ちめい）に残（のこ）しました。",
+   "en": "Names linked to disasters are especially important. People knew the dangers of earthquakes, floods and landslides, and left them in place names.",
+   "text_r": "⟦特|とく⟧に、⟦災害|さいがい⟧に⟦関係|かんけい⟧する⟦地名|ちめい⟧は、とても⟦大切|たいせつ⟧です。⟦昔|むかし⟧の⟦人|ひと⟧は、⟦地震|じしん⟧や⟦水害|すいがい⟧、⟦土砂災害|どしゃさいがい⟧などの⟦危険|きけん⟧を⟦知|し⟧っていて、それを⟦地名|ちめい⟧に⟦残|のこ⟧しました。"
+  },
+  {
+   "t": "h2",
+   "text": "危（あぶ）ない地名（ちめい）の例（れい）",
+   "en": "Examples of risky place names",
+   "text_r": "⟦危|あぶ⟧ない⟦地名|ちめい⟧の⟦例|れい⟧"
+  },
+  {
+   "t": "p",
+   "text": "昔（むかし）の人（ひと）は、災害（さいがい）がおこった場所（ばしょ）に、特別（とくべつ）な名前（なまえ）をつけました。その名前（なまえ）を見（み）ると、「ここは気（き）をつけたほうがいい」とわかります。",
+   "en": "People gave special names to places where disasters happened. Seeing the name tells you to be careful there.",
+   "text_r": "⟦昔|むかし⟧の⟦人|ひと⟧は、⟦災害|さいがい⟧がおこった⟦場所|ばしょ⟧に、⟦特別|とくべつ⟧な⟦名前|なまえ⟧をつけました。その⟦名前|なまえ⟧を⟦見|み⟧ると、「ここは⟦気|き⟧をつけたほうがいい」とわかります。"
+  },
+  {
+   "t": "h3",
+   "text": "1. 蛇落地（じゃらくち）",
+   "en": "1. Jarakuchi",
+   "text_r": "1. ⟦蛇落地|じゃらくち⟧"
+  },
+  {
+   "t": "p",
+   "text": "「蛇（へび）」が落（お）ちる場所（ばしょ）という意味（いみ）があります。広島（ひろしま）の「八木蛇落地悪谷（やぎじゃらくじあしだに）」では、昔（むかし）、大雨（おおあめ）のあとに土砂（どしゃ）がくずれて、大（おお）きな災害（さいがい）がありました。そのことをわすれないように、この名前（なまえ）がつけられました。今（いま）でも、急（きゅう）な坂（さか）が多（おお）く、雨（あめ）の日（ひ）は注意（ちゅうい）が必要（ひつよう）です。",
+   "en": "It means \"place where snakes fall\". In Yagi Jarakuji Ashidani in Hiroshima, a big landslide once followed heavy rain, and the name was given so people would not forget. The slopes are still steep, so take care on rainy days.",
+   "text_r": "「⟦蛇|へび⟧」が⟦落|お⟧ちる⟦場所|ばしょ⟧という⟦意味|いみ⟧があります。⟦広島|ひろしま⟧の「⟦八木蛇落地悪谷|やぎじゃらくじあしだに⟧」では、⟦昔|むかし⟧、⟦大雨|おおあめ⟧のあとに⟦土砂|どしゃ⟧がくずれて、⟦大|おお⟧きな⟦災害|さいがい⟧がありました。そのことをわすれないように、この⟦名前|なまえ⟧がつけられました。⟦今|いま⟧でも、⟦急|きゅう⟧な⟦坂|さか⟧が⟦多|おお⟧く、⟦雨|あめ⟧の⟦日|ひ⟧は⟦注意|ちゅうい⟧が⟦必要|ひつよう⟧です。"
+  },
+  {
+   "t": "h3",
+   "text": "2. 自由が丘（じゆうがおか）",
+   "en": "2. Jiyugaoka",
+   "text_r": "2. ⟦自由|じゆう⟧が⟦丘|じゆうがおか⟧"
+  },
+  {
+   "t": "p",
+   "text": "名前（なまえ）だけ見（み）ると、明（あか）るくて安全（あんぜん）なイメージがあります。しかし、昔（むかし）は谷（たに）や低地（ていち）で、人工的（じんこうてき）につくられた土地（とち）もあります。地盤（じばん）が弱（よわ）いところもあるので、地震（じしん）や大雨（おおあめ）のときは注意（ちゅうい）が必要（ひつよう）です。",
+   "en": "The name sounds bright and safe, but the area was once a valley and low ground, and some land was made by people. The ground is weak in places, so take care in earthquakes and heavy rain.",
+   "text_r": "⟦名前|なまえ⟧だけ⟦見|み⟧ると、⟦明|あか⟧るくて⟦安全|あんぜん⟧なイメージがあります。しかし、⟦昔|むかし⟧は⟦谷|たに⟧や⟦低地|ていち⟧で、⟦人工的|じんこうてき⟧につくられた⟦土地|とち⟧もあります。⟦地盤|じばん⟧が⟦弱|よわ⟧いところもあるので、⟦地震|じしん⟧や⟦大雨|おおあめ⟧のときは⟦注意|ちゅうい⟧が⟦必要|ひつよう⟧です。"
+  },
+  {
+   "t": "h3",
+   "text": "3. 水神町（すいじんちょう）",
+   "en": "3. Suijin-cho",
+   "text_r": "3. ⟦水神町|すいじんちょう⟧"
+  },
+  {
+   "t": "p",
+   "text": "昔（むかし）、この場所（ばしょ）には川（かわ）があり、水（みず）の神様（かみさま）をまつっていました。水（みず）が多（おお）い場所（ばしょ）なので、洪水（こうずい）や水害（すいがい）がおきやすいです。",
+   "en": "There was once a river here, and people worshipped a water god. It is a wet place, so floods happen easily.",
+   "text_r": "⟦昔|むかし⟧、この⟦場所|ばしょ⟧には⟦川|かわ⟧があり、⟦水|みず⟧の⟦神様|かみさま⟧をまつっていました。⟦水|みず⟧が⟦多|おお⟧い⟦場所|ばしょ⟧なので、⟦洪水|こうずい⟧や⟦水害|すいがい⟧がおきやすいです。"
+  },
+  {
+   "t": "h3",
+   "text": "4. 沼田（ぬまた）",
+   "en": "4. Numata",
+   "text_r": "4. ⟦沼田|ぬまた⟧"
+  },
+  {
+   "t": "p",
+   "text": "「沼（ぬま）」は、水（みず）がたまる場所（ばしょ）です。昔（むかし）は湿地（しっち）だったところが多（おお）く、地盤（じばん）がやわらかいです。家（いえ）を建（た）てるときは、地面（じめん）の強（つよ）さをよく調（しら）べることが大切（たいせつ）です。",
+   "en": "Numa means swamp. Many such places were wetlands with soft ground, so check the ground carefully before building a house.",
+   "text_r": "「⟦沼|ぬま⟧」は、⟦水|みず⟧がたまる⟦場所|ばしょ⟧です。⟦昔|むかし⟧は⟦湿地|しっち⟧だったところが⟦多|おお⟧く、⟦地盤|じばん⟧がやわらかいです。⟦家|いえ⟧を⟦建|た⟧てるときは、⟦地面|じめん⟧の⟦強|つよ⟧さをよく⟦調|しら⟧べることが⟦大切|たいせつ⟧です。"
+  },
+  {
+   "t": "h3",
+   "text": "5. 谷中（やなか）",
+   "en": "5. Yanaka",
+   "text_r": "5. ⟦谷中|やなか⟧"
+  },
+  {
+   "t": "p",
+   "text": "「谷（たに）」という言葉（ことば）があるので、地形（ちけい）が低（ひく）いことがわかります。昔（むかし）は川（かわ）が流（なが）れていた場所（ばしょ）で、大雨（おおあめ）のときには水（みず）があふれることがあります。",
+   "en": "The word valley shows the land is low. A river once ran here, and water can overflow in heavy rain.",
+   "text_r": "「⟦谷|たに⟧」という⟦言葉|ことば⟧があるので、⟦地形|ちけい⟧が⟦低|ひく⟧いことがわかります。⟦昔|むかし⟧は⟦川|かわ⟧が⟦流|なが⟧れていた⟦場所|ばしょ⟧で、⟦大雨|おおあめ⟧のときには⟦水|みず⟧があふれることがあります。"
+  },
+  {
+   "t": "h2",
+   "text": "色（いろ）や生（い）き物（もの）の名前（なまえ）もヒント",
+   "en": "Colors and animals are clues too",
+   "text_r": "⟦色|いろ⟧や⟦生|い⟧き⟦物|もの⟧の⟦名前|なまえ⟧もヒント"
+  },
+  {
+   "t": "p",
+   "text": "「赤坂（あかさか）」や「黒川（くろかわ）」のように、地名（ちめい）には色（いろ）が使（つか）われることもあります。「赤（あか）」は火事（かじ）や土（つち）の色（いろ）、「黒（くろ）」は水（みず）の深（ふか）さや暗（くら）さを表（あらわ）すことがあります。",
+   "en": "Some names use colors, like Akasaka (red slope) and Kurokawa (black river). Red can mean fire or bare soil, and black can mean deep, dark water.",
+   "text_r": "「⟦赤坂|あかさか⟧」や「⟦黒川|くろかわ⟧」のように、⟦地名|ちめい⟧には⟦色|いろ⟧が⟦使|つか⟧われることもあります。「⟦赤|あか⟧」は⟦火事|かじ⟧や⟦土|つち⟧の⟦色|いろ⟧、「⟦黒|くろ⟧」は⟦水|みず⟧の⟦深|ふか⟧さや⟦暗|くら⟧さを⟦表|あらわ⟧すことがあります。"
+  },
+  {
+   "t": "p",
+   "text": "「鷺（さぎ）」や「鯉（こい）」などの生（い）き物（もの）の名前（なまえ）は、水辺（みずべ）に近（ちか）い場所（ばしょ）につけられることが多（おお）いです。水辺（みずべ）はきれいですが、洪水（こうずい）の危険（きけん）もあります。",
+   "en": "Animal names like sagi (heron) and koi (carp) are often given to places near water. Waterside places are pretty, but they can flood.",
+   "text_r": "「⟦鷺|さぎ⟧」や「⟦鯉|こい⟧」などの⟦生|い⟧き⟦物|もの⟧の⟦名前|なまえ⟧は、⟦水辺|みずべ⟧に⟦近|ちか⟧い⟦場所|ばしょ⟧につけられることが⟦多|おお⟧いです。⟦水辺|みずべ⟧はきれいですが、⟦洪水|こうずい⟧の⟦危険|きけん⟧もあります。"
+  },
+  {
+   "t": "h2",
+   "text": "昔（むかし）の人（ひと）の知恵（ちえ）を学（まな）ぶ",
+   "en": "Learning from the past",
+   "text_r": "⟦昔|むかし⟧の⟦人|ひと⟧の⟦知恵|ちえ⟧を⟦学|まな⟧ぶ"
+  },
+  {
+   "t": "p",
+   "text": "地名（ちめい）は、未来（みらい）の人（ひと）たちへの「ここは気（き）をつけてください」というメッセージです。たとえば、「高台（たかだい）」は津波（つなみ）から逃（に）げるのに良（よ）い場所（ばしょ）です。「低地（ていち）」は水（みず）がたまりやすいので、雨（あめ）がおおいときは注意（ちゅうい）が必要（ひつよう）です。",
+   "en": "Place names are messages to the future: be careful here. Takadai (high ground) is a good place to escape a tsunami, while low ground collects water, so take care when it rains a lot.",
+   "text_r": "⟦地名|ちめい⟧は、⟦未来|みらい⟧の⟦人|ひと⟧たちへの「ここは⟦気|き⟧をつけてください」というメッセージです。たとえば、「⟦高台|たかだい⟧」は⟦津波|つなみ⟧から⟦逃|に⟧げるのに⟦良|よ⟧い⟦場所|ばしょ⟧です。「⟦低地|ていち⟧」は⟦水|みず⟧がたまりやすいので、⟦雨|あめ⟧がおおいときは⟦注意|ちゅうい⟧が⟦必要|ひつよう⟧です。"
+  },
+  {
+   "t": "h2",
+   "text": "地名（ちめい）を防災（ぼうさい）に活（い）かす",
+   "en": "Using place names for safety",
+   "text_r": "⟦地名|ちめい⟧を⟦防災|ぼうさい⟧に⟦活|い⟧かす"
+  },
+  {
+   "t": "p",
+   "text": "学校（がっこう）や地域（ちいき）では、地名（ちめい）の意味（いみ）を調（しら）べて、災害（さいがい）に強（つよ）い場所（ばしょ）と弱（よわ）い場所（ばしょ）を知（し）る活動（かつどう）が行（おこな）われています。引（ひ）っ越（こ）しをするときや家（いえ）を買（か）うときにも、地名（ちめい）や土地（とち）の歴史（れきし）を調（しら）べるとよいです。",
+   "en": "Schools and communities study the meaning of place names to learn which areas are strong or weak in disasters. When you move or buy a house, it is wise to check the name and the land's history.",
+   "text_r": "⟦学校|がっこう⟧や⟦地域|ちいき⟧では、⟦地名|ちめい⟧の⟦意味|いみ⟧を⟦調|しら⟧べて、⟦災害|さいがい⟧に⟦強|つよ⟧い⟦場所|ばしょ⟧と⟦弱|よわ⟧い⟦場所|ばしょ⟧を⟦知|し⟧る⟦活動|かつどう⟧が⟦行|おこな⟧われています。⟦引|ひ⟧っ⟦越|こ⟧しをするときや⟦家|いえ⟧を⟦買|か⟧うときにも、⟦地名|ちめい⟧や⟦土地|とち⟧の⟦歴史|れきし⟧を⟦調|しら⟧べるとよいです。"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "あなたの国（くに）の地名（ちめい）はどうですか？",
+   "en": "What about place names in your country?",
+   "text_r": "あなたの⟦国|くに⟧の⟦地名|ちめい⟧はどうですか？"
+  },
+  {
+   "t": "p",
+   "text": "名前（なまえ）の由来（ゆらい）などがあれば、教（おし）えてください。",
+   "en": "Tell us where the names come from.",
+   "text_r": "⟦名前|なまえ⟧の⟦由来|ゆらい⟧などがあれば、⟦教|おし⟧えてください。"
+  }
+ ],
+ "order": 906
+}

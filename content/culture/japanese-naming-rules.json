@@ -1,0 +1,219 @@
+{
+ "slug": "japanese-naming-rules",
+ "notion_id": "22dbd3115e1880878538f71ca4b22160",
+ "home": {
+  "href": "helpful-information.html",
+  "en": "Helpful information about Japan",
+  "ja": "日本の役立つ情報"
+ },
+ "title_en": "Japan's family register and baby naming rules",
+ "title_ja": "日本の戸籍と命名ルール",
+ "seo_en": "How baby names work in Japan's koseki family register: the 1993 Akuma-chan naming case, kira-kira names and the 2025 furigana rule, in Japanese with English.",
+ "seo_ja": "日本の戸籍と名前のルール。1993年の悪魔ちゃん命名騒動、キラキラネーム、2025年の読み仮名の審査を日本語と英語で。",
+ "excerpt_en": "Parents may name their child freely, but not without limits.",
+ "excerpt_ja": "名前は親が自由に決められます。でも、無制限ではありません。",
+ "photo_query": "Japanese baby naming ceremony meimeisho calligraphy",
+ "photo_label_en": "A baby's name written in calligraphy",
+ "photo_label_ja": "筆で書いた赤ちゃんの名前",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "日本の戸籍制度において、子どもの名前は「親の命名権」に基づき原則自由に定められます。しかし、それを逸脱する極端な名前が提出された場合、社会通念・子の利益・命名権濫用との観点から、行政や司法が介入することがあります。",
+   "en": "In Japan's family register system, parents may in principle choose their child's name freely. But if an extreme name is submitted, the government or the courts may step in, on grounds of common sense, the child's interests and abuse of the right to name.",
+   "text_r": "⟦日本|にほん⟧の⟦戸籍|こせき⟧⟦制度|せいど⟧において、⟦子|こ⟧どもの⟦名前|なまえ⟧は「⟦親|おや⟧の⟦命名権|めいめいけん⟧」に⟦基|もと⟧づき⟦原則|げんそく⟧⟦自由|じゆう⟧に⟦定|さだ⟧められます。しかし、それを⟦逸脱|いつだつ⟧する⟦極端|きょくたん⟧な⟦名前|なまえ⟧が⟦提出|ていしゅつ⟧された⟦場合|ばあい⟧、⟦社会通念|しゃかいつうねん⟧・子の⟦利益|りえき⟧・⟦命名権|めいめいけん⟧⟦濫用|らんよう⟧との⟦観点|かんてん⟧から、⟦行政|ぎょうせい⟧や⟦司法|しほう⟧が⟦介入|かいにゅう⟧することがあります。"
+  },
+  {
+   "t": "p",
+   "text": "その代表例として知られるのが、1993年（平成5年）に東京都昭島市で起きた、通称「悪魔ちゃん命名騒動」です。",
+   "en": "The best-known example is the Akuma-chan (Little Devil) naming case in Akishima, Tokyo, in 1993.",
+   "text_r": "その代表例として⟦知|し⟧られるのが、1993年（⟦平成|へいせい⟧5年）に⟦東京都昭島市|とうきょうとあきしまし⟧で⟦起|お⟧きた、⟦通称|つうしょう⟧「⟦悪魔|あくま⟧ちゃん⟦命名|めいめい⟧⟦騒動|そうどう⟧」です。"
+  },
+  {
+   "t": "p",
+   "text": "本件は、「悪魔」という二字が常用漢字に含まれていたことから一度は受理されながら、その後「社会通念に反する命名」として受理取消が模索され、最終的には家庭裁判所が一時的に拒否判断を無効とした、非常に異例かつ法理学上貴重な事例です。",
+   "en": "Because both kanji of akuma are common-use kanji, the name was first accepted. The city then tried to cancel it as against common sense, and the family court for a time ruled the refusal invalid. It is a very unusual and legally important case.",
+   "text_r": "⟦本件|ほんけん⟧は、「⟦悪魔|あくま⟧」という⟦二字|にじ⟧が⟦常用漢字|じょうようかんじ⟧に⟦含|ふく⟧まれていたことから⟦一度|いちど⟧は⟦受理|じゅり⟧されながら、その⟦後|あと⟧「⟦社会通念|しゃかいつうねん⟧に⟦反|はん⟧する⟦命名|めいめい⟧」として⟦受理|じゅり⟧⟦取消|とりけし⟧が⟦模索|もさく⟧され、⟦最終的|さいしゅうてき⟧には⟦家庭裁判所|かていさいばんしょ⟧が⟦一時的|いちじてき⟧に⟦拒否|きょひ⟧⟦判断|はんだん⟧を⟦無効|むこう⟧とした、⟦非常|ひじょう⟧に⟦異例|いれい⟧かつ法理学上貴重な⟦事例|じれい⟧です。"
+  },
+  {
+   "t": "h2",
+   "text": "1. 背景と事件の経緯",
+   "en": "1. Background and what happened",
+   "text_r": "1. ⟦背景|はいけい⟧と⟦事件|じけん⟧の⟦経緯|けいい⟧"
+  },
+  {
+   "t": "p",
+   "text": "1993年7月末、東京都昭島市に長男が出生しました。同年8月2日、父親（当時30歳）は役所に「悪魔（あくま）」という名前が受理されるかを問い合わせました。市役所の回答は「常用漢字だから可能」とのことでした。",
+   "en": "At the end of July 1993 a boy was born in Akishima. On 2 August his father, then 30, asked the city office whether the name Akuma would be accepted. The office said yes, because the kanji are common-use kanji.",
+   "text_r": "1993年7月末、⟦東京都昭島市|とうきょうとあきしまし⟧に⟦長男|ちょうなん⟧が⟦出生|しゅっしょう⟧しました。⟦同年|どうねん⟧8月2日、⟦父親|ちちおや⟧（⟦当時|とうじ⟧30歳）は⟦役所|やくしょ⟧に「⟦悪魔|あくま⟧」という⟦名前|なまえ⟧が⟦受理|じゅり⟧されるかを⟦問|と⟧い⟦合|あ⟧わせました。⟦市役所|しやくしょ⟧の⟦回答|かいとう⟧は「⟦常用漢字|じょうようかんじ⟧だから⟦可能|かのう⟧」とのことでした。"
+  },
+  {
+   "t": "p",
+   "text": "父親の意図は「目立つ名前にして息子の人生が刺激になれば」というもので、一方、母親は猛反対していたといいます。",
+   "en": "The father wanted a name that stood out and would make his son's life exciting; the mother is said to have been strongly against it.",
+   "text_r": "⟦父親|ちちおや⟧の⟦意図|いと⟧は「⟦目立|めだ⟧つ⟦名前|なまえ⟧にして⟦息子|むすこ⟧の⟦人生|じんせい⟧が⟦刺激|しげき⟧になれば」というもので、⟦一方|いっぽう⟧、⟦母親|ははおや⟧は猛反対していたといいます。"
+  },
+  {
+   "t": "p",
+   "text": "そして8月11日、正式に出生届が提出され、初めは受理。翌8月12日に戸籍欄へ記載されましたが、同日中に法務局八王子支局に問い合わせがされ、「受理自体は可能」との判断。",
+   "en": "On 11 August the birth was registered and at first accepted. On 12 August the name was entered in the register, and the Hachioji branch of the Legal Affairs Bureau, when asked, said acceptance itself was possible.",
+   "text_r": "そして8月11日、⟦正式|せいしき⟧に⟦出生届|しゅっしょうとどけ⟧が⟦提出|ていしゅつ⟧され、⟦初|はじ⟧めは⟦受理|じゅり⟧。翌8月12日に戸籍欄へ⟦記載|きさい⟧されましたが、同日中に⟦法務局|ほうむきょく⟧⟦八王子|はちおうじ⟧⟦支局|しきょく⟧に⟦問|と⟧い⟦合|あ⟧わせがされ、「⟦受理|じゅり⟧⟦自体|じたい⟧は⟦可能|かのう⟧」との⟦判断|はんだん⟧。"
+  },
+  {
+   "t": "p",
+   "text": "しかし午後には「不適切なので名を変更し、未完了扱いとせよ」との指示が市に届きました。こうして戸籍上の「悪魔」記載は朱線で消され、「名未定」と記されました。",
+   "en": "That afternoon, however, the city was told the name was unsuitable, should be changed, and the registration treated as incomplete. Akuma was crossed out in red and replaced with \"name not decided\".",
+   "text_r": "しかし⟦午後|ごご⟧には「⟦不適切|ふてきせつ⟧なので⟦名|な⟧を⟦変更|へんこう⟧し、未完了扱いとせよ」との⟦指示|しじ⟧が⟦市|し⟧に⟦届|とど⟧きました。こうして⟦戸籍上|こせきじょう⟧の「⟦悪魔|あくま⟧」⟦記載|きさい⟧は⟦朱線|しゅせん⟧で⟦消|け⟧され、「名未定」と⟦記|しる⟧されました。"
+  },
+  {
+   "t": "p",
+   "text": "これを受け、父親は出生届を訂正せず裁判所に申し立て、当初は「受理手続きを完成させよ」との判断を勝ち取ります。",
+   "en": "The father refused to correct the form and went to court, and at first won an order to complete the registration.",
+   "text_r": "これを⟦受|う⟧け、⟦父親|ちちおや⟧は⟦出生届|しゅっしょうとどけ⟧を⟦訂正|ていせい⟧せず⟦裁判所|さいばんしょ⟧に⟦申|もう⟧し⟦立|た⟧て、⟦当初|とうしょ⟧は「⟦受理|じゅり⟧⟦手続|てつづ⟧きを⟦完成|かんせい⟧させよ」との⟦判断|はんだん⟧を⟦勝|か⟧ち⟦取|と⟧ります。"
+  },
+  {
+   "t": "h2",
+   "text": "2. 家庭裁判所の判断（平成6年1月31日 東京家裁八王子支部）",
+   "en": "2. The family court's decision (Tokyo Family Court, Hachioji branch, 31 January 1994)",
+   "text_r": "2. ⟦家庭裁判所|かていさいばんしょ⟧の⟦判断|はんだん⟧（⟦平成|へいせい⟧6年1月31日 ⟦東京|とうきょう⟧⟦家裁|かさい⟧⟦八王子|はちおうじ⟧⟦支部|しぶ⟧）"
+  },
+  {
+   "t": "p",
+   "text": "裁判所は、次のように判断しました。",
+   "en": "The court decided as follows:",
+   "text_r": "⟦裁判所|さいばんしょ⟧は、⟦次|つぎ⟧のように⟦判断|はんだん⟧しました。"
+  },
+  {
+   "t": "list",
+   "items": [
+    "第一義的判断：「命名権の濫用」で不受理の可能性あり。「悪魔」は社会通念上、名として不適切であり、子の福祉・人格尊重の観点で命名権の濫用に該当する可能性がある。",
+    "第二義的判断：一度戸籍に記載された名前は無効にできない。市長も受理した以上、単に市役所の指示で抹消するのは法的に無効。ただし、法的な手順（戸籍訂正請求など）を踏まない限り一方的な変更は違法である。",
+    "結論：「市長は受理手続きの完成を行え」。書類上「名未定」であるのは法手続き上不当であるとして、受理を完了することを命じた。"
+   ],
+   "items_en": [
+    "First: the name could be refused as an abuse of the right to name. Akuma is unsuitable by common sense, and may abuse that right from the point of view of the child's welfare and dignity.",
+    "Second: a name already entered in the register cannot simply be cancelled. Once the mayor accepted it, crossing it out on an office instruction was legally invalid; a one-sided change is unlawful without the proper legal steps.",
+    "Conclusion: the mayor must complete the registration, because leaving it as \"name not decided\" was procedurally wrong."
+   ],
+   "ordered": true,
+   "items_r": [
+    "第一義的判断：「⟦命名権|めいめいけん⟧の⟦濫用|らんよう⟧」で不受理の⟦可能性|かのうせい⟧あり。「⟦悪魔|あくま⟧」は社会通念上、⟦名|な⟧として⟦不適切|ふてきせつ⟧であり、子の⟦福祉|ふくし⟧・⟦人格|じんかく⟧⟦尊重|そんちょう⟧の⟦観点|かんてん⟧で⟦命名権|めいめいけん⟧の⟦濫用|らんよう⟧に⟦該当|がいとう⟧する⟦可能性|かのうせい⟧がある。",
+    "第二義的判断：一度戸籍に⟦記載|きさい⟧された⟦名前|なまえ⟧は⟦無効|むこう⟧にできない。⟦市長|しちょう⟧も⟦受理|じゅり⟧した⟦以上|いじょう⟧、⟦単|たん⟧に⟦市役所|しやくしょ⟧の⟦指示|しじ⟧で⟦抹消|まっしょう⟧するのは⟦法的|ほうてき⟧に⟦無効|むこう⟧。ただし、⟦法的|ほうてき⟧な⟦手順|てじゅん⟧（⟦戸籍|こせき⟧⟦訂正|ていせい⟧⟦請求|せいきゅう⟧など）を⟦踏|ふ⟧まない⟦限|かぎ⟧り⟦一方的|いっぽうてき⟧な⟦変更|へんこう⟧は⟦違法|いほう⟧である。",
+    "⟦結論|けつろん⟧：「⟦市長|しちょう⟧は⟦受理|じゅり⟧⟦手続|てつづ⟧きの⟦完成|かんせい⟧を⟦行|おこな⟧え」。書類上「名未定」であるのは法手続き上不当であるとして、⟦受理|じゅり⟧を⟦完了|かんりょう⟧することを⟦命|めい⟧じた。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "裁判所は、行政が命名の内容を判断する権限は否定せず、「不適切な場合には受理拒否や変更指示は許される」としています。",
+   "en": "The court did not deny that the government can judge a name, and said refusing or asking for a change is allowed when a name is unsuitable.",
+   "text_r": "⟦裁判所|さいばんしょ⟧は、⟦行政|ぎょうせい⟧が⟦命名|めいめい⟧の⟦内容|ないよう⟧を⟦判断|はんだん⟧する⟦権限|けんげん⟧は⟦否定|ひてい⟧せず、「⟦不適切|ふてきせつ⟧な⟦場合|ばあい⟧には⟦受理|じゅり⟧⟦拒否|きょひ⟧や⟦変更|へんこう⟧⟦指示|しじ⟧は⟦許|ゆる⟧される」としています。"
+  },
+  {
+   "t": "h2",
+   "text": "3. その後の展開と結末",
+   "en": "3. What happened next",
+   "text_r": "3. その⟦後|あと⟧の⟦展開|てんかい⟧と⟦結末|けつまつ⟧"
+  },
+  {
+   "t": "p",
+   "text": "父親は即時抗告を検討しましたが、その後疲労から申立を取り下げ、最終的には市の指示に従い出生届を訂正し、新たな名前で登録されました。実務上、裁判上の審判はそこで効力を失いました。",
+   "en": "The father considered an immediate appeal, but worn out, he withdrew his case, corrected the form as the city asked, and registered a new name. In practice the court's ruling then lost its effect.",
+   "text_r": "⟦父親|ちちおや⟧は⟦即時|そくじ⟧⟦抗告|こうこく⟧を⟦検討|けんとう⟧しましたが、その後疲労から⟦申立|もうしたて⟧を⟦取|と⟧り⟦下|さ⟧げ、⟦最終的|さいしゅうてき⟧には⟦市|し⟧の⟦指示|しじ⟧に⟦従|したが⟧い⟦出生届|しゅっしょうとどけ⟧を⟦訂正|ていせい⟧し、⟦新|あら⟧たな⟦名前|なまえ⟧で⟦登録|とうろく⟧されました。実務上、裁判上の⟦審判|しんぱん⟧はそこで⟦効力|こうりょく⟧を⟦失|うしな⟧いました。"
+  },
+  {
+   "t": "p",
+   "text": "即時抗告とは、裁判所の決定や命令に対して、一定期間内に不服を申し立てる手続きです。民事訴訟では1週間、刑事訴訟では3日、家事審判や破産法などでは2週間以内と、法律で定められた期間内に申し立てる必要があります。",
+   "en": "An immediate appeal is a way to object to a court decision within a set time: one week in civil cases, three days in criminal cases, and two weeks in family and bankruptcy cases.",
+   "text_r": "⟦即時|そくじ⟧⟦抗告|こうこく⟧とは、⟦裁判所|さいばんしょ⟧の⟦決定|けってい⟧や⟦命令|めいれい⟧に⟦対|たい⟧して、⟦一定|いってい⟧⟦期間内|きかんない⟧に⟦不服|ふふく⟧を⟦申|もう⟧し⟦立|た⟧てる⟦手続|てつづ⟧きです。⟦民事|みんじ⟧⟦訴訟|そしょう⟧では1⟦週間|しゅうかん⟧、⟦刑事|けいじ⟧⟦訴訟|そしょう⟧では3日、⟦家事|かじ⟧⟦審判|しんぱん⟧や⟦破産法|はさんほう⟧などでは2⟦週間|しゅうかん⟧⟦以内|いない⟧と、⟦法律|ほうりつ⟧で⟦定|さだ⟧められた⟦期間内|きかんない⟧に⟦申|もう⟧し⟦立|た⟧てる⟦必要|ひつよう⟧があります。"
+  },
+  {
+   "t": "h2",
+   "text": "4. 判例の法的意義",
+   "en": "4. Why the case matters",
+   "text_r": "4. ⟦判例|はんれい⟧の⟦法的|ほうてき⟧⟦意義|いぎ⟧"
+  },
+  {
+   "t": "list",
+   "items": [
+    "命名の自由（親の命名権）と、その制限の範囲を示した初の例",
+    "一度戸籍に記載された名前は、行政が恣意的に抹消できないという考え方",
+    "社会通念・子の人格尊重（福祉）の観点から命名の制限を認めた点"
+   ],
+   "items_en": [
+    "The first case to show the freedom to name and its limits",
+    "A name already in the register cannot be erased at the government's whim",
+    "It accepted limits on names for the child's dignity and welfare"
+   ],
+   "ordered": false,
+   "items_r": [
+    "⟦命名|めいめい⟧の⟦自由|じゆう⟧（⟦親|おや⟧の⟦命名権|めいめいけん⟧）と、その⟦制限|せいげん⟧の⟦範囲|はんい⟧を⟦示|しめ⟧した⟦初|はつ⟧の⟦例|れい⟧",
+    "一度戸籍に⟦記載|きさい⟧された⟦名前|なまえ⟧は、⟦行政|ぎょうせい⟧が⟦恣意的|しいてき⟧に⟦抹消|まっしょう⟧できないという⟦考|かんが⟧え⟦方|かた⟧",
+    "⟦社会通念|しゃかいつうねん⟧・子の⟦人格|じんかく⟧⟦尊重|そんちょう⟧（⟦福祉|ふくし⟧）の⟦観点|かんてん⟧から⟦命名|めいめい⟧の⟦制限|せいげん⟧を⟦認|みと⟧めた⟦点|てん⟧"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "これらの論点は、その後の「キラキラネーム」や2025年の戸籍法改正にも影響を与えています。",
+   "en": "These points later influenced the debate on kira-kira (flashy) names and the 2025 change to the Family Register Act.",
+   "text_r": "これらの⟦論点|ろんてん⟧は、その⟦後|あと⟧の「キラキラネーム」や2025年の⟦戸籍法|こせきほう⟧⟦改正|かいせい⟧にも⟦影響|えいきょう⟧を⟦与|あた⟧えています。"
+  },
+  {
+   "t": "h2",
+   "text": "5. 現在と今後",
+   "en": "5. Today and tomorrow",
+   "text_r": "5. ⟦現在|げんざい⟧と⟦今後|こんご⟧"
+  },
+  {
+   "t": "h3",
+   "text": "キラキラネームとの関係",
+   "en": "Kira-kira names",
+   "text_r": "キラキラネームとの⟦関係|かんけい⟧"
+  },
+  {
+   "t": "p",
+   "text": "2000年代後半から、独創的な読み仮名や漢字の名前、いわゆる「キラキラネーム」が増加。本件が先例となって「社会常識に照らして不当かどうか」が親の命名を制限する基準とされました。",
+   "en": "From the late 2000s, names with creative readings or kanji, called kira-kira names, became more common. This case set the standard: is the name unreasonable by common sense?",
+   "text_r": "2000年代後半から、⟦独創的|どくそうてき⟧な⟦読|よ⟧み⟦仮名|がな⟧や⟦漢字|かんじ⟧の⟦名前|なまえ⟧、いわゆる「キラキラネーム」が⟦増加|ぞうか⟧。⟦本件|ほんけん⟧が⟦先例|せんれい⟧となって「⟦社会|しゃかい⟧⟦常識|じょうしき⟧に⟦照|て⟧らして⟦不当|ふとう⟧かどうか」が⟦親|おや⟧の⟦命名|めいめい⟧を⟦制限|せいげん⟧する⟦基準|きじゅん⟧とされました。"
+  },
+  {
+   "t": "h3",
+   "text": "2025年の戸籍法改正",
+   "en": "The 2025 Family Register Act change",
+   "text_r": "2025年の⟦戸籍法|こせきほう⟧⟦改正|かいせい⟧"
+  },
+  {
+   "t": "p",
+   "text": "2025年5月から施行された改正戸籍法では、名前の読み仮名も審査対象になります。「一般に認められた読み方」でなければ登録できず、自治体による確認や相談の仕組みが定められました。",
+   "en": "Under the revised Family Register Act in force from May 2025, the reading of a name is also checked. A reading that is not generally accepted cannot be registered, and local offices can check and advise.",
+   "text_r": "2025年5月から⟦施行|しこう⟧された⟦改正|かいせい⟧⟦戸籍法|こせきほう⟧では、⟦名前|なまえ⟧の⟦読|よ⟧み⟦仮名|がな⟧も⟦審査|しんさ⟧⟦対象|たいしょう⟧になります。「⟦一般|いっぱん⟧に⟦認|みと⟧められた⟦読|よ⟧み⟦方|かた⟧」でなければ⟦登録|とうろく⟧できず、⟦自治体|じちたい⟧による⟦確認|かくにん⟧や⟦相談|そうだん⟧の⟦仕組|しく⟧みが⟦定|さだ⟧められました。"
+  },
+  {
+   "t": "h2",
+   "text": "6. 考察：命名の自由と社会の常識",
+   "en": "6. Thinking it over: freedom to name and common sense",
+   "text_r": "6. ⟦考察|こうさつ⟧：⟦命名|めいめい⟧の⟦自由|じゆう⟧と⟦社会|しゃかい⟧の⟦常識|じょうしき⟧"
+  },
+  {
+   "t": "list",
+   "items": [
+    "命名権は親の自由な権利であり、親は深い愛情によって名を授けます。",
+    "しかし、それは無制限ではなく、子どもの人格や福祉を損なう場合には制限され得ます。",
+    "行政や法律は、命名の自由を尊重しつつ、公共の秩序や他人の権利に照らして妥当性を判断します。",
+    "「悪魔ちゃん事件」は、個人の権利と社会の秩序をどう調整するかを考える、大切な試金石となりました。"
+   ],
+   "items_en": [
+    "Naming is a parent's free right, given with deep love.",
+    "But it is not unlimited; it can be restricted if it harms the child's dignity or welfare.",
+    "Government and law respect that freedom while judging whether a name is reasonable for public order and others' rights.",
+    "The Akuma-chan case became an important test of how to balance personal rights and social order."
+   ],
+   "ordered": false,
+   "items_r": [
+    "⟦命名権|めいめいけん⟧は⟦親|おや⟧の⟦自由|じゆう⟧な⟦権利|けんり⟧であり、⟦親|おや⟧は⟦深|ふか⟧い⟦愛情|あいじょう⟧によって⟦名|な⟧を⟦授|さず⟧けます。",
+    "しかし、それは⟦無制限|むせいげん⟧ではなく、⟦子|こ⟧どもの⟦人格|じんかく⟧や⟦福祉|ふくし⟧を⟦損|そこ⟧なう⟦場合|ばあい⟧には⟦制限|せいげん⟧され⟦得|え⟧ます。",
+    "⟦行政|ぎょうせい⟧や⟦法律|ほうりつ⟧は、⟦命名|めいめい⟧の⟦自由|じゆう⟧を⟦尊重|そんちょう⟧しつつ、⟦公共|こうきょう⟧の⟦秩序|ちつじょ⟧や⟦他人|たにん⟧の⟦権利|けんり⟧に⟦照|て⟧らして⟦妥当性|だとうせい⟧を⟦判断|はんだん⟧します。",
+    "「⟦悪魔|あくま⟧ちゃん⟦事件|じけん⟧」は、⟦個人|こじん⟧の⟦権利|けんり⟧と⟦社会|しゃかい⟧の⟦秩序|ちつじょ⟧をどう⟦調整|ちょうせい⟧するかを⟦考|かんが⟧える、⟦大切|たいせつ⟧な⟦試金石|しきんせき⟧となりました。"
+   ]
+  }
+ ],
+ "order": 903
+}

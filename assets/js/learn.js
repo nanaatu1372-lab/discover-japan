@@ -438,8 +438,29 @@
     update();
   }
 
+  /* ---------- Multiple choice (reading questions) ---------- */
+  function initMcq() {
+    Array.prototype.forEach.call(document.querySelectorAll(".mcq"), function (box) {
+      var ans = +box.getAttribute("data-ans"), fb = box.querySelector(".mcq-fb");
+      var btns = box.querySelectorAll(".mcq-opt");
+      Array.prototype.forEach.call(btns, function (b, i) {
+        b.addEventListener("click", function () {
+          if (box.classList.contains("done")) return;
+          if (i + 1 === ans) {
+            b.classList.add("right"); box.classList.add("done");
+            fb.textContent = jaMode() ? "正解！" : "Correct!";
+          } else {
+            b.classList.add("wrong");
+            fb.textContent = jaMode() ? "ざんねん。もう一度どうぞ。" : "Not quite. Try again.";
+          }
+        });
+      });
+    });
+  }
+  function jaMode() { return document.documentElement.getAttribute("lang") === "ja" || document.documentElement.classList.contains("lang-ja"); }
+
   var started = false;
-  function start() { if (started) return; started = true; initLesson(); initIndex(); initPack(); initMatcha(); initThanks(); initKanji(); initProgress(); }
+  function start() { if (started) return; started = true; initLesson(); initIndex(); initPack(); initMatcha(); initThanks(); initKanji(); initProgress(); initMcq(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
   if (canSpeak) speechSynthesis.onvoiceschanged = function () {};
 })();
