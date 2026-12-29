@@ -377,7 +377,6 @@ def matcha_art(n):
         f'<path d="M24 172c4-40 40-62 70-56-2 32-32 58-70 56z" fill="url(#lf{n})" opacity=".8"/>'
         '<path d="M28 168c18-18 38-34 62-48" fill="none" stroke="#e7f1d2" stroke-width="1.4" opacity=".8"/>'
         '</g>'
-        f'<rect x="0" y="0" width="300" height="240" filter="url(#grain{n})" opacity=".5" style="mix-blend-mode:multiply" fill="#fff"/>'
         '</svg>')
 
 
