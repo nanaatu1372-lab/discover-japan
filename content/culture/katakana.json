@@ -37,7 +37,7 @@
   {
    "t": "fig",
    "src": "assets/writing/paper-position.svg",
-   "h": 450,
+   "h": 460,
    "cap": "紙はまっすぐ、体の正面に置きます。反対の手で紙をおさえます。",
    "cap_r": "⟦紙|かみ⟧はまっすぐ、⟦体|からだ⟧の⟦正面|しょうめん⟧に⟦置|お⟧きます。⟦反対|はんたい⟧の⟦手|て⟧で⟦紙|かみ⟧をおさえます。",
    "cap_en": "Japan: the paper sits straight in front of you, and your other hand holds it down.",
@@ -46,19 +46,19 @@
   {
    "t": "fig",
    "src": "assets/writing/posture.svg",
-   "h": 500,
-   "cap": "背すじをのばします。おなかと机の間はグー1つ、目と紙は30cmくらいはなします。",
-   "cap_r": "⟦背|せ⟧すじをのばします。おなかと⟦机|つくえ⟧の⟦間|あいだ⟧はグー1つ、⟦目|め⟧と⟦紙|かみ⟧は30cmくらいはなします。",
-   "cap_en": "Sit up straight. Keep one fist between you and the desk, and about 30 cm between your eyes and the paper.",
+   "h": 530,
+   "cap": "背すじをのばします。おなかと机、背中といすの間はグー1つ。目と紙は30cmくらいはなします。",
+   "cap_r": "⟦背|せ⟧すじをのばします。おなかと⟦机|つくえ⟧、⟦背中|せなか⟧といすの⟦間|あいだ⟧はグー1つ。⟦目|め⟧と⟦紙|かみ⟧は30cmくらいはなします。",
+   "cap_en": "Sit up straight. Leave one fist between your stomach and the desk, and one between your back and the chair. Keep about 30 cm between your eyes and the paper.",
    "alt": "Side view of a student sitting up straight at a desk, about 30 cm from the paper."
   },
   {
    "t": "fig",
    "src": "assets/writing/pencil-grip.svg",
-   "h": 610,
-   "cap": "えんぴつは、おや指・人さし指・中指の3本でやさしく持ちます。",
-   "cap_r": "えんぴつは、おや⟦指|ゆび⟧・⟦人|ひと⟧さし⟦指|ゆび⟧・⟦中指|なかゆび⟧の3⟦本|ほん⟧でやさしく⟦持|も⟧ちます。",
-   "cap_en": "Hold the pencil gently with your thumb, index finger and middle finger, about 3 cm from the tip.",
+   "h": 660,
+   "cap": "人さし指・おや指・中指の3本で持ちます。薬指と小指は、かるくまるめます。",
+   "cap_r": "⟦人|ひと⟧さし⟦指|ゆび⟧・おや⟦指|ゆび⟧・⟦中指|なかゆび⟧の3⟦本|ほん⟧で⟦持|も⟧ちます。⟦薬指|くすりゆび⟧と⟦小指|こゆび⟧は、かるくまるめます。",
+   "cap_en": "Hold the pencil with your index finger, thumb and middle finger. Curl your ring and little fingers lightly.",
    "alt": "How to hold a pencil with the thumb, index and middle fingers."
   },
   {
