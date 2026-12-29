@@ -183,7 +183,7 @@ LEVEL_PAGES = [
 def lesson_card(p, cards, local_photo, item_photo, n):
     ph = card_photo(p, cards, local_photo, item_photo)
     thumb = (f'<img src="{esc(ph["src"])}" alt="{esc(ph["alt"])}" loading="lazy" referrerpolicy="no-referrer">' if ph
-             else f'<span class="ph-art"><b>{esc(p["title_ja"][:2])}</b><span>{esc(p["title_en"])}</span></span>')
+             else f'<span class="ph-art"><b>{esc(p.get("art") or p["title_ja"][:2])}</b><span>{esc(p["title_en"])}</span></span>')
     lv = level(p, cards)
     return (f'<div class="cwrap reveal" data-slug="{esc(p["slug"])}" style="--d:{(n % 3) * 70}ms">'
             f'<a class="card culture-card" href="culture-{esc(p["slug"])}.html"><div class="thumb">{thumb}'
@@ -225,6 +225,25 @@ def build_levels(cards, h):
                    + support_box() + '</div>\n' + h["FOOT"])
         with open(os.path.join(ROOT, f"{slug}.html"), "w", encoding="utf-8") as f:
             f.write("".join(out))
+    # Japanese from zero: the starter lessons, all on this site
+    ps = sorted([p for p in allp if (p.get("home") or {}).get("href") == "japanese-0-class.html"], key=lambda p: p.get("order", 999))
+    out = [h["head"]("Japanese from zero: hiragana, katakana, numbers, time and verbs | 0からの日本語",
+                     "Learn Japanese from zero: hiragana and katakana charts with audio, pronunciation, basic grammar, numbers, dates, colours, position words, time and verbs, with quizzes. ひらがな・カタカナから始める日本語。")]
+    out.append('<header class="lx-hero wrap level-hero zero-hero"><div class="lx-head">'
+               f'<p class="eyebrow">{B("Learn Japanese · Start here · JLPT N5", "日本語を学ぶ · ここから · JLPT N5")}</p>'
+               f'<h1 class="lx-title">{B("Japanese from zero", "0からの日本語")}</h1>'
+               f'<p class="lx-sub" lang="ja"><span data-lang="en">0からの日本語</span><span data-lang="ja">Japanese from zero</span></p>'
+               f'<p class="lead">{B("Start with the letters, then the words you need every day. Every page has audio, furigana, English, flashcards and a quick quiz.", "まず文字、それから毎日使うことば。どのページにも音声・ふりがな・英語訳・フラッシュカード・小テストがあります。")}</p>'
+               f'<ul class="lx-meta"><li><b>{len(ps)}</b> {B("lessons", "レッスン")}</li><li><b>N5</b> {B("level", "レベル")}</li><li><b>0</b> {B("experience needed", "経験なしでOK")}</li></ul>'
+               f'<div class="lesson-tools"><button type="button" class="tool like" data-like="japanese-0-class" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> {B("Like", "いいね")} <span class="like-n" hidden></span></button></div>'
+               '</div><div class="zero-art" aria-hidden="true"><span>あ</span><span>ア</span><span>日</span></div></header>\n<div class="wrap level-body">'
+               f'<nav class="level-switch" aria-label="Levels"><a class="pill on" href="japanese-0-class.html" aria-current="page">{B("From zero", "0から")}</a>'
+               + "".join(f'<a class="pill" href="{s2}.html">{B(t2[0], t2[1])}</a>' for s2, _, t2, _, _ in LEVEL_PAGES) + '</nav>'
+               '<div class="bento culture-bento level-bento">'
+               + "".join(lesson_card(p, cards, h["local_photo"], h["item_photo"], n) for n, p in enumerate(ps))
+               + '</div>' + support_box() + '</div>\n' + h["FOOT"])
+    with open(os.path.join(ROOT, "japanese-0-class.html"), "w", encoding="utf-8") as f:
+        f.write("".join(out))
     return len(LEVEL_PAGES)
 
 
@@ -357,6 +376,10 @@ def page_html(p, cards, prev, nxt, h):
                 ens = b.get("rows_en") or [[""] * len(r) for r in rows]
                 body = "".join("<tr>" + "".join(f"<td>{_rich(c)}" + (f'<span class="tr" lang="en">{esc(e)}</span>' if e else "") + "</td>" for c, e in zip(r, er)) + "</tr>" for r, er in zip(rows, ens))
                 out.append(f'<div class="table-wrap"><table>{body}</table></div>\n')
+        elif t == "kana":
+            out.append('<div class="kana-grid" lang="ja">' + "".join(
+                '<div class="kana-row">' + "".join(f'<button type="button" class="kana" data-say="{esc(k)}"><b>{esc(k)}</b><span>{esc(r)}</span></button>' for k, r in row) + '</div>'
+                for row in b["rows"]) + '</div>\n')
         elif t == "qa":
             out.append(f'<div class="qa"><p class="q" lang="ja">{_rich(b.get("q_r") or b["q"])}</p>'
                        f'<details><summary>{B("Answer", "答え")}</summary><p class="a" lang="ja">{_rich(b.get("a_r") or b["a"])}</p></details></div>\n')

@@ -517,8 +517,18 @@
     }).catch(function () {});
   }
 
+  /* ---------- Kana chart: tap a letter to hear it ---------- */
+  function initKana() {
+    document.addEventListener("click", function (e) {
+      var k = e.target.closest && e.target.closest(".kana");
+      if (!k) return;
+      speak(k.getAttribute("data-say"), 0.8);
+      k.classList.add("said"); setTimeout(function () { k.classList.remove("said"); }, 500);
+    });
+  }
+
   var started = false;
-  function start() { if (started) return; started = true; initLesson(); initIndex(); initPack(); initMatcha(); initThanks(); initKanji(); initProgress(); initMcq(); initLikes(); }
+  function start() { if (started) return; started = true; initLesson(); initIndex(); initPack(); initMatcha(); initThanks(); initKanji(); initProgress(); initMcq(); initLikes(); initKana(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
   if (canSpeak) speechSynthesis.onvoiceschanged = function () {};
 })();

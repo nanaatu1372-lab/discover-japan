@@ -1,0 +1,121 @@
+{
+ "slug": "basic-grammar",
+ "notion_id": "starter-basic-grammar",
+ "home": {
+  "href": "japanese-0-class.html",
+  "en": "Japanese from zero",
+  "ja": "0からの日本語"
+ },
+ "level": "N5",
+ "art": "は",
+ "order": 4,
+ "title_en": "Basic Japanese grammar",
+ "title_ja": "はじめての文法",
+ "excerpt_en": "A is B, questions with か, の, and verbs with ます.",
+ "excerpt_ja": "「AはBです」「〜か」「の」「〜ます」。最初に使う文の形です。",
+ "seo_en": "Basic Japanese grammar for beginners: wa and desu, questions with ka, the particle no, and polite verbs with masu, with examples and a quiz.",
+ "seo_ja": "はじめての日本語文法。「は・です」「か」「の」「ます」を例文と小テストで。",
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "AはBです",
+   "en": "A wa B desu: A is B"
+  },
+  {
+   "t": "line",
+   "ja": "わたしは学生です。",
+   "en": "I am a student.",
+   "romaji": "Watashi wa gakusei desu.",
+   "ja_r": "わたしは⟦学生|がくせい⟧です。"
+  },
+  {
+   "t": "line",
+   "ja": "これはほんです。",
+   "en": "This is a book.",
+   "romaji": "Kore wa hon desu.",
+   "ja_r": "これはほんです。"
+  },
+  {
+   "t": "h2",
+   "text": "AはBじゃありません",
+   "en": "A is not B"
+  },
+  {
+   "t": "line",
+   "ja": "わたしは先生じゃありません。",
+   "en": "I am not a teacher.",
+   "romaji": "Watashi wa sensei ja arimasen.",
+   "ja_r": "わたしは⟦先生|せんせい⟧じゃありません。"
+  },
+  {
+   "t": "h2",
+   "text": "〜か（しつもん）",
+   "en": "Questions with ka"
+  },
+  {
+   "t": "p",
+   "text": "文のおわりに「か」をつけると、しつもんになります。",
+   "en": "Add か at the end of a sentence to make a question.",
+   "text_r": "⟦文|ぶん⟧のおわりに「か」をつけると、しつもんになります。"
+  },
+  {
+   "t": "line",
+   "ja": "学生ですか。",
+   "en": "Are you a student?",
+   "romaji": "Gakusei desu ka.",
+   "ja_r": "⟦学生|がくせい⟧ですか。"
+  },
+  {
+   "t": "line",
+   "ja": "はい、そうです。",
+   "en": "Yes, I am.",
+   "romaji": "Hai, sō desu.",
+   "ja_r": "はい、そうです。"
+  },
+  {
+   "t": "h2",
+   "text": "AのB",
+   "en": "A no B: A's B"
+  },
+  {
+   "t": "line",
+   "ja": "わたしのかばんです。",
+   "en": "It is my bag.",
+   "romaji": "Watashi no kaban desu.",
+   "ja_r": "わたしのかばんです。"
+  },
+  {
+   "t": "line",
+   "ja": "日本の車です。",
+   "en": "It is a Japanese car.",
+   "romaji": "Nihon no kuruma desu.",
+   "ja_r": "⟦日本|にほん⟧の⟦車|くるま⟧です。"
+  },
+  {
+   "t": "h2",
+   "text": "〜ます（どうし）",
+   "en": "Polite verbs with masu"
+  },
+  {
+   "t": "line",
+   "ja": "コーヒーをのみます。",
+   "en": "I drink coffee.",
+   "romaji": "Kōhī o nomimasu.",
+   "ja_r": "コーヒーをのみます。"
+  },
+  {
+   "t": "line",
+   "ja": "あした、学校へいきます。",
+   "en": "I will go to school tomorrow.",
+   "romaji": "Ashita, gakkō e ikimasu.",
+   "ja_r": "あした、⟦学校|がっこう⟧へいきます。"
+  },
+  {
+   "t": "line",
+   "ja": "テレビをみません。",
+   "en": "I don't watch TV.",
+   "romaji": "Terebi o mimasen.",
+   "ja_r": "テレビをみません。"
+  }
+ ]
+}

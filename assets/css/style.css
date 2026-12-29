@@ -985,3 +985,18 @@ article.culture .mcq .print-ans { display: none; }
 .culture-card .like-pill b { color: #111; }
 @media (prefers-reduced-motion: reduce) { .tool.like.pop .heart { animation: none; } }
 .culture-card .like-pill[hidden] { display: none; }
+
+/* ---------- Kana chart and the from-zero hub ---------- */
+.kana-grid { display: grid; gap: 8px; margin: 14px 0 28px; }
+.kana-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+.kana { font: inherit; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 4px 10px; background: #faf8f5; border: 1.5px solid transparent; border-radius: 14px; cursor: pointer; transition: border-color .15s, background .15s, transform .15s; }
+.kana b { font-size: clamp(26px, 4vw, 38px); line-height: 1.1; font-weight: 700; }
+.kana span { font-size: 13px; color: #777; }
+.kana:hover { border-color: #111; }
+.kana.said { background: #bc002d; color: #fff; transform: scale(1.04); }
+.kana.said span { color: #fff; }
+.zero-art { display: flex; gap: 14px; align-items: flex-end; justify-content: flex-start; font-weight: 800; line-height: .9; }
+.zero-art span { font-size: clamp(90px, 14vw, 200px); }
+.zero-art span:nth-child(2) { color: #bc002d; }
+.zero-hero .lesson-tools { margin-top: 18px; }
+@media print { .kana { background: none; border: 1px solid #ccc; } }

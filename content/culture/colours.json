@@ -1,0 +1,120 @@
+{
+ "slug": "colours",
+ "notion_id": "starter-colours",
+ "home": {
+  "href": "japanese-0-class.html",
+  "en": "Japanese from zero",
+  "ja": "0からの日本語"
+ },
+ "level": "N5",
+ "art": "色",
+ "order": 7,
+ "title_en": "Colours in Japanese",
+ "title_ja": "色",
+ "excerpt_en": "Colour words, and how to say a red apple or the car is blue.",
+ "excerpt_ja": "色のことばと、「赤いりんご」「車は青いです」の言い方。",
+ "seo_en": "Colours in Japanese: aka, ao, shiro, kuro, kiiro, midori, with how to use them before a noun, with audio, flashcards and a quiz.",
+ "seo_ja": "色の日本語（あか・あお・しろ・くろ・きいろ・みどり）と使い方を音声と小テストで。",
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "色のことば",
+   "en": "Colour words",
+   "text_r": "⟦色|いろ⟧のことば"
+  },
+  {
+   "t": "line",
+   "ja": "赤（あか）",
+   "en": "red",
+   "ja_r": "⟦赤|あか⟧"
+  },
+  {
+   "t": "line",
+   "ja": "青（あお）",
+   "en": "blue",
+   "ja_r": "⟦青|あお⟧"
+  },
+  {
+   "t": "line",
+   "ja": "白（しろ）",
+   "en": "white",
+   "ja_r": "⟦白|しろ⟧"
+  },
+  {
+   "t": "line",
+   "ja": "黒（くろ）",
+   "en": "black",
+   "ja_r": "⟦黒|くろ⟧"
+  },
+  {
+   "t": "line",
+   "ja": "黄色（きいろ）",
+   "en": "yellow",
+   "ja_r": "⟦黄色|きいろ⟧"
+  },
+  {
+   "t": "line",
+   "ja": "緑（みどり）",
+   "en": "green",
+   "ja_r": "⟦緑|みどり⟧"
+  },
+  {
+   "t": "line",
+   "ja": "ピンク",
+   "en": "pink",
+   "ja_r": "ピンク"
+  },
+  {
+   "t": "line",
+   "ja": "むらさき",
+   "en": "purple",
+   "ja_r": "むらさき"
+  },
+  {
+   "t": "h2",
+   "text": "使い方",
+   "en": "How to use them",
+   "text_r": "⟦使|つか⟧い⟦方|かた⟧"
+  },
+  {
+   "t": "p",
+   "text": "「赤い」「青い」「白い」「黒い」は、名詞の前にそのまま置けます。",
+   "en": "Akai, aoi, shiroi and kuroi go straight before a noun.",
+   "text_r": "「⟦赤|あか⟧い」「⟦青|あお⟧い」「⟦白|しろ⟧い」「⟦黒|くろ⟧い」は、⟦名詞|めいし⟧の前にそのまま⟦置|お⟧けます。"
+  },
+  {
+   "t": "line",
+   "ja": "赤いりんご",
+   "en": "a red apple",
+   "romaji": "akai ringo",
+   "ja_r": "⟦赤|あか⟧いりんご"
+  },
+  {
+   "t": "line",
+   "ja": "白いねこ",
+   "en": "a white cat",
+   "romaji": "shiroi neko",
+   "ja_r": "⟦白|しろ⟧いねこ"
+  },
+  {
+   "t": "line",
+   "ja": "車は青いです。",
+   "en": "The car is blue.",
+   "romaji": "Kuruma wa aoi desu.",
+   "ja_r": "⟦車|くるま⟧は⟦青|あお⟧いです。"
+  },
+  {
+   "t": "p",
+   "text": "「緑」や「ピンク」は「の」をつけます。",
+   "en": "With midori and pinku, add no.",
+   "text_r": "「⟦緑|みどり⟧」や「ピンク」は「の」をつけます。"
+  },
+  {
+   "t": "line",
+   "ja": "緑のシャツ",
+   "en": "a green shirt",
+   "romaji": "midori no shatsu",
+   "ja_r": "⟦緑|みどり⟧のシャツ"
+  }
+ ]
+}

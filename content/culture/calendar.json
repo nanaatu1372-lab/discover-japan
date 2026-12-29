@@ -1,0 +1,177 @@
+{
+ "slug": "calendar",
+ "notion_id": "starter-calendar",
+ "home": {
+  "href": "japanese-0-class.html",
+  "en": "Japanese from zero",
+  "ja": "0からの日本語"
+ },
+ "level": "N5",
+ "art": "月",
+ "order": 6,
+ "title_en": "Days and months in Japanese",
+ "title_ja": "カレンダー",
+ "excerpt_en": "Days of the week, months, and the special readings for dates.",
+ "excerpt_ja": "曜日・月の名前と、日付の特別な読み方。",
+ "seo_en": "Days of the week and months in Japanese: getsuyobi, ichigatsu, and dates like tsuitachi and futsuka, with audio, flashcards and a quiz.",
+ "seo_ja": "曜日・月・日付（ついたち・ふつか）の言い方を音声と小テストで。",
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "曜日",
+   "en": "Days of the week",
+   "text_r": "⟦曜日|ようび⟧"
+  },
+  {
+   "t": "line",
+   "ja": "月曜日（げつようび）",
+   "en": "Monday",
+   "ja_r": "⟦月曜日|げつようび⟧"
+  },
+  {
+   "t": "line",
+   "ja": "火曜日（かようび）",
+   "en": "Tuesday",
+   "ja_r": "⟦火曜日|かようび⟧"
+  },
+  {
+   "t": "line",
+   "ja": "水曜日（すいようび）",
+   "en": "Wednesday",
+   "ja_r": "⟦水曜日|すいようび⟧"
+  },
+  {
+   "t": "line",
+   "ja": "木曜日（もくようび）",
+   "en": "Thursday",
+   "ja_r": "⟦木曜日|もくようび⟧"
+  },
+  {
+   "t": "line",
+   "ja": "金曜日（きんようび）",
+   "en": "Friday",
+   "ja_r": "⟦金曜日|きんようび⟧"
+  },
+  {
+   "t": "line",
+   "ja": "土曜日（どようび）",
+   "en": "Saturday",
+   "ja_r": "⟦土曜日|どようび⟧"
+  },
+  {
+   "t": "line",
+   "ja": "日曜日（にちようび）",
+   "en": "Sunday",
+   "ja_r": "⟦日曜日|にちようび⟧"
+  },
+  {
+   "t": "h2",
+   "text": "月",
+   "en": "Months",
+   "text_r": "月"
+  },
+  {
+   "t": "p",
+   "text": "月は「数字＋月（がつ）」です。4月は「しがつ」、7月は「しちがつ」、9月は「くがつ」と読みます。",
+   "en": "Months are a number plus gatsu. April is shigatsu, July shichigatsu and September kugatsu.",
+   "text_r": "月は「⟦数字|すうじ⟧＋⟦月|がつ⟧」です。4月は「しがつ」、7月は「しちがつ」、9月は「くがつ」と⟦読|よ⟧みます。"
+  },
+  {
+   "t": "line",
+   "ja": "一月（いちがつ）",
+   "en": "January",
+   "ja_r": "⟦一月|いちがつ⟧"
+  },
+  {
+   "t": "line",
+   "ja": "四月（しがつ）",
+   "en": "April",
+   "ja_r": "⟦四月|しがつ⟧"
+  },
+  {
+   "t": "line",
+   "ja": "七月（しちがつ）",
+   "en": "July",
+   "ja_r": "⟦七月|しちがつ⟧"
+  },
+  {
+   "t": "line",
+   "ja": "九月（くがつ）",
+   "en": "September",
+   "ja_r": "⟦九月|くがつ⟧"
+  },
+  {
+   "t": "line",
+   "ja": "十二月（じゅうにがつ）",
+   "en": "December",
+   "ja_r": "⟦十二月|じゅうにがつ⟧"
+  },
+  {
+   "t": "h2",
+   "text": "日付",
+   "en": "Dates",
+   "text_r": "⟦日付|ひづけ⟧"
+  },
+  {
+   "t": "p",
+   "text": "1日から10日までは、とくべつな読み方をします。",
+   "en": "Dates from the 1st to the 10th have special readings.",
+   "text_r": "1日から10日までは、とくべつな⟦読|よ⟧み⟦方|かた⟧をします。"
+  },
+  {
+   "t": "line",
+   "ja": "一日（ついたち）",
+   "en": "the 1st",
+   "ja_r": "⟦一日|ついたち⟧"
+  },
+  {
+   "t": "line",
+   "ja": "二日（ふつか）",
+   "en": "the 2nd",
+   "ja_r": "⟦二日|ふつか⟧"
+  },
+  {
+   "t": "line",
+   "ja": "三日（みっか）",
+   "en": "the 3rd",
+   "ja_r": "⟦三日|みっか⟧"
+  },
+  {
+   "t": "line",
+   "ja": "四日（よっか）",
+   "en": "the 4th",
+   "ja_r": "⟦四日|よっか⟧"
+  },
+  {
+   "t": "line",
+   "ja": "五日（いつか）",
+   "en": "the 5th",
+   "ja_r": "⟦五日|いつか⟧"
+  },
+  {
+   "t": "line",
+   "ja": "八日（ようか）",
+   "en": "the 8th",
+   "ja_r": "⟦八日|ようか⟧"
+  },
+  {
+   "t": "line",
+   "ja": "十日（とおか）",
+   "en": "the 10th",
+   "ja_r": "⟦十日|とおか⟧"
+  },
+  {
+   "t": "line",
+   "ja": "二十日（はつか）",
+   "en": "the 20th",
+   "ja_r": "⟦二十日|はつか⟧"
+  },
+  {
+   "t": "line",
+   "ja": "きょうは五月五日です。",
+   "en": "Today is the 5th of May.",
+   "romaji": "Kyō wa gogatsu itsuka desu.",
+   "ja_r": "きょうは五月五日です。"
+  }
+ ]
+}

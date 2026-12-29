@@ -1,0 +1,144 @@
+{
+ "slug": "pronunciation",
+ "notion_id": "starter-pronunciation",
+ "home": {
+  "href": "japanese-0-class.html",
+  "en": "Japanese from zero",
+  "ja": "0からの日本語"
+ },
+ "level": "N5",
+ "art": "ー",
+ "order": 3,
+ "title_en": "Japanese pronunciation",
+ "title_ja": "発音",
+ "excerpt_en": "Long vowels, small っ, ん and ゃゅょ: the sounds that change meaning.",
+ "excerpt_ja": "のばす音、小さい「っ」、「ん」、「ゃゅょ」。意味が変わる大事な音です。",
+ "seo_en": "Japanese pronunciation for beginners: long vowels, small tsu (double consonants), n, and combined sounds kya, shu, cho, with audio.",
+ "seo_ja": "日本語の発音の基本。長音・促音（っ）・撥音（ん）・拗音（ゃゅょ）を音声つきで練習。",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "日本語の音は、ひとつひとつ同じ長さで言います。長さがちがうと、意味もかわります。",
+   "en": "Each Japanese sound takes the same length of time. A longer or shorter sound can change the meaning.",
+   "text_r": "⟦日本語|にほんご⟧の⟦音|おと⟧は、ひとつひとつ⟦同|おな⟧じ⟦長|なが⟧さで⟦言|い⟧います。⟦長|なが⟧さがちがうと、⟦意味|いみ⟧もかわります。"
+  },
+  {
+   "t": "h2",
+   "text": "のばす音（長音）",
+   "en": "Long vowels",
+   "text_r": "のばす⟦音|おと⟧（⟦長音|ちょうおん⟧）"
+  },
+  {
+   "t": "line",
+   "ja": "おばさん / おばあさん",
+   "en": "aunt / grandmother",
+   "romaji": "obasan / obāsan",
+   "ja_r": "おばさん / おばあさん"
+  },
+  {
+   "t": "line",
+   "ja": "おじさん / おじいさん",
+   "en": "uncle / grandfather",
+   "romaji": "ojisan / ojīsan",
+   "ja_r": "おじさん / おじいさん"
+  },
+  {
+   "t": "line",
+   "ja": "ゆき / ゆうき",
+   "en": "snow / courage",
+   "romaji": "yuki / yūki",
+   "ja_r": "ゆき / ゆうき"
+  },
+  {
+   "t": "h2",
+   "text": "小さい「っ」（促音）",
+   "en": "Small tsu: a short pause",
+   "text_r": "⟦小|ちい⟧さい「っ」（⟦促音|そくおん⟧）"
+  },
+  {
+   "t": "p",
+   "text": "小さい「っ」は、つぎの音の前で一回とまる合図です。",
+   "en": "A small っ means a short stop before the next sound.",
+   "text_r": "⟦小|ちい⟧さい「っ」は、つぎの⟦音|おと⟧の前で⟦一回|いちかい⟧とまる⟦合図|あいず⟧です。"
+  },
+  {
+   "t": "line",
+   "ja": "きて / きって",
+   "en": "come / stamp",
+   "romaji": "kite / kitte",
+   "ja_r": "きて / きって"
+  },
+  {
+   "t": "line",
+   "ja": "おと / おっと",
+   "en": "sound / husband",
+   "romaji": "oto / otto",
+   "ja_r": "おと / おっと"
+  },
+  {
+   "t": "line",
+   "ja": "かた / かった",
+   "en": "shoulder / bought",
+   "romaji": "kata / katta",
+   "ja_r": "かた / かった"
+  },
+  {
+   "t": "h2",
+   "text": "「ん」（撥音）",
+   "en": "The sound n",
+   "text_r": "「ん」（⟦撥音|はつおん⟧）"
+  },
+  {
+   "t": "line",
+   "ja": "ほん",
+   "en": "book",
+   "romaji": "hon",
+   "ja_r": "ほん"
+  },
+  {
+   "t": "line",
+   "ja": "にほん",
+   "en": "Japan",
+   "romaji": "nihon",
+   "ja_r": "にほん"
+  },
+  {
+   "t": "line",
+   "ja": "せんせい",
+   "en": "teacher",
+   "romaji": "sensei",
+   "ja_r": "せんせい"
+  },
+  {
+   "t": "h2",
+   "text": "「ゃ・ゅ・ょ」（拗音）",
+   "en": "Combined sounds with small ya, yu, yo",
+   "text_r": "「ゃ・ゅ・ょ」（⟦拗音|ようおん⟧）"
+  },
+  {
+   "t": "line",
+   "ja": "きゃ きゅ きょ",
+   "en": "kya kyu kyo",
+   "ja_r": "きゃ きゅ きょ"
+  },
+  {
+   "t": "line",
+   "ja": "しゃ しゅ しょ",
+   "en": "sha shu sho",
+   "ja_r": "しゃ しゅ しょ"
+  },
+  {
+   "t": "line",
+   "ja": "ちゃ ちゅ ちょ",
+   "en": "cha chu cho",
+   "ja_r": "ちゃ ちゅ ちょ"
+  },
+  {
+   "t": "line",
+   "ja": "びょういん / びよういん",
+   "en": "hospital / hair salon",
+   "romaji": "byōin / biyōin",
+   "ja_r": "びょういん / びよういん"
+  }
+ ]
+}

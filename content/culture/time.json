@@ -1,0 +1,118 @@
+{
+ "slug": "time",
+ "notion_id": "starter-time",
+ "home": {
+  "href": "japanese-0-class.html",
+  "en": "Japanese from zero",
+  "ja": "0からの日本語"
+ },
+ "level": "N5",
+ "art": "時",
+ "order": 9,
+ "title_en": "Telling the time in Japanese",
+ "title_ja": "時間",
+ "excerpt_en": "o'clock, minutes, half past, a.m. and p.m.",
+ "excerpt_ja": "〜時・〜分・半・午前と午後。",
+ "seo_en": "Telling the time in Japanese: ji, fun and pun, han, gozen and gogo, with the special readings for 4, 7 and 9 o'clock, with audio and quiz.",
+ "seo_ja": "時間の言い方（〜時・〜分・半・午前・午後）と、4時・7時・9時の読み方を音声と小テストで。",
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "〜時",
+   "en": "o'clock",
+   "text_r": "〜時"
+  },
+  {
+   "t": "line",
+   "ja": "一時（いちじ）",
+   "en": "1 o'clock",
+   "ja_r": "⟦一時|いちじ⟧"
+  },
+  {
+   "t": "line",
+   "ja": "四時（よじ）",
+   "en": "4 o'clock",
+   "ja_r": "⟦四時|よじ⟧"
+  },
+  {
+   "t": "line",
+   "ja": "七時（しちじ）",
+   "en": "7 o'clock",
+   "ja_r": "⟦七時|しちじ⟧"
+  },
+  {
+   "t": "line",
+   "ja": "九時（くじ）",
+   "en": "9 o'clock",
+   "ja_r": "⟦九時|くじ⟧"
+  },
+  {
+   "t": "h2",
+   "text": "〜分",
+   "en": "Minutes",
+   "text_r": "〜分"
+  },
+  {
+   "t": "p",
+   "text": "「分」は「ふん」か「ぷん」と読みます。",
+   "en": "分 is read fun or pun.",
+   "text_r": "「分」は「ふん」か「ぷん」と⟦読|よ⟧みます。"
+  },
+  {
+   "t": "line",
+   "ja": "五分（ごふん）",
+   "en": "5 minutes",
+   "ja_r": "⟦五分|ごふん⟧"
+  },
+  {
+   "t": "line",
+   "ja": "十分（じゅっぷん）",
+   "en": "10 minutes",
+   "ja_r": "⟦十分|じゅっぷん⟧"
+  },
+  {
+   "t": "line",
+   "ja": "三十分（さんじゅっぷん）",
+   "en": "30 minutes",
+   "ja_r": "⟦三十分|さんじゅっぷん⟧"
+  },
+  {
+   "t": "h2",
+   "text": "半・午前・午後",
+   "en": "Half past, a.m. and p.m.",
+   "text_r": "⟦半|はん⟧・⟦午前|ごぜん⟧・⟦午後|ごご⟧"
+  },
+  {
+   "t": "line",
+   "ja": "三時半（さんじはん）",
+   "en": "half past three",
+   "ja_r": "⟦三時半|さんじはん⟧"
+  },
+  {
+   "t": "line",
+   "ja": "午前八時（ごぜんはちじ）",
+   "en": "8 a.m.",
+   "ja_r": "⟦午前八時|ごぜんはちじ⟧"
+  },
+  {
+   "t": "line",
+   "ja": "午後六時（ごごろくじ）",
+   "en": "6 p.m.",
+   "ja_r": "⟦午後六時|ごごろくじ⟧"
+  },
+  {
+   "t": "line",
+   "ja": "いま、何時ですか。",
+   "en": "What time is it now?",
+   "romaji": "Ima, nanji desu ka.",
+   "ja_r": "いま、⟦何時|なんどき⟧ですか。"
+  },
+  {
+   "t": "line",
+   "ja": "十時十五分です。",
+   "en": "It's 10:15.",
+   "romaji": "Jūji jūgofun desu.",
+   "ja_r": "十時十五分です。"
+  }
+ ]
+}

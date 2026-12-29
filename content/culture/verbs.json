@@ -1,0 +1,126 @@
+{
+ "slug": "verbs",
+ "notion_id": "starter-verbs",
+ "home": {
+  "href": "japanese-0-class.html",
+  "en": "Japanese from zero",
+  "ja": "0からの日本語"
+ },
+ "level": "N5",
+ "art": "う",
+ "order": 10,
+ "title_en": "Japanese verbs",
+ "title_ja": "動詞",
+ "excerpt_en": "The three verb groups and the polite ます form.",
+ "excerpt_ja": "動詞の3つのグループと、ていねいな「ます形」。",
+ "seo_en": "Japanese verbs for beginners: the three verb groups (u-verbs, ru-verbs, suru and kuru) and the polite masu form, with examples, audio and a quiz.",
+ "seo_ja": "日本語の動詞の3グループ（う動詞・る動詞・する／くる）とます形を例文と小テストで。",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "日本語の動詞は、3つのグループに分けられます。",
+   "en": "Japanese verbs fall into three groups.",
+   "text_r": "⟦日本語|にほんご⟧の⟦動詞|どうし⟧は、3つのグループに⟦分|わ⟧けられます。"
+  },
+  {
+   "t": "h2",
+   "text": "グループ1（う動詞）",
+   "en": "Group 1 (u-verbs)",
+   "text_r": "グループ1（う⟦動詞|どうし⟧）"
+  },
+  {
+   "t": "line",
+   "ja": "のむ → のみます",
+   "en": "drink",
+   "romaji": "nomu → nomimasu",
+   "ja_r": "のむ → のみます"
+  },
+  {
+   "t": "line",
+   "ja": "いく → いきます",
+   "en": "go",
+   "romaji": "iku → ikimasu",
+   "ja_r": "いく → いきます"
+  },
+  {
+   "t": "line",
+   "ja": "かう → かいます",
+   "en": "buy",
+   "romaji": "kau → kaimasu",
+   "ja_r": "かう → かいます"
+  },
+  {
+   "t": "h2",
+   "text": "グループ2（る動詞）",
+   "en": "Group 2 (ru-verbs)",
+   "text_r": "グループ2（る⟦動詞|どうし⟧）"
+  },
+  {
+   "t": "line",
+   "ja": "たべる → たべます",
+   "en": "eat",
+   "romaji": "taberu → tabemasu",
+   "ja_r": "たべる → たべます"
+  },
+  {
+   "t": "line",
+   "ja": "みる → みます",
+   "en": "see, watch",
+   "romaji": "miru → mimasu",
+   "ja_r": "みる → みます"
+  },
+  {
+   "t": "line",
+   "ja": "おきる → おきます",
+   "en": "get up",
+   "romaji": "okiru → okimasu",
+   "ja_r": "おきる → おきます"
+  },
+  {
+   "t": "h2",
+   "text": "グループ3",
+   "en": "Group 3"
+  },
+  {
+   "t": "line",
+   "ja": "する → します",
+   "en": "do",
+   "romaji": "suru → shimasu",
+   "ja_r": "する → します"
+  },
+  {
+   "t": "line",
+   "ja": "くる → きます",
+   "en": "come",
+   "romaji": "kuru → kimasu",
+   "ja_r": "くる → きます"
+  },
+  {
+   "t": "h2",
+   "text": "文で使う",
+   "en": "In sentences",
+   "text_r": "⟦文|ぶん⟧で⟦使|つか⟧う"
+  },
+  {
+   "t": "line",
+   "ja": "毎朝、パンをたべます。",
+   "en": "I eat bread every morning.",
+   "romaji": "Maiasa, pan o tabemasu.",
+   "ja_r": "⟦毎朝|まいあさ⟧、パンをたべます。"
+  },
+  {
+   "t": "line",
+   "ja": "土曜日に買い物をします。",
+   "en": "I go shopping on Saturday.",
+   "romaji": "Doyōbi ni kaimono o shimasu.",
+   "ja_r": "⟦土曜日|どようび⟧に⟦買|か⟧い⟦物|もの⟧をします。"
+  },
+  {
+   "t": "line",
+   "ja": "きのう、映画をみました。",
+   "en": "I watched a film yesterday.",
+   "romaji": "Kinō, eiga o mimashita.",
+   "ja_r": "きのう、⟦映画|えいが⟧をみました。"
+  }
+ ]
+}

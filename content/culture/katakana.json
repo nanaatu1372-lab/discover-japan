@@ -1,0 +1,505 @@
+{
+ "slug": "katakana",
+ "notion_id": "starter-katakana",
+ "home": {
+  "href": "japanese-0-class.html",
+  "en": "Japanese from zero",
+  "ja": "0からの日本語"
+ },
+ "level": "N5",
+ "art": "ア",
+ "order": 2,
+ "title_en": "Katakana chart",
+ "title_ja": "カタカナ",
+ "excerpt_en": "All 46 katakana with romaji. Tap a letter to hear it.",
+ "excerpt_ja": "カタカナ46字とローマ字。文字を押すと音が聞けます。",
+ "seo_en": "Katakana chart with romaji and audio: learn all 46 Japanese katakana used for foreign words, with flashcards and a quiz.",
+ "seo_ja": "カタカナ表（ローマ字・音声つき）。外来語に使うカタカナ46字をフラッシュカードと小テストで覚えよう。",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "カタカナは、コーヒー、テレビのように、外国から来たことばに使います。",
+   "en": "Katakana is used for words from other languages, such as コーヒー (coffee) and テレビ (TV).",
+   "text_r": "カタカナは、コーヒー、テレビのように、⟦外国|がいこく⟧から⟦来|き⟧たことばに⟦使|つか⟧います。"
+  },
+  {
+   "t": "h2",
+   "text": "カタカナ表",
+   "en": "The katakana chart",
+   "text_r": "カタカナ⟦表|ひょう⟧"
+  },
+  {
+   "t": "kana",
+   "rows": [
+    [
+     [
+      "ア",
+      "a"
+     ],
+     [
+      "イ",
+      "i"
+     ],
+     [
+      "ウ",
+      "u"
+     ],
+     [
+      "エ",
+      "e"
+     ],
+     [
+      "オ",
+      "o"
+     ]
+    ],
+    [
+     [
+      "カ",
+      "ka"
+     ],
+     [
+      "キ",
+      "ki"
+     ],
+     [
+      "ク",
+      "ku"
+     ],
+     [
+      "ケ",
+      "ke"
+     ],
+     [
+      "コ",
+      "ko"
+     ]
+    ],
+    [
+     [
+      "サ",
+      "sa"
+     ],
+     [
+      "シ",
+      "shi"
+     ],
+     [
+      "ス",
+      "su"
+     ],
+     [
+      "セ",
+      "se"
+     ],
+     [
+      "ソ",
+      "so"
+     ]
+    ],
+    [
+     [
+      "タ",
+      "ta"
+     ],
+     [
+      "チ",
+      "chi"
+     ],
+     [
+      "ツ",
+      "tsu"
+     ],
+     [
+      "テ",
+      "te"
+     ],
+     [
+      "ト",
+      "to"
+     ]
+    ],
+    [
+     [
+      "ナ",
+      "na"
+     ],
+     [
+      "ニ",
+      "ni"
+     ],
+     [
+      "ヌ",
+      "nu"
+     ],
+     [
+      "ネ",
+      "ne"
+     ],
+     [
+      "ノ",
+      "no"
+     ]
+    ],
+    [
+     [
+      "ハ",
+      "ha"
+     ],
+     [
+      "ヒ",
+      "hi"
+     ],
+     [
+      "フ",
+      "fu"
+     ],
+     [
+      "ヘ",
+      "he"
+     ],
+     [
+      "ホ",
+      "ho"
+     ]
+    ],
+    [
+     [
+      "マ",
+      "ma"
+     ],
+     [
+      "ミ",
+      "mi"
+     ],
+     [
+      "ム",
+      "mu"
+     ],
+     [
+      "メ",
+      "me"
+     ],
+     [
+      "モ",
+      "mo"
+     ]
+    ],
+    [
+     [
+      "ヤ",
+      "ya"
+     ],
+     [
+      "ユ",
+      "yu"
+     ],
+     [
+      "ヨ",
+      "yo"
+     ]
+    ],
+    [
+     [
+      "ラ",
+      "ra"
+     ],
+     [
+      "リ",
+      "ri"
+     ],
+     [
+      "ル",
+      "ru"
+     ],
+     [
+      "レ",
+      "re"
+     ],
+     [
+      "ロ",
+      "ro"
+     ]
+    ],
+    [
+     [
+      "ワ",
+      "wa"
+     ],
+     [
+      "ヲ",
+      "o"
+     ],
+     [
+      "ン",
+      "n"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "濁音・半濁音",
+   "en": "Dakuten and handakuten",
+   "text_r": "⟦濁音|だくおん⟧・⟦半濁音|はんだくおん⟧"
+  },
+  {
+   "t": "kana",
+   "rows": [
+    [
+     [
+      "ガ",
+      "ga"
+     ],
+     [
+      "ギ",
+      "gi"
+     ],
+     [
+      "グ",
+      "gu"
+     ],
+     [
+      "ゲ",
+      "ge"
+     ],
+     [
+      "ゴ",
+      "go"
+     ]
+    ],
+    [
+     [
+      "ザ",
+      "za"
+     ],
+     [
+      "ジ",
+      "ji"
+     ],
+     [
+      "ズ",
+      "zu"
+     ],
+     [
+      "ゼ",
+      "ze"
+     ],
+     [
+      "ゾ",
+      "zo"
+     ]
+    ],
+    [
+     [
+      "ダ",
+      "da"
+     ],
+     [
+      "ヂ",
+      "ji"
+     ],
+     [
+      "ヅ",
+      "zu"
+     ],
+     [
+      "デ",
+      "de"
+     ],
+     [
+      "ド",
+      "do"
+     ]
+    ],
+    [
+     [
+      "バ",
+      "ba"
+     ],
+     [
+      "ビ",
+      "bi"
+     ],
+     [
+      "ブ",
+      "bu"
+     ],
+     [
+      "ベ",
+      "be"
+     ],
+     [
+      "ボ",
+      "bo"
+     ]
+    ],
+    [
+     [
+      "パ",
+      "pa"
+     ],
+     [
+      "ピ",
+      "pi"
+     ],
+     [
+      "プ",
+      "pu"
+     ],
+     [
+      "ペ",
+      "pe"
+     ],
+     [
+      "ポ",
+      "po"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "カタカナのことば",
+   "en": "Katakana words"
+  },
+  {
+   "t": "line",
+   "ja": "コーヒー",
+   "en": "coffee",
+   "romaji": "kōhī",
+   "ja_r": "コーヒー"
+  },
+  {
+   "t": "line",
+   "ja": "テレビ",
+   "en": "TV",
+   "romaji": "terebi",
+   "ja_r": "テレビ"
+  },
+  {
+   "t": "line",
+   "ja": "パン",
+   "en": "bread",
+   "romaji": "pan",
+   "ja_r": "パン"
+  },
+  {
+   "t": "line",
+   "ja": "ホテル",
+   "en": "hotel",
+   "romaji": "hoteru",
+   "ja_r": "ホテル"
+  },
+  {
+   "t": "line",
+   "ja": "カメラ",
+   "en": "camera",
+   "romaji": "kamera",
+   "ja_r": "カメラ"
+  },
+  {
+   "t": "line",
+   "ja": "アイスクリーム",
+   "en": "ice cream",
+   "romaji": "aisukurīmu",
+   "ja_r": "アイスクリーム"
+  },
+  {
+   "t": "h2",
+   "text": "行ごとに練習",
+   "en": "Practise row by row",
+   "text_r": "行ごとに⟦練習|れんしゅう⟧"
+  },
+  {
+   "t": "line",
+   "ja": "アイウエオ",
+   "en": "a i u e o",
+   "ja_r": "アイウエオ"
+  },
+  {
+   "t": "line",
+   "ja": "カキクケコ",
+   "en": "ka ki ku ke ko",
+   "ja_r": "カキクケコ"
+  },
+  {
+   "t": "line",
+   "ja": "サシスセソ",
+   "en": "sa shi su se so",
+   "ja_r": "サシスセソ"
+  },
+  {
+   "t": "line",
+   "ja": "タチツテト",
+   "en": "ta chi tsu te to",
+   "ja_r": "タチツテト"
+  },
+  {
+   "t": "line",
+   "ja": "ナニヌネノ",
+   "en": "na ni nu ne no",
+   "ja_r": "ナニヌネノ"
+  },
+  {
+   "t": "line",
+   "ja": "ハヒフヘホ",
+   "en": "ha hi fu he ho",
+   "ja_r": "ハヒフヘホ"
+  },
+  {
+   "t": "line",
+   "ja": "マミムメモ",
+   "en": "ma mi mu me mo",
+   "ja_r": "マミムメモ"
+  },
+  {
+   "t": "line",
+   "ja": "ヤユヨ",
+   "en": "ya yu yo",
+   "ja_r": "ヤユヨ"
+  },
+  {
+   "t": "line",
+   "ja": "ラリルレロ",
+   "en": "ra ri ru re ro",
+   "ja_r": "ラリルレロ"
+  },
+  {
+   "t": "line",
+   "ja": "ワヲン",
+   "en": "wa o n",
+   "ja_r": "ワヲン"
+  },
+  {
+   "t": "line",
+   "ja": "ガギグゲゴ",
+   "en": "ga gi gu ge go",
+   "ja_r": "ガギグゲゴ"
+  },
+  {
+   "t": "line",
+   "ja": "ザジズゼゾ",
+   "en": "za ji zu ze zo",
+   "ja_r": "ザジズゼゾ"
+  },
+  {
+   "t": "line",
+   "ja": "ダヂヅデド",
+   "en": "da ji zu de do",
+   "ja_r": "ダヂヅデド"
+  },
+  {
+   "t": "line",
+   "ja": "バビブベボ",
+   "en": "ba bi bu be bo",
+   "ja_r": "バビブベボ"
+  },
+  {
+   "t": "line",
+   "ja": "パピプペポ",
+   "en": "pa pi pu pe po",
+   "ja_r": "パピプペポ"
+  }
+ ]
+}
