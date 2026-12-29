@@ -3871,6 +3871,65 @@
     "File:Books in Sanko Library.jpg",
     "File:201906 Section of Donated Japanese Books at Wuxi Library.jpg"
    ]
+  },
+  "recycling-in-japan": {
+   "query": "Japan garbage sorting recycling bins",
+   "file": "File:Garbage Can.jpg",
+   "author": "Unknown",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-culture-8.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AGarbage_Can.jpg",
+   "en": "Sorted recycling bins in Japan",
+   "ja": "日本の分別ごみ箱",
+   "others": [
+    "File:Garbage Can of North Aomi Pier Park.jpg",
+    "File:カオス (16171968273).jpg"
+   ]
+  },
+  "litter-pickup-culture": {
+   "query": "volunteers litter pick up park Japan",
+   "file": "File:Observation deck at Kyoto Tower with staff cleaning the windows, Japan.jpg",
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-51.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AObservation_deck_at_Kyoto_Tower_with_staff_cleaning_the_windows%2C_Japan.jpg",
+   "en": "Volunteers picking up litter in a Japanese town",
+   "ja": "町でゴミを拾うボランティア",
+   "others": [
+    "File:Worker holding an umbrella at the entrance of a bank in Japan while others clean the windows above.jpg",
+    "File:Clean (43347798775).jpg",
+    "File:CFAY Sailors Clean Up Streets with Japanese Locals (9408792).jpg"
+   ]
+  },
+  "sashiko": {
+   "query": "sashiko stitching indigo fabric",
+   "file": "File:'Fest der Handwerkskünste' Festival, Sashiko-Textilien, 2026 Buda.jpg",
+   "author": "Globetrotter19",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-52.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A%27Fest_der_Handwerksk%C3%BCnste%27_Festival%2C_Sashiko-Textilien%2C_2026_Buda.jpg",
+   "en": "White sashiko stitches on indigo cloth",
+   "ja": "藍色の布に白い糸の刺し子",
+   "others": [
+    "File:Hikeshi hanten (fireman's jacket), 19th century, Honolulu Museum of Art.jpg",
+    "File:Sakiori (rag woven) work jacket from Japan, Honolulu Museum of Art, 9074.1.JPG",
+    "File:Hikeshi hanten (fireman's jacket), 19th century, Honolulu Museum of Art II.jpg"
+   ]
+  },
+  "ama-divers": {
+   "query": "Ago Bay Shima",
+   "file": "File:Ago Bay and Shima Peninsula ac.jpg",
+   "author": "Asturio Cantabrio",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-57.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AAgo_Bay_and_Shima_Peninsula_ac.jpg",
+   "en": "Ago Bay in Shima, Mie, home of ama divers",
+   "ja": "海女のふるさと、三重県志摩の英虞湾",
+   "others": [
+    "File:Shima Peninsula sunrise colours20131215.jpg",
+    "File:Ago Bay Boat 01.jpg",
+    "File:Shima Goza.JPG"
+   ]
   }
  },
  "culture-tea-ceremony": {},
@@ -4594,6 +4653,21 @@
    "en": "Tessa: thinly sliced fugu sashimi",
    "ja": "てっさ（ふぐのさしみ）",
    "others": []
+  },
+  "img1": {
+   "query": "Takifugu rubripes pufferfish",
+   "file": "File:Japanese pufferfish diving into the sand.jpg",
+   "author": "要塞騎士",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-fugu-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AJapanese_pufferfish_diving_into_the_sand.jpg",
+   "en": "A pufferfish (fugu)",
+   "ja": "フグ",
+   "others": [
+    "File:FuguSaleOsaka.JPG",
+    "File:Fugu.Tsukiji.CR.jpg",
+    "File:Korean cuisine-Bokkeopdegi muchim.jpg"
+   ]
   }
  },
  "culture-nachi-fire-festival": {},
@@ -4611,6 +4685,21 @@
     "File:Hot spring system in Yuzawa 2.jpg",
     "File:Kusatsu Onsen, Gunma Prefecture; November 2018 (16).jpg",
     "File:Kusatsu Onsen, Gunma Prefecture; November 2018 (05).jpg"
+   ]
+  },
+  "img2": {
+   "query": "Japanese cedar forest",
+   "file": "File:Sugi plantation along the Yoneshiro River, Akita Pref, Japan.jpg",
+   "author": "掬茶",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-unusual-taxes-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ASugi_plantation_along_the_Yoneshiro_River%2C_Akita_Pref%2C_Japan.jpg",
+   "en": "A forest in Japan",
+   "ja": "日本の森",
+   "others": [
+    "File:OKU - Main approach through cedar forest at Okunoin, Koyasan, Japan, 2015.jpg",
+    "File:Tsukuba's cedar forest (53667839474).jpg",
+    "File:Japanese cedar (52931353529).jpg"
    ]
   }
  },
@@ -4750,7 +4839,23 @@
    "others": []
   }
  },
- "culture-litter-pickup-culture": {},
+ "culture-litter-pickup-culture": {
+  "img1": {
+   "query": "community clean up Japan volunteers",
+   "file": "File:U S volunteers join Okinawans in city clean up (9305828).jpg",
+   "author": "U.S. Air Force 118AW by Senior Airman Catherine Daniel",
+   "license": "Public domain",
+   "local": "assets/photos/item-culture-litter-pickup-culture-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AU_S_volunteers_join_Okinawans_in_city_clean_up_%289305828%29.jpg",
+   "en": "Neighborhood clean-up day",
+   "ja": "地域清掃デー",
+   "others": [
+    "File:U S volunteers join Okinawans in city clean up (9305829).jpg",
+    "File:U S volunteers join Okinawans in city clean up (9305826).jpg",
+    "File:U S volunteers join Okinawans in city clean up (9305830).jpg"
+   ]
+  }
+ },
  "culture-sashiko": {},
  "culture-tenugui": {
   "img1": {
@@ -4859,6 +4964,38 @@
     "File:Samurai armor - Hancock Historical Museum.jpg",
     "File:Samurai room - Snowshill Manor - PXL 20250316 134130712.jpg",
     "File:Samurai room - Snowshill Manor - PXL 20250316 135638425.jpg"
+   ]
+  }
+ },
+ "culture-ama-divers": {
+  "img1": {
+   "query": "Toba Bay Mie",
+   "file": "File:Toba Aquarium 20170107.jpg",
+   "author": "円周率３パーセント (Enshuritsu 3 percent)",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-ama-divers-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AToba_Aquarium_20170107.jpg",
+   "en": "The sea at Toba, Mie, where ama divers work",
+   "ja": "海女がもぐる三重県鳥羽の海",
+   "others": [
+    "File:Toba, view from hotel window - August 2014.jpg",
+    "File:Irago Channel view from Toba-Observatory S.jpg",
+    "File:Toba Bay from Suga Island.JPG"
+   ]
+  },
+  "img2": {
+   "query": "Mikimoto Pearl Island",
+   "file": "File:Mikimoto Pearl Island from Toba Auqarium.jpg",
+   "author": "Miyuki Meinaka",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-culture-ama-divers-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AMikimoto_Pearl_Island_from_Toba_Auqarium.jpg",
+   "en": "Mikimoto Pearl Island in Toba",
+   "ja": "鳥羽のミキモト真珠島",
+   "others": [
+    "File:Mikimoto pearl islands.jpg",
+    "File:Pamphlet of Mikimoto Pearl Island, Japan, 1959 back side.jpg",
+    "File:Pamphlet of Mikimoto Pearl Island, Japan, 1959 front side.jpg"
    ]
   }
  }
