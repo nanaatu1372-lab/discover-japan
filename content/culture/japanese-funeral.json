@@ -17,12 +17,14 @@
   {
    "t": "h2",
    "text": "１．歴史（れきし）",
-   "text_r": "１．⟦歴史|れきし⟧"
+   "text_r": "１．⟦歴史|れきし⟧",
+   "en": "1. History"
   },
   {
    "t": "h3",
    "text": "古代（こだい）",
-   "text_r": "⟦古代|こだい⟧"
+   "text_r": "⟦古代|こだい⟧",
+   "en": "Ancient times"
   },
   {
    "t": "list",
@@ -32,12 +34,16 @@
    ],
    "items_r": [
     "⟦弥生時代|やよいじだい⟧には、⟦遺体|いたい⟧を⟦土|つち⟧に⟦埋|う⟧め、⟦土|つち⟧⟦器|どき⟧や⟦石器|せっき⟧などの⟦物|もの⟧をそなえることがありました。"
+   ],
+   "items_en": [
+    "In the Yayoi period, the dead were sometimes buried in the ground with offerings such as pottery and stone tools."
    ]
   },
   {
    "t": "h3",
    "text": "飛鳥（あすか）・奈良（なら）時代",
-   "text_r": "⟦飛鳥|あすか⟧・⟦奈良|なら⟧⟦時代|じだい⟧"
+   "text_r": "⟦飛鳥|あすか⟧・⟦奈良|なら⟧⟦時代|じだい⟧",
+   "en": "Asuka and Nara periods"
   },
   {
    "t": "list",
@@ -47,12 +53,16 @@
    ],
    "items_r": [
     "6〜8⟦世紀|せいき⟧に、⟦仏教|ぶっきょう⟧が⟦日本|にほん⟧に⟦来|き⟧ました。お⟦葬式|そうしき⟧にもお⟦寺|てら⟧や⟦仏|ほとけ⟧の⟦考|かんが⟧えが⟦入|はい⟧り、⟦法要|ほうよう⟧や⟦読経|どきょう⟧が⟦始|はじ⟧まりました。"
+   ],
+   "items_en": [
+    "Buddhism came to Japan in the 6th to 8th centuries. Temples and Buddhist ideas entered funerals too, and memorial services and sutra chanting began."
    ]
   },
   {
    "t": "h3",
    "text": "平安（へいあん）時代",
-   "text_r": "⟦平安|へいあん⟧⟦時代|じだい⟧"
+   "text_r": "⟦平安|へいあん⟧⟦時代|じだい⟧",
+   "en": "Heian period"
   },
   {
    "t": "list",
@@ -62,18 +72,23 @@
    ],
    "items_r": [
     "⟦平安時代|へいあんじだい⟧には、⟦貴族|きぞく⟧たちが⟦大勢|おおぜい⟧で⟦豪華|ごうか⟧なお⟦葬式|そうしき⟧をしました。"
+   ],
+   "items_en": [
+    "In the Heian period, nobles held grand funerals with many people."
    ]
   },
   {
    "t": "p",
    "text": "菩提寺（ぼだいじ）という特別（とくべつ）なお寺でしきたりを大切（たいせつ）にしました。",
    "style": "plain",
-   "text_r": "⟦菩提寺|ぼだいじ⟧という⟦特別|とくべつ⟧なお⟦寺|てら⟧でしきたりを⟦大切|たいせつ⟧にしました。"
+   "text_r": "⟦菩提寺|ぼだいじ⟧という⟦特別|とくべつ⟧なお⟦寺|てら⟧でしきたりを⟦大切|たいせつ⟧にしました。",
+   "en": "They valued the customs of their family temple (bodaiji)."
   },
   {
    "t": "h3",
    "text": "鎌倉（かまくら）・室町（むろまち）時代",
-   "text_r": "⟦鎌倉|かまくら⟧・⟦室町|むろまち⟧⟦時代|じだい⟧"
+   "text_r": "⟦鎌倉|かまくら⟧・⟦室町|むろまち⟧⟦時代|じだい⟧",
+   "en": "Kamakura and Muromachi periods"
   },
   {
    "t": "list",
@@ -85,12 +100,17 @@
    "items_r": [
     "⟦武士|ぶし⟧の⟦文化|ぶんか⟧が⟦広|ひろ⟧がり、⟦武家|ぶけ⟧の⟦葬儀|そうぎ⟧になりました。このころから⟦戒名|かいみょう⟧が⟦広|ひろ⟧まり、⟦亡|な⟧くなった⟦後|あと⟧に⟦仏|ふつ⟧の⟦名前|なまえ⟧をもらうようになりました。",
     "⟦浄土宗|じょうどしゅう⟧や⟦浄土真宗|じょうどしんしゅう⟧などの⟦宗派|しゅうは⟧ができ、それぞれの⟦葬儀|そうぎ⟧のやり⟦方|かた⟧もできました。"
+   ],
+   "items_en": [
+    "As samurai culture spread, funerals took on the samurai style. Around this time posthumous Buddhist names (kaimyō) spread, and people began receiving a Buddhist name after death.",
+    "Schools such as Jōdo-shū and Jōdo Shinshū were founded, each with its own way of holding funerals."
    ]
   },
   {
    "t": "h3",
    "text": "江戸（えど）時代",
-   "text_r": "⟦江戸|えど⟧⟦時代|じだい⟧"
+   "text_r": "⟦江戸|えど⟧⟦時代|じだい⟧",
+   "en": "Edo period"
   },
   {
    "t": "list",
@@ -100,13 +120,17 @@
    ],
    "items_r": [
     "⟦江戸時代|えどじだい⟧では、⟦寺請|てらう⟧⟦制度|せいど⟧ができ、お⟦寺|てら⟧に⟦家|いえ⟧が⟦所属|しょぞく⟧する⟦檀家|だんか⟧⟦制度|せいど⟧ができました。"
+   ],
+   "items_en": [
+    "In the Edo period, the temple registration system was created, and the danka system, in which each household belonged to a temple, began."
    ]
   },
   {
    "t": "p",
    "text": "葬儀（そうぎ）や法事（ほうじ）は、そのお寺で行（おこな）われることがおおくなりました。",
    "style": "plain",
-   "text_r": "⟦葬儀|そうぎ⟧や⟦法事|ほうじ⟧は、そのお⟦寺|てら⟧で⟦行|おこな⟧われることがおおくなりました。"
+   "text_r": "⟦葬儀|そうぎ⟧や⟦法事|ほうじ⟧は、そのお⟦寺|てら⟧で⟦行|おこな⟧われることがおおくなりました。",
+   "en": "Funerals and memorial services came to be held mostly at that temple."
   },
   {
    "t": "hr"
@@ -114,7 +138,8 @@
   {
    "t": "h2",
    "text": "２．宗教（しゅうきょう）と文化（ぶんか）",
-   "text_r": "２．⟦宗教|しゅうきょう⟧と⟦文化|ぶんか⟧"
+   "text_r": "２．⟦宗教|しゅうきょう⟧と⟦文化|ぶんか⟧",
+   "en": "2. Religion and culture"
   },
   {
    "t": "list",
@@ -126,12 +151,17 @@
    "items_r": [
     "⟦日本|にほん⟧には、⟦神道|しんとう⟧と⟦仏教|ぶっきょう⟧が⟦一緒|いっしょ⟧にある「⟦神仏習合|しんぶつしゅうごう⟧」という⟦文化|ぶんか⟧があります。",
     "⟦多|おお⟧くの⟦人|ひと⟧は⟦仏教式|ぶっきょうしき⟧のお⟦葬式|そうしき⟧をしますが、⟦神道式|しんとうしき⟧やキリスト⟦教式|きょうしき⟧、⟦無宗教式|むしゅうきょうしき⟧もあります。"
+   ],
+   "items_en": [
+    "Japan has a culture called \"shinbutsu shūgō\", in which Shinto and Buddhism exist together.",
+    "Most people have Buddhist funerals, but there are also Shinto, Christian and non-religious funerals."
    ]
   },
   {
    "t": "h3",
    "text": "家制度（いえせいど）と社会（しゃかい）",
-   "text_r": "⟦家制度|いえせいど⟧と⟦社会|しゃかい⟧"
+   "text_r": "⟦家制度|いえせいど⟧と⟦社会|しゃかい⟧",
+   "en": "The family system and society"
   },
   {
    "t": "list",
@@ -143,12 +173,17 @@
    "items_r": [
     "⟦昔|むかし⟧は⟦家族|かぞく⟧を⟦大事|だいじ⟧にし、⟦家|いえ⟧というまとまりが⟦強|つよ⟧かったです。⟦葬儀|そうぎ⟧も⟦家族単位|かぞくたんい⟧で⟦行|おこな⟧われました。",
     "⟦今|いま⟧でも、⟦長男|ちょうなん⟧や⟦家長|かちょう⟧が⟦喪主|もしゅ⟧になることが⟦多|おお⟧いです。"
+   ],
+   "items_en": [
+    "In the past, people valued the family, and the household as a unit was strong. Funerals were also held by the family as a unit.",
+    "Even today, the eldest son or head of the family is often the chief mourner."
    ]
   },
   {
    "t": "h3",
    "text": "経済（けいざい）と費用（ひよう）",
-   "text_r": "⟦経済|けいざい⟧と⟦費用|ひよう⟧"
+   "text_r": "⟦経済|けいざい⟧と⟦費用|ひよう⟧",
+   "en": "Money and costs"
   },
   {
    "t": "list",
@@ -160,30 +195,38 @@
    "items_r": [
     "お⟦葬式|そうしき⟧には⟦多額|たがく⟧なお⟦金|かね⟧がかかります。⟦全体|ぜんたい⟧で⟦100万円|ひゃくまんえん⟧〜⟦300万円|さんびゃくまんえん⟧になることもあります。",
     "⟦最近|さいきん⟧、⟦費用|ひよう⟧をおさえた「⟦家族葬|かぞくそう⟧」"
+   ],
+   "items_en": [
+    "Funerals cost a lot of money. In total they can reach 1 to 3 million yen.",
+    "Recently, lower-cost \"family funerals\" (kazokusō)"
    ]
   },
   {
    "t": "h2",
    "text": "３葬儀（そうぎ）のスタイル",
-   "text_r": "３⟦葬儀|そうぎ⟧のスタイル"
+   "text_r": "３⟦葬儀|そうぎ⟧のスタイル",
+   "en": "3. Funeral styles"
   },
   {
    "t": "p",
    "text": "1. 仏教式（ぶっきょうしき）",
    "style": "bold",
-   "text_r": "1. ⟦仏教式|ぶっきょうしき⟧"
+   "text_r": "1. ⟦仏教式|ぶっきょうしき⟧",
+   "en": "1. Buddhist style"
   },
   {
    "t": "p",
    "text": "日本（にほん）の一番（いちばん）多（おお）い葬儀（そうぎ）です。",
    "style": "plain",
-   "text_r": "⟦日本|にほん⟧の⟦一番|いちばん⟧⟦多|おお⟧い⟦葬儀|そうぎ⟧です。"
+   "text_r": "⟦日本|にほん⟧の⟦一番|いちばん⟧⟦多|おお⟧い⟦葬儀|そうぎ⟧です。",
+   "en": "The most common funeral in Japan."
   },
   {
    "t": "p",
    "text": "僧侶（そうりょ）が読経（どきょう）をし、焼香（しょうこう）をします。",
    "style": "plain",
-   "text_r": "⟦僧侶|そうりょ⟧が⟦読経|どきょう⟧をし、⟦焼香|しょうこう⟧をします。"
+   "text_r": "⟦僧侶|そうりょ⟧が⟦読経|どきょう⟧をし、⟦焼香|しょうこう⟧をします。",
+   "en": "A monk chants sutras, and people offer incense."
   },
   {
    "t": "youtube",
@@ -192,13 +235,15 @@
   {
    "t": "h3",
    "text": "葬儀（そうぎ）の流（なが）れ",
-   "text_r": "⟦葬儀|そうぎ⟧の⟦流|なが⟧れ"
+   "text_r": "⟦葬儀|そうぎ⟧の⟦流|なが⟧れ",
+   "en": "The flow of a funeral"
   },
   {
    "t": "p",
    "text": "1. 通夜（つや）",
    "style": "bold",
-   "text_r": "1. ⟦通夜|つや⟧"
+   "text_r": "1. ⟦通夜|つや⟧",
+   "en": "1. Wake (tsuya)"
   },
   {
    "t": "list",
@@ -208,13 +253,17 @@
    ],
    "items_r": [
     "⟦夜|よる⟧にお⟦線香|せんこう⟧をたき、⟦僧侶|そうりょ⟧が⟦読経|どきょう⟧をします。⟦焼香|しょうこう⟧もあります。"
+   ],
+   "items_en": [
+    "In the evening, incense is burned and a monk chants sutras. People also offer incense."
    ]
   },
   {
    "t": "p",
    "text": "2. 告別式（こくべつしき）",
    "style": "bold",
-   "text_r": "2. ⟦告別式|こくべつしき⟧"
+   "text_r": "2. ⟦告別式|こくべつしき⟧",
+   "en": "2. Farewell ceremony (kokubetsushiki)"
   },
   {
    "t": "list",
@@ -224,19 +273,24 @@
    ],
    "items_r": [
     "⟦葬儀|そうぎ⟧のしめくくりです。"
+   ],
+   "items_en": [
+    "The final part of the funeral."
    ]
   },
   {
    "t": "p",
    "text": "僧侶（そうりょ）の読経（どきょう）、弔辞（ちょうじ）、焼香（しょうこう）をして、最後（さいご）に参列者（さんれつしゃ）が花（はな）や言葉（ことば）をおくります。",
    "style": "plain",
-   "text_r": "⟦僧侶|そうりょ⟧の⟦読経|どきょう⟧、⟦弔辞|ちょうじ⟧、⟦焼香|しょうこう⟧をして、⟦最後|さいご⟧に⟦参列者|さんれつしゃ⟧が⟦花|はな⟧や⟦言葉|ことば⟧をおくります。"
+   "text_r": "⟦僧侶|そうりょ⟧の⟦読経|どきょう⟧、⟦弔辞|ちょうじ⟧、⟦焼香|しょうこう⟧をして、⟦最後|さいご⟧に⟦参列者|さんれつしゃ⟧が⟦花|はな⟧や⟦言葉|ことば⟧をおくります。",
+   "en": "The monk chants, eulogies are read and incense is offered, and at the end the mourners offer flowers or words."
   },
   {
    "t": "p",
    "text": "3. 火葬（かそう）",
    "style": "bold",
-   "text_r": "3. ⟦火葬|かそう⟧"
+   "text_r": "3. ⟦火葬|かそう⟧",
+   "en": "3. Cremation"
   },
   {
    "t": "list",
@@ -246,6 +300,9 @@
    ],
    "items_r": [
     "⟦火葬場|かそうば⟧で⟦体|からだ⟧を⟦火|ひ⟧で⟦焼|や⟧きます。そのあと「⟦骨上|こつあ⟧げ」で⟦骨|ほね⟧を⟦拾|ひろ⟧います。"
+   ],
+   "items_en": [
+    "The body is cremated at a crematorium. Afterward, the bones are picked up in \"kotsuage\"."
    ]
   },
   {
@@ -254,12 +311,14 @@
   {
    "t": "h2",
    "text": "４．服装（ふくそう）",
-   "text_r": "４．⟦服装|ふくそう⟧"
+   "text_r": "４．⟦服装|ふくそう⟧",
+   "en": "4. What to wear"
   },
   {
    "t": "h3",
    "text": "喪服（もふく）",
-   "text_r": "⟦喪服|もふく⟧"
+   "text_r": "⟦喪服|もふく⟧",
+   "en": "Mourning clothes (mofuku)"
   },
   {
    "t": "list",
@@ -269,6 +328,9 @@
    ],
    "items_r": [
     "⟦服装|ふくそう⟧は⟦場面|ばめん⟧によって⟦変|か⟧わりますが、⟦基本|きほん⟧は⟦黒|くろ⟧の「⟦喪服|もふく⟧」です。"
+   ],
+   "items_en": [
+    "Clothing depends on the occasion, but the basic rule is black mourning clothes."
    ]
   },
   {
@@ -280,13 +342,15 @@
   {
    "t": "h3",
    "text": "男性（だんせい）",
-   "text_r": "⟦男性|だんせい⟧"
+   "text_r": "⟦男性|だんせい⟧",
+   "en": "Men"
   },
   {
    "t": "p",
    "text": "正喪服（せいもふく）：",
    "style": "bold",
-   "text_r": "⟦正喪服|せいもふく⟧："
+   "text_r": "⟦正喪服|せいもふく⟧：",
+   "en": "Formal mourning wear:"
   },
   {
    "t": "list",
@@ -298,18 +362,24 @@
    "items_r": [
     "ブラックフォーマルのスーツ（ブラックスーツ）、⟦白|しろ⟧いワイシャツ、⟦黒|くろ⟧いネクタイ、⟦黒|くろ⟧い⟦靴|くつ⟧。",
     "⟦親族|しんぞく⟧や⟦弔辞|ちょうじ⟧をする⟦人|ひと⟧が⟦着|き⟧ることが⟦多|おお⟧い。"
+   ],
+   "items_en": [
+    "A black formal suit, white shirt, black tie and black shoes.",
+    "Often worn by relatives and people who give eulogies."
    ]
   },
   {
    "t": "h3",
    "text": "女性（じょせい）",
-   "text_r": "⟦女性|じょせい⟧"
+   "text_r": "⟦女性|じょせい⟧",
+   "en": "Women"
   },
   {
    "t": "p",
    "text": "正喪服（せいもふく）：",
    "style": "bold",
-   "text_r": "⟦正喪服|せいもふく⟧："
+   "text_r": "⟦正喪服|せいもふく⟧：",
+   "en": "Formal mourning wear:"
   },
   {
    "t": "list",
@@ -323,6 +393,11 @@
     "⟦黒|くろ⟧のワンピース、または⟦黒|くろ⟧のブラウスとスカート。",
     "アクセサリーは⟦真珠|しんじゅ⟧の⟦一連|いちれん⟧が⟦一般的|いっぱんてき⟧。",
     "ストッキングも⟦黒|くろ⟧や⟦濃|こ⟧いグレーが⟦多|おお⟧い。"
+   ],
+   "items_en": [
+    "A black dress, or a black blouse and skirt.",
+    "A single strand of pearls is the usual accessory.",
+    "Stockings are usually black or dark gray."
    ]
   },
   {
@@ -334,7 +409,8 @@
   {
    "t": "h3",
    "text": "子ども（こども）や若者（わかもの）",
-   "text_r": "⟦子|こ⟧ども（こども）や⟦若者|わかもの⟧"
+   "text_r": "⟦子|こ⟧ども（こども）や⟦若者|わかもの⟧",
+   "en": "Children and young people"
   },
   {
    "t": "list",
@@ -344,6 +420,9 @@
    ],
    "items_r": [
     "⟦小学生|しょうがくせい⟧〜⟦高校生|こうこうせい⟧は⟦制服|せいふく⟧や⟦黒|くろ⟧のスーツが⟦一般的|いっぱんてき⟧。"
+   ],
+   "items_en": [
+    "Elementary to high school students usually wear their school uniform or a black suit."
    ]
   },
   {
@@ -352,12 +431,14 @@
   {
    "t": "h2",
    "text": "５．お経（きょう）と僧侶（そうりょ）",
-   "text_r": "５．お⟦経|きょう⟧と⟦僧侶|そうりょ⟧"
+   "text_r": "５．お⟦経|きょう⟧と⟦僧侶|そうりょ⟧",
+   "en": "5. Sutras and monks"
   },
   {
    "t": "h3",
    "text": "お経（きょう）の意味（いみ）",
-   "text_r": "お⟦経|きょう⟧の⟦意味|いみ⟧"
+   "text_r": "お⟦経|きょう⟧の⟦意味|いみ⟧",
+   "en": "What sutras mean"
   },
   {
    "t": "list",
@@ -369,12 +450,17 @@
    "items_r": [
     "お⟦経|きょう⟧は⟦仏|ほとけ⟧の⟦教|おし⟧えです。⟦故人|こじん⟧が⟦良|よ⟧いところへ⟦行|い⟧けるように、みんなでお⟦経|きょう⟧を⟦唱|とな⟧えます。",
     "お⟦経|きょう⟧は、なくなったひとのためだけでなく、⟦残|のこ⟧された⟦人々|ひとびと⟧が⟦心|こころ⟧を⟦落|お⟧ち⟦着|つ⟧かせるいみがあります。"
+   ],
+   "items_en": [
+    "Sutras are the Buddha's teachings. Everyone chants them so that the person who died can go to a good place.",
+    "Sutras are not only for the person who died; they also help the people left behind calm their hearts."
    ]
   },
   {
    "t": "h3",
    "text": "主（おも）な宗派（しゅうは）とお経（きょう）",
-   "text_r": "⟦主|おも⟧な⟦宗派|しゅうは⟧とお⟦経|きょう⟧"
+   "text_r": "⟦主|おも⟧な⟦宗派|しゅうは⟧とお⟦経|きょう⟧",
+   "en": "Main schools and their sutras"
   },
   {
    "t": "list",
@@ -390,12 +476,19 @@
     "⟦浄土真宗|じょうどしんしゅう⟧：⟦阿弥陀仏|あみだぶつ⟧にすべてをまかせるという⟦教|おしえ⟧で、お⟦経|きょう⟧は⟦短|みじか⟧いです。",
     "⟦真言宗|しんごんしゅう⟧：マントラ（⟦真言|しんごん⟧：しんごん）を⟦唱|とな⟧えます。⟦例|たと⟧えば、「オン・マカ・キャラ・ヤ・ソワカ」などです。",
     "⟦日蓮宗|にちれんしゅう⟧：「⟦南無妙法蓮華経|なむみょうほうれんげきょう⟧」を⟦唱|とな⟧えます。"
+   ],
+   "items_en": [
+    "Jōdo-shū: people chant \"Namu Amida Butsu\" many times.",
+    "Jōdo Shinshū: the teaching of leaving everything to Amida Buddha; the sutras are short.",
+    "Shingon-shū: people chant mantras (shingon), such as \"On maka kya ra ya sowaka\".",
+    "Nichiren-shū: people chant \"Namu Myōhō Renge Kyō\"."
    ]
   },
   {
    "t": "h3",
    "text": "お経（きょう）",
-   "text_r": "お⟦経|きょう⟧"
+   "text_r": "お⟦経|きょう⟧",
+   "en": "Sutras"
   },
   {
    "t": "list",
@@ -405,6 +498,9 @@
    ],
    "items_r": [
     "⟦僧侶|そうりょ⟧が⟦導師|どうし⟧となり、お⟦経|きょう⟧を⟦読|よ⟧みます。⟦参列者|さんれつしゃ⟧は⟦焼香|しょうこう⟧の⟦間|あいだ⟧に⟦静|しず⟧かにお⟦経|きょう⟧を⟦心|こころ⟧で⟦唱|とな⟧えます。"
+   ],
+   "items_en": [
+    "A monk leads and reads the sutras. During the incense offering, mourners quietly chant the sutra in their hearts."
    ]
   },
   {
@@ -421,47 +517,57 @@
    ],
    "items_r": [
     "お⟦経|きょう⟧のあとでお⟦話|はなし⟧があります。"
+   ],
+   "items_en": [
+    "After the sutras, there is a short talk."
    ]
   },
   {
    "t": "h2",
    "text": "１．お悔（く）やみの言葉（ことば）",
-   "text_r": "１．お⟦悔|く⟧やみの⟦言葉|ことば⟧"
+   "text_r": "１．お⟦悔|く⟧やみの⟦言葉|ことば⟧",
+   "en": "1. Words of condolence"
   },
   {
    "t": "p",
    "text": "人（ひと）が亡（な）くなったとき、家族（かぞく）や近（ちか）い人（ひと）に言（い）う言葉（ことば）を「お悔（く）やみの言葉（ことば）」といいます。",
    "style": "plain",
-   "text_r": "⟦人|ひと⟧が⟦亡|な⟧くなったとき、⟦家族|かぞく⟧や⟦近|ちか⟧い⟦人|ひと⟧に⟦言|い⟧う⟦言葉|ことば⟧を「お⟦悔|く⟧やみの⟦言葉|ことば⟧」といいます。"
+   "text_r": "⟦人|ひと⟧が⟦亡|な⟧くなったとき、⟦家族|かぞく⟧や⟦近|ちか⟧い⟦人|ひと⟧に⟦言|い⟧う⟦言葉|ことば⟧を「お⟦悔|く⟧やみの⟦言葉|ことば⟧」といいます。",
+   "en": "The words you say to the family and close people when someone dies are called \"okuyami no kotoba\" (words of condolence)."
   },
   {
    "t": "h3",
    "text": "よく使（つか）われる言葉",
-   "text_r": "よく⟦使|つか⟧われる⟦言葉|ことば⟧"
+   "text_r": "よく⟦使|つか⟧われる⟦言葉|ことば⟧",
+   "en": "Common expressions"
   },
   {
    "t": "p",
    "text": "「お悔（く）やみ申（もう）し上（あ）げます。」",
    "style": "bold",
-   "text_r": "「お⟦悔|く⟧やみ⟦申|もう⟧し⟦上|あ⟧げます。」"
+   "text_r": "「お⟦悔|く⟧やみ⟦申|もう⟧し⟦上|あ⟧げます。」",
+   "en": "\"Okuyami mōshiagemasu.\" (Please accept my condolences.)"
   },
   {
    "t": "p",
    "text": "あなたの悲（かな）しいきもちに寄（よ）り添（そ）います、わかちあいます。",
    "style": "plain",
-   "text_r": "あなたの⟦悲|かな⟧しいきもちに⟦寄|よ⟧り⟦添|そ⟧います、わかちあいます。"
+   "text_r": "あなたの⟦悲|かな⟧しいきもちに⟦寄|よ⟧り⟦添|そ⟧います、わかちあいます。",
+   "en": "I am with you in your sadness and share it."
   },
   {
    "t": "p",
    "text": "「このたびは、まことにご愁傷様（しゅうしょうさま）です。」",
    "style": "bold",
-   "text_r": "「このたびは、まことにご⟦愁傷様|しゅうしょうさま⟧です。」"
+   "text_r": "「このたびは、まことにご⟦愁傷様|しゅうしょうさま⟧です。」",
+   "en": "\"Kono tabi wa, makoto ni goshūshōsama desu.\" (I am truly sorry for your loss.)"
   },
   {
    "t": "p",
    "text": "とても悲しいことですね。心からよりそいわかちあいます。",
    "style": "plain",
-   "text_r": "とても⟦悲|かな⟧しいことですね。⟦心|こころ⟧からよりそいわかちあいます。"
+   "text_r": "とても⟦悲|かな⟧しいことですね。⟦心|こころ⟧からよりそいわかちあいます。",
+   "en": "This is very sad. I am with you from my heart and share your sorrow."
   }
  ]
 }

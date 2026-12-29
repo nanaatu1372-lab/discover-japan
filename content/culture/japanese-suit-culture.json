@@ -17,37 +17,43 @@
   {
    "t": "h2",
    "text": "🏛 スーツ文化の歴史と日本",
-   "text_r": "🏛 スーツ⟦文化|ぶんか⟧の⟦歴史|れきし⟧と⟦日本|にっぽん⟧"
+   "text_r": "🏛 スーツ⟦文化|ぶんか⟧の⟦歴史|れきし⟧と⟦日本|にっぽん⟧",
+   "en": "🏛 The history of suit culture and Japan"
   },
   {
    "t": "p",
    "text": "明治時代、日本は西洋の文化を多く取り入れました。",
    "style": "plain",
-   "text_r": "⟦明治|めいじ⟧⟦時代|じだい⟧、⟦日本|にっぽん⟧は⟦西洋|せいよう⟧の⟦文化|ぶんか⟧を⟦多|おお⟧く⟦取|と⟧り⟦入|い⟧れました。"
+   "text_r": "⟦明治|めいじ⟧⟦時代|じだい⟧、⟦日本|にっぽん⟧は⟦西洋|せいよう⟧の⟦文化|ぶんか⟧を⟦多|おお⟧く⟦取|と⟧り⟦入|い⟧れました。",
+   "en": "In the Meiji era, Japan took in a lot of Western culture."
   },
   {
    "t": "p",
    "text": "スーツもその一つで、政府や会社で働く人によって広まりました。",
    "style": "plain",
-   "text_r": "スーツもその一つで、⟦政府|せいふ⟧や⟦会社|かいしゃ⟧で⟦働|はたら⟧く人によって⟦広|ひろ⟧まりました。"
+   "text_r": "スーツもその一つで、⟦政府|せいふ⟧や⟦会社|かいしゃ⟧で⟦働|はたら⟧く人によって⟦広|ひろ⟧まりました。",
+   "en": "The suit was one of these, and it spread through people working for the government and companies."
   },
   {
    "t": "p",
    "text": "「スーツを着る＝まじめ」というイメージがありました。",
    "style": "plain",
-   "text_r": "「スーツを⟦着|き⟧る＝まじめ」というイメージがありました。"
+   "text_r": "「スーツを⟦着|き⟧る＝まじめ」というイメージがありました。",
+   "en": "There was an image that \"wearing a suit = being serious\"."
   },
   {
    "t": "p",
    "text": "スーツのスタイルは、イギリスなどの寒い国のものですが、",
    "style": "plain",
-   "text_r": "スーツのスタイルは、イギリスなどの⟦寒|さむ⟧い⟦国|くに⟧のものですが、"
+   "text_r": "スーツのスタイルは、イギリスなどの⟦寒|さむ⟧い⟦国|くに⟧のものですが、",
+   "en": "The suit style comes from cold countries such as Britain,"
   },
   {
    "t": "p",
    "text": "日本の夏の暑さに合っていなくても、日本人はスーツをそのままの形が使いました。",
    "style": "plain",
-   "text_r": "⟦日本|にっぽん⟧の⟦夏|なつ⟧の⟦暑|あつ⟧さに⟦合|あ⟧っていなくても、⟦日本人|にほんじん⟧はスーツをそのままの⟦形|かたち⟧が⟦使|つか⟧いました。"
+   "text_r": "⟦日本|にっぽん⟧の⟦夏|なつ⟧の⟦暑|あつ⟧さに⟦合|あ⟧っていなくても、⟦日本人|にほんじん⟧はスーツをそのままの⟦形|かたち⟧が⟦使|つか⟧いました。",
+   "en": "but even though it does not suit Japan's hot summers, Japanese people kept using the suit in its original form."
   },
   {
    "t": "image",
@@ -61,13 +67,15 @@
   {
    "t": "h2",
    "text": "👔 スーツを着る場面と意味",
-   "text_r": "👔 スーツを⟦着|き⟧る⟦場面|ばめん⟧と⟦意味|いみ⟧"
+   "text_r": "👔 スーツを⟦着|き⟧る⟦場面|ばめん⟧と⟦意味|いみ⟧",
+   "en": "👔 When suits are worn and what they mean"
   },
   {
    "t": "p",
    "text": "日本では、以下のようなときにスーツを着ます。",
    "style": "plain",
-   "text_r": "⟦日本|にっぽん⟧では、⟦以下|いか⟧のようなときにスーツを⟦着|き⟧ます。"
+   "text_r": "⟦日本|にっぽん⟧では、⟦以下|いか⟧のようなときにスーツを⟦着|き⟧ます。",
+   "en": "In Japan, people wear suits on occasions like these."
   },
   {
    "t": "list",
@@ -83,6 +91,12 @@
     "⟦面接|めんせつ⟧・⟦入社式|にゅうしゃしき⟧・⟦卒業式|そつぎょうしき⟧",
     "⟦結婚|けっこん⟧のあいさつ",
     "⟦結婚式|けっこんしき⟧やお⟦葬式|そうしき⟧などのフォーマルな⟦行事|ぎょうじ⟧"
+   ],
+   "items_en": [
+    "Job hunting (the \"recruit suit\")",
+    "Interviews, company entrance ceremonies, graduation ceremonies",
+    "Formally greeting a partner's family before marriage",
+    "Formal events such as weddings and funerals"
    ]
   },
   {
@@ -107,19 +121,22 @@
    "t": "p",
    "text": "このような場面のたびに、多くの人はスーツを着ます。",
    "style": "plain",
-   "text_r": "このような⟦場面|ばめん⟧のたびに、⟦多|おお⟧くの人はスーツを⟦着|き⟧ます。"
+   "text_r": "このような⟦場面|ばめん⟧のたびに、⟦多|おお⟧くの人はスーツを⟦着|き⟧ます。",
+   "en": "On each of these occasions, many people wear a suit."
   },
   {
    "t": "p",
    "text": "暑くても、失礼がないように着用することが多いのです。",
    "style": "plain",
-   "text_r": "⟦暑|あつ⟧くても、⟦失礼|しつれい⟧がないように⟦着用|ちゃくよう⟧することが⟦多|おお⟧いのです。"
+   "text_r": "⟦暑|あつ⟧くても、⟦失礼|しつれい⟧がないように⟦着用|ちゃくよう⟧することが⟦多|おお⟧いのです。",
+   "en": "Even when it is hot, they often wear one so as not to be rude."
   },
   {
    "t": "p",
    "text": "スーツは、社会人のマナーであるばかりでなく、相手への敬意を表すものでもあります。そのため、スーツを着ていれば「信頼できる人のはずだ」と思われることがあります。",
    "style": "plain",
-   "text_r": "スーツは、⟦社会人|しゃかいじん⟧のマナーであるばかりでなく、⟦相手|あいて⟧への⟦敬意|けいい⟧を⟦表|あらわ⟧すものでもあります。そのため、スーツを⟦着|き⟧ていれば「⟦信頼|しんらい⟧できる人のはずだ」と⟦思|おも⟧われることがあります。"
+   "text_r": "スーツは、⟦社会人|しゃかいじん⟧のマナーであるばかりでなく、⟦相手|あいて⟧への⟦敬意|けいい⟧を⟦表|あらわ⟧すものでもあります。そのため、スーツを⟦着|き⟧ていれば「⟦信頼|しんらい⟧できる人のはずだ」と⟦思|おも⟧われることがあります。",
+   "en": "The suit is not only part of working adults' manners; it also shows respect for the other person. So people who wear a suit are sometimes thought to be \"surely trustworthy\"."
   },
   {
    "t": "hr"
@@ -127,18 +144,21 @@
   {
    "t": "h2",
    "text": "🧵 日本製スーツとは？",
-   "text_r": "🧵 ⟦日本製|にほんせい⟧スーツとは？"
+   "text_r": "🧵 ⟦日本製|にほんせい⟧スーツとは？",
+   "en": "🧵 What is a Japanese-made suit?"
   },
   {
    "t": "p",
    "text": "多くの人は「日本製スーツ」と聞くと、日本の生地を使って日本で作られたスーツを想像するはずです。しかし、実際には日本で縫製（ほうせい）されたかどうかによって「日本製」と呼ばれるかどうかが決まります。",
    "style": "plain",
-   "text_r": "⟦多|おお⟧くの人は「⟦日本製|にほんせい⟧スーツ」と⟦聞|き⟧くと、⟦日本|にっぽん⟧の⟦生地|きじ⟧を⟦使|つか⟧って⟦日本|にっぽん⟧で⟦作|つく⟧られたスーツを⟦想像|そうぞう⟧するはずです。しかし、⟦実際|じっさい⟧には⟦日本|にっぽん⟧で⟦縫製|ほうせい⟧されたかどうかによって「⟦日本製|にほんせい⟧」と⟦呼|よ⟧ばれるかどうかが⟦決|き⟧まります。"
+   "text_r": "⟦多|おお⟧くの人は「⟦日本製|にほんせい⟧スーツ」と⟦聞|き⟧くと、⟦日本|にっぽん⟧の⟦生地|きじ⟧を⟦使|つか⟧って⟦日本|にっぽん⟧で⟦作|つく⟧られたスーツを⟦想像|そうぞう⟧するはずです。しかし、⟦実際|じっさい⟧には⟦日本|にっぽん⟧で⟦縫製|ほうせい⟧されたかどうかによって「⟦日本製|にほんせい⟧」と⟦呼|よ⟧ばれるかどうかが⟦決|き⟧まります。",
+   "en": "When people hear \"Japanese-made suit\", most would imagine a suit made in Japan from Japanese fabric. But in fact, whether it is called \"made in Japan\" depends on whether it was sewn in Japan."
   },
   {
    "t": "p",
    "text": "たとえば：",
-   "style": "plain"
+   "style": "plain",
+   "en": "For example:"
   },
   {
    "t": "list",
@@ -150,23 +170,30 @@
    "items_r": [
     "イタリアの⟦生地|きじ⟧を⟦使|つか⟧って⟦日本|にっぽん⟧で⟦縫製|ほうせい⟧ → ⟦日本製|にほんせい⟧",
     "⟦日本|にっぽん⟧の⟦生地|きじ⟧を⟦使|つか⟧って⟦外国|がいこく⟧で⟦縫製|ほうせい⟧ → ⟦日本製|にほんせい⟧ではない"
+   ],
+   "items_en": [
+    "Italian fabric, sewn in Japan → made in Japan",
+    "Japanese fabric, sewn abroad → not made in Japan"
    ]
   },
   {
    "t": "p",
    "text": "このように、「どこで縫ったか」によって、原産国が決まるのです。",
    "style": "plain",
-   "text_r": "このように、「どこで⟦縫|ぬ⟧ったか」によって、⟦原産国|げんさんこく⟧が⟦決|き⟧まるのです。"
+   "text_r": "このように、「どこで⟦縫|ぬ⟧ったか」によって、⟦原産国|げんさんこく⟧が⟦決|き⟧まるのです。",
+   "en": "In this way, the country of origin depends on \"where it was sewn\"."
   },
   {
    "t": "h2",
    "text": "日本の老舗オーダースーツ店",
-   "text_r": "⟦日本|にっぽん⟧の⟦老舗|しにせ⟧オーダースーツ店"
+   "text_r": "⟦日本|にっぽん⟧の⟦老舗|しにせ⟧オーダースーツ店",
+   "en": "Long-established Japanese made-to-order suit shops"
   },
   {
    "t": "h2",
    "text": "👔  HANABISHI（花菱）",
-   "text_r": "👔  HANABISHI（⟦花菱|はなびし⟧）"
+   "text_r": "👔  HANABISHI（⟦花菱|はなびし⟧）",
+   "en": "👔 HANABISHI"
   },
   {
    "t": "link",
@@ -177,18 +204,21 @@
    "t": "p",
    "text": "創業年：1935年（昭和10年）",
    "style": "plain",
-   "text_r": "創業年：1935年（⟦昭和|しょうわ⟧10年）"
+   "text_r": "創業年：1935年（⟦昭和|しょうわ⟧10年）",
+   "en": "Founded: 1935 (Showa 10)"
   },
   {
    "t": "p",
    "text": "本社：青森県弘前市（ひろさきし）",
    "style": "plain",
-   "text_r": "⟦本社|ほんしゃ⟧：⟦青森県|あおもりけん⟧⟦弘前市|ひろさきし⟧"
+   "text_r": "⟦本社|ほんしゃ⟧：⟦青森県|あおもりけん⟧⟦弘前市|ひろさきし⟧",
+   "en": "Head office: Hirosaki, Aomori Prefecture"
   },
   {
    "t": "h3",
    "text": "💴 価格帯：",
-   "text_r": "💴 ⟦価格帯|かかくたい⟧："
+   "text_r": "💴 ⟦価格帯|かかくたい⟧：",
+   "en": "💴 Price range:"
   },
   {
    "t": "list",
@@ -200,12 +230,17 @@
    "items_r": [
     "スーツ⟦上下|じょうげ⟧：46,200円（⟦税込|ぜいこみ⟧）〜",
     "シャツ：8,000円〜"
+   ],
+   "items_en": [
+    "Two-piece suit: from 46,200 yen (tax included)",
+    "Shirt: from 8,000 yen"
    ]
   },
   {
    "t": "h3",
    "text": "🧵 特徴：",
-   "text_r": "🧵 ⟦特徴|とくちょう⟧："
+   "text_r": "🧵 ⟦特徴|とくちょう⟧：",
+   "en": "🧵 Features:"
   },
   {
    "t": "list",
@@ -221,12 +256,19 @@
     "約60⟦項目|こうもく⟧の⟦採寸|さいすん⟧により、ぴったり⟦合|あ⟧うスーツを⟦実現|じつげん⟧",
     "⟦納期|のうき⟧は約3⟦週間|しゅうかん⟧",
     "⟦若手|わかて⟧ビジネスマンからベテラン⟦経営者|けいえいしゃ⟧まで⟦幅広|はばひろ⟧く⟦支持|しじ⟧"
+   ],
+   "items_en": [
+    "Sewn entirely in Japan; each suit is carefully made in its own factory",
+    "About 60 measurements make a suit that fits perfectly",
+    "Delivery takes about 3 weeks",
+    "Popular with everyone from young business people to experienced executives"
    ]
   },
   {
    "t": "h3",
    "text": "🌟 利用者：",
-   "text_r": "🌟 ⟦利用者|りようしゃ⟧："
+   "text_r": "🌟 ⟦利用者|りようしゃ⟧：",
+   "en": "🌟 Customers:"
   },
   {
    "t": "list",
@@ -238,13 +280,18 @@
    "items_r": [
     "⟦企業|きぎょう⟧⟦役員|やくいん⟧、⟦就活生|しゅうかつせい⟧、⟦俳優|はいゆう⟧など",
     "テレビ⟦番組|ばんぐみ⟧やドラマ⟦衣装|いしょう⟧としても⟦使用|しよう⟧されることがある"
+   ],
+   "items_en": [
+    "Company executives, job hunters, actors and more",
+    "Sometimes also used for TV shows and drama costumes"
    ]
   },
   {
    "t": "p",
    "text": "📌 ポイント：コストパフォーマンスが高く、はじめてのオーダーにもおすすめ。",
    "style": "plain",
-   "text_r": "📌 ポイント：コストパフォーマンスが⟦高|たか⟧く、はじめてのオーダーにもおすすめ。"
+   "text_r": "📌 ポイント：コストパフォーマンスが⟦高|たか⟧く、はじめてのオーダーにもおすすめ。",
+   "en": "📌 Point: good value for money, and recommended for your first made-to-order suit."
   },
   {
    "t": "image",
@@ -258,7 +305,8 @@
   {
    "t": "h2",
    "text": "👑  銀座テーラー（GINZA TAILOR）",
-   "text_r": "👑  ⟦銀座|ぎんざ⟧テーラー（GINZA TAILOR）"
+   "text_r": "👑  ⟦銀座|ぎんざ⟧テーラー（GINZA TAILOR）",
+   "en": "👑 GINZA TAILOR"
   },
   {
    "t": "link",
@@ -269,18 +317,21 @@
    "t": "p",
    "text": "創業年：1935年",
    "style": "plain",
-   "text_r": "創業年：1935年"
+   "text_r": "創業年：1935年",
+   "en": "Founded: 1935"
   },
   {
    "t": "p",
    "text": "本店：東京都中央区銀座",
    "style": "plain",
-   "text_r": "⟦本店|ほんてん⟧：⟦東京都中央区銀座|とうきょうとちゅうおうくぎんざ⟧"
+   "text_r": "⟦本店|ほんてん⟧：⟦東京都中央区銀座|とうきょうとちゅうおうくぎんざ⟧",
+   "en": "Main store: Ginza, Chuo-ku, Tokyo"
   },
   {
    "t": "h3",
    "text": "💴 価格帯：",
-   "text_r": "💴 ⟦価格帯|かかくたい⟧："
+   "text_r": "💴 ⟦価格帯|かかくたい⟧：",
+   "en": "💴 Price range:"
   },
   {
    "t": "list",
@@ -292,12 +343,17 @@
    "items_r": [
     "フルオーダースーツ：198,000円（⟦税込|ぜいこみ⟧）〜",
     "ハンドメイド⟦最高級|さいこうきゅう⟧⟦仕立|した⟧て：50万円以上も"
+   ],
+   "items_en": [
+    "Full made-to-order suit: from 198,000 yen (tax included)",
+    "Top-class handmade tailoring: 500,000 yen or more"
    ]
   },
   {
    "t": "h3",
    "text": "🧵 特徴：",
-   "text_r": "🧵 ⟦特徴|とくちょう⟧："
+   "text_r": "🧵 ⟦特徴|とくちょう⟧：",
+   "en": "🧵 Features:"
   },
   {
    "t": "list",
@@ -313,12 +369,19 @@
     "⟦英国|えいこく⟧やイタリアの⟦最高級|さいこうきゅう⟧⟦生地|きじ⟧（ドーメル、ロロ・ピアーナなど）を⟦使用|しよう⟧",
     "⟦熟練|じゅくれん⟧の⟦職人|しょくにん⟧が1⟦着|ちゃく⟧ずつハンドメイド",
     "フィッティングの⟦美|うつく⟧しさと⟦耐久性|たいきゅうせい⟧に⟦定評|ていひょう⟧あり"
+   ],
+   "items_en": [
+    "Top-tier prestige, used by people connected to the Imperial family and ambassadors from many countries",
+    "Uses the finest British and Italian fabrics (Dormeuil, Loro Piana and others)",
+    "Skilled craftspeople make each suit by hand",
+    "Known for a beautiful fit and long life"
    ]
   },
   {
    "t": "h3",
    "text": "🌟 利用者：",
-   "text_r": "🌟 ⟦利用者|りようしゃ⟧："
+   "text_r": "🌟 ⟦利用者|りようしゃ⟧：",
+   "en": "🌟 Customers:"
   },
   {
    "t": "list",
@@ -330,13 +393,18 @@
    "items_r": [
     "⟦皇室|こうしつ⟧⟦関係者|かんけいしゃ⟧、⟦政治家|せいじか⟧、⟦企業|きぎょう⟧トップ、⟦大使|たいし⟧",
     "⟦国際的|こくさいてき⟧なセレモニーや晩餐会用スーツの⟦依頼|いらい⟧も⟦多数|たすう⟧"
+   ],
+   "items_en": [
+    "People connected to the Imperial family, politicians, company heads, ambassadors",
+    "Many orders for suits for international ceremonies and state dinners"
    ]
   },
   {
    "t": "p",
    "text": "📌 ポイント：一生モノのスーツを作りたい人に最適。まさに「着る芸術」。",
    "style": "plain",
-   "text_r": "📌 ポイント：⟦一生|いっしょう⟧モノのスーツを⟦作|つく⟧りたい人に⟦最適|さいてき⟧。まさに「⟦着|き⟧る⟦芸術|げいじゅつ⟧」。"
+   "text_r": "📌 ポイント：⟦一生|いっしょう⟧モノのスーツを⟦作|つく⟧りたい人に⟦最適|さいてき⟧。まさに「⟦着|き⟧る⟦芸術|げいじゅつ⟧」。",
+   "en": "📌 Point: ideal for people who want a suit for life. Truly \"art you can wear\"."
   },
   {
    "t": "image",
@@ -350,20 +418,23 @@
   {
    "t": "h2",
    "text": "✏️ 文法まとめ（意味・例文・英語訳）",
-   "text_r": "✏️ ⟦文法|ぶんぽう⟧まとめ（⟦意味|いみ⟧・⟦例文|れいぶん⟧・英語訳）"
+   "text_r": "✏️ ⟦文法|ぶんぽう⟧まとめ（⟦意味|いみ⟧・⟦例文|れいぶん⟧・英語訳）",
+   "en": "✏️ Grammar summary (meaning, examples, English)"
   },
   {
    "t": "hr"
   },
   {
    "t": "h3",
-   "text": "1. ～による／～によって"
+   "text": "1. ～による／～によって",
+   "en": "1. ~ni yoru / ~ni yotte"
   },
   {
    "t": "p",
    "text": "意味：原因・理由・手段・基準を表す。",
    "style": "plain",
-   "text_r": "⟦意味|いみ⟧：⟦原因|げんいん⟧・⟦理由|りゆう⟧・⟦手段|しゅだん⟧・⟦基準|きじゅん⟧を⟦表|あらわ⟧す。"
+   "text_r": "⟦意味|いみ⟧：⟦原因|げんいん⟧・⟦理由|りゆう⟧・⟦手段|しゅだん⟧・⟦基準|きじゅん⟧を⟦表|あらわ⟧す。",
+   "en": "Meaning: shows a cause, reason, means or standard."
   },
   {
    "t": "p",
@@ -402,13 +473,15 @@
   },
   {
    "t": "h3",
-   "text": "2. ～ばかりでなく"
+   "text": "2. ～ばかりでなく",
+   "en": "2. ~bakari de naku"
   },
   {
    "t": "p",
    "text": "意味：AだけでなくBもそうであることを表す。",
    "style": "plain",
-   "text_r": "⟦意味|いみ⟧：AだけでなくBもそうであることを⟦表|あらわ⟧す。"
+   "text_r": "⟦意味|いみ⟧：AだけでなくBもそうであることを⟦表|あらわ⟧す。",
+   "en": "Meaning: not only A, but B is also true."
   },
   {
    "t": "p",
@@ -447,13 +520,15 @@
   },
   {
    "t": "h3",
-   "text": "3. ～たびに"
+   "text": "3. ～たびに",
+   "en": "3. ~tabi ni"
   },
   {
    "t": "p",
    "text": "意味：あることをするたびに、同じことが起こることを表す。",
    "style": "plain",
-   "text_r": "⟦意味|いみ⟧：あることをするたびに、⟦同|おな⟧じことが⟦起|お⟧こることを⟦表|あらわ⟧す。"
+   "text_r": "⟦意味|いみ⟧：あることをするたびに、⟦同|おな⟧じことが⟦起|お⟧こることを⟦表|あらわ⟧す。",
+   "en": "Meaning: every time you do something, the same thing happens."
   },
   {
    "t": "p",
@@ -492,13 +567,15 @@
   },
   {
    "t": "h3",
-   "text": "4. ～はずだ"
+   "text": "4. ～はずだ",
+   "en": "4. ~hazu da"
   },
   {
    "t": "p",
    "text": "意味：常識や経験、理由から考えて当然のこと。",
    "style": "plain",
-   "text_r": "⟦意味|いみ⟧：⟦常識|じょうしき⟧や⟦経験|けいけん⟧、⟦理由|りゆう⟧から⟦考|かんが⟧えて⟦当然|とうぜん⟧のこと。"
+   "text_r": "⟦意味|いみ⟧：⟦常識|じょうしき⟧や⟦経験|けいけん⟧、⟦理由|りゆう⟧から⟦考|かんが⟧えて⟦当然|とうぜん⟧のこと。",
+   "en": "Meaning: something that should naturally be so, based on common sense, experience or reasons."
   },
   {
    "t": "p",
@@ -537,13 +614,15 @@
   },
   {
    "t": "h3",
-   "text": "5. ～ても"
+   "text": "5. ～ても",
+   "en": "5. ~te mo"
   },
   {
    "t": "p",
    "text": "意味：逆の条件でも同じことが起きる。",
    "style": "plain",
-   "text_r": "⟦意味|いみ⟧：⟦逆|ぎゃく⟧の⟦条件|じょうけん⟧でも⟦同|おな⟧じことが⟦起|お⟧きる。"
+   "text_r": "⟦意味|いみ⟧：⟦逆|ぎゃく⟧の⟦条件|じょうけん⟧でも⟦同|おな⟧じことが⟦起|お⟧きる。",
+   "en": "Meaning: the same thing happens even under the opposite condition."
   },
   {
    "t": "p",
@@ -582,13 +661,15 @@
   },
   {
    "t": "h3",
-   "text": "6. ～たら"
+   "text": "6. ～たら",
+   "en": "6. ~tara"
   },
   {
    "t": "p",
    "text": "意味：仮定の条件、またはあることが終わった後を表す。",
    "style": "plain",
-   "text_r": "⟦意味|いみ⟧：⟦仮定|かてい⟧の⟦条件|じょうけん⟧、またはあることが⟦終|お⟧わった後を⟦表|あらわ⟧す。"
+   "text_r": "⟦意味|いみ⟧：⟦仮定|かてい⟧の⟦条件|じょうけん⟧、またはあることが⟦終|お⟧わった後を⟦表|あらわ⟧す。",
+   "en": "Meaning: shows a hypothetical condition, or what happens after something is finished."
   },
   {
    "t": "p",
@@ -627,13 +708,15 @@
   },
   {
    "t": "h3",
-   "text": "7. ～とき"
+   "text": "7. ～とき",
+   "en": "7. ~toki"
   },
   {
    "t": "p",
    "text": "意味：時間や状況を表す。",
    "style": "plain",
-   "text_r": "⟦意味|いみ⟧：⟦時間|じかん⟧や⟦状況|じょうきょう⟧を⟦表|あらわ⟧す。"
+   "text_r": "⟦意味|いみ⟧：⟦時間|じかん⟧や⟦状況|じょうきょう⟧を⟦表|あらわ⟧す。",
+   "en": "Meaning: shows a time or situation."
   },
   {
    "t": "p",
@@ -673,18 +756,21 @@
   {
    "t": "h2",
    "text": "💬 ディスカッション問題",
-   "text_r": "💬 ディスカッション⟦問題|もんだい⟧"
+   "text_r": "💬 ディスカッション⟦問題|もんだい⟧",
+   "en": "💬 Discussion question"
   },
   {
    "t": "h3",
    "text": "Q：あなたの国では、スーツやフォーマルな服を着るのはどんなときですか？服のスタイルや選び方は人によってちがいますか？どんな時でもスーツを着る人は信頼できる人のはずだと思いますか？",
-   "text_r": "Q：あなたの⟦国|くに⟧では、スーツやフォーマルな⟦服|ふく⟧を⟦着|き⟧るのはどんなときですか？⟦服|ふく⟧のスタイルや⟦選|えら⟧び⟦方|かた⟧は人によってちがいますか？どんな時でもスーツを⟦着|き⟧る人は⟦信頼|しんらい⟧できる人のはずだと⟦思|おも⟧いますか？"
+   "text_r": "Q：あなたの⟦国|くに⟧では、スーツやフォーマルな⟦服|ふく⟧を⟦着|き⟧るのはどんなときですか？⟦服|ふく⟧のスタイルや⟦選|えら⟧び⟦方|かた⟧は人によってちがいますか？どんな時でもスーツを⟦着|き⟧る人は⟦信頼|しんらい⟧できる人のはずだと⟦思|おも⟧いますか？",
+   "en": "Q: In your country, when do people wear suits or formal clothes? Do styles and choices differ from person to person? Do you think someone who wears a suit on every occasion must be trustworthy?"
   },
   {
    "t": "p",
    "text": "（ヒント：～とき、～によって、～ばかりでなく、～たびに、～はずだ、～ても、～たらを使って話してみましょう）",
    "style": "plain",
-   "text_r": "（ヒント：～とき、～によって、～ばかりでなく、～たびに、～はずだ、～ても、～たらを⟦使|つか⟧って⟦話|はな⟧してみましょう）"
+   "text_r": "（ヒント：～とき、～によって、～ばかりでなく、～たびに、～はずだ、～ても、～たらを⟦使|つか⟧って⟦話|はな⟧してみましょう）",
+   "en": "(Hint: try using ~toki, ~ni yotte, ~bakari de naku, ~tabi ni, ~hazu da, ~te mo and ~tara when you talk.)"
   }
  ]
 }

@@ -17,18 +17,21 @@
   {
    "t": "h2",
    "text": "「合掌（がっしょう）」の由来",
-   "text_r": "「⟦合掌|がっしょう⟧」の⟦由来|ゆらい⟧"
+   "text_r": "「⟦合掌|がっしょう⟧」の⟦由来|ゆらい⟧",
+   "en": "The origin of \"gasshō\""
   },
   {
    "t": "h3",
    "text": "● 「合掌」の漢字の意味",
-   "text_r": "● 「⟦合掌|がっしょう⟧」の⟦漢字|かんじ⟧の⟦意味|いみ⟧"
+   "text_r": "● 「⟦合掌|がっしょう⟧」の⟦漢字|かんじ⟧の⟦意味|いみ⟧",
+   "en": "● What the kanji of \"gasshō\" mean"
   },
   {
    "t": "p",
    "text": "「合掌」は、漢字で書くと：",
    "style": "plain",
-   "text_r": "「⟦合掌|がっしょう⟧」は、⟦漢字|かんじ⟧で⟦書|か⟧くと："
+   "text_r": "「⟦合掌|がっしょう⟧」は、⟦漢字|かんじ⟧で⟦書|か⟧くと：",
+   "en": "Written in kanji, \"gasshō\" is:"
   },
   {
    "t": "list",
@@ -40,13 +43,18 @@
    "items_r": [
     "「⟦合|ごう⟧」＝ あわせる",
     "「⟦掌|てのひら⟧」＝ ⟦手|て⟧のひら"
+   ],
+   "items_en": [
+    "\"合\" = to put together",
+    "\"掌\" = the palm of the hand"
    ]
   },
   {
    "t": "p",
    "text": "つまり、「合掌」は手のひらを合わせることを意味します。",
    "style": "plain",
-   "text_r": "つまり、「⟦合掌|がっしょう⟧」は⟦手|て⟧のひらを⟦合|あ⟧わせることを⟦意味|いみ⟧します。"
+   "text_r": "つまり、「⟦合掌|がっしょう⟧」は⟦手|て⟧のひらを⟦合|あ⟧わせることを⟦意味|いみ⟧します。",
+   "en": "So \"gasshō\" means putting the palms of your hands together."
   },
   {
    "t": "hr"
@@ -54,25 +62,29 @@
   {
    "t": "h3",
    "text": "● サンスクリット語がもとになっている",
-   "text_r": "● サンスクリット⟦語|ご⟧がもとになっている"
+   "text_r": "● サンスクリット⟦語|ご⟧がもとになっている",
+   "en": "● It comes from Sanskrit"
   },
   {
    "t": "p",
    "text": "「合掌」という言葉（ことば）は、インドの古い言葉（サンスクリット語）の「アンジャリ（añjali）」がもとになっています。",
    "style": "plain",
-   "text_r": "「⟦合掌|がっしょう⟧」という⟦言葉|ことば⟧は、インドの⟦古|ふる⟧い⟦言葉|ことば⟧（サンスクリット⟦語|ご⟧）の「アンジャリ（añjali）」がもとになっています。"
+   "text_r": "「⟦合掌|がっしょう⟧」という⟦言葉|ことば⟧は、インドの⟦古|ふる⟧い⟦言葉|ことば⟧（サンスクリット⟦語|ご⟧）の「アンジャリ（añjali）」がもとになっています。",
+   "en": "The word \"gasshō\" comes from \"añjali\", a word in an old Indian language, Sanskrit."
   },
   {
    "t": "p",
    "text": "この「アンジャリ」は、神さまや仏さま、人にたいして敬意（けいい）や感謝（かんしゃ）をあらわすしぐさのことです。インドでは今でも、ナマステのように手を合わせてあいさつする文化があります。",
    "style": "plain",
-   "text_r": "この「アンジャリ」は、⟦神|かみ⟧さまや⟦仏|ふつ⟧さま、人にたいして⟦敬意|けいい⟧や⟦感謝|かんしゃ⟧をあらわすしぐさのことです。インドでは今でも、ナマステのように手を⟦合|あ⟧わせてあいさつする⟦文化|ぶんか⟧があります。"
+   "text_r": "この「アンジャリ」は、⟦神|かみ⟧さまや⟦仏|ふつ⟧さま、人にたいして⟦敬意|けいい⟧や⟦感謝|かんしゃ⟧をあらわすしぐさのことです。インドでは今でも、ナマステのように手を⟦合|あ⟧わせてあいさつする⟦文化|ぶんか⟧があります。",
+   "en": "\"Añjali\" is a gesture that shows respect or thanks to gods, buddhas or people. In India today there is still a custom of greeting people with hands together, as in \"namaste\"."
   },
   {
    "t": "p",
    "text": "このアンジャリのしぐさが仏教とともに中国に伝わり、中国語で「合掌」という言葉が作られました。そして、日本の仏教にも入り、「がっしょう」と読むようになったのです。",
    "style": "plain",
-   "text_r": "このアンジャリのしぐさが⟦仏教|ぶっきょう⟧とともに⟦中国|ちゅうごく⟧に⟦伝|つた⟧わり、⟦中国語|ちゅうごくご⟧で「⟦合掌|がっしょう⟧」という⟦言葉|ことば⟧が⟦作|つく⟧られました。そして、⟦日本|にっぽん⟧の⟦仏教|ぶっきょう⟧にも⟦入|はい⟧り、「がっしょう」と⟦読|よ⟧むようになったのです。"
+   "text_r": "このアンジャリのしぐさが⟦仏教|ぶっきょう⟧とともに⟦中国|ちゅうごく⟧に⟦伝|つた⟧わり、⟦中国語|ちゅうごくご⟧で「⟦合掌|がっしょう⟧」という⟦言葉|ことば⟧が⟦作|つく⟧られました。そして、⟦日本|にっぽん⟧の⟦仏教|ぶっきょう⟧にも⟦入|はい⟧り、「がっしょう」と⟦読|よ⟧むようになったのです。",
+   "en": "This añjali gesture came to China with Buddhism, and the Chinese word \"合掌\" was made. It then entered Japanese Buddhism and came to be read \"gasshō\"."
   },
   {
    "t": "hr"
@@ -80,19 +92,22 @@
   {
    "t": "h3",
    "text": "● なぜ「掌（しょう）」という字？",
-   "text_r": "● なぜ「⟦掌|しょう⟧」という⟦字|じ⟧？"
+   "text_r": "● なぜ「⟦掌|しょう⟧」という⟦字|じ⟧？",
+   "en": "● Why the kanji \"掌\"?"
   },
   {
    "t": "p",
    "text": "「掌（しょう）」という漢字は、「手のひら」を意味します。たとえば「手のひらで支える」「てのひらを返す」などの意味です。",
    "style": "plain",
-   "text_r": "「⟦掌|しょう⟧」という⟦漢字|かんじ⟧は、「⟦手|て⟧のひら」を⟦意味|いみ⟧します。たとえば「⟦手|て⟧のひらで⟦支|ささ⟧える」「てのひらを⟦返|かえ⟧す」などの⟦意味|いみ⟧です。"
+   "text_r": "「⟦掌|しょう⟧」という⟦漢字|かんじ⟧は、「⟦手|て⟧のひら」を⟦意味|いみ⟧します。たとえば「⟦手|て⟧のひらで⟦支|ささ⟧える」「てのひらを⟦返|かえ⟧す」などの⟦意味|いみ⟧です。",
+   "en": "The kanji \"掌\" means \"palm of the hand\", as in \"to support with the palm\" or \"to turn your palm over\" (to change your attitude suddenly)."
   },
   {
    "t": "p",
    "text": "仏教では、手のひらをぴったり合わせることで「こころを一つにする」「敬う（うやまう）気持ちをあらわす」とされ、このしぐさにふさわしい漢字として「掌」が使われました。",
    "style": "plain",
-   "text_r": "⟦仏教|ぶっきょう⟧では、⟦手|て⟧のひらをぴったり⟦合|あ⟧わせることで「こころを一つにする」「⟦敬|うやま⟧う（うやまう）⟦気持|きも⟧ちをあらわす」とされ、このしぐさにふさわしい⟦漢字|かんじ⟧として「⟦掌|てのひら⟧」が⟦使|つか⟧われました。"
+   "text_r": "⟦仏教|ぶっきょう⟧では、⟦手|て⟧のひらをぴったり⟦合|あ⟧わせることで「こころを一つにする」「⟦敬|うやま⟧う（うやまう）⟦気持|きも⟧ちをあらわす」とされ、このしぐさにふさわしい⟦漢字|かんじ⟧として「⟦掌|てのひら⟧」が⟦使|つか⟧われました。",
+   "en": "In Buddhism, pressing the palms together is said to \"make the heart one\" and \"show respect\", so \"掌\" was used as a kanji that fits this gesture."
   },
   {
    "t": "hr"
@@ -100,13 +115,15 @@
   {
    "t": "h3",
    "text": "● 合掌の意味の変化",
-   "text_r": "● ⟦合掌|がっしょう⟧の⟦意味|いみ⟧の⟦変化|へんか⟧"
+   "text_r": "● ⟦合掌|がっしょう⟧の⟦意味|いみ⟧の⟦変化|へんか⟧",
+   "en": "● How the meaning of gasshō changed"
   },
   {
    "t": "p",
    "text": "昔は「神さま・仏さまに対する敬意」の意味でしたが、今では、",
    "style": "plain",
-   "text_r": "⟦昔|むかし⟧は「⟦神|かみ⟧さま・⟦仏|ふつ⟧さまに⟦対|たい⟧する⟦敬意|けいい⟧」の⟦意味|いみ⟧でしたが、今では、"
+   "text_r": "⟦昔|むかし⟧は「⟦神|かみ⟧さま・⟦仏|ふつ⟧さまに⟦対|たい⟧する⟦敬意|けいい⟧」の⟦意味|いみ⟧でしたが、今では、",
+   "en": "It once meant \"respect for gods and buddhas\", but now it is used in a wider sense, for"
   },
   {
    "t": "list",
@@ -122,13 +139,20 @@
     "⟦感謝|かんしゃ⟧",
     "おわび",
     "おまいり"
+   ],
+   "items_en": [
+    "greetings,",
+    "thanks,",
+    "apologies,",
+    "prayers at shrines and temples,"
    ]
   },
   {
    "t": "p",
    "text": "など、広い意味で使われています。",
    "style": "plain",
-   "text_r": "など、⟦広|ひろ⟧い⟦意味|いみ⟧で⟦使|つか⟧われています。"
+   "text_r": "など、⟦広|ひろ⟧い⟦意味|いみ⟧で⟦使|つか⟧われています。",
+   "en": "and so on."
   },
   {
    "t": "hr"
@@ -136,13 +160,15 @@
   {
    "t": "h2",
    "text": "🧘‍♀️ お念珠（おねんじゅ）とは？",
-   "text_r": "🧘‍♀️ お⟦念珠|ねんじゅ⟧とは？"
+   "text_r": "🧘‍♀️ お⟦念珠|ねんじゅ⟧とは？",
+   "en": "🧘‍♀️ What is onenju?"
   },
   {
    "t": "p",
    "text": "「お念珠（おねんじゅ）」とは、数珠（じゅず）とも呼ばれ、手に持って使う仏教の道具です。",
    "style": "plain",
-   "text_r": "「お⟦念珠|ねんじゅ⟧」とは、⟦数珠|じゅず⟧とも⟦呼|よ⟧ばれ、手に⟦持|も⟧って⟦使|つか⟧う⟦仏教|ぶっきょう⟧の⟦道具|どうぐ⟧です。"
+   "text_r": "「お⟦念珠|ねんじゅ⟧」とは、⟦数珠|じゅず⟧とも⟦呼|よ⟧ばれ、手に⟦持|も⟧って⟦使|つか⟧う⟦仏教|ぶっきょう⟧の⟦道具|どうぐ⟧です。",
+   "en": "\"Onenju\", also called juzu, is a Buddhist tool that you hold in your hand."
   },
   {
    "t": "image",
@@ -154,7 +180,8 @@
    "t": "p",
    "text": "手に持って、合掌（がっしょう）したり、お経（おきょう）をとなえるときに使います。",
    "style": "plain",
-   "text_r": "手に⟦持|も⟧って、⟦合掌|がっしょう⟧したり、お⟦経|きょう⟧をとなえるときに⟦使|つか⟧います。"
+   "text_r": "手に⟦持|も⟧って、⟦合掌|がっしょう⟧したり、お⟦経|きょう⟧をとなえるときに⟦使|つか⟧います。",
+   "en": "You hold it when you put your hands together or chant sutras."
   },
   {
    "t": "hr"
@@ -162,7 +189,8 @@
   {
    "t": "h3",
    "text": "仏さまに祈る（いのる）ためのもの",
-   "text_r": "⟦仏|ふつ⟧さまに⟦祈|いの⟧る（いのる）ためのもの"
+   "text_r": "⟦仏|ふつ⟧さまに⟦祈|いの⟧る（いのる）ためのもの",
+   "en": "Something for praying to the Buddha"
   },
   {
    "t": "list",
@@ -174,12 +202,17 @@
    "items_r": [
     "お⟦念珠|ねんじゅ⟧は、⟦心|こころ⟧を⟦落|お⟧ちつける⟦道具|どうぐ⟧です。",
     "手に⟦持|も⟧って、⟦仏|ふつ⟧さまに⟦感謝|かんしゃ⟧したり、お⟦願|ねが⟧いしたりするときに⟦使|つか⟧います。"
+   ],
+   "items_en": [
+    "Onenju is a tool that calms the mind.",
+    "You hold it when you thank the Buddha or make a wish."
    ]
   },
   {
    "t": "h3",
    "text": "お経の回数を数える",
-   "text_r": "お⟦経|きょう⟧の⟦回数|かいすう⟧を⟦数|かぞ⟧える"
+   "text_r": "お⟦経|きょう⟧の⟦回数|かいすう⟧を⟦数|かぞ⟧える",
+   "en": "Counting sutras"
   },
   {
    "t": "list",
@@ -191,17 +224,23 @@
    "items_r": [
     "お⟦念珠|ねんじゅ⟧の⟦玉|たま⟧はふつう、108個あります。",
     "これは、⟦人間|にんげん⟧の108の「けがれ（⟦煩悩|ぼんのう⟧ ぼんのう）」をしずめる⟦数|かず⟧です。"
+   ],
+   "items_en": [
+    "An onenju usually has 108 beads.",
+    "This is the number for calming the 108 human \"impurities\" (bonnō, worldly desires)."
    ]
   },
   {
    "t": "h2",
    "text": "🔥 煩悩（ぼんのう）とは❔",
-   "text_r": "🔥 ⟦煩悩|ぼんのう⟧とは❔"
+   "text_r": "🔥 ⟦煩悩|ぼんのう⟧とは❔",
+   "en": "🔥 What are bonnō?"
   },
   {
    "t": "h3",
    "text": "① 欲（よく）＝「もっとほしい」という気もち",
-   "text_r": "① ⟦欲|よく⟧＝「もっとほしい」という⟦気|き⟧もち"
+   "text_r": "① ⟦欲|よく⟧＝「もっとほしい」という⟦気|き⟧もち",
+   "en": "① Greed: the feeling of \"I want more\""
   },
   {
    "t": "list",
@@ -217,13 +256,20 @@
     "おいしいものを⟦食|た⟧べたい",
     "⟦有名|ゆうめい⟧になりたい",
     "人よりいい物を⟦持|も⟧ちたい"
+   ],
+   "items_en": [
+    "Wanting more money",
+    "Wanting to eat delicious food",
+    "Wanting to be famous",
+    "Wanting better things than other people"
    ]
   },
   {
    "t": "p",
    "text": "👉 これらの欲ばりな気もちが「欲（よく）」という煩悩です。",
    "style": "plain",
-   "text_r": "👉 これらの⟦欲|よく⟧ばりな⟦気|き⟧もちが「⟦欲|よく⟧」という⟦煩悩|ぼんのう⟧です。"
+   "text_r": "👉 これらの⟦欲|よく⟧ばりな⟦気|き⟧もちが「⟦欲|よく⟧」という⟦煩悩|ぼんのう⟧です。",
+   "en": "👉 These greedy feelings are the bonnō called \"greed\"."
   },
   {
    "t": "hr"
@@ -231,7 +277,8 @@
   {
    "t": "h3",
    "text": "② 怒り（いかり）＝「腹（はら）が立つ」「イライラする」気もち",
-   "text_r": "② ⟦怒|いか⟧り（いかり）＝「⟦腹|はら⟧が⟦立|た⟧つ」「イライラする」⟦気|き⟧もち"
+   "text_r": "② ⟦怒|いか⟧り（いかり）＝「⟦腹|はら⟧が⟦立|た⟧つ」「イライラする」⟦気|き⟧もち",
+   "en": "② Anger: feeling annoyed or irritated"
   },
   {
    "t": "list",
@@ -245,13 +292,19 @@
     "⟦思|おも⟧いどおりにならないと、すぐ⟦怒|おこ⟧る",
     "人のミスをゆるせない",
     "⟦自分|じぶん⟧の⟦気持|きも⟧ちをおさえられない"
+   ],
+   "items_en": [
+    "Getting angry right away when things don't go your way",
+    "Not being able to forgive other people's mistakes",
+    "Not being able to control your feelings"
    ]
   },
   {
    "t": "p",
    "text": "👉 このような怒りの気もちが「怒（いかり）」という煩悩です。",
    "style": "plain",
-   "text_r": "👉 このような⟦怒|いか⟧りの⟦気|き⟧もちが「⟦怒|いかり⟧」という⟦煩悩|ぼんのう⟧です。"
+   "text_r": "👉 このような⟦怒|いか⟧りの⟦気|き⟧もちが「⟦怒|いかり⟧」という⟦煩悩|ぼんのう⟧です。",
+   "en": "👉 Angry feelings like these are the bonnō called \"anger\"."
   },
   {
    "t": "hr"
@@ -259,7 +312,8 @@
   {
    "t": "h3",
    "text": "③ 無知（むち）＝「正しいことを知らない」「まちがった考え」のこと",
-   "text_r": "③ ⟦無知|むち⟧＝「⟦正|ただ⟧しいことを⟦知|し⟧らない」「まちがった⟦考|かんが⟧え」のこと"
+   "text_r": "③ ⟦無知|むち⟧＝「⟦正|ただ⟧しいことを⟦知|し⟧らない」「まちがった⟦考|かんが⟧え」のこと",
+   "en": "③ Ignorance: not knowing what is right, or having wrong ideas"
   },
   {
    "t": "list",
@@ -273,13 +327,19 @@
     "⟦大切|たいせつ⟧なことに⟦気|き⟧づかない",
     "⟦他人|たにん⟧を⟦見下|みくだ⟧す",
     "うらやむばかりで⟦行動|こうどう⟧しない"
+   ],
+   "items_en": [
+    "Not noticing what is important",
+    "Looking down on others",
+    "Only envying others and not taking action"
    ]
   },
   {
    "t": "p",
    "text": "👉 「本当のしあわせ」や「人を思いやる心」がわからず、まちがった考えをもつことも煩悩のひとつです。",
    "style": "plain",
-   "text_r": "👉 「⟦本当|ほんとう⟧のしあわせ」や「人を⟦思|おも⟧いやる⟦心|こころ⟧」がわからず、まちがった⟦考|かんが⟧えをもつことも⟦煩悩|ぼんのう⟧のひとつです。"
+   "text_r": "👉 「⟦本当|ほんとう⟧のしあわせ」や「人を⟦思|おも⟧いやる⟦心|こころ⟧」がわからず、まちがった⟦考|かんが⟧えをもつことも⟦煩悩|ぼんのう⟧のひとつです。",
+   "en": "👉 Not understanding \"true happiness\" or \"a heart that cares for others\", and holding wrong ideas, is also one of the bonnō."
   },
   {
    "t": "hr"
@@ -287,7 +347,8 @@
   {
    "t": "h2",
    "text": "📿 使い方",
-   "text_r": "📿 ⟦使|つか⟧い⟦方|かた⟧"
+   "text_r": "📿 ⟦使|つか⟧い⟦方|かた⟧",
+   "en": "📿 How to use it"
   },
   {
    "t": "list",
@@ -301,13 +362,19 @@
     "お⟦念珠|ねんじゅ⟧を手にかけて、",
     "⟦手|て⟧のひらをあわせて⟦合掌|がっしょう⟧します。",
     "⟦静|しず⟧かに⟦仏|ほとけ⟧さまに⟦祈|いの⟧るときに⟦使|つか⟧います。"
+   ],
+   "items_en": [
+    "Hang the onenju on your hands",
+    "and put your palms together in gasshō.",
+    "It is used when you pray quietly to the Buddha."
    ]
   },
   {
    "t": "p",
    "text": "ときには、玉をひとつずつ動かして、お経の回数を数えることもあります。",
    "style": "plain",
-   "text_r": "ときには、⟦玉|たま⟧をひとつずつ⟦動|うご⟧かして、お⟦経|きょう⟧の⟦回数|かいすう⟧を⟦数|かぞ⟧えることもあります。"
+   "text_r": "ときには、⟦玉|たま⟧をひとつずつ⟦動|うご⟧かして、お⟦経|きょう⟧の⟦回数|かいすう⟧を⟦数|かぞ⟧えることもあります。",
+   "en": "Sometimes people move the beads one by one to count how many times they chant a sutra."
   },
   {
    "t": "hr"
@@ -315,7 +382,8 @@
   {
    "t": "h2",
    "text": "💡 お念珠の種類",
-   "text_r": "💡 お⟦念珠|ねんじゅ⟧の⟦種類|しゅるい⟧"
+   "text_r": "💡 お⟦念珠|ねんじゅ⟧の⟦種類|しゅるい⟧",
+   "en": "💡 Types of onenju"
   },
   {
    "t": "list",
@@ -329,18 +397,25 @@
     "⟦丸|まる⟧い⟦玉|たま⟧がたくさんつながっています。",
     "⟦木|き⟧、⟦石|いし⟧、⟦水晶|すいしょう⟧などの⟦玉|たま⟧が⟦使|つか⟧われます。",
     "⟦色|いろ⟧や⟦形|かたち⟧は⟦宗派|しゅうは⟧によって⟦少|すこ⟧しちがいます。"
+   ],
+   "items_en": [
+    "Many round beads are joined together.",
+    "The beads are made of wood, stone, crystal and so on.",
+    "The color and shape differ a little between Buddhist schools."
    ]
   },
   {
    "t": "h3",
    "text": "【　数珠・念珠の数え方　】",
-   "text_r": "【　⟦数珠|じゅず⟧・⟦念珠|ねんじゅ⟧の⟦数|かぞ⟧え⟦方|かた⟧　】"
+   "text_r": "【　⟦数珠|じゅず⟧・⟦念珠|ねんじゅ⟧の⟦数|かぞ⟧え⟦方|かた⟧　】",
+   "en": "[How to count juzu and nenju]"
   },
   {
    "t": "p",
    "text": "数珠・念珠は正式には“一連・二連”と数えます。",
    "style": "plain",
-   "text_r": "⟦数珠|じゅず⟧・⟦念珠|ねんじゅ⟧は⟦正式|せいしき⟧には“⟦一連|いちれん⟧・二連”と⟦数|かぞ⟧えます。"
+   "text_r": "⟦数珠|じゅず⟧・⟦念珠|ねんじゅ⟧は⟦正式|せいしき⟧には“⟦一連|いちれん⟧・二連”と⟦数|かぞ⟧えます。",
+   "en": "Officially, juzu and nenju are counted as \"ichiren, niren\" (one string, two strings)."
   },
   {
    "t": "image",
@@ -408,6 +483,36 @@
     [
      "中通し⟦紐|ひも⟧",
      "⟦数珠|じゅず⟧の⟦輪|わ⟧になる⟦玉|たま⟧を⟦繋|つな⟧いでいる⟦紐|ひも⟧です。『⟦観音|かんのん⟧⟦菩薩|ぼさつ⟧』を⟦表|あらわ⟧しています。"
+    ]
+   ],
+   "rows_en": [
+    [
+     "Oyadama (parent bead)",
+     "Oyadama: the bead with a tassel at the center of the juzu. It stands for Shaka Nyorai and Amida Nyorai."
+    ],
+    [
+     "Omodama (main beads)",
+     "Omodama: the 108 beads. They stand for \"the 108 deities\" and \"the 108 worldly desires\"."
+    ],
+    [
+     "Shitendama (four heavenly beads)",
+     "Shitendama: four beads placed between the main beads. They stand for the Four Heavenly Kings or four bodhisattvas. Simple juzu have two (nitendama)."
+    ],
+    [
+     "Deshidama (disciple beads)",
+     "Deshidama: 20 small beads on the tassels (40 in Nichiren-shū only). They stand for the Ten Great Disciples and the Ten Perfections, or the Ten Great Disciples and ten bodhisattvas. Also called kishidama."
+    ],
+    [
+     "Tsuyudama (dewdrop beads)",
+     "Tsuyudama: dewdrop-shaped beads below the disciple beads that hold them in place."
+    ],
+    [
+     "Jōmyōdama",
+     "Jōmyōdama: the bead at the very top of the tassel, below the parent bead. It stands for a bodhisattva."
+    ],
+    [
+     "Nakadōshi himo (inner cord)",
+     "The cord that joins the beads into a ring. It stands for Kannon Bodhisattva."
     ]
    ]
   },

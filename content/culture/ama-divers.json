@@ -17,13 +17,15 @@
   {
    "t": "h3",
    "text": "1. 海女とは？",
-   "text_r": "1. ⟦海女|あま⟧とは？"
+   "text_r": "1. ⟦海女|あま⟧とは？",
+   "en": "1. What are ama?"
   },
   {
    "t": "p",
    "text": "海女は、海にもぐって、魚や貝、わかめなどをとるしごとをしている",
    "style": "plain",
-   "text_r": "⟦海女|あま⟧は、⟦海|うみ⟧にもぐって、⟦魚|さかな⟧や⟦貝|かい⟧、わかめなどをとるしごとをしている"
+   "text_r": "⟦海女|あま⟧は、⟦海|うみ⟧にもぐって、⟦魚|さかな⟧や⟦貝|かい⟧、わかめなどをとるしごとをしている",
+   "en": "Ama are women whose job is to dive into the sea and gather fish, shellfish, wakame seaweed and so on."
   },
   {
    "t": "p",
@@ -35,19 +37,22 @@
    "t": "p",
    "text": "自分（じぶん）の体と息だけで海にもぐり、海の貝などをとります。",
    "style": "plain",
-   "text_r": "⟦自分|じぶん⟧の⟦体|からだ⟧と⟦息|いき⟧だけで⟦海|うみ⟧にもぐり、⟦海|うみ⟧の⟦貝|かい⟧などをとります。"
+   "text_r": "⟦自分|じぶん⟧の⟦体|からだ⟧と⟦息|いき⟧だけで⟦海|うみ⟧にもぐり、⟦海|うみ⟧の⟦貝|かい⟧などをとります。",
+   "en": "They dive with only their own bodies and breath to gather shellfish from the sea."
   },
   {
    "t": "p",
    "text": "これは、日本にふるくからある自然（しぜん）とともに生きる",
    "style": "plain",
-   "text_r": "これは、⟦日本|にっぽん⟧にふるくからある⟦自然|しぜん⟧とともに⟦生|い⟧きる"
+   "text_r": "これは、⟦日本|にっぽん⟧にふるくからある⟦自然|しぜん⟧とともに⟦生|い⟧きる",
+   "en": "This is one of the old Japanese ways of living"
   },
   {
    "t": "p",
    "text": "生活（せいかつ）の一つです",
    "style": "plain",
-   "text_r": "⟦生活|せいかつ⟧の一つです"
+   "text_r": "⟦生活|せいかつ⟧の一つです",
+   "en": "together with nature."
   },
   {
    "t": "image",
@@ -61,25 +66,29 @@
   {
    "t": "h3",
    "text": "2. 海女の歴史と伝統",
-   "text_r": "2. ⟦海女|あま⟧の⟦歴史|れきし⟧と⟦伝統|でんとう⟧"
+   "text_r": "2. ⟦海女|あま⟧の⟦歴史|れきし⟧と⟦伝統|でんとう⟧",
+   "en": "2. The history and tradition of ama"
   },
   {
    "t": "p",
    "text": "海女の仕事（しごと）は、とても古い歴史(れきし）を持っています。",
    "style": "plain",
-   "text_r": "⟦海女|あま⟧の⟦仕事|しごと⟧は、とても⟦古|ふる⟧い⟦歴史|れきし⟧を⟦持|も⟧っています。"
+   "text_r": "⟦海女|あま⟧の⟦仕事|しごと⟧は、とても⟦古|ふる⟧い⟦歴史|れきし⟧を⟦持|も⟧っています。",
+   "en": "The work of ama has a very long history."
   },
   {
    "t": "p",
    "text": "日本の古い本「古事記（こじき）」や「日本書紀（にほんしょき）」にも、海にもぐる",
    "style": "plain",
-   "text_r": "⟦日本|にっぽん⟧の⟦古|ふる⟧い本「⟦古事記|こじき⟧」や「⟦日本書紀|にほんしょき⟧」にも、⟦海|うみ⟧にもぐる"
+   "text_r": "⟦日本|にっぽん⟧の⟦古|ふる⟧い本「⟦古事記|こじき⟧」や「⟦日本書紀|にほんしょき⟧」にも、⟦海|うみ⟧にもぐる",
+   "en": "The old Japanese books \"Kojiki\" and \"Nihon Shoki\" also tell of women"
   },
   {
    "t": "p",
    "text": "女性（じょせい）たちの話（はなし）が出てきます。",
    "style": "plain",
-   "text_r": "⟦女性|じょせい⟧たちの⟦話|はなし⟧が⟦出|で⟧てきます。"
+   "text_r": "⟦女性|じょせい⟧たちの⟦話|はなし⟧が⟦出|で⟧てきます。",
+   "en": "who dived into the sea."
   },
   {
    "t": "image",
@@ -91,31 +100,36 @@
    "t": "p",
    "text": "奈良時代（ならじだい）や平安時代（へいあんじだい）の絵（え）にも、白い服（ふく）",
    "style": "plain",
-   "text_r": "⟦奈良時代|ならじだい⟧や⟦平安時代|へいあんじだい⟧の⟦絵|え⟧にも、⟦白|しろ⟧い⟦服|ふく⟧"
+   "text_r": "⟦奈良時代|ならじだい⟧や⟦平安時代|へいあんじだい⟧の⟦絵|え⟧にも、⟦白|しろ⟧い⟦服|ふく⟧",
+   "en": "Pictures from the Nara and Heian periods also show women in white clothes"
   },
   {
    "t": "p",
    "text": "を着た女性が海に入る様子（ようす）が描（えが）かれています。",
    "style": "plain",
-   "text_r": "を⟦着|き⟧た⟦女性|じょせい⟧が⟦海|うみ⟧に⟦入|はい⟧る⟦様子|ようす⟧が⟦描|えが⟧かれています。"
+   "text_r": "を⟦着|き⟧た⟦女性|じょせい⟧が⟦海|うみ⟧に⟦入|はい⟧る⟦様子|ようす⟧が⟦描|えが⟧かれています。",
+   "en": "going into the sea."
   },
   {
    "t": "p",
    "text": "海女の伝統（でんとう）は、特（とく）に三重県（みえけん）志摩（しま）や鳥羽（とば）で大切に守られています。",
    "style": "plain",
-   "text_r": "⟦海女|あま⟧の⟦伝統|でんとう⟧は、⟦特|とく⟧に⟦三重県|みえけん⟧⟦志摩|しま⟧や⟦鳥羽|とば⟧で⟦大切|たいせつ⟧に⟦守|まも⟧られています。"
+   "text_r": "⟦海女|あま⟧の⟦伝統|でんとう⟧は、⟦特|とく⟧に⟦三重県|みえけん⟧⟦志摩|しま⟧や⟦鳥羽|とば⟧で⟦大切|たいせつ⟧に⟦守|まも⟧られています。",
+   "en": "The ama tradition is carefully kept alive especially in Shima and Toba in Mie Prefecture."
   },
   {
    "t": "p",
    "text": "そこでは、母から娘（むすめ）へ、祖母（そぼ）から孫（まご）へと、家族（かぞく）で",
    "style": "plain",
-   "text_r": "そこでは、⟦母|はは⟧から⟦娘|むすめ⟧へ、⟦祖母|そぼ⟧から⟦孫|まご⟧へと、⟦家族|かぞく⟧で"
+   "text_r": "そこでは、⟦母|はは⟧から⟦娘|むすめ⟧へ、⟦祖母|そぼ⟧から⟦孫|まご⟧へと、⟦家族|かぞく⟧で",
+   "en": "There, the work has been passed down in families, from mother to daughter"
   },
   {
    "t": "p",
    "text": "仕事（しごと）が伝（つた）えられてきました。",
    "style": "plain",
-   "text_r": "⟦仕事|しごと⟧が⟦伝|つた⟧えられてきました。"
+   "text_r": "⟦仕事|しごと⟧が⟦伝|つた⟧えられてきました。",
+   "en": "and from grandmother to granddaughter."
   },
   {
    "t": "hr"
@@ -123,31 +137,36 @@
   {
    "t": "h3",
    "text": "3. 海女の仕事",
-   "text_r": "3. ⟦海女|あま⟧の⟦仕事|しごと⟧"
+   "text_r": "3. ⟦海女|あま⟧の⟦仕事|しごと⟧",
+   "en": "3. The work of ama"
   },
   {
    "t": "p",
    "text": "海女は、深（ふか）さ3〜10メートルの海にもぐって、1分〜2分息（いき）を止（と）めて",
    "style": "plain",
-   "text_r": "⟦海女|あま⟧は、⟦深|ふか⟧さ3〜10メートルの⟦海|うみ⟧にもぐって、1分〜⟦2分息|いき⟧を⟦止|と⟧めて"
+   "text_r": "⟦海女|あま⟧は、⟦深|ふか⟧さ3〜10メートルの⟦海|うみ⟧にもぐって、1分〜⟦2分息|いき⟧を⟦止|と⟧めて",
+   "en": "Ama dive 3 to 10 meters deep and hold their breath for 1 to 2 minutes"
   },
   {
    "t": "p",
    "text": "作業（さぎょう）をします。",
    "style": "plain",
-   "text_r": "⟦作業|さぎょう⟧をします。"
+   "text_r": "⟦作業|さぎょう⟧をします。",
+   "en": "while they work."
   },
   {
    "t": "p",
    "text": "夏は白い布の服を着て、冬は黒いウェットスーツを着ます。",
    "style": "plain",
-   "text_r": "⟦夏|なつ⟧は⟦白|しろ⟧い⟦布|ぬの⟧の⟦服|ふく⟧を⟦着|き⟧て、⟦冬|ふゆ⟧は⟦黒|くろ⟧いウェットスーツを⟦着|き⟧ます。"
+   "text_r": "⟦夏|なつ⟧は⟦白|しろ⟧い⟦布|ぬの⟧の⟦服|ふく⟧を⟦着|き⟧て、⟦冬|ふゆ⟧は⟦黒|くろ⟧いウェットスーツを⟦着|き⟧ます。",
+   "en": "In summer they wear white cotton clothes, and in winter black wetsuits."
   },
   {
    "t": "p",
    "text": "使う道具は、浮き・かご・ヘラのような石の道具などがあります。",
    "style": "plain",
-   "text_r": "⟦使|つか⟧う⟦道具|どうぐ⟧は、⟦浮|う⟧き・かご・ヘラのような⟦石|いし⟧の⟦道具|どうぐ⟧などがあります。"
+   "text_r": "⟦使|つか⟧う⟦道具|どうぐ⟧は、⟦浮|う⟧き・かご・ヘラのような⟦石|いし⟧の⟦道具|どうぐ⟧などがあります。",
+   "en": "Their tools include a float, a basket and a stone tool shaped like a spatula."
   },
   {
    "t": "image",
@@ -159,13 +178,15 @@
    "t": "p",
    "text": "とったアワビ・サザエ・ウニは高く売（う）れるため、とりすぎをふせぐルールもあります。",
    "style": "plain",
-   "text_r": "とったアワビ・サザエ・ウニは⟦高|たか⟧く⟦売|う⟧れるため、とりすぎをふせぐルールもあります。"
+   "text_r": "とったアワビ・サザエ・ウニは⟦高|たか⟧く⟦売|う⟧れるため、とりすぎをふせぐルールもあります。",
+   "en": "Abalone, turban shells and sea urchins sell for high prices, so there are rules to prevent taking too many."
   },
   {
    "t": "p",
    "text": "これは、自然（しぜん）を守（まも）りながら暮（く）らす知恵（ちえ）",
    "style": "plain",
-   "text_r": "これは、⟦自然|しぜん⟧を⟦守|まも⟧りながら⟦暮|く⟧らす⟦知恵|ちえ⟧"
+   "text_r": "これは、⟦自然|しぜん⟧を⟦守|まも⟧りながら⟦暮|く⟧らす⟦知恵|ちえ⟧",
+   "en": "This is the wisdom of living while protecting nature."
   },
   {
    "t": "p",
@@ -184,59 +205,69 @@
   {
    "t": "h3",
    "text": "4. なぜ女性が多いのか？",
-   "text_r": "4. なぜ⟦女性|じょせい⟧が⟦多|おお⟧いのか？"
+   "text_r": "4. なぜ⟦女性|じょせい⟧が⟦多|おお⟧いのか？",
+   "en": "4. Why are most ama women?"
   },
   {
    "t": "p",
    "text": "海女の仕事は、昔から女性の仕事と考えられてきました。",
    "style": "plain",
-   "text_r": "⟦海女|あま⟧の⟦仕事|しごと⟧は、⟦昔|むかし⟧から⟦女性|じょせい⟧の⟦仕事|しごと⟧と⟦考|かんが⟧えられてきました。"
+   "text_r": "⟦海女|あま⟧の⟦仕事|しごと⟧は、⟦昔|むかし⟧から⟦女性|じょせい⟧の⟦仕事|しごと⟧と⟦考|かんが⟧えられてきました。",
+   "en": "Ama work has long been thought of as women's work."
   },
   {
    "t": "p",
    "text": "理由（りゆう）はいくつかあります。",
    "style": "plain",
-   "text_r": "⟦理由|りゆう⟧はいくつかあります。"
+   "text_r": "⟦理由|りゆう⟧はいくつかあります。",
+   "en": "There are several reasons."
   },
   {
    "t": "h3",
    "text": "🌸 体のつくりと寒さに強いこと",
-   "text_r": "🌸 ⟦体|からだ⟧のつくりと⟦寒|さむ⟧さに⟦強|つよ⟧いこと"
+   "text_r": "🌸 ⟦体|からだ⟧のつくりと⟦寒|さむ⟧さに⟦強|つよ⟧いこと",
+   "en": "🌸 Body type and resistance to cold"
   },
   {
    "t": "p",
    "text": "女性は皮下脂肪（ひかしぼう）が多く、冷たい海でも体温（たいおん）を",
    "style": "plain",
-   "text_r": "⟦女性|じょせい⟧は⟦皮下脂肪|ひかしぼう⟧が⟦多|おお⟧く、⟦冷|つめ⟧たい⟦海|うみ⟧でも⟦体温|たいおん⟧を"
+   "text_r": "⟦女性|じょせい⟧は⟦皮下脂肪|ひかしぼう⟧が⟦多|おお⟧く、⟦冷|つめ⟧たい⟦海|うみ⟧でも⟦体温|たいおん⟧を",
+   "en": "Women have more fat under the skin, so it was thought they could keep their body temperature"
   },
   {
    "t": "p",
    "text": "保（たも）ちやすいとされました。",
    "style": "plain",
-   "text_r": "⟦保|たも⟧ちやすいとされました。"
+   "text_r": "⟦保|たも⟧ちやすいとされました。",
+   "en": "more easily even in a cold sea."
   },
   {
    "t": "p",
    "text": "むかしは防寒着（ぼうかんぎ）がなかったため、これはとても大切でした。",
    "style": "plain",
-   "text_r": "むかしは⟦防寒着|ぼうかんぎ⟧がなかったため、これはとても⟦大切|たいせつ⟧でした。"
+   "text_r": "むかしは⟦防寒着|ぼうかんぎ⟧がなかったため、これはとても⟦大切|たいせつ⟧でした。",
+   "en": "Long ago there were no warm clothes for diving, so this was very important."
   },
   {
    "t": "h3",
    "text": "🌸 神さまとの関係",
-   "text_r": "🌸 ⟦神|かみ⟧さまとの⟦関係|かんけい⟧"
+   "text_r": "🌸 ⟦神|かみ⟧さまとの⟦関係|かんけい⟧",
+   "en": "🌸 The link with the gods"
   },
   {
    "t": "p",
    "text": "昔の人たちは、「海の神さまはきよらかな女性が好き」と考えていました。",
    "style": "plain",
-   "text_r": "⟦昔|むかし⟧の人たちは、「⟦海|うみ⟧の⟦神|かみ⟧さまはきよらかな⟦女性|じょせい⟧が⟦好|す⟧き」と⟦考|かんが⟧えていました。"
+   "text_r": "⟦昔|むかし⟧の人たちは、「⟦海|うみ⟧の⟦神|かみ⟧さまはきよらかな⟦女性|じょせい⟧が⟦好|す⟧き」と⟦考|かんが⟧えていました。",
+   "en": "People long ago believed that \"the god of the sea likes pure women\"."
   },
   {
    "t": "p",
    "text": "そのため、海に入るのは女性がふさわしいとされました。",
    "style": "plain",
-   "text_r": "そのため、⟦海|うみ⟧に⟦入|はい⟧るのは⟦女性|じょせい⟧がふさわしいとされました。"
+   "text_r": "そのため、⟦海|うみ⟧に⟦入|はい⟧るのは⟦女性|じょせい⟧がふさわしいとされました。",
+   "en": "So women were thought to be the right people to go into the sea."
   },
   {
    "t": "image",
@@ -247,30 +278,35 @@
   {
    "t": "h3",
    "text": "🌸 家庭（かてい）との両立（りょうりつ）",
-   "text_r": "🌸 ⟦家庭|かてい⟧との⟦両立|りょうりつ⟧"
+   "text_r": "🌸 ⟦家庭|かてい⟧との⟦両立|りょうりつ⟧",
+   "en": "🌸 Balancing work and home"
   },
   {
    "t": "p",
    "text": "海女の仕事は、午前中（ごぜんちゅう）など短（みじか）い時間で終わることが多く、",
    "style": "plain",
-   "text_r": "⟦海女|あま⟧の⟦仕事|しごと⟧は、⟦午前中|ごぜんちゅう⟧など⟦短|みじか⟧い⟦時間|じかん⟧で⟦終|お⟧わることが⟦多|おお⟧く、"
+   "text_r": "⟦海女|あま⟧の⟦仕事|しごと⟧は、⟦午前中|ごぜんちゅう⟧など⟦短|みじか⟧い⟦時間|じかん⟧で⟦終|お⟧わることが⟦多|おお⟧く、",
+   "en": "Ama work often finishes in a short time, such as the morning,"
   },
   {
    "t": "p",
    "text": "子育て（こそだて）や家事（かじ）と両立（りょうりつ）できました。",
    "style": "plain",
-   "text_r": "⟦子育|こそだ⟧て（こそだて）や⟦家事|かじ⟧と⟦両立|りょうりつ⟧できました。"
+   "text_r": "⟦子育|こそだ⟧て（こそだて）や⟦家事|かじ⟧と⟦両立|りょうりつ⟧できました。",
+   "en": "so women could combine it with raising children and housework."
   },
   {
    "t": "h3",
    "text": "🌸 伝統（でんとう）と地域（ちいき）の習慣（しゅうかん）",
-   "text_r": "🌸 ⟦伝統|でんとう⟧と⟦地域|ちいき⟧の⟦習慣|しゅうかん⟧"
+   "text_r": "🌸 ⟦伝統|でんとう⟧と⟦地域|ちいき⟧の⟦習慣|しゅうかん⟧",
+   "en": "🌸 Tradition and local customs"
   },
   {
    "t": "p",
    "text": "多くの海女の地域では、「海女＝女性の仕事」として母から娘へと受けつがれてきました。",
    "style": "plain",
-   "text_r": "⟦多|おお⟧くの⟦海女|あま⟧の⟦地域|ちいき⟧では、「⟦海女|あま⟧＝⟦女性|じょせい⟧の⟦仕事|しごと⟧」として⟦母|はは⟧から⟦娘|むすめ⟧へと⟦受|う⟧けつがれてきました。"
+   "text_r": "⟦多|おお⟧くの⟦海女|あま⟧の⟦地域|ちいき⟧では、「⟦海女|あま⟧＝⟦女性|じょせい⟧の⟦仕事|しごと⟧」として⟦母|はは⟧から⟦娘|むすめ⟧へと⟦受|う⟧けつがれてきました。",
+   "en": "In many ama areas, it has been passed down from mother to daughter as \"women's work\"."
   },
   {
    "t": "hr"
@@ -278,25 +314,29 @@
   {
    "t": "h3",
    "text": "5. 男性ではいけないの？",
-   "text_r": "5. ⟦男性|だんせい⟧ではいけないの？"
+   "text_r": "5. ⟦男性|だんせい⟧ではいけないの？",
+   "en": "5. Can't men do it?"
   },
   {
    "t": "p",
    "text": "いいえ、「男性が海女になってはいけない」という決まりや法律（ほうりつ）はありません。",
    "style": "plain",
-   "text_r": "いいえ、「⟦男性|だんせい⟧が⟦海女|あま⟧になってはいけない」という⟦決|き⟧まりや⟦法律|ほうりつ⟧はありません。"
+   "text_r": "いいえ、「⟦男性|だんせい⟧が⟦海女|あま⟧になってはいけない」という⟦決|き⟧まりや⟦法律|ほうりつ⟧はありません。",
+   "en": "No, there is no rule or law that says \"men must not be ama\"."
   },
   {
    "t": "p",
    "text": "男海女（おあま）とよばれる男性の素潜り漁師（りょうし）もいます。",
    "style": "plain",
-   "text_r": "男海⟦女|おあま⟧とよばれる⟦男性|だんせい⟧の⟦素潜|すもぐ⟧り⟦漁師|りょうし⟧もいます。"
+   "text_r": "男海⟦女|おあま⟧とよばれる⟦男性|だんせい⟧の⟦素潜|すもぐ⟧り⟦漁師|りょうし⟧もいます。",
+   "en": "There are also male free-diving fishermen called \"otoko-ama\" (male ama)."
   },
   {
    "t": "p",
    "text": "ただし、数はとても少なく、「海女＝女性」というイメージが今も強く残っています。",
    "style": "plain",
-   "text_r": "ただし、⟦数|すう⟧はとても⟦少|すく⟧なく、「⟦海女|あま⟧＝⟦女性|じょせい⟧」というイメージが今も⟦強|つよ⟧く⟦残|のこ⟧っています。"
+   "text_r": "ただし、⟦数|すう⟧はとても⟦少|すく⟧なく、「⟦海女|あま⟧＝⟦女性|じょせい⟧」というイメージが今も⟦強|つよ⟧く⟦残|のこ⟧っています。",
+   "en": "But they are very few, and the image of \"ama = women\" is still strong."
   },
   {
    "t": "image",
@@ -310,13 +350,15 @@
   {
    "t": "h3",
    "text": "6. 海女のいる地域",
-   "text_r": "6. ⟦海女|あま⟧のいる⟦地域|ちいき⟧"
+   "text_r": "6. ⟦海女|あま⟧のいる⟦地域|ちいき⟧",
+   "en": "6. Where ama live"
   },
   {
    "t": "p",
    "text": "日本で有名な海女の地域は次のとおりです：",
    "style": "plain",
-   "text_r": "⟦日本|にっぽん⟧で⟦有名|ゆうめい⟧な⟦海女|あま⟧の⟦地域|ちいき⟧は⟦次|つぎ⟧のとおりです："
+   "text_r": "⟦日本|にっぽん⟧で⟦有名|ゆうめい⟧な⟦海女|あま⟧の⟦地域|ちいき⟧は⟦次|つぎ⟧のとおりです：",
+   "en": "Japan's famous ama areas are:"
   },
   {
    "t": "list",
@@ -326,6 +368,9 @@
    ],
    "items_r": [
     "⟦三重県|みえけん⟧ ⟦志摩|しま⟧・⟦鳥羽|とば⟧\n⟦伝統|でんとう⟧が今も⟦続|つづ⟧き、⟦観光客|かんこうきゃく⟧に\n⟦海女|あま⟧の⟦仕事|しごと⟧を⟦見|み⟧せるイベントもあります。"
+   ],
+   "items_en": [
+    "Shima and Toba, Mie Prefecture: the tradition still continues, and there are events that show tourists the work of ama."
    ]
   },
   {
@@ -342,6 +387,9 @@
    ],
    "items_r": [
     "⟦石川県|いしかわけん⟧ ⟦能登半島|のとはんとう⟧\n⟦古|ふる⟧くからの⟦海女|あま⟧⟦文化|ぶんか⟧が⟦残|のこ⟧る⟦場所|ばしょ⟧で、⟦地域|ちいき⟧の⟦誇|ほこ⟧りとされています。"
+   ],
+   "items_en": [
+    "Noto Peninsula, Ishikawa Prefecture: a place where old ama culture remains and is the pride of the area."
    ]
   },
   {
@@ -358,6 +406,9 @@
    ],
    "items_r": [
     "⟦長崎県|ながさきけん⟧ ⟦壱岐|いき⟧\n⟦古|ふる⟧い⟦習慣|しゅうかん⟧をもぐりながら、今も⟦海|うみ⟧にもぐる⟦女性|じょせい⟧がいます"
+   ],
+   "items_en": [
+    "Iki, Nagasaki Prefecture: women still dive into the sea while keeping old customs."
    ]
   },
   {
@@ -370,13 +421,15 @@
    "t": "p",
    "text": "これらの地域（ちいき）では、海女は仕事だけでなく、文化や",
    "style": "plain",
-   "text_r": "これらの⟦地域|ちいき⟧では、⟦海女|あま⟧は⟦仕事|しごと⟧だけでなく、⟦文化|ぶんか⟧や"
+   "text_r": "これらの⟦地域|ちいき⟧では、⟦海女|あま⟧は⟦仕事|しごと⟧だけでなく、⟦文化|ぶんか⟧や",
+   "en": "In these areas, ama are not only a job but also a symbol of culture,"
   },
   {
    "t": "p",
    "text": "信仰（しんこう）、自然（しぜん）との共生（きょうせい）の象徴（しょうちょう）となっています。",
    "style": "plain",
-   "text_r": "⟦信仰|しんこう⟧、⟦自然|しぜん⟧との⟦共生|きょうせい⟧の⟦象徴|しょうちょう⟧となっています。"
+   "text_r": "⟦信仰|しんこう⟧、⟦自然|しぜん⟧との⟦共生|きょうせい⟧の⟦象徴|しょうちょう⟧となっています。",
+   "en": "faith and living in harmony with nature."
   },
   {
    "t": "hr"
@@ -384,25 +437,29 @@
   {
    "t": "h3",
    "text": "7. 現代の海女と課題",
-   "text_r": "7. ⟦現代|げんだい⟧の⟦海女|あま⟧と⟦課題|かだい⟧"
+   "text_r": "7. ⟦現代|げんだい⟧の⟦海女|あま⟧と⟦課題|かだい⟧",
+   "en": "7. Ama today and their challenges"
   },
   {
    "t": "p",
    "text": "現代では、海女の数はどんどん少なくなっています。",
    "style": "plain",
-   "text_r": "⟦現代|げんだい⟧では、⟦海女|あま⟧の⟦数|かず⟧はどんどん⟦少|すく⟧なくなっています。"
+   "text_r": "⟦現代|げんだい⟧では、⟦海女|あま⟧の⟦数|かず⟧はどんどん⟦少|すく⟧なくなっています。",
+   "en": "Today the number of ama is falling fast."
   },
   {
    "t": "p",
    "text": "2025年の調査によると、日本全国(ぜんこく）で約800人以下になったとも言われます。",
    "style": "plain",
-   "text_r": "2025年の⟦調査|ちょうさ⟧によると、⟦日本|にっぽん⟧⟦全国|ぜんこく⟧で約800人以下になったとも⟦言|い⟧われます。"
+   "text_r": "2025年の⟦調査|ちょうさ⟧によると、⟦日本|にっぽん⟧⟦全国|ぜんこく⟧で約800人以下になったとも⟦言|い⟧われます。",
+   "en": "According to a 2025 survey, there may be fewer than about 800 in all of Japan."
   },
   {
    "t": "p",
    "text": "その理由は：",
    "style": "plain",
-   "text_r": "その⟦理由|りゆう⟧は："
+   "text_r": "その⟦理由|りゆう⟧は：",
+   "en": "The reasons are:"
   },
   {
    "t": "list",
@@ -418,42 +475,54 @@
     "⟦収入|しゅうにゅう⟧が⟦安定|あんてい⟧しない",
     "⟦地球温暖化|ちきゅうおんだんか⟧で、⟦海|うみ⟧の⟦生|い⟧き⟦物|もの⟧が⟦減|へ⟧ってきた",
     "⟦漁|りょう⟧のスタイルが⟦機械中心|きかいちゅうしん⟧になり、手でとる"
+   ],
+   "items_en": [
+    "Even young people who want to continue feel it is dangerous, hard work",
+    "Income is not stable",
+    "Sea life is decreasing because of global warming",
+    "Fishing has become machine-based, so there is less work"
    ]
   },
   {
    "t": "p",
    "text": "仕事（しごと）が少なくなった",
    "style": "plain",
-   "text_r": "⟦仕事|しごと⟧が⟦少|すく⟧なくなった"
+   "text_r": "⟦仕事|しごと⟧が⟦少|すく⟧なくなった",
+   "en": "done by hand"
   },
   {
    "t": "p",
    "text": "そのため、海女の伝統（でんとう）をまもる活動（かつどう）が全国（ぜんこく）でおこなわれています。",
    "style": "plain",
-   "text_r": "そのため、⟦海女|あま⟧の⟦伝統|でんとう⟧をまもる⟦活動|かつどう⟧が⟦全国|ぜんこく⟧でおこなわれています。"
+   "text_r": "そのため、⟦海女|あま⟧の⟦伝統|でんとう⟧をまもる⟦活動|かつどう⟧が⟦全国|ぜんこく⟧でおこなわれています。",
+   "en": "So activities to protect the ama tradition are taking place all over Japan."
   },
   {
    "t": "p",
    "text": "南房総白浜海女まつり",
    "style": "bold",
-   "text_r": "⟦南房総|みなみぼうそう⟧⟦白浜|しらはま⟧⟦海女|あま⟧まつり"
+   "text_r": "⟦南房総|みなみぼうそう⟧⟦白浜|しらはま⟧⟦海女|あま⟧まつり",
+   "en": "Minamiboso Shirahama Ama Festival"
   },
   {
    "t": "p",
    "text": "海女たちが海の安全（あんぜん）と豊穣（ほうじょう）の祈（いの）りを捧（ささ）げる",
    "style": "plain",
-   "text_r": "⟦海女|あま⟧たちが⟦海|うみ⟧の⟦安全|あんぜん⟧と⟦豊穣|ほうじょう⟧の⟦祈|いの⟧りを⟦捧|ささ⟧げる"
+   "text_r": "⟦海女|あま⟧たちが⟦海|うみ⟧の⟦安全|あんぜん⟧と⟦豊穣|ほうじょう⟧の⟦祈|いの⟧りを⟦捧|ささ⟧げる",
+   "en": "Ama offer prayers for safety at sea and a rich catch,"
   },
   {
    "t": "p",
    "text": "と共（とも）に、海で亡（な）くなったになった人々（ひとびと）の供養（くよう）",
    "style": "plain",
-   "text_r": "と⟦共|とも⟧に、⟦海|うみ⟧で⟦亡|な⟧くなったになった⟦人々|ひとびと⟧の⟦供養|くよう⟧"
+   "text_r": "と⟦共|とも⟧に、⟦海|うみ⟧で⟦亡|な⟧くなったになった⟦人々|ひとびと⟧の⟦供養|くよう⟧",
+   "en": "and it is also a memorial service"
   },
   {
    "t": "p",
    "text": "でもあります。",
-   "style": "plain"
+   "style": "plain",
+   "en": "for people who died at sea."
   },
   {
    "t": "youtube",
@@ -679,12 +748,14 @@
   {
    "t": "h2",
    "text": "🗣️ ディスカッション問題",
-   "text_r": "🗣️ ディスカッション⟦問題|もんだい⟧"
+   "text_r": "🗣️ ディスカッション⟦問題|もんだい⟧",
+   "en": "🗣️ Discussion questions"
   },
   {
    "t": "h3",
    "text": "1.　海女の仕事についてどう思いますか？",
-   "text_r": "1.　⟦海女|あま⟧の⟦仕事|しごと⟧についてどう⟦思|おも⟧いますか？"
+   "text_r": "1.　⟦海女|あま⟧の⟦仕事|しごと⟧についてどう⟦思|おも⟧いますか？",
+   "en": "1. What do you think about the work of ama?"
   }
  ]
 }

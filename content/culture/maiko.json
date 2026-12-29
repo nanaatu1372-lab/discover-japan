@@ -23,25 +23,29 @@
   {
    "t": "h3",
    "text": "1. 歴史（れきし）",
-   "text_r": "1. ⟦歴史|れきし⟧"
+   "text_r": "1. ⟦歴史|れきし⟧",
+   "en": "1. History"
   },
   {
    "t": "p",
    "text": "舞子（まいこ）は、京都（きょうと）で生まれた伝統的（でんとうてき）な",
    "style": "plain",
-   "text_r": "⟦舞子|まいこ⟧は、⟦京都|きょうと⟧で⟦生|う⟧まれた⟦伝統的|でんとうてき⟧な"
+   "text_r": "⟦舞子|まいこ⟧は、⟦京都|きょうと⟧で⟦生|う⟧まれた⟦伝統的|でんとうてき⟧な",
+   "en": "Maiko are a traditional art of women"
   },
   {
    "t": "p",
    "text": "女性の芸（げい）です。",
    "style": "plain",
-   "text_r": "⟦女性|じょせい⟧の⟦芸|げい⟧です。"
+   "text_r": "⟦女性|じょせい⟧の⟦芸|げい⟧です。",
+   "en": "that was born in Kyoto."
   },
   {
    "t": "p",
    "text": "今から400年以上前、安土桃山時代（あづちももやまじだい）から江戸時代（えどじだい）のはじめにかけて、神社（じんじゃ）やお寺（てら）に来る人のために、お茶（ちゃ）や食事（しょくじ）を出す「茶屋（ちゃや）」ができました。",
    "style": "plain",
-   "text_r": "今から400年以上前、⟦安土桃山時代|あづちももやまじだい⟧から⟦江戸時代|えどじだい⟧のはじめにかけて、⟦神社|じんじゃ⟧やお⟦寺|てら⟧に⟦来|く⟧る人のために、お⟦茶|ちゃ⟧や⟦食事|しょくじ⟧を⟦出|だ⟧す「⟦茶屋|ちゃや⟧」ができました。"
+   "text_r": "今から400年以上前、⟦安土桃山時代|あづちももやまじだい⟧から⟦江戸時代|えどじだい⟧のはじめにかけて、⟦神社|じんじゃ⟧やお⟦寺|てら⟧に⟦来|く⟧る人のために、お⟦茶|ちゃ⟧や⟦食事|しょくじ⟧を⟦出|だ⟧す「⟦茶屋|ちゃや⟧」ができました。",
+   "en": "More than 400 years ago, from the Azuchi-Momoyama period to the start of the Edo period, \"chaya\" (teahouses) appeared to serve tea and food to people visiting shrines and temples."
   },
   {
    "t": "image",
@@ -53,13 +57,15 @@
    "t": "p",
    "text": "その中で、うたやおどりでお客さまを楽しませる女の人があらわれ、これが舞子のはじまりだと言われています。",
    "style": "plain",
-   "text_r": "その中で、うたやおどりでお⟦客|きゃく⟧さまを⟦楽|たの⟧しませる⟦女|おんな⟧の人があらわれ、これが⟦舞子|まいこ⟧のはじまりだと⟦言|い⟧われています。"
+   "text_r": "その中で、うたやおどりでお⟦客|きゃく⟧さまを⟦楽|たの⟧しませる⟦女|おんな⟧の人があらわれ、これが⟦舞子|まいこ⟧のはじまりだと⟦言|い⟧われています。",
+   "en": "Among them, women appeared who entertained guests with songs and dances, and this is said to be the start of maiko."
   },
   {
    "t": "p",
    "text": "江戸時代になると、舞子と芸妓（げいこ）の世界ができ、マナーや言葉（ことば）づかい、芸（げい）を大切にする文化が発展しました。",
    "style": "plain",
-   "text_r": "⟦江戸|えど⟧⟦時代|じだい⟧になると、⟦舞子|まいこ⟧と⟦芸妓|げいこ⟧の⟦世界|せかい⟧ができ、マナーや⟦言葉|ことば⟧づかい、⟦芸|げい⟧を⟦大切|たいせつ⟧にする⟦文化|ぶんか⟧が⟦発展|はってん⟧しました。"
+   "text_r": "⟦江戸|えど⟧⟦時代|じだい⟧になると、⟦舞子|まいこ⟧と⟦芸妓|げいこ⟧の⟦世界|せかい⟧ができ、マナーや⟦言葉|ことば⟧づかい、⟦芸|げい⟧を⟦大切|たいせつ⟧にする⟦文化|ぶんか⟧が⟦発展|はってん⟧しました。",
+   "en": "In the Edo period, the world of maiko and geiko formed, and a culture that values manners, polite speech and artistic skill developed."
   },
   {
    "t": "hr"
@@ -67,19 +73,22 @@
   {
    "t": "h3",
    "text": "2. 舞子の1日の生活（せいかつ）",
-   "text_r": "2. ⟦舞子|まいこ⟧の1日の⟦生活|せいかつ⟧"
+   "text_r": "2. ⟦舞子|まいこ⟧の1日の⟦生活|せいかつ⟧",
+   "en": "2. A maiko's day"
   },
   {
    "t": "p",
    "text": "舞子の一日は、朝8時ごろに始まります。",
    "style": "plain",
-   "text_r": "⟦舞子|まいこ⟧の一日は、⟦朝|あさ⟧8時ごろに⟦始|はじ⟧まります。"
+   "text_r": "⟦舞子|まいこ⟧の一日は、⟦朝|あさ⟧8時ごろに⟦始|はじ⟧まります。",
+   "en": "A maiko's day starts at about 8 in the morning."
   },
   {
    "t": "p",
    "text": "起きてからは、おやど（舞子が住む家）の掃除（そうじ）をしたり、朝ごはんを食べたりします。",
    "style": "plain",
-   "text_r": "⟦起|お⟧きてからは、おやど（⟦舞子|まいこ⟧が⟦住|す⟧む家）の⟦掃除|そうじ⟧をしたり、⟦朝|あさ⟧ごはんを⟦食|た⟧べたりします。"
+   "text_r": "⟦起|お⟧きてからは、おやど（⟦舞子|まいこ⟧が⟦住|す⟧む家）の⟦掃除|そうじ⟧をしたり、⟦朝|あさ⟧ごはんを⟦食|た⟧べたりします。",
+   "en": "After getting up, she cleans the okiya (the house where maiko live) and eats breakfast."
   },
   {
    "t": "image",
@@ -91,7 +100,8 @@
    "t": "p",
    "text": "午前中は、日本舞踊（にほんぶよう）や三味線（しゃみせん）、けいごやマナーのれんしゅうを先生といっしょに行います。昼は少し休んでから、またれんしゅうや準備をします。",
    "style": "plain",
-   "text_r": "⟦午前中|ごぜんちゅう⟧は、⟦日本舞踊|にほんぶよう⟧や⟦三味線|しゃみせん⟧、けいごやマナーのれんしゅうを⟦先生|せんせい⟧といっしょに⟦行|おこな⟧います。⟦昼|ひる⟧は⟦少|すこ⟧し⟦休|やす⟧んでから、またれんしゅうや⟦準備|じゅんび⟧をします。"
+   "text_r": "⟦午前中|ごぜんちゅう⟧は、⟦日本舞踊|にほんぶよう⟧や⟦三味線|しゃみせん⟧、けいごやマナーのれんしゅうを⟦先生|せんせい⟧といっしょに⟦行|おこな⟧います。⟦昼|ひる⟧は⟦少|すこ⟧し⟦休|やす⟧んでから、またれんしゅうや⟦準備|じゅんび⟧をします。",
+   "en": "In the morning she practices Japanese dance, shamisen, polite speech and manners with teachers. At midday she rests a little, then practices and prepares again."
   },
   {
    "t": "image",
@@ -103,7 +113,8 @@
    "t": "p",
    "text": "夕方になると、髪（かみ）をまとめ、化粧（けしょう）をし、衣装（いしょう）をととのえます。夜は、お茶屋に行って、おどりを見せたり、お客さまとお話をしたりします。仕事がおわるのは、夜10時ごろです。",
    "style": "plain",
-   "text_r": "⟦夕方|ゆうがた⟧になると、⟦髪|かみ⟧をまとめ、⟦化粧|けしょう⟧をし、⟦衣装|いしょう⟧をととのえます。⟦夜|よる⟧は、お⟦茶屋|ちゃや⟧に⟦行|い⟧って、おどりを⟦見|み⟧せたり、お⟦客|きゃく⟧さまとお⟦話|はなし⟧をしたりします。⟦仕事|しごと⟧がおわるのは、⟦夜|よる⟧10時ごろです。"
+   "text_r": "⟦夕方|ゆうがた⟧になると、⟦髪|かみ⟧をまとめ、⟦化粧|けしょう⟧をし、⟦衣装|いしょう⟧をととのえます。⟦夜|よる⟧は、お⟦茶屋|ちゃや⟧に⟦行|い⟧って、おどりを⟦見|み⟧せたり、お⟦客|きゃく⟧さまとお⟦話|はなし⟧をしたりします。⟦仕事|しごと⟧がおわるのは、⟦夜|よる⟧10時ごろです。",
+   "en": "In the evening she does her hair, puts on makeup and gets dressed. At night she goes to the teahouses to dance and talk with guests. Work ends at about 10 at night."
   },
   {
    "t": "image",
@@ -117,19 +128,22 @@
   {
    "t": "h3",
    "text": "3. 舞子の衣装（いしょう）",
-   "text_r": "3. ⟦舞子|まいこ⟧の⟦衣装|いしょう⟧"
+   "text_r": "3. ⟦舞子|まいこ⟧の⟦衣装|いしょう⟧",
+   "en": "3. A maiko's costume"
   },
   {
    "t": "p",
    "text": "舞子の衣装は、とてもカラフルで、うつくしく、目をひきます。",
    "style": "plain",
-   "text_r": "⟦舞子|まいこ⟧の⟦衣装|いしょう⟧は、とてもカラフルで、うつくしく、目をひきます。"
+   "text_r": "⟦舞子|まいこ⟧の⟦衣装|いしょう⟧は、とてもカラフルで、うつくしく、目をひきます。",
+   "en": "A maiko's costume is very colorful, beautiful and eye-catching."
   },
   {
    "t": "p",
    "text": "ふつうの人がきる着物とはちがい、特別な着物と帯（おび）をつけています。",
    "style": "plain",
-   "text_r": "ふつうの人がきる⟦着物|きもの⟧とはちがい、⟦特別|とくべつ⟧な⟦着物|きもの⟧と⟦帯|おび⟧をつけています。"
+   "text_r": "ふつうの人がきる⟦着物|きもの⟧とはちがい、⟦特別|とくべつ⟧な⟦着物|きもの⟧と⟦帯|おび⟧をつけています。",
+   "en": "Unlike the kimono ordinary people wear, it uses a special kimono and obi."
   },
   {
    "t": "list",
@@ -139,6 +153,9 @@
    ],
    "items_r": [
     "⟦着物|きもの⟧：⟦長|なが⟧いそでの「⟦振袖|ふりそで⟧」とよばれる⟦着物|きもの⟧をきます。きものには、⟦四季|しき⟧や⟦花|はな⟧のもようがあり、⟦季節|きせつ⟧によってかわります。"
+   ],
+   "items_en": [
+    "Kimono: she wears a kimono with long sleeves called \"furisode\". It has seasonal and flower patterns that change with the season."
    ]
   },
   {
@@ -155,6 +172,9 @@
    ],
    "items_r": [
     "⟦帯|おび⟧：「だらりの⟦帯|おび⟧」とよばれ、とても⟦長|なが⟧くて、うしろにたらして⟦結|むす⟧びます。おびは⟦重|おも⟧くて、きつくしめるので、まっすぐ⟦立|た⟧つのもたいへんです。"
+   ],
+   "items_en": [
+    "Obi: called \"darari no obi\", it is very long and tied so it hangs down at the back. The obi is heavy and tied tightly, so even standing up straight is hard."
    ]
   },
   {
@@ -171,6 +191,9 @@
    ],
    "items_r": [
     "かんざし：⟦髪|かみ⟧のけにかざる、うつくしいかみかざりです。⟦年|ねん⟧れいやイベントによって、いろいろなデザインをつかいます。"
+   ],
+   "items_en": [
+    "Kanzashi: beautiful hair ornaments. Different designs are used depending on age and the event."
    ]
   },
   {
@@ -187,6 +210,9 @@
    ],
    "items_r": [
     "⟦化粧|けしょう⟧：⟦顔|かお⟧に⟦白|しろ⟧いおしろいをぬり、目や口に⟦赤|あか⟧い⟦色|いろ⟧をつけます。くびのうしろを「三つぼんじ」とよばれる⟦形|かたち⟧にぬらないところがあり、うつくしさのポイントです。"
+   ],
+   "items_en": [
+    "Makeup: white powder (oshiroi) is painted on the face, and red is added to the eyes and lips. At the back of the neck, a shape called \"mitsu-ashi\" is left unpainted, which is a key point of her beauty."
    ]
   },
   {
@@ -203,6 +229,9 @@
    ],
    "items_r": [
     "はきもの：⟦舞子|まいこ⟧は、「おこぼ」という⟦高|たか⟧い⟦下駄|げた⟧をはきます。これは、⟦着物|きもの⟧のすそが⟦地面|じめん⟧につかないようにするためです。"
+   ],
+   "items_en": [
+    "Footwear: maiko wear tall wooden clogs called \"okobo\", so that the hem of the kimono does not touch the ground."
    ]
   },
   {
@@ -215,7 +244,8 @@
    "t": "p",
    "text": "舞子の衣装は1着で100万円以上することもあります。とても高いですが、日本の伝統と美しさをあらわす大切なものです。",
    "style": "plain",
-   "text_r": "⟦舞子|まいこ⟧の⟦衣装|いしょう⟧は1⟦着|ちゃく⟧で100万円以上することもあります。とても⟦高|たか⟧いですが、⟦日本|にっぽん⟧の⟦伝統|でんとう⟧と⟦美|うつく⟧しさをあらわす⟦大切|たいせつ⟧なものです。"
+   "text_r": "⟦舞子|まいこ⟧の⟦衣装|いしょう⟧は1⟦着|ちゃく⟧で100万円以上することもあります。とても⟦高|たか⟧いですが、⟦日本|にっぽん⟧の⟦伝統|でんとう⟧と⟦美|うつく⟧しさをあらわす⟦大切|たいせつ⟧なものです。",
+   "en": "A single maiko costume can cost more than 1 million yen. It is very expensive, but it is a precious thing that shows Japanese tradition and beauty."
   },
   {
    "t": "hr"
@@ -223,25 +253,29 @@
   {
    "t": "h3",
    "text": "4. 給料と生活",
-   "text_r": "4. ⟦給料|きゅうりょう⟧と⟦生活|せいかつ⟧"
+   "text_r": "4. ⟦給料|きゅうりょう⟧と⟦生活|せいかつ⟧",
+   "en": "4. Pay and daily life"
   },
   {
    "t": "p",
    "text": "舞子は、最初（さいしょ）のうちはお金（給料）をたくさんもらうことはありません。生活に必要なもの、着物やかみのけ、化粧の道具（どうぐ）などは、おやどが用意（ようい）してくれます。",
    "style": "plain",
-   "text_r": "⟦舞子|まいこ⟧は、⟦最初|さいしょ⟧のうちはお⟦金|かね⟧（⟦給料|きゅうりょう⟧）をたくさんもらうことはありません。⟦生活|せいかつ⟧に⟦必要|ひつよう⟧なもの、⟦着物|きもの⟧やかみのけ、⟦化粧|けしょう⟧の⟦道具|どうぐ⟧などは、おやどが⟦用意|ようい⟧してくれます。"
+   "text_r": "⟦舞子|まいこ⟧は、⟦最初|さいしょ⟧のうちはお⟦金|かね⟧（⟦給料|きゅうりょう⟧）をたくさんもらうことはありません。⟦生活|せいかつ⟧に⟦必要|ひつよう⟧なもの、⟦着物|きもの⟧やかみのけ、⟦化粧|けしょう⟧の⟦道具|どうぐ⟧などは、おやどが⟦用意|ようい⟧してくれます。",
+   "en": "At first, maiko do not receive much money (salary). The okiya provides what they need to live, such as kimono, hair styling and makeup tools."
   },
   {
    "t": "p",
    "text": "お客さまからいただいたお金は、まずおやどに入ります。",
    "style": "plain",
-   "text_r": "お⟦客|きゃく⟧さまからいただいたお⟦金|かね⟧は、まずおやどに⟦入|はい⟧ります。"
+   "text_r": "お⟦客|きゃく⟧さまからいただいたお⟦金|かね⟧は、まずおやどに⟦入|はい⟧ります。",
+   "en": "Money from guests first goes to the okiya."
   },
   {
    "t": "p",
    "text": "そこから、おこづかい（給料のようなもの）として、毎月（まいつき）少しずつわたされます。",
    "style": "plain",
-   "text_r": "そこから、おこづかい（⟦給料|きゅうりょう⟧のようなもの）として、⟦毎月|まいつき⟧⟦少|すこ⟧しずつわたされます。"
+   "text_r": "そこから、おこづかい（⟦給料|きゅうりょう⟧のようなもの）として、⟦毎月|まいつき⟧⟦少|すこ⟧しずつわたされます。",
+   "en": "From there, a little is given to the maiko each month as pocket money (something like a salary)."
   },
   {
    "t": "hr"
@@ -249,13 +283,15 @@
   {
    "t": "h3",
    "text": "5. おもてなしの心",
-   "text_r": "5. おもてなしの⟦心|こころ⟧"
+   "text_r": "5. おもてなしの⟦心|こころ⟧",
+   "en": "5. The spirit of hospitality"
   },
   {
    "t": "p",
    "text": "舞子の一番たいせつな心は「おもてなしの心」です。お客さまにたのしい時間（じかん）をすごしてもらうために、いろいろな気くばりをします。",
    "style": "plain",
-   "text_r": "⟦舞子|まいこ⟧の⟦一番|いちばん⟧たいせつな⟦心|こころ⟧は「おもてなしの⟦心|こころ⟧」です。お⟦客|きゃく⟧さまにたのしい⟦時間|じかん⟧をすごしてもらうために、いろいろな⟦気|き⟧くばりをします。"
+   "text_r": "⟦舞子|まいこ⟧の⟦一番|いちばん⟧たいせつな⟦心|こころ⟧は「おもてなしの⟦心|こころ⟧」です。お⟦客|きゃく⟧さまにたのしい⟦時間|じかん⟧をすごしてもらうために、いろいろな⟦気|き⟧くばりをします。",
+   "en": "The most important spirit for a maiko is \"omotenashi\", the spirit of hospitality. She pays attention to many details so that guests have a good time."
   },
   {
    "t": "hr"
@@ -263,13 +299,15 @@
   {
    "t": "h3",
    "text": "6. 現在（げんざい）の舞子",
-   "text_r": "6. ⟦現在|げんざい⟧の⟦舞子|まいこ⟧"
+   "text_r": "6. ⟦現在|げんざい⟧の⟦舞子|まいこ⟧",
+   "en": "6. Maiko today"
   },
   {
    "t": "p",
    "text": "今でも、京都の祇園（ぎおん）、宮川町（みやがわちょう）、先斗町（ぽんとちょう）などに、50人ほどの舞子がいます。外国人の観光客（かんこうきゃく）もふえていて、英語ができる舞子や、SNSで情報（じょうほう）を発信する舞子もいます。",
    "style": "plain",
-   "text_r": "今でも、⟦京都|きょうと⟧の⟦祇園|ぎおん⟧、⟦宮川町|みやがわちょう⟧、⟦先斗町|ぽんとちょう⟧などに、50人ほどの⟦舞子|まいこ⟧がいます。⟦外国人|がいこくじん⟧の⟦観光客|かんこうきゃく⟧もふえていて、⟦英語|えいご⟧ができる⟦舞子|まいこ⟧や、SNSで⟦情報|じょうほう⟧を⟦発信|はっしん⟧する⟦舞子|まいこ⟧もいます。"
+   "text_r": "今でも、⟦京都|きょうと⟧の⟦祇園|ぎおん⟧、⟦宮川町|みやがわちょう⟧、⟦先斗町|ぽんとちょう⟧などに、50人ほどの⟦舞子|まいこ⟧がいます。⟦外国人|がいこくじん⟧の⟦観光客|かんこうきゃく⟧もふえていて、⟦英語|えいご⟧ができる⟦舞子|まいこ⟧や、SNSで⟦情報|じょうほう⟧を⟦発信|はっしん⟧する⟦舞子|まいこ⟧もいます。",
+   "en": "Today there are still about 50 maiko in Kyoto's Gion, Miyagawa-cho and Pontocho. As more foreign tourists come, some maiko speak English and some share information on social media."
   },
   {
    "t": "image",
@@ -283,25 +321,29 @@
   {
    "t": "h3",
    "text": "7. 岩崎峰子（いわさき・みねこ）",
-   "text_r": "7. ⟦岩崎|いわさき⟧⟦峰子|みねこ⟧（いわさき・みねこ）"
+   "text_r": "7. ⟦岩崎|いわさき⟧⟦峰子|みねこ⟧（いわさき・みねこ）",
+   "en": "7. Mineko Iwasaki"
   },
   {
    "t": "p",
    "text": "岩崎峰子（いわさき・みねこ）さんは、",
    "style": "plain",
-   "text_r": "⟦岩崎|いわさき⟧⟦峰子|みねこ⟧（いわさき・みねこ）さんは、"
+   "text_r": "⟦岩崎|いわさき⟧⟦峰子|みねこ⟧（いわさき・みねこ）さんは、",
+   "en": "Mineko Iwasaki"
   },
   {
    "t": "p",
    "text": "1953年に京都で生まれました。10才のとき、京都の祇園（ぎおん）にある「おやど（置屋）」に入って、舞妓（まいこ）になるための生活を始めました。",
    "style": "plain",
-   "text_r": "1953年に⟦京都|きょうと⟧で⟦生|う⟧まれました。10才のとき、⟦京都|きょうと⟧の⟦祇園|ぎおん⟧にある「おやど（⟦置屋|おきや⟧）」に⟦入|はい⟧って、⟦舞妓|まいこ⟧になるための⟦生活|せいかつ⟧を⟦始|はじ⟧めました。"
+   "text_r": "1953年に⟦京都|きょうと⟧で⟦生|う⟧まれました。10才のとき、⟦京都|きょうと⟧の⟦祇園|ぎおん⟧にある「おやど（⟦置屋|おきや⟧）」に⟦入|はい⟧って、⟦舞妓|まいこ⟧になるための⟦生活|せいかつ⟧を⟦始|はじ⟧めました。",
+   "en": "was born in Kyoto in 1953. At age 10 she entered an okiya in Gion, Kyoto, and began her life of training to become a maiko."
   },
   {
    "t": "p",
    "text": "毎日（まいにち）、日本舞踊（にほんぶよう）や三味線（しゃみせん）、おしゃべりのマナー、けいごの練習をしました。12才で舞妓としてデビューし、15才のころには祇園の中でもとても人気のある舞妓になりました。",
    "style": "plain",
-   "text_r": "⟦毎日|まいにち⟧、⟦日本舞踊|にほんぶよう⟧や⟦三味線|しゃみせん⟧、おしゃべりのマナー、けいごの⟦練習|れんしゅう⟧をしました。12才で⟦舞妓|まいこ⟧としてデビューし、15才のころには⟦祇園|ぎおん⟧の中でもとても⟦人気|にんき⟧のある⟦舞妓|まいこ⟧になりました。"
+   "text_r": "⟦毎日|まいにち⟧、⟦日本舞踊|にほんぶよう⟧や⟦三味線|しゃみせん⟧、おしゃべりのマナー、けいごの⟦練習|れんしゅう⟧をしました。12才で⟦舞妓|まいこ⟧としてデビューし、15才のころには⟦祇園|ぎおん⟧の中でもとても⟦人気|にんき⟧のある⟦舞妓|まいこ⟧になりました。",
+   "en": "Every day she practiced Japanese dance, shamisen, conversation manners and polite speech. She debuted as a maiko at 12, and by about 15 she was one of the most popular maiko in Gion."
   },
   {
    "t": "image",
@@ -313,25 +355,29 @@
    "t": "p",
    "text": "しかし、20才ごろには舞妓を卒業（そつぎょう）して、「芸妓（げいこ）」になりました。芸妓は、舞妓よりもおとなの女性で、もっと多くの芸を持ちます。",
    "style": "plain",
-   "text_r": "しかし、20才ごろには⟦舞妓|まいこ⟧を⟦卒業|そつぎょう⟧して、「⟦芸妓|げいこ⟧」になりました。⟦芸妓|げいぎ⟧は、⟦舞妓|まいこ⟧よりもおとなの⟦女性|じょせい⟧で、もっと⟦多|おお⟧くの⟦芸|げい⟧を⟦持|も⟧ちます。"
+   "text_r": "しかし、20才ごろには⟦舞妓|まいこ⟧を⟦卒業|そつぎょう⟧して、「⟦芸妓|げいこ⟧」になりました。⟦芸妓|げいぎ⟧は、⟦舞妓|まいこ⟧よりもおとなの⟦女性|じょせい⟧で、もっと⟦多|おお⟧くの⟦芸|げい⟧を⟦持|も⟧ちます。",
+   "en": "Around age 20 she graduated from being a maiko and became a \"geiko\". Geiko are adult women who have even more artistic skills than maiko."
   },
   {
    "t": "p",
    "text": "そのころ同時（どうじ）に世界中の有名な人と出会い、日本文化をしょうかいする活動（かつどう）をしていました。",
    "style": "plain",
-   "text_r": "そのころ⟦同時|どうじ⟧に⟦世界中|せかいじゅう⟧の⟦有名|ゆうめい⟧な人と⟦出会|であ⟧い、⟦日本|にっぽん⟧⟦文化|ぶんか⟧をしょうかいする⟦活動|かつどう⟧をしていました。"
+   "text_r": "そのころ⟦同時|どうじ⟧に⟦世界中|せかいじゅう⟧の⟦有名|ゆうめい⟧な人と⟦出会|であ⟧い、⟦日本|にっぽん⟧⟦文化|ぶんか⟧をしょうかいする⟦活動|かつどう⟧をしていました。",
+   "en": "At the same time, she met famous people from around the world and worked to introduce Japanese culture."
   },
   {
    "t": "p",
    "text": "その活動をとおして、どんな人にもていねいで、やさしく、礼儀正しい（れいぎただしい）ふるまいをして、日本人のおもてなしの心を見せました。",
    "style": "plain",
-   "text_r": "その⟦活動|かつどう⟧をとおして、どんな人にもていねいで、やさしく、⟦礼儀|れいぎ⟧正しい（れいぎただしい）ふるまいをして、⟦日本人|にほんじん⟧のおもてなしの⟦心|こころ⟧を⟦見|み⟧せました。"
+   "text_r": "その⟦活動|かつどう⟧をとおして、どんな人にもていねいで、やさしく、⟦礼儀|れいぎ⟧正しい（れいぎただしい）ふるまいをして、⟦日本人|にほんじん⟧のおもてなしの⟦心|こころ⟧を⟦見|み⟧せました。",
+   "en": "Through this work, she behaved politely, kindly and courteously with everyone, showing the Japanese spirit of hospitality."
   },
   {
    "t": "p",
    "text": "のちに舞妓・芸妓を引退（いんたい）し自分の経験（けいけん）を本に書きました。",
    "style": "plain",
-   "text_r": "のちに⟦舞妓|まいこ⟧・⟦芸妓|げいぎ⟧を⟦引退|いんたい⟧し⟦自分|じぶん⟧の⟦経験|けいけん⟧を本に⟦書|か⟧きました。"
+   "text_r": "のちに⟦舞妓|まいこ⟧・⟦芸妓|げいぎ⟧を⟦引退|いんたい⟧し⟦自分|じぶん⟧の⟦経験|けいけん⟧を本に⟦書|か⟧きました。",
+   "en": "Later she retired as a maiko and geiko and wrote about her experience in a book."
   },
   {
    "t": "image",
@@ -343,7 +389,8 @@
    "t": "p",
    "text": "とくに有名なのは、『芸者（げいしゃ）峰子の花いちもんめ』という本です。これは英語にもなり、世界でベストセラーになりました。",
    "style": "plain",
-   "text_r": "とくに⟦有名|ゆうめい⟧なのは、『⟦芸者|げいしゃ⟧⟦峰子|みねこ⟧の⟦花|はな⟧いちもんめ』という本です。これは⟦英語|えいご⟧にもなり、⟦世界|せかい⟧でベストセラーになりました。"
+   "text_r": "とくに⟦有名|ゆうめい⟧なのは、『⟦芸者|げいしゃ⟧⟦峰子|みねこ⟧の⟦花|はな⟧いちもんめ』という本です。これは⟦英語|えいご⟧にもなり、⟦世界|せかい⟧でベストセラーになりました。",
+   "en": "The best known is \"Geisha Mineko no Hana Ichimonme\" (published in English as \"Geisha of Gion\"), which became a bestseller around the world."
   },
   {
    "t": "image",

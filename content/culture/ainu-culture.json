@@ -17,7 +17,8 @@
   {
    "t": "h2",
    "text": "1️⃣ アイヌ民族とは？",
-   "text_r": "1️⃣ アイヌ⟦民族|みんぞく⟧とは？"
+   "text_r": "1️⃣ アイヌ⟦民族|みんぞく⟧とは？",
+   "en": "1️⃣ Who are the Ainu people?"
   },
   {
    "t": "h2",
@@ -49,7 +50,8 @@
   {
    "t": "h2",
    "text": "2️⃣ どこに住んでいたの？",
-   "text_r": "2️⃣ どこに⟦住|す⟧んでいたの？"
+   "text_r": "2️⃣ どこに⟦住|す⟧んでいたの？",
+   "en": "2️⃣ Where did they live?"
   },
   {
    "t": "h2",
@@ -74,7 +76,8 @@
   },
   {
    "t": "h2",
-   "text": "3️⃣ いつから？どのように？"
+   "text": "3️⃣ いつから？どのように？",
+   "en": "3️⃣ Since when, and how?"
   },
   {
    "t": "h2",
@@ -100,7 +103,8 @@
   {
    "t": "h2",
    "text": "昔のくらし",
-   "text_r": "⟦昔|むかし⟧のくらし"
+   "text_r": "⟦昔|むかし⟧のくらし",
+   "en": "Life in the old days"
   },
   {
    "t": "h2",
@@ -151,7 +155,8 @@
   {
    "t": "h2",
    "text": "5️⃣ アイヌ語について",
-   "text_r": "5️⃣ アイヌ⟦語|ご⟧について"
+   "text_r": "5️⃣ アイヌ⟦語|ご⟧について",
+   "en": "5️⃣ About the Ainu language"
   },
   {
    "t": "h2",
@@ -365,6 +370,83 @@
      "⟦川|かわ⟧（⟦例|れい⟧：豊平川＝トイペラナイ）",
      "river or stream"
     ]
+   ],
+   "rows_en": [
+    [
+     "Japanese word",
+     "Meaning in Ainu",
+     "English"
+    ],
+    [
+     "",
+     "Means \"real fish\" (sisir + ham)",
+     ""
+    ],
+    [
+     "",
+     "An animal that lives in the sea",
+     ""
+    ],
+    [
+     "",
+     "An animal that lives in northern forests",
+     ""
+    ],
+    [
+     "",
+     "God (a god of nature)",
+     ""
+    ],
+    [
+     "",
+     "A place with cliffs",
+     ""
+    ],
+    [
+     "",
+     "A sandy place",
+     ""
+    ],
+    [
+     "",
+     "A big, dry river",
+     ""
+    ],
+    [
+     "",
+     "A rocky place",
+     ""
+    ],
+    [
+     "",
+     "A river made by the kamuy (gods)",
+     ""
+    ],
+    [
+     "",
+     "A river that flows down",
+     ""
+    ],
+    [
+     "",
+     "The end of the land",
+     ""
+    ],
+    [
+     "",
+     "Means \"a big river\"",
+     ""
+    ],
+    [
+     "",
+     "The mouth of a river",
+     ""
+    ],
+    [
+     "",
+     "River (e.g. Toyohira River = Toypirana-i)",
+     ""
+    ]
    ]
   },
   {
@@ -393,7 +475,8 @@
   },
   {
    "t": "h3",
-   "text": "🦉 シマフクロウ（カムイチカプ）"
+   "text": "🦉 シマフクロウ（カムイチカプ）",
+   "en": "🦉 Blakiston's fish owl (Kamuy-chikap)"
   },
   {
    "t": "h3",
@@ -426,7 +509,8 @@
   },
   {
    "t": "h3",
-   "text": "🐻 ヒグマ（キムンカムイ）について"
+   "text": "🐻 ヒグマ（キムンカムイ）について",
+   "en": "🐻 About the brown bear (Kimun Kamuy)"
   },
   {
    "t": "h3",
@@ -481,7 +565,8 @@
   },
   {
    "t": "h3",
-   "text": "🪵 イヨマンテ（Iomante）とは？"
+   "text": "🪵 イヨマンテ（Iomante）とは？",
+   "en": "🪵 What is Iomante?"
   },
   {
    "t": "h3",
@@ -539,7 +624,8 @@
   {
    "t": "h2",
    "text": "6️⃣ アイヌ古式舞踊（こしきぶよう）",
-   "text_r": "6️⃣ アイヌ⟦古式舞踊|こしきぶよう⟧"
+   "text_r": "6️⃣ アイヌ⟦古式舞踊|こしきぶよう⟧",
+   "en": "6️⃣ Traditional Ainu dance"
   },
   {
    "t": "h2",
@@ -572,7 +658,8 @@
   {
    "t": "h2",
    "text": "7️⃣ 日本政府のアイヌ政策（せいさく）",
-   "text_r": "7️⃣ ⟦日本|にっぽん⟧⟦政府|せいふ⟧のアイヌ⟦政策|せいさく⟧"
+   "text_r": "7️⃣ ⟦日本|にっぽん⟧⟦政府|せいふ⟧のアイヌ⟦政策|せいさく⟧",
+   "en": "7️⃣ The Japanese government's Ainu policy"
   },
   {
    "t": "p",
@@ -622,7 +709,8 @@
   {
    "t": "h2",
    "text": "8️⃣ ウポポイ（民族共生象徴空間）",
-   "text_r": "8️⃣ ウポポイ（⟦民族|みんぞく⟧⟦共生|きょうせい⟧⟦象徴|しょうちょう⟧⟦空間|くうかん⟧）"
+   "text_r": "8️⃣ ウポポイ（⟦民族|みんぞく⟧⟦共生|きょうせい⟧⟦象徴|しょうちょう⟧⟦空間|くうかん⟧）",
+   "en": "8️⃣ Upopoy (National Ainu Museum and Park)"
   },
   {
    "t": "p",
