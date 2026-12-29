@@ -94,5 +94,53 @@
   "bytes": 2213195,
   "seconds": 277,
   "made": "2026-12-29"
+ },
+ "itsukushima-shrine": {
+  "hash": "62617d591f70",
+  "bytes": 2350093,
+  "seconds": 294,
+  "made": "2026-12-29"
+ },
+ "kintai-bridge": {
+  "hash": "1fcfc41bfd7b",
+  "bytes": 2562064,
+  "seconds": 320,
+  "made": "2026-12-29"
+ },
+ "beauty-and-food-culture": {
+  "hash": "756ffe3dc978",
+  "bytes": 1599972,
+  "seconds": 200,
+  "made": "2026-12-29"
+ },
+ "ainu-culture": {
+  "hash": "d10ac4841d83",
+  "bytes": 3836191,
+  "seconds": 479,
+  "made": "2026-12-29"
+ },
+ "maamaa-mazumazu-sokosoko": {
+  "hash": "0d2d8572c409",
+  "bytes": 2530610,
+  "seconds": 316,
+  "made": "2026-12-29"
+ },
+ "hotaru-no-hikari": {
+  "hash": "2ecf77adcac5",
+  "bytes": 1214840,
+  "seconds": 152,
+  "made": "2026-12-29"
+ },
+ "tanabata": {
+  "hash": "d27e7cf54403",
+  "bytes": 1648712,
+  "seconds": 206,
+  "made": "2026-12-29"
+ },
+ "ninja": {
+  "hash": "edba8859f710",
+  "bytes": 1028352,
+  "seconds": 128,
+  "made": "2026-12-29"
  }
 }
