@@ -265,6 +265,10 @@
   /* ---------- Thank-you after a tip: steam turns into ありがとう ---------- */
   function initThanks() {
     if (new URLSearchParams(location.search).get("thanks") !== "1") return;
+    var f = document.createElement("link");
+    f.rel = "stylesheet";
+    f.href = "https://fonts.googleapis.com/css2?family=Yuji+Syuku&text=" + encodeURIComponent("ありがとう") + "&display=swap";
+    document.head.appendChild(f);
     var t = el("div", "thanks");
     t.setAttribute("role", "status");
     t.innerHTML = '<svg viewBox="0 0 520 260" aria-hidden="true"><g class="t-steam"><path d="M200 230c-20-26 20-40 0-70s20-44 0-70"/><path d="M260 236c-20-26 20-40 0-70s20-44 0-70"/><path d="M320 230c-20-26 20-40 0-70s20-44 0-70"/></g>' +

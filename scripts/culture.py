@@ -347,7 +347,6 @@ MATCHA_BOWL = (
     '</g></g>'
     '<path d="M28 62h164c0 52-34 82-82 82s-82-30-82-82z" fill="none" stroke="#111" stroke-width="3"/>'
     '<path d="M82 144l6 16h44l6-16" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round"/>'
-    '<circle class="dot" cx="172" cy="100" r="5" fill="#bc002d"/>'
     '</svg>')
 WHISK = ('<svg class="whisk" viewBox="0 0 60 150" aria-hidden="true">'
          '<rect x="25" y="4" width="10" height="70" rx="4" fill="none" stroke="#111" stroke-width="3"/>'
