@@ -142,5 +142,53 @@
   "bytes": 1028352,
   "seconds": 128,
   "made": "2026-12-29"
+ },
+ "shrines-and-temples": {
+  "hash": "efc7bb88aa04",
+  "bytes": 4837454,
+  "seconds": 605,
+  "made": "2026-12-29"
+ },
+ "kagura": {
+  "hash": "b415a9a17589",
+  "bytes": 1344577,
+  "seconds": 168,
+  "made": "2026-12-29"
+ },
+ "korakuen-garden": {
+  "hash": "31d7f2547d06",
+  "bytes": 2075751,
+  "seconds": 259,
+  "made": "2026-12-29"
+ },
+ "kairakuen-garden": {
+  "hash": "10c53cf43852",
+  "bytes": 335812,
+  "seconds": 42,
+  "made": "2026-12-29"
+ },
+ "kenrokuen-garden": {
+  "hash": "ea8850c3e206",
+  "bytes": 342340,
+  "seconds": 43,
+  "made": "2026-12-29"
+ },
+ "funny-japanese-commercials": {
+  "hash": "ca0b3d570dff",
+  "bytes": 325845,
+  "seconds": 41,
+  "made": "2026-12-29"
+ },
+ "nani-or-nan": {
+  "hash": "9296d078756a",
+  "bytes": 1847650,
+  "seconds": 231,
+  "made": "2026-12-29"
+ },
+ "kami-hotoke-world-religions": {
+  "hash": "68618b710781",
+  "bytes": 2003749,
+  "seconds": 250,
+  "made": "2026-12-29"
  }
 }
