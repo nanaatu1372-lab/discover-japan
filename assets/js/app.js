@@ -242,10 +242,15 @@
     if (p.type === "maker") return el("span", { class: "badge", text: t("makerDirect") });
     return el("span", { class: "badge", text: t("affiliate") });
   }
+  // A product with no photo yet still gets a designed tile, never an empty grey box.
+  var CAT_MARK = { tableware: "器", tools: "道具" };
+  function productArt(p) {
+    return el("span", { class: "ph-art" }, [el("b", { text: CAT_MARK[p.category] || "工" }), el("span", { text: pick(p.name) })]);
+  }
   function productCard(p) {
     addCredit(p.credit, p.credit_url);
-    return el("a", { class: "card", href: "product.html?id=" + encodeURIComponent(p.id) }, [
-      el("div", { class: "thumb" }, [p.image ? img(p.image, pick(p.name)) : el("span", { class: "placeholder", text: pick(p.name) })]),
+    return el("a", { class: "card product-card", href: "product.html?id=" + encodeURIComponent(p.id) }, [
+      el("div", { class: "thumb" }, [p.image ? img(p.image, pick(p.name)) : productArt(p)]),
       el("div", { class: "meta" }, [
         el("div", { class: "code", text: pick(p.code || "") + (p.type === "affiliate" ? " · PR" : "") }),
         el("h3", { class: "name", text: pick(p.name) }),
@@ -417,6 +422,7 @@
         var list = all.filter(function (p) { return cat === "all" || p.category === cat; });
         if (sort.value === "name") list = list.slice().sort(function (a, b) { return pick(a.name).localeCompare(pick(b.name), LANG); });
         list.forEach(function (p) { box.appendChild(productCard(p)); });
+        var cnt = document.getElementById("shop-count"); if (cnt) cnt.textContent = String(all.length);
         bar.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.key === cat)); });
       }
       [{ id: "all", en: T.en.all, ja: T.ja.all }].concat(d.categories || []).forEach(function (c) {
@@ -439,7 +445,7 @@
       var p = (d.products || []).filter(function (x) { return x.id === id; })[0];
       if (!p) { box.appendChild(el("p", { text: t("notFound") })); return; }
       document.title = pick(p.name) + " | Discover Nippon";
-      var gallery = el("div", { class: "gallery" }, [p.image ? img(p.image, pick(p.name)) : el("span", { class: "placeholder", text: pick(p.name) })]);
+      var gallery = el("div", { class: "gallery" }, [p.image ? img(p.image, pick(p.name)) : productArt(p)]);
       var accs = [["story", p.story], ["materials", p.materials], ["background", p.background], ["howToBuy", { en: T.en.howToBuyText, ja: T.ja.howToBuyText }]]
         .filter(function (x) { return pick(x[1]); })
         .map(function (x, i) {
