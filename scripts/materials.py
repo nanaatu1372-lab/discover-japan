@@ -43,46 +43,69 @@ def price_label(p, f):
     return f"${v}" if v else ""
 
 
-def card(cfg, it, f, n):
+def cover_of(f):
+    return f.get("local") if f.get("local") and os.path.exists(os.path.join(ROOT, f["local"])) else ""
+
+
+def card(cfg, it, f, n, key, big=False):
     p = it["p"]
     url = f'{cfg["shop"]}/l/{p}'
-    cover = f.get("local") if f.get("local") and os.path.exists(os.path.join(ROOT, f["local"])) else ""
+    cover = cover_of(f)
     thumb = (f'<img src="{esc(cover)}" alt="Cover of {esc(it["title"])}" loading="lazy">' if cover
              else f'<span class="placeholder">{esc(it["title"])}</span>')
     pr = price_label(p, f)
     btn = "Get it free" if pr == "Free" else "Buy on Gumroad"
     more = inside(f.get("desc", ""))
     more_html = f'<details class="inside"><summary>What’s inside</summary><p>{esc(more)}</p></details>' if more else ""
-    return (f'<article class="product reveal" style="--d:{(n % 3) * 90}ms">'
-            f'<a class="cover" href="{esc(url)}" target="_blank" rel="noopener">{thumb}</a>'
+    tags = key + (" free" if pr == "Free" else "")
+    search = f'{it["title"]} {it.get("tag", "")} {it.get("blurb", "")}'.lower()
+    return (f'<article class="product reveal{" big" if big else ""}" data-tags="{esc(tags)}" data-search="{esc(search)}" style="--d:{(n % 3) * 80}ms">'
+            f'<a class="cover" href="{esc(url)}" target="_blank" rel="noopener">{thumb}'
+            f'<span class="price-pill{" free" if pr == "Free" else ""}">{esc(pr)}</span></a>'
             f'<div class="pbody"><p class="ptag">{esc(it.get("tag", ""))}</p>'
             f'<h3><a href="{esc(url)}" target="_blank" rel="noopener">{esc(it["title"])}</a></h3>'
             f'<p class="pblurb">{esc(it.get("blurb", ""))}</p>{more_html}'
-            f'<div class="pbuy"><span class="price">{esc(pr)}</span>'
-            f'<a class="btn-buy" href="{esc(url)}" target="_blank" rel="noopener">{btn} <span aria-hidden="true">→</span></a></div>'
+            f'<a class="btn-buy" href="{esc(url)}" target="_blank" rel="noopener">{btn} <span aria-hidden="true">→</span></a>'
             f'</div></article>')
 
 
 def page(head, FOOT):
     cfg, found = load()
+    items = [(g, it) for g in cfg["groups"] for it in g["items"]]
     out = [head("Japanese Learning PDFs & Workbooks: JLPT N5–N1, Kids, Travel, Manga and Kaigo",
                 "Printable Japanese learning PDFs and workbooks by a Japanese teacher: JLPT N5–N1 textbooks, kids workbooks, "
                 "travel phrasebook, manga Japanese and care-work (kaigo) Japanese. 日本語教材 PDF ワークブック JLPT")]
-    out.append('<div class="wrap materials">'
-               '<section class="mat-intro reveal"><p class="eyebrow">Learn Japanese · Japanese learning materials · 日本語教材</p>'
-               '<h1>Japanese learning PDFs and workbooks</h1>'
-               '<p class="lead">Printable Japanese textbooks and workbooks made by a Japanese teacher with 20 years of experience: '
-               'JLPT N5 to N1, workbooks for kids, travel and manga Japanese, and Japanese for care workers. '
-               'Every item opens on Gumroad, where you can see the full description and buy it safely.</p>'
-               '<nav class="mat-jump" aria-label="Categories">'
-               + "".join(f'<a href="#{esc(g["key"])}">{esc(g["en"])}</a>' for g in cfg["groups"]) +
-               '</nav></section>\n')
+    covers = [(it, cover_of(found.get(it["p"], {}))) for g, it in items]
+    covers = [(it, c) for it, c in covers if c]
+    out.append('<div class="materials">'
+               '<section class="mx-hero"><div class="wrap">'
+               '<p class="eyebrow">Learn Japanese · Japanese learning materials · 日本語教材</p>'
+               '<h1 class="mx-title">Learn Japanese<br>with books made<br>by a teacher.</h1>'
+               '<p class="lead">Printable Japanese textbooks and workbooks from a Japanese teacher with 20 years of experience: '
+               'JLPT N5 to N1, workbooks for kids, travel and manga Japanese, and Japanese for care workers.</p>'
+               f'<ul class="mx-stats"><li><b>{len(items)}</b> titles</li><li><b>N5–N1</b> JLPT levels</li>'
+               '<li><b>2</b> free samples</li><li><b>PDF</b> print at home</li></ul></div>')
+    if len(covers) >= 4:
+        row = "".join(f'<a href="{esc(cfg["shop"])}/l/{esc(it["p"])}" target="_blank" rel="noopener" tabindex="-1">'
+                      f'<img src="{esc(c)}" alt="" loading="lazy"></a>' for it, c in covers)
+        out.append(f'<div class="marquee" aria-hidden="true"><div class="marquee-track">{row}{row}</div></div>')
+    out.append('</section>\n')
+    out.append('<div class="filterbar" role="group" aria-label="Show"><div class="wrap filterbar-in">'
+               '<button type="button" class="chip on" data-filter="all">All</button>'
+               + "".join(f'<button type="button" class="chip" data-filter="{esc(g["key"])}">{esc(g["en"].split(":")[0])}</button>'
+                         for g in cfg["groups"] if g["key"] != "free")
+               + '<button type="button" class="chip" data-filter="free">Free</button>'
+               '<label class="search"><span class="sr-only">Search</span><input type="search" placeholder="Search: JLPT N4, kids, travel…" data-search-input></label>'
+               '</div></div>\n')
+    out.append('<div class="wrap"><div class="bento" data-filter-list>')
+    n = 0
     for g in cfg["groups"]:
-        out.append(f'<section class="mat-group" id="{esc(g["key"])}"><h2 class="reveal">{esc(g["en"])}</h2><div class="products">')
-        out.extend(card(cfg, it, found.get(it["p"], {}), n) for n, it in enumerate(g["items"]))
-        out.append("</div></section>\n")
-    out.append('<p class="mat-note">Sold through Gumroad, which handles payment and sends the download link by email. '
-               'Prices are in US dollars; Gumroad may show them in your own currency.</p></div>\n')
+        for i, it in enumerate(g["items"]):
+            out.append(card(cfg, it, found.get(it["p"], {}), n, g["key"], big=(i == 0 and g["key"] in ("free", "kappa-tengu", "kids"))))
+            n += 1
+    out.append('</div><p class="empty-note" hidden>Nothing matches. Try another word.</p>'
+               '<p class="mat-note">Sold through Gumroad, which handles payment and sends the download link by email. '
+               'Prices are in US dollars; Gumroad may show them in your own currency.</p></div></div>\n')
     out.append(FOOT)
     with open(os.path.join(ROOT, "learn-japanese-pdf.html"), "w", encoding="utf-8") as f:
         f.write("".join(out))

@@ -585,6 +585,38 @@
     items.forEach(function (n) { io.observe(n); });
   }
 
+  /* ---------- Filter chips and search for card lists (materials, culture) ---------- */
+  function initFilters() {
+    var list = document.querySelector("[data-filter-list]");
+    if (!list) return;
+    var items = Array.prototype.slice.call(list.children);
+    var chips = document.querySelectorAll(".filterbar .chip");
+    var box = document.querySelector("[data-search-input]");
+    var empty = document.querySelector(".empty-note");
+    var current = "all";
+    function apply() {
+      var q = (box && box.value || "").trim().toLowerCase();
+      var shown = 0;
+      items.forEach(function (n) {
+        var tags = (n.getAttribute("data-tags") || "").split(" ");
+        var ok = (current === "all" || tags.indexOf(current) >= 0) && (!q || (n.getAttribute("data-search") || "").indexOf(q) >= 0);
+        n.hidden = !ok;
+        if (ok) { shown++; n.classList.add("in"); }
+      });
+      list.classList.toggle("filtered", current !== "all" || !!q);
+      if (empty) empty.hidden = shown > 0;
+    }
+    chips.forEach(function (c) {
+      c.addEventListener("click", function () {
+        chips.forEach(function (x) { x.classList.remove("on"); x.setAttribute("aria-pressed", "false"); });
+        c.classList.add("on"); c.setAttribute("aria-pressed", "true");
+        current = c.getAttribute("data-filter");
+        apply();
+      });
+    });
+    if (box) box.addEventListener("input", apply);
+  }
+
   /* ---------- Start ---------- */
   var started = false;
   function start() {
@@ -596,6 +628,7 @@
     initMap();
     initIntro();
     initReveal();
+    initFilters();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();

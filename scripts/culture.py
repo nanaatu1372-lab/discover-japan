@@ -128,22 +128,32 @@ def card_photo(p, cards, local_photo, item_photo):
 
 
 def grid(cards, local_photo, item_photo):
-    out = ['<section class="culture-intro"><p class="eyebrow">Japanese culture · 日本の文化 · Learn Japanese</p>'
-           f'<h1>{B("Japanese Culture in Easy Japanese", "日本の文化をやさしい日本語で")}</h1>'
-           f'<p class="lead">{B("Short lessons on Japanese culture, traditions, food and places, written in easy Japanese with romaji and English. For beginner to intermediate learners (JLPT N5–N3).", "日本の文化・伝統・食べもの・場所を、やさしい日本語とローマ字、英語で読む短いレッスン。初級から中級（JLPT N5〜N3）の学習者向けです。")}</p></section>\n'
-           '<div class="grid three culture-grid">']
-    for p in ordered(cards):
+    ps = ordered(cards)
+    levels = sorted({level(p, cards) for p in ps if level(p, cards)}, reverse=True)
+    out = ['<section class="cx-hero"><p class="eyebrow">Japanese culture · 日本の文化 · Learn Japanese</p>'
+           f'<h1 class="cx-title">{B("Japanese culture,", "日本の文化を、")}<br>{B("in easy Japanese.", "やさしい日本語で。")}</h1>'
+           f'<p class="lead">{B("Short lessons on traditions, food, places and everyday life in Japan, with romaji and English under every line. For beginner to intermediate learners (JLPT N5–N3).", "日本の伝統・食べもの・場所・暮らしを、一文ずつローマ字と英語つきで読む短いレッスン。初級から中級（JLPT N5〜N3）向けです。")}</p>'
+           f'<ul class="mx-stats"><li><b>{len(ps)}</b> {B("lessons", "レッスン")}</li><li><b>N5–N3</b> {B("levels", "レベル")}</li>'
+           f'<li><b>3</b> {B("languages on every line", "つの表記（日本語・ローマ字・英語）")}</li></ul></section>\n'
+           '<div class="filterbar" role="group" aria-label="Show"><div class="filterbar-in">'
+           f'<button type="button" class="chip on" data-filter="all">{B("All", "すべて")}</button>'
+           + "".join(f'<button type="button" class="chip" data-filter="{esc(lv.lower())}">{esc(lv)}</button>' for lv in levels) +
+           f'<label class="search"><span class="sr-only">Search</span><input type="search" placeholder="Search: tea, ninja, sushi…" data-search-input></label>'
+           '</div></div>\n<div class="bento culture-bento" data-filter-list>']
+    for n, p in enumerate(ps):
         ph = card_photo(p, cards, local_photo, item_photo)
         thumb = (f'<img src="{esc(ph["src"])}" alt="{esc(ph["alt"])}" loading="lazy" referrerpolicy="no-referrer">' if ph
                  else f'<span class="placeholder">{esc(p["title_en"])}</span>')
         lv = level(p, cards)
-        code = "Japanese culture" + (f" · {lv}" if lv else "")
-        code_ja = "日本の文化" + (f" · {lv}" if lv else "")
-        out.append(f'<a class="card culture-card" href="culture-{esc(p["slug"])}.html"><div class="thumb">{thumb}</div>'
-                   f'<div class="meta"><div class="code">{B(code, code_ja)}</div>'
-                   f'<h3 class="name">{B(p["title_en"], p["title_ja"])}</h3>'
-                   f'<p class="sub">{B(p.get("excerpt_en", ""), p.get("excerpt_ja", ""))}</p></div></a>')
-    out.append("</div>\n")
+        big = n % 7 == 0
+        search = f'{p["title_en"]} {p["title_ja"]} {p.get("excerpt_en", "")} {p.get("excerpt_ja", "")}'.lower()
+        out.append(f'<a class="card culture-card reveal{" big" if big else ""}" data-tags="{esc(lv.lower())}" data-search="{esc(search)}" '
+                   f'style="--d:{(n % 3) * 70}ms" href="culture-{esc(p["slug"])}.html"><div class="thumb">{thumb}'
+                   + (f'<span class="lv-pill">{esc(lv)}</span>' if lv else "") + '</div>'
+                   f'<div class="meta"><h3 class="name">{B(p["title_en"], p["title_ja"])}</h3>'
+                   f'<p class="sub">{B(p.get("excerpt_en", ""), p.get("excerpt_ja", ""))}</p>'
+                   f'<span class="more">{B("Read the lesson", "レッスンを読む")} →</span></div></a>')
+    out.append('</div><p class="empty-note" hidden>Nothing matches. Try another word.</p>\n')
     return "".join(out)
 
 

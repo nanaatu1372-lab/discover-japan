@@ -586,3 +586,47 @@ html.intro-done::before, html.intro-done::after { content: none; display: none; 
 .reveal-on .reveal.in { opacity: 1; transform: none; }
 @media (max-width: 900px) { .products { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .products { grid-template-columns: 1fr; } .mat-intro h1 { font-size: 28px; } }
+
+/* Trend layout (Dec 29): big type, sticky filter chips, bento grid, cover marquee */
+.mx-hero, .cx-hero { padding: 40px 0 8px; }
+.cx-hero { max-width: 880px; }
+.mx-title, .cx-title { font-size: clamp(40px, 7vw, 84px); line-height: .98; letter-spacing: -0.035em; font-weight: 800; margin: 10px 0 18px; }
+.mx-hero .lead, .cx-hero .lead { max-width: 640px; font-size: 17px; }
+.mx-stats { display: flex; flex-wrap: wrap; gap: 10px 28px; list-style: none; padding: 0; margin: 22px 0 8px; font-size: 14px; color: #555; }
+.mx-stats b { display: block; font-size: 26px; color: #111; letter-spacing: -0.02em; }
+.marquee { overflow: hidden; margin: 28px 0 0; padding: 6px 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.marquee-track { display: flex; gap: 16px; width: max-content; animation: marquee 60s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+.marquee img { height: 180px; width: auto; display: block; border-radius: 6px; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } }
+.filterbar { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.94); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border-bottom: 1px solid #eee; margin: 20px 0 28px; }
+.filterbar-in { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 12px 0; }
+.chip { font: inherit; font-size: 13px; padding: 6px 14px; border: 1.5px solid #bc002d; border-radius: 999px; color: #bc002d; background: #fff; cursor: pointer; transition: background .2s, color .2s; }
+.chip:hover, .chip.on { background: #bc002d; color: #fff; }
+.filterbar .search { margin-left: auto; }
+.filterbar .search input { font: inherit; font-size: 14px; padding: 7px 14px; border: 1.5px solid #ddd; border-radius: 999px; width: 240px; max-width: 60vw; }
+.filterbar .search input:focus { outline: none; border-color: #bc002d; }
+.bento { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-flow: dense; gap: 28px 20px; margin-bottom: 40px; }
+.bento > .big { grid-column: span 2; grid-row: span 2; }
+.bento.filtered > .big { grid-column: auto; grid-row: auto; }
+.bento .product { position: relative; }
+.bento .product .cover { position: relative; border-radius: 10px; }
+.bento .product.big .cover { aspect-ratio: 1 / 1; }
+.bento .product.big h3 { font-size: 22px; letter-spacing: -0.015em; }
+.price-pill, .lv-pill { position: absolute; top: 10px; left: 10px; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: #fff; color: #111; border: 1.5px solid #111; }
+.price-pill.free { background: #bc002d; color: #fff; border-color: #bc002d; }
+.lv-pill { border-color: #bc002d; color: #bc002d; }
+.bento .product .btn-buy { align-self: flex-start; margin-top: auto; }
+.culture-bento .culture-card .thumb { position: relative; aspect-ratio: 4 / 3; border-radius: 10px; }
+.culture-bento .culture-card.big .thumb { aspect-ratio: 1 / 1; }
+.culture-bento .culture-card.big .name { font-size: 24px; letter-spacing: -0.015em; }
+.culture-bento .culture-card .more { display: inline-block; margin-top: 8px; font-size: 13px; font-weight: 700; color: #bc002d; transition: transform .25s; }
+.culture-bento .culture-card:hover .more { transform: translateX(4px); }
+.culture-bento .culture-card:hover .thumb img { transform: scale(1.05); }
+.empty-note { color: #777; margin: 0 0 40px; }
+@media (max-width: 1000px) { .bento { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 14px; } .bento > .big { grid-column: span 2; grid-row: auto; } .filterbar .search { margin-left: 0; width: 100%; } .filterbar .search input { width: 100%; max-width: none; } .marquee img { height: 130px; } }
+.prose.wide { max-width: none; }
+.prose.wide > p, .prose.wide > h2, .prose.wide > ul { max-width: 40em; }
+.article.wide { padding-top: 0; }

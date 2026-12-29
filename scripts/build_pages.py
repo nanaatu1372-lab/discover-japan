@@ -564,7 +564,7 @@ def render(page, slugs):
         alt = (cp and cp["alt"]) or title
         out.append(f'<section class="hero hero-page"><figure><img src="{esc(hero)}" alt="{esc(alt)}" fetchpriority="high" referrerpolicy="no-referrer"></figure>'
                    f'<div class="caption"><h1>{bi(title)}</h1></div></section>\n')
-    out.append('<div class="wrap"><article class="prose article">\n')
+    out.append('<div class="wrap"><article class="prose article' + (' wide' if page["slug"] == "japanese-culture" else '') + '">\n')
     if cp:
         out.append(f'<p class="credit photo-credit"><span data-lang="en">Photo</span><span data-lang="ja">写真</span>: <a href="{esc(cp["page"])}" target="_blank" rel="noopener noreferrer">{esc(cp["credit"])}</a>, via Wikimedia Commons</p>\n')
     if not hero and page["slug"] != "japanese-culture":
