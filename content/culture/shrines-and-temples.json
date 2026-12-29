@@ -17,36 +17,42 @@
   {
    "t": "h2",
    "text": "1．神社とお寺のちがい",
-   "text_r": "1．⟦神社|じんじゃ⟧とお⟦寺|てら⟧のちがい"
+   "text_r": "1．⟦神社|じんじゃ⟧とお⟦寺|てら⟧のちがい",
+   "en": "1. The difference between shrines and temples"
   },
   {
    "t": "h3",
    "text": "神社は、日本の古い宗教「神道（しんとう）」の場所です。",
-   "text_r": "⟦神社|じんじゃ⟧は、⟦日本|にっぽん⟧の⟦古|ふる⟧い⟦宗教|しゅうきょう⟧「⟦神道|しんとう⟧」の⟦場所|ばしょ⟧です。"
+   "text_r": "⟦神社|じんじゃ⟧は、⟦日本|にっぽん⟧の⟦古|ふる⟧い⟦宗教|しゅうきょう⟧「⟦神道|しんとう⟧」の⟦場所|ばしょ⟧です。",
+   "en": "A shrine (jinja) is a place of Shinto, Japan's old religion."
   },
   {
    "t": "p",
    "text": "山、川、海、木などの自然（しぜん）を神（かみ）として考えていました。",
    "style": "plain",
-   "text_r": "⟦山|やま⟧、⟦川|かわ⟧、⟦海|うみ⟧、⟦木|き⟧などの⟦自然|しぜん⟧を⟦神|かみ⟧として⟦考|かんが⟧えていました。"
+   "text_r": "⟦山|やま⟧、⟦川|かわ⟧、⟦海|うみ⟧、⟦木|き⟧などの⟦自然|しぜん⟧を⟦神|かみ⟧として⟦考|かんが⟧えていました。",
+   "en": "People thought of nature, such as mountains, rivers, the sea and trees, as gods."
   },
   {
    "t": "p",
    "text": "はじめは、神さまのいる場所(ばしょ）には建物（たてもの）がなく、",
    "style": "plain",
-   "text_r": "はじめは、⟦神|かみ⟧さまのいる⟦場所|ばしょ⟧には⟦建物|たてもの⟧がなく、"
+   "text_r": "はじめは、⟦神|かみ⟧さまのいる⟦場所|ばしょ⟧には⟦建物|たてもの⟧がなく、",
+   "en": "At first there were no buildings where the gods were;"
   },
   {
    "t": "p",
    "text": "山や森そのものをまつる「自然信仰（しぜんしんこう）」でした。",
    "style": "bold",
-   "text_r": "⟦山|やま⟧や⟦森|もり⟧そのものをまつる「⟦自然信仰|しぜんしんこう⟧」でした。"
+   "text_r": "⟦山|やま⟧や⟦森|もり⟧そのものをまつる「⟦自然信仰|しぜんしんこう⟧」でした。",
+   "en": "it was \"nature worship\", honoring the mountains and forests themselves."
   },
   {
    "t": "p",
    "text": "人々は、その場所にしめなわをはったり、石をならべてけい意（い）を",
    "style": "plain",
-   "text_r": "⟦人々|ひとびと⟧は、その⟦場所|ばしょ⟧にしめなわをはったり、⟦石|いし⟧をならべてけい⟦意|い⟧を"
+   "text_r": "⟦人々|ひとびと⟧は、その⟦場所|ばしょ⟧にしめなわをはったり、⟦石|いし⟧をならべてけい⟦意|い⟧を",
+   "en": "People hung sacred ropes (shimenawa) there or lined up stones to show their respect."
   },
   {
    "t": "p",
@@ -63,13 +69,15 @@
    "t": "p",
    "text": "神社（じんじゃ）には「鳥居（とりい）」という",
    "style": "plain",
-   "text_r": "⟦神社|じんじゃ⟧には「⟦鳥居|とりい⟧」という"
+   "text_r": "⟦神社|じんじゃ⟧には「⟦鳥居|とりい⟧」という",
+   "en": "A shrine has a red gate called a \"torii\","
   },
   {
    "t": "p",
    "text": "赤（あか）い門（もん）があり、それをくぐって入ります。",
    "style": "plain",
-   "text_r": "⟦赤|あか⟧い⟦門|もん⟧があり、それをくぐって⟦入|はい⟧ります。"
+   "text_r": "⟦赤|あか⟧い⟦門|もん⟧があり、それをくぐって⟦入|はい⟧ります。",
+   "en": "and you enter by walking through it."
   },
   {
    "t": "image",
@@ -81,7 +89,8 @@
    "t": "p",
    "text": "「鳥居（とりい）」の前（まえ）で軽（かる）くおじぎをします",
    "style": "plain",
-   "text_r": "「⟦鳥居|とりい⟧」の⟦前|まえ⟧で⟦軽|かる⟧くおじぎをします"
+   "text_r": "「⟦鳥居|とりい⟧」の⟦前|まえ⟧で⟦軽|かる⟧くおじぎをします",
+   "en": "Bow lightly in front of the torii."
   },
   {
    "t": "image",
@@ -93,13 +102,15 @@
    "t": "p",
    "text": "鳥居（とりい）をくぐったあとは、「参道（さんどう）」を歩きますが、道のまんなかは神さまの通（とお）る道（みち）とされているため、",
    "style": "plain",
-   "text_r": "⟦鳥居|とりい⟧をくぐったあとは、「⟦参道|さんどう⟧」を⟦歩|ある⟧きますが、道のまんなかは⟦神|かみ⟧さまの⟦通|とお⟧る⟦道|みち⟧とされているため、"
+   "text_r": "⟦鳥居|とりい⟧をくぐったあとは、「⟦参道|さんどう⟧」を⟦歩|ある⟧きますが、道のまんなかは⟦神|かみ⟧さまの⟦通|とお⟧る⟦道|みち⟧とされているため、",
+   "en": "After passing through the torii you walk along the approach (sandō), but the middle of the path is said to be for the gods,"
   },
   {
    "t": "p",
    "text": "できるだけはじを歩きます。",
    "style": "plain",
-   "text_r": "できるだけはじを⟦歩|ある⟧きます。"
+   "text_r": "できるだけはじを⟦歩|ある⟧きます。",
+   "en": "so walk near the edge as much as you can."
   },
   {
    "t": "image",
@@ -110,7 +121,8 @@
   {
    "t": "h2",
    "text": "✅ 手水の順番（神社の場合）",
-   "text_r": "✅ ⟦手水|ちょうず⟧の⟦順番|じゅんばん⟧（⟦神社|じんじゃ⟧の⟦場合|ばあい⟧）"
+   "text_r": "✅ ⟦手水|ちょうず⟧の⟦順番|じゅんばん⟧（⟦神社|じんじゃ⟧の⟦場合|ばあい⟧）",
+   "en": "✅ The order of temizu, washing your hands (at a shrine)"
   },
   {
    "t": "list",
@@ -128,13 +140,21 @@
     "もう⟦一度|いちど⟧⟦左手|ひだりて⟧で⟦水|みず⟧をくんで、⟦口|くち⟧に⟦水|みず⟧\nを⟦少|すこ⟧しふくんですすぐ（のんではいけません）",
     "もう⟦一度|いちど⟧⟦左手|ひだりて⟧をあらう",
     "⟦最後|さいご⟧にひしゃくを⟦立|た⟧てて⟦残|のこ⟧った⟦水|みず⟧で⟦柄|え⟧を\nきれいにする"
+   ],
+   "items_en": [
+    "Scoop water with the ladle and wash your left hand",
+    "Next, wash your right hand",
+    "Pour water into your left hand again, take a little into your mouth and rinse",
+    "Wash your left hand once more",
+    "Finally, tilt the ladle upright and clean the handle with the water that is left"
    ]
   },
   {
    "t": "p",
    "text": "これは、けがれをはらって心をしずめるための作法（さほう）です。",
    "style": "plain",
-   "text_r": "これは、けがれをはらって⟦心|こころ⟧をしずめるための⟦作法|さほう⟧です。"
+   "text_r": "これは、けがれをはらって⟦心|こころ⟧をしずめるための⟦作法|さほう⟧です。",
+   "en": "This is the custom of purifying yourself and calming your mind."
   },
   {
    "t": "image",
@@ -146,7 +166,8 @@
    "t": "p",
    "text": "建物には「本殿（ほんでん）」があり、神さまがそこにいるとされています。",
    "style": "plain",
-   "text_r": "⟦建物|たてもの⟧には「⟦本殿|ほんでん⟧」があり、⟦神|かみ⟧さまがそこにいるとされています。"
+   "text_r": "⟦建物|たてもの⟧には「⟦本殿|ほんでん⟧」があり、⟦神|かみ⟧さまがそこにいるとされています。",
+   "en": "The main building is the \"honden\", where the god is said to be."
   },
   {
    "t": "list",
@@ -160,6 +181,11 @@
     "⟦本殿|ほんでん⟧の前で、おさい⟦銭|せん⟧を⟦入|い⟧れて⟦鈴|すず⟧をならします（ある⟦場合|ばあい⟧）。",
     "「⟦二礼二拍手一礼|にれいにはくしゅいちれい⟧」の⟦作法|さほう⟧でおまいりします。",
     "⟦感謝|かんしゃ⟧をささげます。"
+   ],
+   "items_en": [
+    "In front of the honden, put in an offering (saisen) and ring the bell (if there is one).",
+    "Pray in the \"two bows, two claps, one bow\" way.",
+    "Offer your thanks."
    ]
   },
   {
@@ -169,36 +195,42 @@
   {
    "t": "h2",
    "text": "お賽銭（さいせん）の決まりは？",
-   "text_r": "お⟦賽銭|さいせん⟧の⟦決|き⟧まりは？"
+   "text_r": "お⟦賽銭|さいせん⟧の⟦決|き⟧まりは？",
+   "en": "Are there rules for the offering?"
   },
   {
    "t": "h3",
    "text": "✅ お金の額（がく）に決まりはない",
-   "text_r": "✅ お⟦金|かね⟧の⟦額|がく⟧に⟦決|き⟧まりはない"
+   "text_r": "✅ お⟦金|かね⟧の⟦額|がく⟧に⟦決|き⟧まりはない",
+   "en": "✅ There is no rule for the amount"
   },
   {
    "t": "p",
    "text": "神社（じんじゃ）でおまいりするときに入れるお賽銭（さいせん）に",
    "style": "plain",
-   "text_r": "⟦神社|じんじゃ⟧でおまいりするときに⟦入|い⟧れるお⟦賽銭|さいせん⟧に"
+   "text_r": "⟦神社|じんじゃ⟧でおまいりするときに⟦入|い⟧れるお⟦賽銭|さいせん⟧に",
+   "en": "There is no rule for the offering you put in when you pray at a shrine."
   },
   {
    "t": "p",
    "text": "決（き）まりはありません。大切なのは「金額」よりも「心（こころ）」です。",
    "style": "plain",
-   "text_r": "⟦決|き⟧まりはありません。⟦大切|たいせつ⟧なのは「⟦金額|きんがく⟧」よりも「⟦心|こころ⟧」です。"
+   "text_r": "⟦決|き⟧まりはありません。⟦大切|たいせつ⟧なのは「⟦金額|きんがく⟧」よりも「⟦心|こころ⟧」です。",
+   "en": "What matters is not the amount but your heart."
   },
   {
    "t": "p",
    "text": "でも、よく使われるお金や、げんをかつぐ意味（いみ）や縁起（えんぎ）が",
    "style": "plain",
-   "text_r": "でも、よく⟦使|つか⟧われるお⟦金|かね⟧や、げんをかつぐ⟦意味|いみ⟧や⟦縁起|えんぎ⟧が"
+   "text_r": "でも、よく⟦使|つか⟧われるお⟦金|かね⟧や、げんをかつぐ⟦意味|いみ⟧や⟦縁起|えんぎ⟧が",
+   "en": "But there are amounts that are often used, and ways of saying them that bring good luck"
   },
   {
    "t": "p",
    "text": "ある言いかたがあります",
    "style": "plain",
-   "text_r": "ある⟦言|い⟧いかたがあります"
+   "text_r": "ある⟦言|い⟧いかたがあります",
+   "en": "or have lucky meanings."
   },
   {
    "t": "list",
@@ -216,19 +248,28 @@
     "25円：「二重のご⟦縁|にじゅうのごえん⟧」",
     "45円：「⟦始終|しじゅう⟧ご⟦縁|えん⟧」",
     "65円：「ろうごまでご⟦縁|えん⟧（⟦老後|ろうご⟧までご⟦縁|えん⟧）」"
+   ],
+   "items_en": [
+    "5 yen: sounds like \"go-en\", so \"may I have good connections (go-en)\"",
+    "15 yen: \"jūbun go-en\", plenty of good connections",
+    "25 yen: \"nijū go-en\", double good connections",
+    "45 yen: \"shijū go-en\", good connections all the time",
+    "65 yen: \"rōgo made go-en\", good connections into old age"
    ]
   },
   {
    "t": "p",
    "text": "ただし、「10円（遠縁）」や「500円（ご縁が遠い）」などは、避（さ）ける人もいますが、そこまで気にしなくても大丈夫です。",
    "style": "plain",
-   "text_r": "ただし、「10円（⟦遠縁|とおえん⟧）」や「500円（ご⟦縁|えん⟧が⟦遠|とお⟧い）」などは、⟦避|さ⟧ける人もいますが、そこまで気にしなくても⟦大丈夫|だいじょうぶ⟧です。"
+   "text_r": "ただし、「10円（⟦遠縁|とおえん⟧）」や「500円（ご⟦縁|えん⟧が⟦遠|とお⟧い）」などは、⟦避|さ⟧ける人もいますが、そこまで気にしなくても⟦大丈夫|だいじょうぶ⟧です。",
+   "en": "Some people avoid 10 yen (\"tōen\", distant connections) or 500 yen (\"go-en ga tōi\", connections far away), but you don't need to worry that much."
   },
   {
    "t": "p",
    "text": "心からの感謝があれば、どんな金額でも失礼（しつれい）にはなりません。",
    "style": "plain",
-   "text_r": "⟦心|こころ⟧からの⟦感謝|かんしゃ⟧があれば、どんな⟦金額|きんがく⟧でも⟦失礼|しつれい⟧にはなりません。"
+   "text_r": "⟦心|こころ⟧からの⟦感謝|かんしゃ⟧があれば、どんな⟦金額|きんがく⟧でも⟦失礼|しつれい⟧にはなりません。",
+   "en": "If you give thanks from your heart, no amount is rude."
   },
   {
    "t": "hr"
@@ -236,13 +277,15 @@
   {
    "t": "h2",
    "text": "🥬 昔のお賽銭（さいせん）は、なぜ食べものだった",
-   "text_r": "🥬 ⟦昔|むかし⟧のお⟦賽銭|さいせん⟧は、なぜ⟦食|た⟧べものだった"
+   "text_r": "🥬 ⟦昔|むかし⟧のお⟦賽銭|さいせん⟧は、なぜ⟦食|た⟧べものだった",
+   "en": "🥬 Why offerings used to be food"
   },
   {
    "t": "p",
    "text": "昔の人は、お金を使うよりも、田んぼや畑でとれた物、自然からのめぐみをそのまま神さまにささげていました。",
    "style": "plain",
-   "text_r": "⟦昔|むかし⟧の人は、お⟦金|かね⟧を⟦使|つか⟧うよりも、⟦田|た⟧んぼや⟦畑|はたけ⟧でとれた物、⟦自然|しぜん⟧からのめぐみをそのまま⟦神|かみ⟧さまにささげていました。"
+   "text_r": "⟦昔|むかし⟧の人は、お⟦金|かね⟧を⟦使|つか⟧うよりも、⟦田|た⟧んぼや⟦畑|はたけ⟧でとれた物、⟦自然|しぜん⟧からのめぐみをそのまま⟦神|かみ⟧さまにささげていました。",
+   "en": "Rather than money, people long ago offered the gods what they harvested from rice fields and fields, the blessings of nature, just as it was."
   },
   {
    "t": "list",
@@ -258,19 +301,27 @@
     "⟦野菜|やさい⟧や⟦果物|くだもの⟧ → ⟦季節|きせつ⟧の⟦恵|めぐ⟧み",
     "⟦酒|さけ⟧や⟦魚|さかな⟧ → ⟦特別|とくべつ⟧な日のおもてなし",
     "⟦塩|しお⟧や⟦水|みず⟧ → ⟦清|きよ⟧らかさのしるし"
+   ],
+   "items_en": [
+    "Rice → thanks for a rich harvest of grains",
+    "Vegetables and fruit → the blessings of the season",
+    "Sake and fish → hospitality for special days",
+    "Salt and water → a sign of purity"
    ]
   },
   {
    "t": "p",
    "text": "こうした供え物は、神前に並べたあと神職（しんしょく）や参拝者でいただく",
    "style": "plain",
-   "text_r": "こうした⟦供|そな⟧え⟦物|もの⟧は、⟦神前|しんぜん⟧に⟦並|なら⟧べたあと⟦神職|しんしょく⟧や⟦参拝者|さんぱいしゃ⟧でいただく"
+   "text_r": "こうした⟦供|そな⟧え⟦物|もの⟧は、⟦神前|しんぜん⟧に⟦並|なら⟧べたあと⟦神職|しんしょく⟧や⟦参拝者|さんぱいしゃ⟧でいただく",
+   "en": "These offerings were laid before the gods and then shared by the priests and worshippers,"
   },
   {
    "t": "p",
    "text": "「直会（なおらい）」という行事につながることもあります。",
    "style": "plain",
-   "text_r": "「⟦直会|なおらい⟧」という⟦行事|ぎょうじ⟧につながることもあります。"
+   "text_r": "「⟦直会|なおらい⟧」という⟦行事|ぎょうじ⟧につながることもあります。",
+   "en": "which can lead to a ritual called \"naorai\"."
   },
   {
    "t": "image",
@@ -282,7 +333,8 @@
    "t": "p",
    "text": "神社には、いろいろな行事でおまいりに行く機会（きかい）があります",
    "style": "plain",
-   "text_r": "⟦神社|じんじゃ⟧には、いろいろな⟦行事|ぎょうじ⟧でおまいりに⟦行|い⟧く⟦機会|きかい⟧があります"
+   "text_r": "⟦神社|じんじゃ⟧には、いろいろな⟦行事|ぎょうじ⟧でおまいりに⟦行|い⟧く⟦機会|きかい⟧があります",
+   "en": "There are many occasions to visit a shrine for different events"
   },
   {
    "t": "list",
@@ -292,6 +344,9 @@
    ],
    "items_r": [
     "⟦新年|しんねん⟧の⟦初詣|はつもうで⟧"
+   ],
+   "items_en": [
+    "Hatsumōde, the first visit of the New Year"
    ]
   },
   {
@@ -308,6 +363,9 @@
    ],
    "items_r": [
     "⟦半年|はんとし⟧のけがれをおとす⟦夏越|なごし⟧の⟦大祓|なごしのおおはらえ⟧"
+   ],
+   "items_en": [
+    "Nagoshi no Ōharae, to wash away the impurities of the past half year"
    ]
   },
   {
@@ -324,6 +382,9 @@
    ],
    "items_r": [
     "⟦子|こ⟧どもの⟦成長|せいちょう⟧をねがう⟦七五三|しちごさん⟧"
+   ],
+   "items_en": [
+    "Shichi-Go-San, praying for children's growth"
    ]
   },
   {
@@ -340,6 +401,9 @@
    ],
    "items_r": [
     "⟦災|わざわ⟧いをふせぐ⟦厄払|やくはら⟧い（やくばらい）"
+   ],
+   "items_en": [
+    "Yakubarai, to ward off misfortune"
    ]
   },
   {
@@ -360,6 +424,11 @@
     "⟦赤|あか⟧ちゃんや⟦家族|かぞく⟧のしあわせをねがう⟦安産祈願|あんざんきがん⟧・お⟦宮参|みやまい⟧り（おみやまいり）",
     "⟦試験|しけん⟧やしごとの⟦成功|せいこう⟧をねがう⟦合格祈願|ごうかくきがん⟧",
     "⟦就職祈願|しゅうしょくきがん⟧"
+   ],
+   "items_en": [
+    "Anzan kigan and Omiyamairi, praying for a safe birth and for the baby's and family's happiness",
+    "Gōkaku kigan, praying to pass exams",
+    "Shūshoku kigan, praying for success in finding a job"
    ]
   },
   {
@@ -372,12 +441,14 @@
    "t": "p",
    "text": "どの行事も、神さまへの感謝とお願いの気持ちをこめておこないます。",
    "style": "plain",
-   "text_r": "どの⟦行事|ぎょうじ⟧も、⟦神|かみ⟧さまへの⟦感謝|かんしゃ⟧とお⟦願|ねが⟧いの⟦気持|きも⟧ちをこめておこないます。"
+   "text_r": "どの⟦行事|ぎょうじ⟧も、⟦神|かみ⟧さまへの⟦感謝|かんしゃ⟧とお⟦願|ねが⟧いの⟦気持|きも⟧ちをこめておこないます。",
+   "en": "Every event is done with feelings of thanks and wishes to the gods."
   },
   {
    "t": "h2",
    "text": "お寺",
-   "text_r": "お⟦寺|てら⟧"
+   "text_r": "お⟦寺|てら⟧",
+   "en": "Temples"
   },
   {
    "t": "image",
@@ -389,48 +460,56 @@
    "t": "p",
    "text": "お寺は「仏教（ぶっきょう）」の場所（ばしょ）です。",
    "style": "plain",
-   "text_r": "お⟦寺|てら⟧は「⟦仏教|ぶっきょう⟧」の⟦場所|ばしょ⟧です。"
+   "text_r": "お⟦寺|てら⟧は「⟦仏教|ぶっきょう⟧」の⟦場所|ばしょ⟧です。",
+   "en": "A temple (otera) is a place of Buddhism."
   },
   {
    "t": "p",
    "text": "仏教は、もともとインドから始まり、中国（ちゅうごく）や朝鮮（ちょうせん）から日本に伝（つた）わりました。",
    "style": "plain",
-   "text_r": "⟦仏教|ぶっきょう⟧は、もともとインドから⟦始|はじ⟧まり、⟦中国|ちゅうごく⟧や⟦朝鮮|ちょうせん⟧から⟦日本|にっぽん⟧に⟦伝|つた⟧わりました。"
+   "text_r": "⟦仏教|ぶっきょう⟧は、もともとインドから⟦始|はじ⟧まり、⟦中国|ちゅうごく⟧や⟦朝鮮|ちょうせん⟧から⟦日本|にっぽん⟧に⟦伝|つた⟧わりました。",
+   "en": "Buddhism began in India and came to Japan through China and Korea."
   },
   {
    "t": "p",
    "text": "お寺では「お葬式（おそうしき）」や「法事（ほうじ）」、「お盆（おぼん）」などの行事をおこない、亡(な）くなった人のたましいを大切にします。",
    "style": "plain",
-   "text_r": "お⟦寺|てら⟧では「お⟦葬式|そうしき⟧」や「⟦法事|ほうじ⟧」、「お⟦盆|ぼん⟧」などの⟦行事|ぎょうじ⟧をおこない、⟦亡|な⟧くなった人のたましいを⟦大切|たいせつ⟧にします。"
+   "text_r": "お⟦寺|てら⟧では「お⟦葬式|そうしき⟧」や「⟦法事|ほうじ⟧」、「お⟦盆|ぼん⟧」などの⟦行事|ぎょうじ⟧をおこない、⟦亡|な⟧くなった人のたましいを⟦大切|たいせつ⟧にします。",
+   "en": "Temples hold events such as funerals, memorial services and Obon, and honor the souls of people who have died."
   },
   {
    "t": "p",
    "text": "先祖（せんぞ）をうやまい、供養（くよう）をする気もちがとても大切にされています。",
    "style": "plain",
-   "text_r": "⟦先祖|せんぞ⟧をうやまい、⟦供養|くよう⟧をする⟦気|き⟧もちがとても⟦大切|たいせつ⟧にされています。"
+   "text_r": "⟦先祖|せんぞ⟧をうやまい、⟦供養|くよう⟧をする⟦気|き⟧もちがとても⟦大切|たいせつ⟧にされています。",
+   "en": "Respecting ancestors and holding memorial services for them is very important."
   },
   {
    "t": "h2",
    "text": "最古（さいこ）のお寺と国のためのお寺",
-   "text_r": "⟦最古|さいこ⟧のお⟦寺|てら⟧と⟦国|くに⟧のためのお⟦寺|てら⟧"
+   "text_r": "⟦最古|さいこ⟧のお⟦寺|てら⟧と⟦国|くに⟧のためのお⟦寺|てら⟧",
+   "en": "The oldest temples and temples for the nation"
   },
   {
    "t": "p",
    "text": "日本で一番古いお寺の一つは、飛鳥寺（あすかでら）です。",
    "style": "plain",
-   "text_r": "⟦日本|にっぽん⟧で⟦一番|いちばん⟧古いお⟦寺|てら⟧の一つは、⟦飛鳥寺|あすかでら⟧です。"
+   "text_r": "⟦日本|にっぽん⟧で⟦一番|いちばん⟧古いお⟦寺|てら⟧の一つは、⟦飛鳥寺|あすかでら⟧です。",
+   "en": "One of the oldest temples in Japan is Asuka-dera."
   },
   {
    "t": "p",
    "text": "そして、もっとも有名で大きい古いお寺が、法隆寺（ほうりゅうじ）です。",
    "style": "plain",
-   "text_r": "そして、もっとも⟦有名|ゆうめい⟧で⟦大|おお⟧きい⟦古|ふる⟧いお⟦寺|てら⟧が、⟦法隆寺|ほうりゅうじ⟧です。"
+   "text_r": "そして、もっとも⟦有名|ゆうめい⟧で⟦大|おお⟧きい⟦古|ふる⟧いお⟦寺|てら⟧が、⟦法隆寺|ほうりゅうじ⟧です。",
+   "en": "And the most famous large old temple is Hōryū-ji."
   },
   {
    "t": "p",
    "text": "法隆寺は奈良県にあり、世界最古の木造建築（もくぞうけんちく）として知られています。",
    "style": "plain",
-   "text_r": "⟦法隆寺|ほうりゅうじ⟧は⟦奈良県|ならけん⟧にあり、⟦世界|せかい⟧⟦最古|さいこ⟧の⟦木造建築|もくぞうけんちく⟧として⟦知|し⟧られています。"
+   "text_r": "⟦法隆寺|ほうりゅうじ⟧は⟦奈良県|ならけん⟧にあり、⟦世界|せかい⟧⟦最古|さいこ⟧の⟦木造建築|もくぞうけんちく⟧として⟦知|し⟧られています。",
+   "en": "Hōryū-ji is in Nara Prefecture and is known as the oldest wooden building in the world."
   },
   {
    "t": "image",
@@ -442,19 +521,22 @@
    "t": "p",
    "text": "その後、聖徳太子（しょうとくたいし）が仏教を広め、日本中にお寺がふえるようになりました。",
    "style": "plain",
-   "text_r": "その後、⟦聖徳太子|しょうとくたいし⟧が⟦仏教|ぶっきょう⟧を⟦広|ひろ⟧め、日本中にお⟦寺|てら⟧がふえるようになりました。"
+   "text_r": "その後、⟦聖徳太子|しょうとくたいし⟧が⟦仏教|ぶっきょう⟧を⟦広|ひろ⟧め、日本中にお⟦寺|てら⟧がふえるようになりました。",
+   "en": "Later, Prince Shōtoku spread Buddhism, and temples increased all over Japan."
   },
   {
    "t": "p",
    "text": "奈良県には東大寺（とうだいじ）という大きなお寺が建てられました。",
    "style": "plain",
-   "text_r": "⟦奈良県|ならけん⟧には⟦東大寺|とうだいじ⟧という⟦大|おお⟧きなお⟦寺|てら⟧が⟦建|た⟧てられました。"
+   "text_r": "⟦奈良県|ならけん⟧には⟦東大寺|とうだいじ⟧という⟦大|おお⟧きなお⟦寺|てら⟧が⟦建|た⟧てられました。",
+   "en": "In Nara Prefecture, a great temple called Tōdai-ji was built."
   },
   {
    "t": "p",
    "text": "このお寺には、大仏（だいぶつ）があり、国の平和（へいわ）と安全（あんぜん）をねがって作られました。",
    "style": "plain",
-   "text_r": "このお⟦寺|てら⟧には、⟦大仏|だいぶつ⟧があり、⟦国|くに⟧の⟦平和|へいわ⟧と⟦安全|あんぜん⟧をねがって⟦作|つく⟧られました。"
+   "text_r": "このお⟦寺|てら⟧には、⟦大仏|だいぶつ⟧があり、⟦国|くに⟧の⟦平和|へいわ⟧と⟦安全|あんぜん⟧をねがって⟦作|つく⟧られました。",
+   "en": "It has a Great Buddha, made to pray for the nation's peace and safety."
   },
   {
    "t": "link",
@@ -465,43 +547,50 @@
    "t": "p",
    "text": "合掌→一礼→お線香→合掌→一礼",
    "style": "plain",
-   "text_r": "⟦合掌|がっしょう⟧→一礼→お⟦線香|せんこう⟧→⟦合掌|がっしょう⟧→一礼"
+   "text_r": "⟦合掌|がっしょう⟧→一礼→お⟦線香|せんこう⟧→⟦合掌|がっしょう⟧→一礼",
+   "en": "Gasshō (hands together) → bow → incense → gasshō → bow"
   },
   {
    "t": "p",
    "text": "お寺では、静かに手をあわせる「合掌（がっしょう）」が基本です。",
    "style": "plain",
-   "text_r": "お⟦寺|てら⟧では、⟦静|しず⟧かに手をあわせる「⟦合掌|がっしょう⟧」が⟦基本|きほん⟧です。"
+   "text_r": "お⟦寺|てら⟧では、⟦静|しず⟧かに手をあわせる「⟦合掌|がっしょう⟧」が⟦基本|きほん⟧です。",
+   "en": "At a temple, the basic way is \"gasshō\", quietly putting your hands together."
   },
   {
    "t": "p",
    "text": "拍手（はくしゅ）はしません。",
    "style": "plain",
-   "text_r": "⟦拍手|はくしゅ⟧はしません。"
+   "text_r": "⟦拍手|はくしゅ⟧はしません。",
+   "en": "You do not clap."
   },
   {
    "t": "p",
    "text": "もし線香（せんこう）やろうそくをあげる場所があれば、火をつけて供えます。",
    "style": "plain",
-   "text_r": "もし⟦線香|せんこう⟧やろうそくをあげる⟦場所|ばしょ⟧があれば、⟦火|ひ⟧をつけて⟦供|そな⟧えます。"
+   "text_r": "もし⟦線香|せんこう⟧やろうそくをあげる⟦場所|ばしょ⟧があれば、⟦火|ひ⟧をつけて⟦供|そな⟧えます。",
+   "en": "If there is a place to offer incense or candles, light them and offer them."
   },
   {
    "t": "p",
    "text": "このとき、火を口でふきけすのは失礼なので、手であおいでけします。",
    "style": "plain",
-   "text_r": "このとき、⟦火|ひ⟧を口でふきけすのは⟦失礼|しつれい⟧なので、手であおいでけします。"
+   "text_r": "このとき、⟦火|ひ⟧を口でふきけすのは⟦失礼|しつれい⟧なので、手であおいでけします。",
+   "en": "It is rude to blow out the flame, so wave it out with your hand."
   },
   {
    "t": "p",
    "text": "お寺では、「音をたてない」「走らない」「しゃべらない」という気もちがとても大切です。",
    "style": "plain",
-   "text_r": "お⟦寺|てら⟧では、「⟦音|おと⟧をたてない」「⟦走|はし⟧らない」「しゃべらない」という⟦気|き⟧もちがとても⟦大切|たいせつ⟧です。"
+   "text_r": "お⟦寺|てら⟧では、「⟦音|おと⟧をたてない」「⟦走|はし⟧らない」「しゃべらない」という⟦気|き⟧もちがとても⟦大切|たいせつ⟧です。",
+   "en": "At temples, the feeling of \"making no noise\", \"not running\" and \"not chatting\" is very important."
   },
   {
    "t": "p",
    "text": "仏さまや先祖を大切にする心を行動であらわすことが、もっとも大事なマナーです。",
    "style": "plain",
-   "text_r": "⟦仏|ふつ⟧さまや⟦先祖|せんぞ⟧を⟦大切|たいせつ⟧にする⟦心|こころ⟧を⟦行動|こうどう⟧であらわすことが、もっとも⟦大事|だいじ⟧なマナーです。"
+   "text_r": "⟦仏|ふつ⟧さまや⟦先祖|せんぞ⟧を⟦大切|たいせつ⟧にする⟦心|こころ⟧を⟦行動|こうどう⟧であらわすことが、もっとも⟦大事|だいじ⟧なマナーです。",
+   "en": "The most important manner is to show, through your actions, a heart that cherishes the Buddha and your ancestors."
   },
   {
    "t": "youtube",
@@ -513,43 +602,50 @@
   {
    "t": "h2",
    "text": "歴史と背景",
-   "text_r": "⟦歴史|れきし⟧と⟦背景|はいけい⟧"
+   "text_r": "⟦歴史|れきし⟧と⟦背景|はいけい⟧",
+   "en": "History and background"
   },
   {
    "t": "p",
    "text": "昔の日本では、山や木、川や火など、自然のすべてに神がいると考えられていました。これが神道の始まりです。やがて6世紀ごろ、中国や朝鮮から「仏教」が伝わってきました。仏教は、人の生き方や死後の世界についての教えをもち、人々の心をいやす宗教として広まりました。",
    "style": "plain",
-   "text_r": "⟦昔|むかし⟧の⟦日本|にっぽん⟧では、⟦山|やま⟧や⟦木|き⟧、⟦川|かわ⟧や⟦火|ひ⟧など、⟦自然|しぜん⟧のすべてに⟦神|かみ⟧がいると⟦考|かんが⟧えられていました。これが⟦神道|しんとう⟧の⟦始|はじ⟧まりです。やがて6⟦世紀|せいき⟧ごろ、⟦中国|ちゅうごく⟧や⟦朝鮮|ちょうせん⟧から「⟦仏教|ぶっきょう⟧」が⟦伝|つた⟧わってきました。⟦仏教|ぶっきょう⟧は、人の⟦生|い⟧き⟦方|かた⟧や⟦死後|しご⟧の⟦世界|せかい⟧についての⟦教|おし⟧えをもち、⟦人々|ひとびと⟧の⟦心|こころ⟧をいやす⟦宗教|しゅうきょう⟧として⟦広|ひろ⟧まりました。"
+   "text_r": "⟦昔|むかし⟧の⟦日本|にっぽん⟧では、⟦山|やま⟧や⟦木|き⟧、⟦川|かわ⟧や⟦火|ひ⟧など、⟦自然|しぜん⟧のすべてに⟦神|かみ⟧がいると⟦考|かんが⟧えられていました。これが⟦神道|しんとう⟧の⟦始|はじ⟧まりです。やがて6⟦世紀|せいき⟧ごろ、⟦中国|ちゅうごく⟧や⟦朝鮮|ちょうせん⟧から「⟦仏教|ぶっきょう⟧」が⟦伝|つた⟧わってきました。⟦仏教|ぶっきょう⟧は、人の⟦生|い⟧き⟦方|かた⟧や⟦死後|しご⟧の⟦世界|せかい⟧についての⟦教|おし⟧えをもち、⟦人々|ひとびと⟧の⟦心|こころ⟧をいやす⟦宗教|しゅうきょう⟧として⟦広|ひろ⟧まりました。",
+   "en": "In old Japan, people believed there were gods in all of nature: mountains, trees, rivers, fire and more. This was the start of Shinto. Then around the 6th century, Buddhism came from China and Korea. With its teachings about how to live and about the world after death, Buddhism spread as a religion that comforted people's hearts."
   },
   {
    "t": "p",
    "text": "日本では長い間、神道と仏教がいっしょに大切にされてきました。",
    "style": "plain",
-   "text_r": "⟦日本|にっぽん⟧では⟦長|なが⟧い間、⟦神道|しんとう⟧と⟦仏教|ぶっきょう⟧がいっしょに⟦大切|たいせつ⟧にされてきました。"
+   "text_r": "⟦日本|にっぽん⟧では⟦長|なが⟧い間、⟦神道|しんとう⟧と⟦仏教|ぶっきょう⟧がいっしょに⟦大切|たいせつ⟧にされてきました。",
+   "en": "For a long time in Japan, Shinto and Buddhism were valued together."
   },
   {
    "t": "p",
    "text": "このことを「神仏習合（しんぶつしゅうごう）」といいます。",
    "style": "plain",
-   "text_r": "このことを「⟦神仏習合|しんぶつしゅうごう⟧」といいます。"
+   "text_r": "このことを「⟦神仏習合|しんぶつしゅうごう⟧」といいます。",
+   "en": "This is called \"shinbutsu shūgō\" (the blending of kami and buddhas)."
   },
   {
    "t": "p",
    "text": "つまり、神社に仏さまがいたり、お寺に神さまをまつったりしていました。",
    "style": "plain",
-   "text_r": "つまり、⟦神社|じんじゃ⟧に⟦仏|ほとけ⟧さまがいたり、お⟦寺|てら⟧に⟦神|かみ⟧さまをまつったりしていました。"
+   "text_r": "つまり、⟦神社|じんじゃ⟧に⟦仏|ほとけ⟧さまがいたり、お⟦寺|てら⟧に⟦神|かみ⟧さまをまつったりしていました。",
+   "en": "In other words, there were buddhas at shrines and gods enshrined at temples."
   },
   {
    "t": "p",
    "text": "しかし、明治時代になると「神仏分離（しんぶつぶんり）」が行われ、神社は神道、お寺は仏教と分けられるようになりました。",
    "style": "plain",
-   "text_r": "しかし、⟦明治|めいじ⟧⟦時代|じだい⟧になると「⟦神仏分離|しんぶつぶんり⟧」が⟦行|おこな⟧われ、⟦神社|じんじゃ⟧は⟦神道|しんとう⟧、お⟦寺|てら⟧は⟦仏教|ぶっきょう⟧と⟦分|わ⟧けられるようになりました。"
+   "text_r": "しかし、⟦明治|めいじ⟧⟦時代|じだい⟧になると「⟦神仏分離|しんぶつぶんり⟧」が⟦行|おこな⟧われ、⟦神社|じんじゃ⟧は⟦神道|しんとう⟧、お⟦寺|てら⟧は⟦仏教|ぶっきょう⟧と⟦分|わ⟧けられるようになりました。",
+   "en": "But in the Meiji era \"shinbutsu bunri\" (separation of kami and buddhas) took place, and shrines became Shinto and temples became Buddhist."
   },
   {
    "t": "p",
    "text": "現在でも、全国には約10万社の神社と約7万か所のお寺があります。それぞれが日本人の生活に深くかかわっていて、行事やしゅうかんとして今も続いています。",
    "style": "plain",
-   "text_r": "⟦現在|げんざい⟧でも、⟦全国|ぜんこく⟧には約10万社の⟦神社|じんじゃ⟧と約7万か⟦所|しょ⟧のお⟦寺|てら⟧があります。それぞれが⟦日本人|にほんじん⟧の⟦生活|せいかつ⟧に⟦深|ふか⟧くかかわっていて、⟦行事|ぎょうじ⟧やしゅうかんとして今も⟦続|つづ⟧いています。"
+   "text_r": "⟦現在|げんざい⟧でも、⟦全国|ぜんこく⟧には約10万社の⟦神社|じんじゃ⟧と約7万か⟦所|しょ⟧のお⟦寺|てら⟧があります。それぞれが⟦日本人|にほんじん⟧の⟦生活|せいかつ⟧に⟦深|ふか⟧くかかわっていて、⟦行事|ぎょうじ⟧やしゅうかんとして今も⟦続|つづ⟧いています。",
+   "en": "Even today there are about 100,000 shrines and about 70,000 temples across Japan. Each is deeply connected with Japanese life, and they continue as events and customs."
   },
   {
    "t": "hr"
@@ -557,82 +653,96 @@
   {
    "t": "h2",
    "text": "日本人の考え方と信仰",
-   "text_r": "⟦日本人|にほんじん⟧の⟦考|かんが⟧え⟦方|かた⟧と⟦信仰|しんこう⟧"
+   "text_r": "⟦日本人|にほんじん⟧の⟦考|かんが⟧え⟦方|かた⟧と⟦信仰|しんこう⟧",
+   "en": "Japanese ways of thinking and faith"
   },
   {
    "t": "p",
    "text": "神社では、「初詣（はつもうで）」や「七五三（しちごさん）」など、人生のしあわせや健康を神さまにお願いする行事がおこなわれます。また、家を建てるときの「地鎮祭（じちんさい）」や結婚式も神社でおこなわれることが多いです。",
    "style": "plain",
-   "text_r": "⟦神社|じんじゃ⟧では、「⟦初詣|はつもうで⟧」や「⟦七五三|しちごさん⟧」など、⟦人生|じんせい⟧のしあわせや⟦健康|けんこう⟧を⟦神|かみ⟧さまにお⟦願|ねが⟧いする⟦行事|ぎょうじ⟧がおこなわれます。また、家を⟦建|た⟧てるときの「⟦地鎮祭|じちんさい⟧」や⟦結婚式|けっこんしき⟧も⟦神社|じんじゃ⟧でおこなわれることが⟦多|おお⟧いです。"
+   "text_r": "⟦神社|じんじゃ⟧では、「⟦初詣|はつもうで⟧」や「⟦七五三|しちごさん⟧」など、⟦人生|じんせい⟧のしあわせや⟦健康|けんこう⟧を⟦神|かみ⟧さまにお⟦願|ねが⟧いする⟦行事|ぎょうじ⟧がおこなわれます。また、家を⟦建|た⟧てるときの「⟦地鎮祭|じちんさい⟧」や⟦結婚式|けっこんしき⟧も⟦神社|じんじゃ⟧でおこなわれることが⟦多|おお⟧いです。",
+   "en": "At shrines, events such as hatsumōde and Shichi-Go-San are held to ask the gods for happiness and health in life. Ground-breaking ceremonies (jichinsai) when building a house and weddings are also often held at shrines."
   },
   {
    "t": "p",
    "text": "一方、お寺では「お葬式（おそうしき）」や「法事（ほうじ）」、「お盆（おぼん）」などの行事をおこない、亡くなった人のたましいを大切にします。先祖をうやまい、供養（くよう）をする気もちがとても大切にされています。",
    "style": "plain",
-   "text_r": "⟦一方|いっぽう⟧、お⟦寺|てら⟧では「お⟦葬式|そうしき⟧」や「⟦法事|ほうじ⟧」、「お⟦盆|ぼん⟧」などの⟦行事|ぎょうじ⟧をおこない、⟦亡|な⟧くなった人のたましいを⟦大切|たいせつ⟧にします。⟦先祖|せんぞ⟧をうやまい、⟦供養|くよう⟧をする⟦気|き⟧もちがとても⟦大切|たいせつ⟧にされています。"
+   "text_r": "⟦一方|いっぽう⟧、お⟦寺|てら⟧では「お⟦葬式|そうしき⟧」や「⟦法事|ほうじ⟧」、「お⟦盆|ぼん⟧」などの⟦行事|ぎょうじ⟧をおこない、⟦亡|な⟧くなった人のたましいを⟦大切|たいせつ⟧にします。⟦先祖|せんぞ⟧をうやまい、⟦供養|くよう⟧をする⟦気|き⟧もちがとても⟦大切|たいせつ⟧にされています。",
+   "en": "Temples, on the other hand, hold events such as funerals, memorial services and Obon, and honor the souls of the dead. Respecting ancestors and holding memorial services for them is very important."
   },
   {
    "t": "p",
    "text": "日本人は特定の宗教にかたよることは少なく、神社にもお寺にもおまいりします。",
    "style": "plain",
-   "text_r": "⟦日本人|にほんじん⟧は⟦特定|とくてい⟧の⟦宗教|しゅうきょう⟧にかたよることは⟦少|すく⟧なく、⟦神社|じんじゃ⟧にもお⟦寺|てら⟧にもおまいりします。"
+   "text_r": "⟦日本人|にほんじん⟧は⟦特定|とくてい⟧の⟦宗教|しゅうきょう⟧にかたよることは⟦少|すく⟧なく、⟦神社|じんじゃ⟧にもお⟦寺|てら⟧にもおまいりします。",
+   "en": "Few Japanese people lean toward one particular religion; they visit both shrines and temples."
   },
   {
    "t": "p",
    "text": "つまり、「自然や目に見えない力を大切にする」「いのちに感謝する」「先祖に感謝する」といった気もちが、日本人の心の中にあります。",
    "style": "plain",
-   "text_r": "つまり、「⟦自然|しぜん⟧や目に⟦見|み⟧えない⟦力|ちから⟧を⟦大切|たいせつ⟧にする」「いのちに⟦感謝|かんしゃ⟧する」「⟦先祖|せんぞ⟧に⟦感謝|かんしゃ⟧する」といった⟦気|き⟧もちが、⟦日本人|にほんじん⟧の⟦心|こころ⟧の中にあります。"
+   "text_r": "つまり、「⟦自然|しぜん⟧や目に⟦見|み⟧えない⟦力|ちから⟧を⟦大切|たいせつ⟧にする」「いのちに⟦感謝|かんしゃ⟧する」「⟦先祖|せんぞ⟧に⟦感謝|かんしゃ⟧する」といった⟦気|き⟧もちが、⟦日本人|にほんじん⟧の⟦心|こころ⟧の中にあります。",
+   "en": "In other words, feelings such as \"valuing nature and unseen powers\", \"being thankful for life\" and \"being thankful to ancestors\" are in Japanese people's hearts."
   },
   {
    "t": "h2",
    "text": "気をつけること",
-   "text_r": "気をつけること"
+   "text_r": "気をつけること",
+   "en": "Things to be careful about"
   },
   {
    "t": "p",
    "text": "神社でもお寺でも、共通して気をつけることがあります。",
    "style": "plain",
-   "text_r": "⟦神社|じんじゃ⟧でもお⟦寺|てら⟧でも、⟦共通|きょうつう⟧して気をつけることがあります。"
+   "text_r": "⟦神社|じんじゃ⟧でもお⟦寺|てら⟧でも、⟦共通|きょうつう⟧して気をつけることがあります。",
+   "en": "At both shrines and temples, there are things to be careful about."
   },
   {
    "t": "p",
    "text": "まず、大きな声を出さないことです。まわりの人や神さま仏さまに失礼にならないよう、静かな気もちでいましょう。",
    "style": "plain",
-   "text_r": "まず、⟦大|おお⟧きな⟦声|こえ⟧を⟦出|だ⟧さないことです。まわりの人や⟦神|かみ⟧さま⟦仏|ふつ⟧さまに⟦失礼|しつれい⟧にならないよう、⟦静|しず⟧かな⟦気|き⟧もちでいましょう。"
+   "text_r": "まず、⟦大|おお⟧きな⟦声|こえ⟧を⟦出|だ⟧さないことです。まわりの人や⟦神|かみ⟧さま⟦仏|ふつ⟧さまに⟦失礼|しつれい⟧にならないよう、⟦静|しず⟧かな⟦気|き⟧もちでいましょう。",
+   "en": "First, do not speak loudly. Keep a quiet mind so you are not rude to the people around you or to the gods and buddhas."
   },
   {
    "t": "p",
    "text": "つぎに、写真をとるときは注意が必要です。",
    "style": "plain",
-   "text_r": "つぎに、⟦写真|しゃしん⟧をとるときは⟦注意|ちゅうい⟧が⟦必要|ひつよう⟧です。"
+   "text_r": "つぎに、⟦写真|しゃしん⟧をとるときは⟦注意|ちゅうい⟧が⟦必要|ひつよう⟧です。",
+   "en": "Next, be careful when taking photos."
   },
   {
    "t": "p",
    "text": "場所によっては「写真きんし」のところもあるので、事前に確認するか、まわりの人をよく見て行動しましょう。",
    "style": "plain",
-   "text_r": "⟦場所|ばしょ⟧によっては「⟦写真|しゃしん⟧きんし」のところもあるので、⟦事前|じぜん⟧に⟦確認|かくにん⟧するか、まわりの人をよく⟦見|み⟧て⟦行動|こうどう⟧しましょう。"
+   "text_r": "⟦場所|ばしょ⟧によっては「⟦写真|しゃしん⟧きんし」のところもあるので、⟦事前|じぜん⟧に⟦確認|かくにん⟧するか、まわりの人をよく⟦見|み⟧て⟦行動|こうどう⟧しましょう。",
+   "en": "Some places do not allow photos, so check beforehand, or watch the people around you before you act."
   },
   {
    "t": "p",
    "text": "また、鳥居や仏像にさわらないこと、ものを投げたりふざけたりしないこと、ゴミを出さないことも大切です。",
    "style": "plain",
-   "text_r": "また、⟦鳥居|とりい⟧や⟦仏像|ぶつぞう⟧にさわらないこと、ものを⟦投|な⟧げたりふざけたりしないこと、ゴミを⟦出|だ⟧さないことも⟦大切|たいせつ⟧です。"
+   "text_r": "また、⟦鳥居|とりい⟧や⟦仏像|ぶつぞう⟧にさわらないこと、ものを⟦投|な⟧げたりふざけたりしないこと、ゴミを⟦出|だ⟧さないことも⟦大切|たいせつ⟧です。",
+   "en": "It is also important not to touch torii gates or Buddha statues, not to throw things or fool around, and not to leave trash."
   },
   {
    "t": "h2",
    "text": "👔 お寺と神社に行くときの服は？",
-   "text_r": "👔 お⟦寺|てら⟧と⟦神社|じんじゃ⟧に⟦行|い⟧くときの⟦服|ふく⟧は？"
+   "text_r": "👔 お⟦寺|てら⟧と⟦神社|じんじゃ⟧に⟦行|い⟧くときの⟦服|ふく⟧は？",
+   "en": "👔 What should you wear to temples and shrines?"
   },
   {
    "t": "h3",
    "text": "✅ 基本は「清潔（せいけつ）な服」",
-   "text_r": "✅ ⟦基本|きほん⟧は「⟦清潔|せいけつ⟧な⟦服|ふく⟧」"
+   "text_r": "✅ ⟦基本|きほん⟧は「⟦清潔|せいけつ⟧な⟦服|ふく⟧」",
+   "en": "✅ The basic rule is \"clean clothes\""
   },
   {
    "t": "p",
    "text": "神さまや仏さまに会いに行く気持ちで、しめつけすぎず、ラフすぎない、落ちついた色や形の服がすすめられます。",
    "style": "plain",
-   "text_r": "⟦神|かみ⟧さまや⟦仏|ふつ⟧さまに⟦会|あ⟧いに⟦行|い⟧く⟦気持|きも⟧ちで、しめつけすぎず、ラフすぎない、⟦落|お⟧ちついた⟦色|いろ⟧や⟦形|かたち⟧の⟦服|ふく⟧がすすめられます。"
+   "text_r": "⟦神|かみ⟧さまや⟦仏|ふつ⟧さまに⟦会|あ⟧いに⟦行|い⟧く⟦気持|きも⟧ちで、しめつけすぎず、ラフすぎない、⟦落|お⟧ちついた⟦色|いろ⟧や⟦形|かたち⟧の⟦服|ふく⟧がすすめられます。",
+   "en": "Dress as if you are going to meet the gods and buddhas: clothes that are not too tight and not too casual, in calm colors and shapes."
   },
   {
    "t": "hr"
@@ -640,7 +750,8 @@
   {
    "t": "h2",
    "text": "🙅‍♂️ さけた方がいい服装",
-   "text_r": "🙅‍♂️ さけた方がいい⟦服装|ふくそう⟧"
+   "text_r": "🙅‍♂️ さけた方がいい⟦服装|ふくそう⟧",
+   "en": "🙅‍♂️ Clothes it is better to avoid"
   },
   {
    "t": "list",
@@ -656,13 +767,20 @@
     "サンダルやビーチサンダル（⟦特|とく⟧に⟦寺院|じいん⟧ではNG）",
     "⟦大|おお⟧きなロゴや⟦派手|はで⟧すぎる⟦色|いろ⟧の⟦服|ふく⟧",
     "⟦帽子|ぼうし⟧をかぶったまま（⟦本殿|ほんでん⟧や⟦本堂|ほんどう⟧ではぬぐのが⟦礼儀|れいぎ⟧です）"
+   ],
+   "items_en": [
+    "Sleeveless tops that show a lot of shoulder or chest, miniskirts, shorts",
+    "Sandals and flip-flops (especially not at temples)",
+    "Clothes with big logos or very loud colors",
+    "Keeping your hat on (it is polite to take it off at the main hall)"
    ]
   },
   {
    "t": "p",
    "text": "こうした服装は、しんせいな場所にふさわしくないとされることがあります。",
    "style": "plain",
-   "text_r": "こうした⟦服装|ふくそう⟧は、しんせいな⟦場所|ばしょ⟧にふさわしくないとされることがあります。"
+   "text_r": "こうした⟦服装|ふくそう⟧は、しんせいな⟦場所|ばしょ⟧にふさわしくないとされることがあります。",
+   "en": "Clothes like these may be seen as unsuitable for a sacred place."
   },
   {
    "t": "hr"
@@ -670,7 +788,8 @@
   {
    "t": "h2",
    "text": "🙆‍♀️ よいとされる服装の例",
-   "text_r": "🙆‍♀️ よいとされる⟦服装|ふくそう⟧の⟦例|れい⟧"
+   "text_r": "🙆‍♀️ よいとされる⟦服装|ふくそう⟧の⟦例|れい⟧",
+   "en": "🙆‍♀️ Examples of good clothes"
   },
   {
    "t": "list",
@@ -686,6 +805,12 @@
     "⟦女性|じょせい⟧： ⟦長|なが⟧めのスカートやパンツスタイル、カーディガンなど",
     "⟦冬|ふゆ⟧： ⟦落|お⟧ちついたコートやマフラー（⟦本堂|ほんどう⟧・⟦本殿|ほんでん⟧の前で⟦脱|ぬ⟧ぐのがよい）",
     "⟦和服|わふく⟧： ⟦着物|きもの⟧や⟦浴衣|ゆかた⟧での⟦参拝|さんぱい⟧も⟦歓迎|かんげい⟧されます（ただし⟦動|うご⟧きやすいように）"
+   ],
+   "items_en": [
+    "Men: a shirt and long trousers, clean sneakers or leather shoes",
+    "Women: a longer skirt or trousers, a cardigan and so on",
+    "Winter: a plain coat and scarf (it is good to take them off in front of the main hall)",
+    "Japanese dress: visiting in kimono or yukata is welcome too (but make sure you can move easily)"
    ]
   },
   {
@@ -694,19 +819,22 @@
   {
    "t": "h2",
    "text": "👶 子どもはどうする？",
-   "text_r": "👶 ⟦子|こ⟧どもはどうする？"
+   "text_r": "👶 ⟦子|こ⟧どもはどうする？",
+   "en": "👶 What about children?"
   },
   {
    "t": "p",
    "text": "子どももなるべく、清潔で静かな色の服をえらびましょう。",
    "style": "plain",
-   "text_r": "⟦子|こ⟧どももなるべく、⟦清潔|せいけつ⟧で⟦静|しず⟧かな⟦色|いろ⟧の⟦服|ふく⟧をえらびましょう。"
+   "text_r": "⟦子|こ⟧どももなるべく、⟦清潔|せいけつ⟧で⟦静|しず⟧かな⟦色|いろ⟧の⟦服|ふく⟧をえらびましょう。",
+   "en": "Choose clean clothes in quiet colors for children too, if you can."
   },
   {
    "t": "p",
    "text": "お宮参りや七五三では、着物やフォーマルな服がよく着られます。",
    "style": "plain",
-   "text_r": "お⟦宮参|みやまい⟧りや七五三では、⟦着物|きもの⟧やフォーマルな⟦服|ふく⟧がよく⟦着|き⟧られます。"
+   "text_r": "お⟦宮参|みやまい⟧りや七五三では、⟦着物|きもの⟧やフォーマルな⟦服|ふく⟧がよく⟦着|き⟧られます。",
+   "en": "For Omiyamairi and Shichi-Go-San, kimono or formal clothes are often worn."
   },
   {
    "t": "hr"
@@ -714,7 +842,8 @@
   {
    "t": "h2",
    "text": "✅ 特別な行事ではよりフォーマルに",
-   "text_r": "✅ ⟦特別|とくべつ⟧な⟦行事|ぎょうじ⟧ではよりフォーマルに"
+   "text_r": "✅ ⟦特別|とくべつ⟧な⟦行事|ぎょうじ⟧ではよりフォーマルに",
+   "en": "✅ More formal for special events"
   },
   {
    "t": "list",
@@ -728,6 +857,11 @@
     "お⟦宮参|みやまい⟧り、七五三、⟦結婚式|けっこんしき⟧、⟦葬儀|そうぎ⟧などでは、フォーマルな⟦服装|ふくそう⟧が⟦基本|きほん⟧です。",
     "⟦黒|くろ⟧・⟦白|しろ⟧・グレーなど、⟦落|お⟧ちついた⟦色|いろ⟧でまとめると⟦安心|あんしん⟧です。",
     "⟦礼服|れいふく⟧、スーツ、⟦訪問着|ほうもんぎ⟧などが⟦使|つか⟧われます。"
+   ],
+   "items_en": [
+    "For Omiyamairi, Shichi-Go-San, weddings, funerals and so on, formal clothes are the rule.",
+    "Calm colors such as black, white and gray are a safe choice.",
+    "Formal wear, suits and hōmongi (formal kimono) are worn."
    ]
   }
  ]

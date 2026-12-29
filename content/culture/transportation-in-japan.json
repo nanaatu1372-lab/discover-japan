@@ -332,6 +332,26 @@
      "⟦大阪|おおさか⟧、⟦広島|ひろしま⟧",
      "ICOCA"
     ]
+   ],
+   "rows_en": [
+    [
+     "Region",
+     "JR company",
+     "Main cities",
+     "IC card name"
+    ],
+    [
+     "East Japan",
+     "",
+     "Tokyo, Sendai",
+     ""
+    ],
+    [
+     "West Japan",
+     "",
+     "Osaka, Hiroshima",
+     ""
+    ]
    ]
   },
   {

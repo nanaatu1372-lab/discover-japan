@@ -17,18 +17,21 @@
   {
    "t": "h3",
    "text": "📘 意味と読み方の違い",
-   "text_r": "📘 ⟦意味|いみ⟧と⟦読|よ⟧み⟦方|かた⟧の⟦違|ちが⟧い"
+   "text_r": "📘 ⟦意味|いみ⟧と⟦読|よ⟧み⟦方|かた⟧の⟦違|ちが⟧い",
+   "en": "📘 Differences in meaning and reading"
   },
   {
    "t": "p",
    "text": "「何」は「なに」と読む場合と「なん」と読む場合がある。",
    "style": "plain",
-   "text_r": "「何」は「なに」と⟦読|よ⟧む⟦場合|ばあい⟧と「なん」と⟦読|よ⟧む⟦場合|ばあい⟧がある。"
+   "text_r": "「何」は「なに」と⟦読|よ⟧む⟦場合|ばあい⟧と「なん」と⟦読|よ⟧む⟦場合|ばあい⟧がある。",
+   "en": "\"何\" can be read \"nani\" or \"nan\"."
   },
   {
    "t": "p",
    "text": "たとえば…",
-   "style": "plain"
+   "style": "plain",
+   "en": "For example…"
   },
   {
    "t": "list",
@@ -44,36 +47,47 @@
     "「⟦何語|なにご⟧を⟦話|はな⟧す？」→「なに」",
     "「⟦何人|なんにん⟧来る？」→「なん」",
     "「何番ですか？」→「なん」"
+   ],
+   "items_en": [
+    "\"What did you eat?\" → nani",
+    "\"What language do you speak?\" → nani",
+    "\"How many people are coming?\" → nan",
+    "\"What number is it?\" → nan"
    ]
   },
   {
    "t": "p",
    "text": "この違いはどこにあるのか？",
    "style": "plain",
-   "text_r": "この⟦違|ちが⟧いはどこにあるのか？"
+   "text_r": "この⟦違|ちが⟧いはどこにあるのか？",
+   "en": "Where does this difference come from?"
   },
   {
    "t": "p",
    "text": "キーワードは 「語の性質」「音の響き」「言葉の並び方」 にある。",
    "style": "plain",
-   "text_r": "キーワードは 「⟦語|ご⟧の⟦性質|せいしつ⟧」「⟦音|おと⟧の⟦響|ひび⟧き」「⟦言葉|ことば⟧の⟦並|なら⟧び方」 にある。"
+   "text_r": "キーワードは 「⟦語|ご⟧の⟦性質|せいしつ⟧」「⟦音|おと⟧の⟦響|ひび⟧き」「⟦言葉|ことば⟧の⟦並|なら⟧び方」 にある。",
+   "en": "The keys are \"the kind of word\", \"the sound\" and \"the word order\"."
   },
   {
    "t": "h3",
    "text": "📘 数や量を表す場合",
-   "text_r": "📘 ⟦数|すう⟧や⟦量|りょう⟧を⟦表|あらわ⟧す⟦場合|ばあい⟧"
+   "text_r": "📘 ⟦数|すう⟧や⟦量|りょう⟧を⟦表|あらわ⟧す⟦場合|ばあい⟧",
+   "en": "📘 When showing number or amount"
   },
   {
    "t": "p",
    "text": "「何人」「何番」「何冊」「何個」などは、物の順序や数量を表すときに使われ、「なん」と読む。",
    "style": "plain",
-   "text_r": "「⟦何人|なんにん⟧」「何番」「何冊」「⟦何個|なんこ⟧」などは、物の⟦順序|じゅんじょ⟧や⟦数量|すうりょう⟧を⟦表|あらわ⟧すときに⟦使|つか⟧われ、「なん」と⟦読|よ⟧む。"
+   "text_r": "「⟦何人|なんにん⟧」「何番」「何冊」「⟦何個|なんこ⟧」などは、物の⟦順序|じゅんじょ⟧や⟦数量|すうりょう⟧を⟦表|あらわ⟧すときに⟦使|つか⟧われ、「なん」と⟦読|よ⟧む。",
+   "en": "Words like 何人 (how many people), 何番 (what number), 何冊 (how many books) and 何個 (how many things) are used for order or quantity, and are read \"nan\"."
   },
   {
    "t": "p",
    "text": "一方、「何を食べた」「何を考える」といった疑問文での内容確認では「なに」と読む。",
    "style": "plain",
-   "text_r": "⟦一方|いっぽう⟧、「何を⟦食|た⟧べた」「何を⟦考|かんが⟧える」といった⟦疑問文|ぎもんぶん⟧での⟦内容|ないよう⟧⟦確認|かくにん⟧では「なに」と⟦読|よ⟧む。"
+   "text_r": "⟦一方|いっぽう⟧、「何を⟦食|た⟧べた」「何を⟦考|かんが⟧える」といった⟦疑問文|ぎもんぶん⟧での⟦内容|ないよう⟧⟦確認|かくにん⟧では「なに」と⟦読|よ⟧む。",
+   "en": "On the other hand, in questions asking about content, such as \"What did you eat?\" or \"What are you thinking?\", it is read \"nani\"."
   },
   {
    "t": "hr"
@@ -81,25 +95,29 @@
   {
    "t": "h3",
    "text": "📘 古典や古語では",
-   "text_r": "📘 ⟦古典|こてん⟧や⟦古語|こご⟧では"
+   "text_r": "📘 ⟦古典|こてん⟧や⟦古語|こご⟧では",
+   "en": "📘 In classical and old Japanese"
   },
   {
    "t": "p",
    "text": "例：「何色（なにいろ）」",
    "style": "plain",
-   "text_r": "⟦例|れい⟧：「⟦何色|なにいろ⟧」"
+   "text_r": "⟦例|れい⟧：「⟦何色|なにいろ⟧」",
+   "en": "Example: 何色 (what color)"
   },
   {
    "t": "p",
    "text": "→ 色のように、形状が曖昧なものは「なに」で表現する。",
    "style": "plain",
-   "text_r": "→ ⟦色|いろ⟧のように、⟦形状|けいじょう⟧が⟦曖昧|あいまい⟧なものは「なに」で⟦表現|ひょうげん⟧する。"
+   "text_r": "→ ⟦色|いろ⟧のように、⟦形状|けいじょう⟧が⟦曖昧|あいまい⟧なものは「なに」で⟦表現|ひょうげん⟧する。",
+   "en": "→ Things with no fixed shape, like colors, are expressed with \"nani\"."
   },
   {
    "t": "p",
    "text": "「何色（なんしょく）」のように読む場合もあるが、これは漢語的な読みで現代的な表現。",
    "style": "plain",
-   "text_r": "「⟦何色|なんしょく⟧」のように⟦読|よ⟧む⟦場合|ばあい⟧もあるが、これは漢語的な⟦読|よ⟧みで⟦現代的|げんだいてき⟧な⟦表現|ひょうげん⟧。"
+   "text_r": "「⟦何色|なんしょく⟧」のように⟦読|よ⟧む⟦場合|ばあい⟧もあるが、これは漢語的な⟦読|よ⟧みで⟦現代的|げんだいてき⟧な⟦表現|ひょうげん⟧。",
+   "en": "It is sometimes read \"nanshoku\", but that is a Sino-Japanese reading and a modern expression."
   },
   {
    "t": "hr"
@@ -107,19 +125,22 @@
   {
    "t": "h3",
    "text": "📘「なに」と「なん」の成立の背景",
-   "text_r": "📘「なに」と「なん」の⟦成立|せいりつ⟧の⟦背景|はいけい⟧"
+   "text_r": "📘「なに」と「なん」の⟦成立|せいりつ⟧の⟦背景|はいけい⟧",
+   "en": "📘 How \"nani\" and \"nan\" came about"
   },
   {
    "t": "p",
    "text": "もともとは「なに」が基本形。",
    "style": "plain",
-   "text_r": "もともとは「なに」が⟦基本形|きほんけい⟧。"
+   "text_r": "もともとは「なに」が⟦基本形|きほんけい⟧。",
+   "en": "Originally, \"nani\" was the basic form."
   },
   {
    "t": "p",
    "text": "時代とともに「なん」という形も生まれ、音便的に変化しながら使い分けられてきた。",
    "style": "plain",
-   "text_r": "⟦時代|じだい⟧とともに「なん」という⟦形|かたち⟧も⟦生|う⟧まれ、音便的に⟦変化|へんか⟧しながら⟦使|つか⟧い⟦分|わ⟧けられてきた。"
+   "text_r": "⟦時代|じだい⟧とともに「なん」という⟦形|かたち⟧も⟦生|う⟧まれ、音便的に⟦変化|へんか⟧しながら⟦使|つか⟧い⟦分|わ⟧けられてきた。",
+   "en": "Over time the form \"nan\" was born, and the two came to be used differently as the sound changed."
   },
   {
    "t": "hr"
@@ -127,7 +148,8 @@
   {
    "t": "h3",
    "text": "📘 どんな場面で使い分ける？",
-   "text_r": "📘 どんな⟦場面|ばめん⟧で⟦使|つか⟧い⟦分|わ⟧ける？"
+   "text_r": "📘 どんな⟦場面|ばめん⟧で⟦使|つか⟧い⟦分|わ⟧ける？",
+   "en": "📘 When do you use each?"
   },
   {
    "t": "table",
@@ -184,6 +206,33 @@
      "なん",
      "⟦順序|じゅんじょ⟧・番数"
     ]
+   ],
+   "rows_en": [
+    [
+     "Example",
+     "Reading",
+     "Reason"
+    ],
+    [
+     "\"What did you eat?\"",
+     "nani",
+     "Asking about content"
+    ],
+    [
+     "\"How many people came?\"",
+     "nan",
+     "Asking about number or amount"
+    ],
+    [
+     "\"What do you want?\"",
+     "nani",
+     "Asking about reasons or feelings"
+    ],
+    [
+     "\"What number is it?\"",
+     "nan",
+     "Order or number"
+    ]
    ]
   },
   {
@@ -192,7 +241,8 @@
   {
    "t": "h3",
    "text": "📘 注意点と例外",
-   "text_r": "📘 ⟦注意点|ちゅういてん⟧と⟦例外|れいがい⟧"
+   "text_r": "📘 ⟦注意点|ちゅういてん⟧と⟦例外|れいがい⟧",
+   "en": "📘 Points to note and exceptions"
   },
   {
    "t": "list",
@@ -206,6 +256,11 @@
     "「何で⟦来|き⟧た？」→「なんで」\n⟦通常|つうじょう⟧「なにで」とは⟦言|い⟧わない（⟦口語|こうご⟧での⟦慣習|かんしゅう⟧）。",
     "「何でそうしたの？」→ ⟦原因|げんいん⟧・⟦理由|りゆう⟧を⟦問|と⟧う「なんで」が⟦自然|しぜん⟧。",
     "「⟦何本|なんぼん⟧？」は「なんぼん」など、⟦音|おと⟧の⟦連結|れんけつ⟧で「ん」が⟦使|つか⟧われやすい。"
+   ],
+   "items_en": [
+    "\"How did you get here?\" → \"nande\". People don't usually say \"nani de\" (a spoken-language habit).",
+    "\"Why did you do that?\" → \"nande\", asking for a cause or reason, sounds natural.",
+    "何本 (how many long things) becomes \"nanbon\"; \"n\" tends to be used because of how the sounds connect."
    ]
   },
   {
@@ -213,7 +268,8 @@
   },
   {
    "t": "h3",
-   "text": "📘 まとめ"
+   "text": "📘 まとめ",
+   "en": "📘 Summary"
   },
   {
    "t": "list",
@@ -227,40 +283,51 @@
     "「なに」は⟦内容|ないよう⟧や⟦理由|りゆう⟧を⟦問|と⟧うとき",
     "「なん」は⟦数|すう⟧・⟦順番|じゅんばん⟧・⟦単位|たんい⟧を⟦問|と⟧うとき",
     "⟦語|ご⟧の⟦後|うし⟧ろに⟦来|く⟧る⟦言葉|ことば⟧の⟦音|おと⟧や⟦意味|いみ⟧の⟦性質|せいしつ⟧によって⟦決|き⟧まる"
+   ],
+   "items_en": [
+    "\"nani\" when asking about content or reasons",
+    "\"nan\" when asking about number, order or units",
+    "It depends on the sound and meaning of the word that comes after it"
    ]
   },
   {
    "t": "h3",
    "text": "🌟【問題1】空欄に入る最も自然な読み方を選びなさい。",
-   "text_r": "🌟【⟦問題|もんだい⟧1】⟦空欄|くうらん⟧に⟦入|はい⟧る⟦最|もっと⟧も⟦自然|しぜん⟧な⟦読|よ⟧み⟦方|かた⟧を⟦選|えら⟧びなさい。"
+   "text_r": "🌟【⟦問題|もんだい⟧1】⟦空欄|くうらん⟧に⟦入|はい⟧る⟦最|もっと⟧も⟦自然|しぜん⟧な⟦読|よ⟧み⟦方|かた⟧を⟦選|えら⟧びなさい。",
+   "en": "🌟 [Question 1] Choose the most natural reading for the blank."
   },
   {
    "t": "p",
    "text": "A: 今日のテストで＿＿　問正解した？",
    "style": "plain",
-   "text_r": "A: ⟦今日|きょう⟧のテストで＿＿　問正解した？"
+   "text_r": "A: ⟦今日|きょう⟧のテストで＿＿　問正解した？",
+   "en": "A: How many ( ) questions did you get right on today's test?"
   },
   {
    "t": "p",
    "text": "（1）なに （2）なん",
-   "style": "plain"
+   "style": "plain",
+   "en": "(1) nani (2) nan"
   },
   {
    "t": "p",
    "text": "🟩正解",
    "style": "plain",
-   "text_r": "🟩⟦正解|せいかい⟧"
+   "text_r": "🟩⟦正解|せいかい⟧",
+   "en": "🟩 Answer"
   },
   {
    "t": "p",
    "text": "2）なん",
-   "style": "plain"
+   "style": "plain",
+   "en": "(2) nan"
   },
   {
    "t": "p",
    "text": "📘解説：数量をたずねているので「なん問」が自然。",
    "style": "plain",
-   "text_r": "📘⟦解説|かいせつ⟧：⟦数量|すうりょう⟧をたずねているので「なん問」が⟦自然|しぜん⟧。"
+   "text_r": "📘⟦解説|かいせつ⟧：⟦数量|すうりょう⟧をたずねているので「なん問」が⟦自然|しぜん⟧。",
+   "en": "📘 Explanation: it asks about a quantity, so \"nan-mon\" is natural."
   },
   {
    "t": "hr"
@@ -268,25 +335,29 @@
   {
    "t": "h3",
    "text": "🌟【問題2】次のうち、「なに」と読むのが自然な文はどれですか？",
-   "text_r": "🌟【⟦問題|もんだい⟧2】⟦次|つぎ⟧のうち、「なに」と⟦読|よ⟧むのが⟦自然|しぜん⟧な⟦文|ぶん⟧はどれですか？"
+   "text_r": "🌟【⟦問題|もんだい⟧2】⟦次|つぎ⟧のうち、「なに」と⟦読|よ⟧むのが⟦自然|しぜん⟧な⟦文|ぶん⟧はどれですか？",
+   "en": "🌟 [Question 2] In which sentence is it natural to read it \"nani\"?"
   },
   {
    "t": "p",
    "text": "A. ＿＿色の服が好きですか？",
    "style": "plain",
-   "text_r": "A. ＿＿⟦色|いろ⟧の⟦服|ふく⟧が⟦好|す⟧きですか？"
+   "text_r": "A. ＿＿⟦色|いろ⟧の⟦服|ふく⟧が⟦好|す⟧きですか？",
+   "en": "A. Which ( ) color of clothes do you like?"
   },
   {
    "t": "p",
    "text": "B. ＿＿人が集まりましたか？",
    "style": "plain",
-   "text_r": "B. ＿＿人が⟦集|あつ⟧まりましたか？"
+   "text_r": "B. ＿＿人が⟦集|あつ⟧まりましたか？",
+   "en": "B. How many ( ) people gathered?"
   },
   {
    "t": "p",
    "text": "C. ＿＿冊読みましたか？",
    "style": "plain",
-   "text_r": "C. ＿＿冊読みましたか？"
+   "text_r": "C. ＿＿冊読みましたか？",
+   "en": "C. How many ( ) books did you read?"
   },
   {
    "t": "p",
@@ -297,7 +368,8 @@
    "t": "p",
    "text": "🟩正解",
    "style": "plain",
-   "text_r": "🟩⟦正解|せいかい⟧"
+   "text_r": "🟩⟦正解|せいかい⟧",
+   "en": "🟩 Answer"
   },
   {
    "t": "p",
@@ -308,7 +380,8 @@
    "t": "p",
    "text": "📘解説：「色」は具体的な数や順序ではなく、性質・種類を聞くため「なにいろ」。",
    "style": "plain",
-   "text_r": "📘⟦解説|かいせつ⟧：「⟦色|いろ⟧」は⟦具体的|ぐたいてき⟧な⟦数|かず⟧や⟦順序|じゅんじょ⟧ではなく、⟦性質|せいしつ⟧・⟦種類|しゅるい⟧を⟦聞|き⟧くため「なにいろ」。"
+   "text_r": "📘⟦解説|かいせつ⟧：「⟦色|いろ⟧」は⟦具体的|ぐたいてき⟧な⟦数|かず⟧や⟦順序|じゅんじょ⟧ではなく、⟦性質|せいしつ⟧・⟦種類|しゅるい⟧を⟦聞|き⟧くため「なにいろ」。",
+   "en": "📘 Explanation: \"color\" is not a specific number or order; it asks about a quality or kind, so it is \"nani-iro\"."
   },
   {
    "t": "hr"
@@ -316,35 +389,41 @@
   {
    "t": "h3",
    "text": "🌟【問題3】次の文の＿＿に当てはまる言葉の読みとして正しいものを選びなさい。",
-   "text_r": "🌟【⟦問題|もんだい⟧3】⟦次|つぎ⟧の⟦文|ぶん⟧の＿＿に⟦当|あ⟧てはまる⟦言葉|ことば⟧の⟦読|よ⟧みとして⟦正|ただ⟧しいものを⟦選|えら⟧びなさい。"
+   "text_r": "🌟【⟦問題|もんだい⟧3】⟦次|つぎ⟧の⟦文|ぶん⟧の＿＿に⟦当|あ⟧てはまる⟦言葉|ことば⟧の⟦読|よ⟧みとして⟦正|ただ⟧しいものを⟦選|えら⟧びなさい。",
+   "en": "🌟 [Question 3] Choose the correct reading for the blank in the sentence below."
   },
   {
    "t": "p",
    "text": "A: ＿＿で来たの？バス？それとも電車？",
    "style": "plain",
-   "text_r": "A: ＿＿で⟦来|き⟧たの？バス？それとも⟦電車|でんしゃ⟧？"
+   "text_r": "A: ＿＿で⟦来|き⟧たの？バス？それとも⟦電車|でんしゃ⟧？",
+   "en": "A: How ( ) did you get here? By bus? Or by train?"
   },
   {
    "t": "p",
    "text": "（1）なに （2）なん",
-   "style": "plain"
+   "style": "plain",
+   "en": "(1) nani (2) nan"
   },
   {
    "t": "p",
    "text": "🟩正解",
    "style": "plain",
-   "text_r": "🟩⟦正解|せいかい⟧"
+   "text_r": "🟩⟦正解|せいかい⟧",
+   "en": "🟩 Answer"
   },
   {
    "t": "p",
    "text": "（2）なん",
-   "style": "plain"
+   "style": "plain",
+   "en": "(2) nan"
   },
   {
    "t": "p",
    "text": "📘解説：「なんで」は口語で「どうして・なにを使って」という意味で使われ、自然な言い方。",
    "style": "plain",
-   "text_r": "📘⟦解説|かいせつ⟧：「なんで」は⟦口語|こうご⟧で「どうして・なにを⟦使|つか⟧って」という⟦意味|いみ⟧で⟦使|つか⟧われ、⟦自然|しぜん⟧な⟦言|い⟧い⟦方|かた⟧。"
+   "text_r": "📘⟦解説|かいせつ⟧：「なんで」は⟦口語|こうご⟧で「どうして・なにを⟦使|つか⟧って」という⟦意味|いみ⟧で⟦使|つか⟧われ、⟦自然|しぜん⟧な⟦言|い⟧い⟦方|かた⟧。",
+   "en": "📘 Explanation: in spoken Japanese, \"nande\" is used to mean \"why\" or \"by what means\", and it is the natural way to say it."
   }
  ]
 }

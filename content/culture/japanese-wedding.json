@@ -199,13 +199,15 @@
   },
   {
    "t": "h3",
-   "text": "❶ 〜ことになっている"
+   "text": "❶ 〜ことになっている",
+   "en": "❶ ~koto ni natte iru"
   },
   {
    "t": "p",
    "text": "➡ 決まりや予定、習慣を言うとき",
    "style": "plain",
-   "text_r": "➡ ⟦決|き⟧まりや⟦予定|よてい⟧、⟦習慣|しゅうかん⟧を⟦言|い⟧うとき"
+   "text_r": "➡ ⟦決|き⟧まりや⟦予定|よてい⟧、⟦習慣|しゅうかん⟧を⟦言|い⟧うとき",
+   "en": "➡ Used for rules, plans and customs"
   },
   {
    "t": "p",
@@ -237,13 +239,15 @@
   },
   {
    "t": "h3",
-   "text": "❷ 〜ように"
+   "text": "❷ 〜ように",
+   "en": "❷ ~yō ni"
   },
   {
    "t": "p",
    "text": "➡ 目的・願い・アドバイス",
    "style": "plain",
-   "text_r": "➡ ⟦目的|もくてき⟧・⟦願|ねが⟧い・アドバイス"
+   "text_r": "➡ ⟦目的|もくてき⟧・⟦願|ねが⟧い・アドバイス",
+   "en": "➡ Purpose, wish or advice"
   },
   {
    "t": "p",
@@ -275,13 +279,15 @@
   },
   {
    "t": "h3",
-   "text": "❸ 〜ても"
+   "text": "❸ 〜ても",
+   "en": "❸ ~te mo"
   },
   {
    "t": "p",
    "text": "➡ 逆接「〜でも」",
    "style": "plain",
-   "text_r": "➡ ⟦逆接|ぎゃくせつ⟧「〜でも」"
+   "text_r": "➡ ⟦逆接|ぎゃくせつ⟧「〜でも」",
+   "en": "➡ Contrast: \"even if ~\""
   },
   {
    "t": "p",
@@ -313,13 +319,15 @@
   },
   {
    "t": "h3",
-   "text": "❹ 〜らしい"
+   "text": "❹ 〜らしい",
+   "en": "❹ ~rashii"
   },
   {
    "t": "p",
    "text": "➡ 推量・伝聞（聞いたこと）",
    "style": "plain",
-   "text_r": "➡ ⟦推量|すいりょう⟧・⟦伝聞|でんぶん⟧（⟦聞|き⟧いたこと）"
+   "text_r": "➡ ⟦推量|すいりょう⟧・⟦伝聞|でんぶん⟧（⟦聞|き⟧いたこと）",
+   "en": "➡ Guessing or hearsay (something you heard)"
   },
   {
    "t": "p",
@@ -351,13 +359,15 @@
   },
   {
    "t": "h3",
-   "text": "❺ 〜ことがある"
+   "text": "❺ 〜ことがある",
+   "en": "❺ ~koto ga aru"
   },
   {
    "t": "p",
    "text": "➡ 経験・ときどきの出来事",
    "style": "plain",
-   "text_r": "➡ ⟦経験|けいけん⟧・ときどきの⟦出来事|できごと⟧"
+   "text_r": "➡ ⟦経験|けいけん⟧・ときどきの⟦出来事|できごと⟧",
+   "en": "➡ Experience, or something that happens sometimes"
   },
   {
    "t": "p",
@@ -389,13 +399,15 @@
   },
   {
    "t": "h3",
-   "text": "❻ 〜たばかり"
+   "text": "❻ 〜たばかり",
+   "en": "❻ ~ta bakari"
   },
   {
    "t": "p",
    "text": "➡ 直後の出来事",
    "style": "plain",
-   "text_r": "➡ ⟦直後|ちょくご⟧の⟦出来事|できごと⟧"
+   "text_r": "➡ ⟦直後|ちょくご⟧の⟦出来事|できごと⟧",
+   "en": "➡ Something that has just happened"
   },
   {
    "t": "p",
@@ -427,13 +439,15 @@
   },
   {
    "t": "h3",
-   "text": "❼ 〜ようだ"
+   "text": "❼ 〜ようだ",
+   "en": "❼ ~yō da"
   },
   {
    "t": "p",
    "text": "➡ 比喩・見た目・様子",
    "style": "plain",
-   "text_r": "➡ ⟦比喩|ひゆ⟧・⟦見|み⟧た⟦目|め⟧・⟦様子|ようす⟧"
+   "text_r": "➡ ⟦比喩|ひゆ⟧・⟦見|み⟧た⟦目|め⟧・⟦様子|ようす⟧",
+   "en": "➡ Comparison, appearance or how something seems"
   },
   {
    "t": "p",
@@ -465,13 +479,15 @@
   },
   {
    "t": "h3",
-   "text": "❽ 〜てしまう"
+   "text": "❽ 〜てしまう",
+   "en": "❽ ~te shimau"
   },
   {
    "t": "p",
    "text": "➡ 完了・後悔・強調",
    "style": "plain",
-   "text_r": "➡ ⟦完了|かんりょう⟧・⟦後悔|こうかい⟧・⟦強調|きょうちょう⟧"
+   "text_r": "➡ ⟦完了|かんりょう⟧・⟦後悔|こうかい⟧・⟦強調|きょうちょう⟧",
+   "en": "➡ Completion, regret or emphasis"
   },
   {
    "t": "p",
@@ -501,13 +517,15 @@
   {
    "t": "h2",
    "text": "✍️【問題１：漢字の読み方】",
-   "text_r": "✍️【⟦問題|もんだい⟧１：⟦漢字|かんじ⟧の⟦読|よ⟧み⟦方|かた⟧】"
+   "text_r": "✍️【⟦問題|もんだい⟧１：⟦漢字|かんじ⟧の⟦読|よ⟧み⟦方|かた⟧】",
+   "en": "✍️ [Question 1: Kanji readings]"
   },
   {
    "t": "p",
    "text": "カッコの中の漢字の読み方をひらがなで書きましょう。",
    "style": "plain",
-   "text_r": "カッコの中の⟦漢字|かんじ⟧の⟦読|よ⟧み⟦方|かた⟧をひらがなで⟦書|か⟧きましょう。"
+   "text_r": "カッコの中の⟦漢字|かんじ⟧の⟦読|よ⟧み⟦方|かた⟧をひらがなで⟦書|か⟧きましょう。",
+   "en": "Write the reading of the kanji in brackets in hiragana."
   },
   {
    "t": "list",
@@ -523,6 +541,12 @@
     "⟦披露宴|ひろうえん⟧では（⟦夫婦|ふうふ⟧）のはじまりをいわいました。 → ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿",
     "おいしい（⟦料理|りょうり⟧）とおさけが⟦出|で⟧ました。 → ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿",
     "（⟦結婚式|けっこんしき⟧）では、（⟦伝統的|でんとうてき⟧）な⟦服|ふく⟧を⟦着|き⟧ます。 → ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿"
+   ],
+   "items_en": [
+    "The (wedding) was held at a shrine. → ________",
+    "At the reception we celebrated the start of the (married couple). → ________",
+    "Delicious (food) and sake were served. → ________",
+    "At a (wedding), people wear (traditional) clothes. → ________"
    ]
   },
   {
@@ -531,13 +555,15 @@
   {
    "t": "h2",
    "text": "📚【問題２：語彙の意味】",
-   "text_r": "📚【⟦問題|もんだい⟧２：⟦語彙|ごい⟧の⟦意味|いみ⟧】"
+   "text_r": "📚【⟦問題|もんだい⟧２：⟦語彙|ごい⟧の⟦意味|いみ⟧】",
+   "en": "📚 [Question 2: Vocabulary meanings]"
   },
   {
    "t": "p",
    "text": "下のことばの意味に合うものを選びましょう。",
    "style": "plain",
-   "text_r": "下のことばの⟦意味|いみ⟧に⟦合|あ⟧うものを⟦選|えら⟧びましょう。"
+   "text_r": "下のことばの⟦意味|いみ⟧に⟦合|あ⟧うものを⟦選|えら⟧びましょう。",
+   "en": "Choose the answer that matches the meaning of the word."
   },
   {
    "t": "list",
@@ -551,6 +577,11 @@
     "「⟦披露宴|ひろうえん⟧」にいちばん⟦近|ちか⟧い⟦意味|いみ⟧はどれですか。　A. けっこんをしないこと　B. けっこんのパーティー　C. けっこんのじゅんび",
     "「かがみびらき」のときに何をしますか？　A. ⟦花|はな⟧を⟦買|か⟧います　B. ⟦料理|りょうり⟧を⟦食|た⟧べます　C. ⟦酒|さか⟧だるのふたを⟦開|あ⟧けます",
     "「⟦夫婦|ふうふ⟧」とは何ですか？　A. おっととつまのこと　B. ⟦兄弟|きょうだい⟧のこと　C. しごとの⟦仲間|なかま⟧"
+   ],
+   "items_en": [
+    "Which is closest in meaning to \"hirōen\"? A. Not getting married B. A wedding party C. Preparing for a wedding",
+    "What do people do at \"kagami-biraki\"? A. Buy flowers B. Eat food C. Open the lid of a sake barrel",
+    "What is a \"fūfu\"? A. A husband and wife B. Brothers and sisters C. Work colleagues"
    ]
   },
   {
@@ -559,13 +590,15 @@
   {
    "t": "h2",
    "text": "🧠【問題３：文法】",
-   "text_r": "🧠【⟦問題|もんだい⟧３：⟦文法|ぶんぽう⟧】"
+   "text_r": "🧠【⟦問題|もんだい⟧３：⟦文法|ぶんぽう⟧】",
+   "en": "🧠 [Question 3: Grammar]"
   },
   {
    "t": "p",
    "text": "下の文の（　）に入る最もよいものを A～Cから１つえらびましょう。",
    "style": "plain",
-   "text_r": "下の⟦文|ぶん⟧の（　）に⟦入|はい⟧る⟦最|もっと⟧もよいものを A～Cから１つえらびましょう。"
+   "text_r": "下の⟦文|ぶん⟧の（　）に⟦入|はい⟧る⟦最|もっと⟧もよいものを A～Cから１つえらびましょう。",
+   "en": "Choose the best word from A to C for the blank in each sentence."
   },
   {
    "t": "list",
@@ -581,6 +614,12 @@
     "⟦緊張|きんちょう⟧しない（　　）、ゆっくり⟦深呼吸|しんこきゅう⟧をしてください。　A. ように　B. ことに　C. らしい",
     "わたしは⟦日本|にっぽん⟧の⟦披露宴|ひろうえん⟧に⟦行|い⟧った（　　）があります。　A. そう　B. よう　C. こと",
     "⟦花嫁|はなよめ⟧はおひめさまの（　　　　）でした。　A. ため　B. よう　C. ばかり"
+   ],
+   "items_en": [
+    "Even if it rains, the wedding is set to ( ). A. hold B. held C. be held",
+    "( ) you don't get nervous, please breathe slowly and deeply. A. So that B. Decided C. Seems",
+    "I have ( ) been to a Japanese wedding reception. A. sō B. yō C. koto",
+    "The bride was ( ) a princess. A. for B. like C. just"
    ]
   }
  ]
