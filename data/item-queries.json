@@ -1904,12 +1904,21 @@
   "tea-ceremony": {
    "q": "Japanese tea ceremony matcha chawan chasen",
    "en": "Matcha tea in a chawan bowl with a bamboo whisk",
-   "ja": "茶わんに入った抹茶と茶せん"
+   "ja": "茶わんに入った抹茶と茶せん",
+   "more": [
+    "matcha tea bowl",
+    "Japanese tea ceremony",
+    "chashitsu tea room"
+   ]
   },
   "mothers-day": {
    "q": "red carnations bouquet Mother's Day",
    "en": "A bouquet of red carnations",
-   "ja": "赤いカーネーションの花束"
+   "ja": "赤いカーネーションの花束",
+   "more": [
+    "carnation flowers red",
+    "red carnation"
+   ]
   },
   "enma-and-ojizo": {
    "q": "Jizo statues red bibs Japan temple",
@@ -1929,7 +1938,12 @@
   "traditional-japanese-houses": {
    "q": "Japanese washitsu tatami room shoji",
    "en": "A tatami room with shoji sliding doors",
-   "ja": "障子のある畳の部屋（和室）"
+   "ja": "障子のある畳の部屋（和室）",
+   "more": [
+    "minka Japanese farmhouse",
+    "Shirakawa-go gassho house",
+    "engawa Japanese house"
+   ]
   },
   "japanese-money": {
    "q": "Japanese yen coins and banknotes",
@@ -1939,7 +1953,11 @@
   "recycling-in-japan": {
    "q": "Japan garbage sorting recycling bins",
    "en": "Sorted recycling bins in Japan",
-   "ja": "日本の分別ごみ箱"
+   "ja": "日本の分別ごみ箱",
+   "more": [
+    "garbage sorting Japan",
+    "recycling bins Japan"
+   ]
   },
   "kimono": {
    "q": "kimono silk pattern Japan",
@@ -1949,7 +1967,12 @@
   "japanese-wedding": {
    "q": "Shinto wedding Japan shrine shiromuku",
    "en": "A Shinto wedding procession at a shrine",
-   "ja": "神社での神前式の花嫁行列"
+   "ja": "神社での神前式の花嫁行列",
+   "more": [
+    "Shinto wedding Japan",
+    "Japanese wedding shrine",
+    "Meiji Shrine wedding"
+   ]
   },
   "itsukushima-shrine": {
    "q": "Itsukushima Shrine floating torii Miyajima",
@@ -1994,7 +2017,12 @@
   "ninja": {
    "q": "Iga-ryu Ninja Museum Iga Ueno",
    "en": "The Iga-ryu Ninja Museum in Iga, Mie",
-   "ja": "三重県伊賀市の伊賀流忍者博物館"
+   "ja": "三重県伊賀市の伊賀流忍者博物館",
+   "more": [
+    "Iga-ryu Ninja Museum",
+    "Iga Ueno Castle",
+    "ninja house Iga"
+   ]
   },
   "shrines-and-temples": {
    "q": "Fushimi Inari shrine torii gates",
@@ -2004,7 +2032,12 @@
   "kagura": {
    "q": "Hiroshima kagura performance orochi",
    "en": "A Hiroshima kagura performance",
-   "ja": "広島神楽の舞台"
+   "ja": "広島神楽の舞台",
+   "more": [
+    "Iwami kagura",
+    "kagura dance shrine",
+    "Takachiho kagura"
+   ]
   },
   "funny-japanese-commercials": {
    "q": "Don Quijote store Japan exterior",
@@ -2024,7 +2057,12 @@
   "kenrokuen-garden": {
    "q": "Kenrokuen Kotoji-toro lantern Kasumigaike",
    "en": "Kotoji-toro lantern by Kasumigaike Pond, Kenrokuen",
-   "ja": "兼六園の霞ヶ池とことじ灯籠"
+   "ja": "兼六園の霞ヶ池とことじ灯籠",
+   "more": [
+    "Kenrokuen",
+    "Kotoji-toro lantern Kenrokuen",
+    "Kenroku-en garden Kanazawa"
+   ]
   },
   "kangaroo-name-story": {
    "q": "kangaroo Australia grassland",
@@ -2059,17 +2097,32 @@
   "japanese-funeral": {
    "q": "Japanese Buddhist funeral altar incense",
    "en": "A Buddhist altar with incense for a Japanese funeral",
-   "ja": "お葬式の祭壇とお線香"
+   "ja": "お葬式の祭壇とお線香",
+   "more": [
+    "Japanese Buddhist temple incense",
+    "senko incense Japan",
+    "Buddhist altar Japan"
+   ]
   },
   "tatari-masakado": {
    "q": "Masakado Kubizuka Otemachi Tokyo",
    "en": "The Masakado Kubizuka mound in Otemachi, Tokyo",
-   "ja": "東京・大手町の将門塚"
+   "ja": "東京・大手町の将門塚",
+   "more": [
+    "Masakado kubizuka",
+    "Taira no Masakado grave Otemachi",
+    "Kanda Myojin"
+   ]
   },
   "summer-vacation": {
    "q": "Japanese summer festival yukata fireworks",
    "en": "Children in yukata at a Japanese summer festival",
-   "ja": "夏祭りで浴衣を着た子どもたち"
+   "ja": "夏祭りで浴衣を着た子どもたち",
+   "more": [
+    "Japanese fireworks festival summer",
+    "hanabi Japan",
+    "Japanese summer festival yukata"
+   ]
   },
   "school-uniforms": {
    "q": "Japanese high school students school uniform",
@@ -2099,17 +2152,32 @@
   "natto-origins": {
    "q": "natto fermented soybeans straw wara",
    "en": "Natto (fermented soybeans) wrapped in rice straw",
-   "ja": "ワラに包まれたわら納豆"
+   "ja": "ワラに包まれたわら納豆",
+   "more": [
+    "natto",
+    "natto rice",
+    "fermented soybeans natto"
+   ]
   },
   "fugu": {
    "q": "fugu sashimi tessa plate",
    "en": "Thinly sliced fugu sashimi (tessa)",
-   "ja": "ふぐのさしみ（てっさ）"
+   "ja": "ふぐのさしみ（てっさ）",
+   "more": [
+    "fugu sashimi",
+    "pufferfish Shimonoseki",
+    "fugu dish"
+   ]
   },
   "nachi-fire-festival": {
    "q": "Nachi Fire Festival torches Nachi Falls",
    "en": "Giant torches at the Nachi Fire Festival",
-   "ja": "那智の火祭りの大松明"
+   "ja": "那智の火祭りの大松明",
+   "more": [
+    "Nachi Falls",
+    "Nachi no Hi Matsuri",
+    "Kumano Nachi Taisha"
+   ]
   },
   "unusual-taxes": {
    "q": "Japanese onsen hot spring outdoor bath",
@@ -2129,7 +2197,12 @@
   "shukkeien-garden": {
    "q": "Shukkeien garden Hiroshima pond bridge",
    "en": "The pond and arched stone bridge of Shukkeien Garden",
-   "ja": "縮景園の池とアーチの石橋"
+   "ja": "縮景園の池とアーチの石橋",
+   "more": [
+    "Shukkeien",
+    "Shukkei-en Hiroshima",
+    "Shukkeien garden bridge"
+   ]
   },
   "tengu": {
    "q": "tengu mask Japan",
@@ -2139,7 +2212,11 @@
   "conversation-covid-times": {
    "q": "Tokyo commuters wearing face masks train station 2020",
    "en": "Masked commuters at a Tokyo station during the pandemic",
-   "ja": "コロナの時、マスクをして駅を歩く人たち"
+   "ja": "コロナの時、マスクをして駅を歩く人たち",
+   "more": [
+    "face masks Tokyo train",
+    "people wearing masks Japan"
+   ]
   },
   "maiko": {
    "q": "Gion Hanamikoji street Kyoto",
@@ -2149,37 +2226,72 @@
   "japanese-baseball": {
    "q": "Koshien Stadium baseball game crowd",
    "en": "A baseball game at Koshien Stadium",
-   "ja": "甲子園球場の野球の試合"
+   "ja": "甲子園球場の野球の試合",
+   "more": [
+    "Koshien Stadium",
+    "Tokyo Dome baseball",
+    "Nippon Professional Baseball game"
+   ]
   },
   "litter-pickup-culture": {
    "q": "volunteers litter pick up park Japan",
    "en": "Volunteers picking up litter in a Japanese town",
-   "ja": "町でゴミを拾うボランティア"
+   "ja": "町でゴミを拾うボランティア",
+   "more": [
+    "Japan clean street",
+    "trash pickup volunteers Japan",
+    "Tokyo street clean"
+   ]
   },
   "sashiko": {
    "q": "sashiko stitching indigo fabric",
    "en": "White sashiko stitches on indigo cloth",
-   "ja": "藍色の布に白い糸の刺し子"
+   "ja": "藍色の布に白い糸の刺し子",
+   "more": [
+    "sashiko embroidery",
+    "sashiko stitching",
+    "sashiko textile"
+   ]
   },
   "tenugui": {
    "q": "tenugui Japanese cotton towel patterns",
    "en": "Tenugui cloths with traditional patterns",
-   "ja": "伝統的なもようの手ぬぐい"
+   "ja": "伝統的なもようの手ぬぐい",
+   "more": [
+    "tenugui",
+    "Japanese hand towel tenugui",
+    "tenugui cloth"
+   ]
   },
   "japanese-suit-culture": {
    "q": "Tokyo salarymen business suits street",
    "en": "Office workers in suits on a Tokyo street",
-   "ja": "東京の通りを歩くスーツ姿の会社員"
+   "ja": "東京の通りを歩くスーツ姿の会社員",
+   "more": [
+    "salaryman Tokyo",
+    "business people Tokyo Marunouchi",
+    "commuters Tokyo suits"
+   ]
   },
   "crime-in-japan": {
    "q": "bicycles parked locked Tokyo bicycle parking",
    "en": "Locked bicycles parked in Tokyo",
-   "ja": "鍵をかけて止めた東京の自転車"
+   "ja": "鍵をかけて止めた東京の自転車",
+   "more": [
+    "koban police box",
+    "Japanese police box",
+    "koban Tokyo"
+   ]
   },
   "hinkaku-dignity": {
    "q": "Japanese tea ceremony matcha bowl tatami",
    "en": "A quiet Japanese tea ceremony",
-   "ja": "静かな茶道のお点前"
+   "ja": "静かな茶道のお点前",
+   "more": [
+    "Japanese bow ojigi",
+    "bowing Japan",
+    "ojigi"
+   ]
   },
   "ama-divers": {
    "q": "ama divers Toba Mie",
@@ -2189,7 +2301,12 @@
   "reading-styles-japan-west": {
    "q": "Japanese elementary school classroom students reading",
    "en": "Children reading in a Japanese classroom",
-   "ja": "日本の教室で本を読む子どもたち"
+   "ja": "日本の教室で本を読む子どもたち",
+   "more": [
+    "Japanese books library",
+    "Japanese bookstore",
+    "bookshelf Japanese books"
+   ]
   }
  },
  "culture-tea-ceremony": {
