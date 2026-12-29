@@ -776,3 +776,7 @@ html.intro-done::before, html.intro-done::after { content: none; display: none; 
 @keyframes thanks-in { from { opacity: 0; transform: translateY(-8px) scale(.98); } to { opacity: 1; transform: none; } }
 @media (max-width: 1240px) { .thanks { margin: 16px 20px 0; } }
 @media print { .thanks { display: none !important; } }
+.support-art .plus { white-space: nowrap; }
+.prose:not(.wide) .support { grid-template-columns: 1fr; gap: 18px; }
+.prose:not(.wide) .support-art svg.cup { width: 64px; height: 64px; }
+.prose:not(.wide) .support-art svg.newpage { width: 70px; height: 70px; }
