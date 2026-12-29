@@ -902,3 +902,4 @@ article.culture h3 { font-size: 19px; margin: 32px 0 10px; }
 @media (min-width: 961px) { .lx-side .lesson-tools { gap: 6px; } .lx-side .lesson-tools .tool { padding: 8px 14px; font-size: 14px; border-width: 1.5px; } }
 .lx-body .prose { margin-top: 0; padding-top: 0; }
 @media (max-width: 960px) { .lx-body { gap: 14px; } .lx-hero { gap: 18px; padding-top: 16px; } }
+.lx-body > *, .lx-hero > * { min-width: 0; }
