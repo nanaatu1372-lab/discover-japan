@@ -16,7 +16,8 @@
  "blocks": [
   {
    "t": "h2",
-   "text": "1️⃣ アイヌ民族とは？"
+   "text": "1️⃣ アイヌ民族とは？",
+   "text_r": "1️⃣ アイヌ⟦民族|みんぞく⟧とは？"
   },
   {
    "t": "h2",
@@ -26,13 +27,15 @@
    "t": "line",
    "ja": "アイヌ民族（みんぞく）は、北海道（ほっかいどう）やサハリンなどに昔（むかし）から住（す）んでいた人たちです。",
    "romaji": "",
-   "en": "The Ainu are an indigenous people who have lived for a long time in Hokkaido and Sakhalin."
+   "en": "The Ainu are an indigenous people who have lived for a long time in Hokkaido and Sakhalin.",
+   "ja_r": "アイヌ⟦民族|みんぞく⟧は、⟦北海道|ほっかいどう⟧やサハリンなどに⟦昔|むかし⟧から⟦住|す⟧んでいた人たちです。"
   },
   {
    "t": "line",
    "ja": "アイヌの人たちは、アイヌ語を話し、自然（しぜん）とともに生きる文化（ぶんか）を大切（たいせつ）にしています。",
    "romaji": "",
-   "en": "They speak the Ainu language and value a culture that lives in harmony with nature."
+   "en": "They speak the Ainu language and value a culture that lives in harmony with nature.",
+   "ja_r": "アイヌの人たちは、アイヌ⟦語|ご⟧を⟦話|はな⟧し、⟦自然|しぜん⟧とともに⟦生|い⟧きる⟦文化|ぶんか⟧を⟦大切|たいせつ⟧にしています。"
   },
   {
    "t": "image",
@@ -45,7 +48,8 @@
   },
   {
    "t": "h2",
-   "text": "2️⃣ どこに住んでいたの？"
+   "text": "2️⃣ どこに住んでいたの？",
+   "text_r": "2️⃣ どこに⟦住|す⟧んでいたの？"
   },
   {
    "t": "h2",
@@ -55,13 +59,15 @@
    "t": "line",
    "ja": "アイヌの人たちは、17世紀（せいき）から19世紀ごろに、北海道やそのまわりの島（しま）に広（ひろ）く住（す）んでいました。",
    "romaji": "",
-   "en": "From around the 17th to 19th centuries, the Ainu people lived widely across Hokkaido and the surrounding islands."
+   "en": "From around the 17th to 19th centuries, the Ainu people lived widely across Hokkaido and the surrounding islands.",
+   "ja_r": "アイヌの人たちは、17⟦世紀|せいき⟧から19⟦世紀|せいき⟧ごろに、⟦北海道|ほっかいどう⟧やそのまわりの⟦島|しま⟧に⟦広|ひろ⟧く⟦住|す⟧んでいました。"
   },
   {
    "t": "line",
    "ja": "そのまわりの地域（ちいき）にも、アイヌ語からできた地名（ちめい）がたくさんあります。",
    "romaji": "",
-   "en": "Many place names in those regions also come from the Ainu language."
+   "en": "Many place names in those regions also come from the Ainu language.",
+   "ja_r": "そのまわりの⟦地域|ちいき⟧にも、アイヌ⟦語|ご⟧からできた⟦地名|ちめい⟧がたくさんあります。"
   },
   {
    "t": "hr"
@@ -78,20 +84,23 @@
    "t": "line",
    "ja": "アイヌの歴史はとても古く、考古学（こうこがく）や人類学（じんるいがく）の研究（けんきゅう）で少しずつわかってきています。",
    "romaji": "",
-   "en": "The history of the Ainu is very old, and it is gradually being uncovered through archaeological and anthropological research."
+   "en": "The history of the Ainu is very old, and it is gradually being uncovered through archaeological and anthropological research.",
+   "ja_r": "アイヌの⟦歴史|れきし⟧はとても⟦古|ふる⟧く、⟦考古学|こうこがく⟧や⟦人類学|じんるいがく⟧の⟦研究|けんきゅう⟧で⟦少|すこ⟧しずつわかってきています。"
   },
   {
    "t": "line",
    "ja": "しかし、日本の歴史の中で、アイヌの歴史はあまり書かれていませんでした。",
    "romaji": "",
-   "en": "However, in Japanese historical records, the history of the Ainu was rarely documented."
+   "en": "However, in Japanese historical records, the history of the Ainu was rarely documented.",
+   "ja_r": "しかし、⟦日本|にっぽん⟧の⟦歴史|れきし⟧の中で、アイヌの⟦歴史|れきし⟧はあまり⟦書|か⟧かれていませんでした。"
   },
   {
    "t": "hr"
   },
   {
    "t": "h2",
-   "text": "昔のくらし"
+   "text": "昔のくらし",
+   "text_r": "⟦昔|むかし⟧のくらし"
   },
   {
    "t": "h2",
@@ -101,7 +110,8 @@
    "t": "line",
    "ja": "アイヌの人たちは、自然のすべてを神（カムイ）と考え、感謝（かんしゃ）して生きてきました。",
    "romaji": "",
-   "en": "The Ainu people believed that all elements of nature were gods (called \"kamuy\") and lived their lives with gratitude toward them."
+   "en": "The Ainu people believed that all elements of nature were gods (called \"kamuy\") and lived their lives with gratitude toward them.",
+   "ja_r": "アイヌの人たちは、⟦自然|しぜん⟧のすべてを神（カムイ）と⟦考|かんが⟧え、⟦感謝|かんしゃ⟧して⟦生|い⟧きてきました。"
   },
   {
    "t": "hr"
@@ -112,6 +122,10 @@
    "items": [
     "男の人：狩り（かり）や魚とり — Men: hunting and fishing",
     "女の人：服（ふく）づくりや家のこと — Women: making clothes and taking care of the home"
+   ],
+   "items_r": [
+    "⟦男|おとこ⟧の人：⟦狩|か⟧り（かり）や⟦魚|さかな⟧とり — Men: hunting and fishing",
+    "⟦女|おんな⟧の人：⟦服|ふく⟧づくりや家のこと — Women: making clothes and taking care of the home"
    ]
   },
   {
@@ -121,20 +135,23 @@
    "t": "line",
    "ja": "アイヌ語を話し、ユカラ（神話や物語のうた）で文化を伝えました。",
    "romaji": "",
-   "en": "They spoke the Ainu language and passed on their culture through “Yukar,” which are songs of myths and stories."
+   "en": "They spoke the Ainu language and passed on their culture through “Yukar,” which are songs of myths and stories.",
+   "ja_r": "アイヌ⟦語|ご⟧を⟦話|はな⟧し、ユカラ（⟦神話|しんわ⟧や⟦物語|ものがたり⟧のうた）で⟦文化|ぶんか⟧を⟦伝|つた⟧えました。"
   },
   {
    "t": "line",
    "ja": "アイヌは文字を持たなかったので、言葉で伝える文化がとても大切でした。",
    "romaji": "",
-   "en": "Since the Ainu had no writing system, oral storytelling was a very important part of their culture."
+   "en": "Since the Ainu had no writing system, oral storytelling was a very important part of their culture.",
+   "ja_r": "アイヌは⟦文字|もじ⟧を⟦持|も⟧たなかったので、⟦言葉|ことば⟧で⟦伝|つた⟧える⟦文化|ぶんか⟧がとても⟦大切|たいせつ⟧でした。"
   },
   {
    "t": "hr"
   },
   {
    "t": "h2",
-   "text": "5️⃣ アイヌ語について"
+   "text": "5️⃣ アイヌ語について",
+   "text_r": "5️⃣ アイヌ⟦語|ご⟧について"
   },
   {
    "t": "h2",
@@ -144,7 +161,8 @@
    "t": "line",
    "ja": "アイヌ語は日本語とちがい、子音（しいん）の数が少ないなどの特徴があります。",
    "romaji": "",
-   "en": "Ainu is different from Japanese, and one of its features is that it has fewer consonant sounds."
+   "en": "Ainu is different from Japanese, and one of its features is that it has fewer consonant sounds.",
+   "ja_r": "アイヌ⟦語|ご⟧は⟦日本語|にほんご⟧とちがい、⟦子音|しいん⟧の⟦数|かず⟧が⟦少|すく⟧ないなどの⟦特徴|とくちょう⟧があります。"
   },
   {
    "t": "hr"
@@ -153,7 +171,8 @@
    "t": "line",
    "ja": "今では、母語（ぼご）として話す人はとても少なく、ユネスコ（UNESCO）はアイヌ語を「きえそうな言葉」としています。",
    "romaji": "",
-   "en": "Today, there are very few native speakers of Ainu, and UNESCO has classified it as an “endangered language.”"
+   "en": "Today, there are very few native speakers of Ainu, and UNESCO has classified it as an “endangered language.”",
+   "ja_r": "今では、⟦母語|ぼご⟧として⟦話|はな⟧す人はとても⟦少|すく⟧なく、ユネスコ（UNESCO）はアイヌ⟦語|ご⟧を「きえそうな⟦言葉|ことば⟧」としています。"
   },
   {
    "t": "hr"
@@ -162,7 +181,8 @@
    "t": "line",
    "ja": "でも、私たちの生活の中にはアイヌ語がたくさんあります。",
    "romaji": "",
-   "en": "However, many Ainu words are still present in our daily lives."
+   "en": "However, many Ainu words are still present in our daily lives.",
+   "ja_r": "でも、⟦私|わたし⟧たちの⟦生活|せいかつ⟧の中にはアイヌ⟦語|ご⟧がたくさんあります。"
   },
   {
    "t": "hr"
@@ -179,6 +199,11 @@
     "「ニセコ」＝切りたった崖（がけ） — “Niseko” = steep cliff",
     "「知床（しれとこ）」＝地のはて（land's end） — “Shiretoko” = land’s end",
     "「シシャモ」「ラッコ」「トナカイ」などの名前もアイヌ語です。 — Words like “shishamo” (a type of fish), “rakko” (sea otter), and “tonakai” (reindeer) also come from the Ainu language."
+   ],
+   "items_r": [
+    "「ニセコ」＝⟦切|き⟧りたった⟦崖|がけ⟧ — “Niseko” = steep cliff",
+    "「⟦知床|しれとこ⟧」＝⟦地|ち⟧のはて（land's end） — “Shiretoko” = land’s end",
+    "「シシャモ」「ラッコ」「トナカイ」などの⟦名前|なまえ⟧もアイヌ⟦語|ご⟧です。 — Words like “shishamo” (a type of fish), “rakko” (sea otter), and “tonakai” (reindeer) also come from the Ainu language."
    ]
   },
   {
@@ -263,6 +288,83 @@
      "川（例：豊平川＝トイペラナイ）",
      "river or stream"
     ]
+   ],
+   "rows_r": [
+    [
+     "⟦日本語|にほんご⟧の⟦言葉|ことば⟧",
+     "アイヌ⟦語|ご⟧の⟦意味|いみ⟧",
+     "英語訳"
+    ],
+    [
+     "シシャモ",
+     "⟦本物|ほんもの⟧の⟦魚|さかな⟧という⟦意味|いみ⟧（sisir+ham）",
+     "smelt (a type of fish)"
+    ],
+    [
+     "ラッコ",
+     "⟦海|うみ⟧に⟦住|す⟧む⟦動物|どうぶつ⟧",
+     "sea otter"
+    ],
+    [
+     "トナカイ",
+     "⟦北|きた⟧の⟦森|もり⟧に⟦住|す⟧む⟦動物|どうぶつ⟧",
+     "reindeer"
+    ],
+    [
+     "カムイ",
+     "⟦神|かみ⟧（⟦自然|しぜん⟧の⟦神|かみ⟧）",
+     "god, spirit"
+    ],
+    [
+     "ニセコ",
+     "⟦崖|がけ⟧がある⟦場所|ばしょ⟧",
+     "cliff area (Nisey-ko)"
+    ],
+    [
+     "オタル（⟦小樽|おたる⟧）",
+     "⟦砂|すな⟧の⟦場所|ばしょ⟧",
+     "sandy beach"
+    ],
+    [
+     "サッポロ（⟦札幌|さっぽろ⟧）",
+     "⟦乾|かわ⟧いた⟦大|おお⟧きな⟦川|かわ⟧",
+     "dry, wide river"
+    ],
+    [
+     "エサシ（⟦江差|えさし⟧）",
+     "⟦岩|いわ⟧の⟦多|おお⟧いところ",
+     "rocky area"
+    ],
+    [
+     "アサヒカワ（⟦旭川|あさひかわ⟧）",
+     "カムイが⟦作|つく⟧った⟦川|かわ⟧",
+     "river made by god"
+    ],
+    [
+     "クシロ（⟦釧路|くしろ⟧）",
+     "⟦下|くだ⟧る⟦川|かわ⟧",
+     "river flowing down"
+    ],
+    [
+     "シレトコ（⟦知床|しれとこ⟧）",
+     "⟦地|ち⟧の⟦果|は⟧て",
+     "end of the earth / land's end"
+    ],
+    [
+     "トカチ（⟦十勝|とかち⟧）",
+     "⟦大|おお⟧きな⟦川|かわ⟧の⟦意味|いみ⟧",
+     "large river"
+    ],
+    [
+     "アバシリ（⟦網走|あばしり⟧）",
+     "⟦川|かわ⟧の口、⟦川|かわ⟧の⟦出口|でぐち⟧",
+     "river mouth"
+    ],
+    [
+     "ナイ（～内）",
+     "⟦川|かわ⟧（⟦例|れい⟧：豊平川＝トイペラナイ）",
+     "river or stream"
+    ]
    ]
   },
   {
@@ -279,6 +381,11 @@
     "北海道には、アイヌ語から作られた地名がたくさんあります。 — In Hokkaido, many place names come from the Ainu language.",
     "「○○ナイ（＝川）」「○○ベツ（＝川の分かれ道）」「○○ホロ（＝大きい）」などの言葉が今でも使われています。 — Words like “-nai” (river), “-betsu” (branching river), and “-poro” (big) are still commonly used.",
     "アイヌ語は自然とつながっているので、山・川・動物・地形に関する言葉が多いです。 — Because the Ainu language is closely connected to nature, many words relate to mountains, rivers, animals, and landforms."
+   ],
+   "items_r": [
+    "⟦北海道|ほっかいどう⟧には、アイヌ⟦語|ご⟧から⟦作|つく⟧られた⟦地名|ちめい⟧がたくさんあります。 — In Hokkaido, many place names come from the Ainu language.",
+    "「○○ナイ（＝⟦川|かわ⟧）」「○○ベツ（＝⟦川|かわ⟧の⟦分|わ⟧かれ⟦道|みち⟧）」「○○ホロ（＝⟦大|おお⟧きい）」などの⟦言葉|ことば⟧が今でも⟦使|つか⟧われています。 — Words like “-nai” (river), “-betsu” (branching river), and “-poro” (big) are still commonly used.",
+    "アイヌ⟦語|ご⟧は⟦自然|しぜん⟧とつながっているので、⟦山|やま⟧・⟦川|かわ⟧・⟦動物|どうぶつ⟧・⟦地形|ちけい⟧に⟦関|かん⟧する⟦言葉|ことば⟧が⟦多|おお⟧いです。 — Because the Ainu language is closely connected to nature, many words relate to mountains, rivers, animals, and landforms."
    ]
   },
   {
@@ -300,6 +407,12 @@
     "🇯🇵 日本語：シマフクロウ — Japanese: Shimafukurou",
     "🇺🇸 英語：Blakiston's fish owl — English: Blakiston's fish owl",
     "📝 アイヌの人々は、この鳥を神の使いとして大切にしていました。 — The Ainu people cherished this bird as a messenger of the gods."
+   ],
+   "items_r": [
+    "🗣 アイヌ⟦語|ご⟧：カムイチカプ（⟦神|かみ⟧の⟦鳥|とり⟧） — Ainu: Kamuy-chikap (bird of the gods)",
+    "🇯🇵 ⟦日本語|にほんご⟧：シマフクロウ — Japanese: Shimafukurou",
+    "🇺🇸 ⟦英語|えいご⟧：Blakiston's fish owl — English: Blakiston's fish owl",
+    "📝 アイヌの⟦人々|ひとびと⟧は、この⟦鳥|とり⟧を⟦神|かみ⟧の⟦使|つか⟧いとして⟦大切|たいせつ⟧にしていました。 — The Ainu people cherished this bird as a messenger of the gods."
    ]
   },
   {
@@ -326,6 +439,11 @@
     "🗣 アイヌ語：キムンカムイ（kimun-kamuy）＝「山の神」 — Ainu: Kimun Kamuy – “God of the Mountain”",
     "🇯🇵 日本語：ヒグマ（エゾヒグマ） — Japanese: Higuma (Ezo brown bear)",
     "🇺🇸 英語：Brown bear — English: Brown bear"
+   ],
+   "items_r": [
+    "🗣 アイヌ⟦語|ご⟧：キムンカムイ（kimun-kamuy）＝「⟦山|やま⟧の⟦神|かみ⟧」 — Ainu: Kimun Kamuy – “God of the Mountain”",
+    "🇯🇵 ⟦日本語|にほんご⟧：ヒグマ（エゾヒグマ） — Japanese: Higuma (Ezo brown bear)",
+    "🇺🇸 ⟦英語|えいご⟧：Brown bear — English: Brown bear"
    ]
   },
   {
@@ -335,19 +453,22 @@
    "t": "line",
    "ja": "📝 ヒグマは、アイヌの人々にとってとても大切な神（カムイ）でした。",
    "romaji": "",
-   "en": "The brown bear was considered a very important god (kamuy) to the Ainu people."
+   "en": "The brown bear was considered a very important god (kamuy) to the Ainu people.",
+   "ja_r": "📝 ヒグマは、アイヌの⟦人々|ひとびと⟧にとってとても⟦大切|たいせつ⟧な神（カムイ）でした。"
   },
   {
    "t": "line",
    "ja": "特に「山の神」として大事にされていました。",
    "romaji": "",
-   "en": "It was especially revered as the “God of the Mountain.”"
+   "en": "It was especially revered as the “God of the Mountain.”",
+   "ja_r": "⟦特|とく⟧に「⟦山|やま⟧の⟦神|かみ⟧」として⟦大事|だいじ⟧にされていました。"
   },
   {
    "t": "line",
    "ja": "人に食べ物や毛皮を与えてくれる神だと考えられていました。",
    "romaji": "",
-   "en": "They believed the bear was a divine being that provided food and fur to humans."
+   "en": "They believed the bear was a divine being that provided food and fur to humans.",
+   "ja_r": "人に⟦食|た⟧べ⟦物|もの⟧や⟦毛皮|けがわ⟧を⟦与|あた⟧えてくれる⟦神|かみ⟧だと⟦考|かんが⟧えられていました。"
   },
   {
    "t": "image",
@@ -372,6 +493,10 @@
    "items": [
     "🇯🇵 日本語：イヨマンテ（熊（くま）送りの儀式） — Japanese: Iomante (Bear sending ceremony)",
     "🇺🇸 英語：Bear sending ceremony — English: Bear sending ceremony"
+   ],
+   "items_r": [
+    "🇯🇵 ⟦日本語|にほんご⟧：イヨマンテ（⟦熊|くま⟧⟦送|おく⟧りの⟦儀式|ぎしき⟧） — Japanese: Iomante (Bear sending ceremony)",
+    "🇺🇸 ⟦英語|えいご⟧：Bear sending ceremony — English: Bear sending ceremony"
    ]
   },
   {
@@ -387,29 +512,34 @@
    "t": "line",
    "ja": "📝 アイヌの人々は、子どものヒグマを家で大事に育てました。",
    "romaji": "",
-   "en": "The Ainu people raised bear cubs with great care in their homes."
+   "en": "The Ainu people raised bear cubs with great care in their homes.",
+   "ja_r": "📝 アイヌの⟦人々|ひとびと⟧は、⟦子|こ⟧どものヒグマを家で⟦大事|だいじ⟧に⟦育|そだ⟧てました。"
   },
   {
    "t": "line",
    "ja": "ある年齢になると、「イヨマンテ」という儀式（ぎしき）をして、そのクマを神の世界へ帰すのです。",
    "romaji": "",
-   "en": "When the bear reached a certain age, they performed a ritual called “Iomante” to send the bear’s spirit back to the world of the gods."
+   "en": "When the bear reached a certain age, they performed a ritual called “Iomante” to send the bear’s spirit back to the world of the gods.",
+   "ja_r": "ある⟦年齢|ねんれい⟧になると、「イヨマンテ」という⟦儀式|ぎしき⟧をして、そのクマを⟦神|かみ⟧の⟦世界|せかい⟧へ⟦帰|かえ⟧すのです。"
   },
   {
    "t": "line",
    "ja": "これは、「ありがとう」という気持ちを神に伝える大切な儀式でした。",
    "romaji": "",
-   "en": "This was an important ceremony to express gratitude to the gods."
+   "en": "This was an important ceremony to express gratitude to the gods.",
+   "ja_r": "これは、「ありがとう」という⟦気持|きも⟧ちを⟦神|かみ⟧に⟦伝|つた⟧える⟦大切|たいせつ⟧な⟦儀式|ぎしき⟧でした。"
   },
   {
    "t": "line",
    "ja": "みんなで歌ったり踊ったりして、クマを送り出しました。",
    "romaji": "",
-   "en": "People sang and danced together to send off the bear respectfully."
+   "en": "People sang and danced together to send off the bear respectfully.",
+   "ja_r": "みんなで⟦歌|うた⟧ったり⟦踊|おど⟧ったりして、クマを⟦送|おく⟧り⟦出|だ⟧しました。"
   },
   {
    "t": "h2",
-   "text": "6️⃣ アイヌ古式舞踊（こしきぶよう）"
+   "text": "6️⃣ アイヌ古式舞踊（こしきぶよう）",
+   "text_r": "6️⃣ アイヌ⟦古式舞踊|こしきぶよう⟧"
   },
   {
    "t": "h2",
@@ -419,26 +549,30 @@
    "t": "line",
    "ja": "📝 「アイヌ古式舞踊（こしきぶよう）」は、歌（うた）と手拍子（てびょうし）で踊る伝統の踊りです。",
    "romaji": "",
-   "en": "“Ainu Traditional Dance” (Koshiki Buyō) is a traditional dance performed with singing and rhythmic hand clapping."
+   "en": "“Ainu Traditional Dance” (Koshiki Buyō) is a traditional dance performed with singing and rhythmic hand clapping.",
+   "ja_r": "📝 「アイヌ⟦古式舞踊|こしきぶよう⟧」は、⟦歌|うた⟧と⟦手拍子|てびょうし⟧で⟦踊|おど⟧る⟦伝統|でんとう⟧の⟦踊|おど⟧りです。"
   },
   {
    "t": "line",
    "ja": "自然、動物、遊び、しあわせ、かなしい気持ちなど、いろいろなことを表します。",
    "romaji": "",
-   "en": "It expresses many things such as nature, animals, play, happiness, and sadness."
+   "en": "It expresses many things such as nature, animals, play, happiness, and sadness.",
+   "ja_r": "⟦自然|しぜん⟧、⟦動物|どうぶつ⟧、⟦遊|あそ⟧び、しあわせ、かなしい⟦気持|きも⟧ちなど、いろいろなことを⟦表|あらわ⟧します。"
   },
   {
    "t": "line",
    "ja": "この踊りは、2009年にユネスコの「無形文化遺産（むけいぶんかいさん）」に登録されました。",
    "romaji": "",
-   "en": "In 2009, this dance was registered as a UNESCO Intangible Cultural Heritage."
+   "en": "In 2009, this dance was registered as a UNESCO Intangible Cultural Heritage.",
+   "ja_r": "この⟦踊|おど⟧りは、2009年にユネスコの「⟦無形文化遺産|むけいぶんかいさん⟧」に⟦登録|とうろく⟧されました。"
   },
   {
    "t": "hr"
   },
   {
    "t": "h2",
-   "text": "7️⃣ 日本政府のアイヌ政策（せいさく）"
+   "text": "7️⃣ 日本政府のアイヌ政策（せいさく）",
+   "text_r": "7️⃣ ⟦日本|にっぽん⟧⟦政府|せいふ⟧のアイヌ⟦政策|せいさく⟧"
   },
   {
    "t": "p",
@@ -449,19 +583,22 @@
    "t": "line",
    "ja": "昔、日本の政府はアイヌの人たちに同化政策（どうかせいさく）をしました。",
    "romaji": "",
-   "en": "In the past, the Japanese government promoted assimilation policies toward the Ainu people."
+   "en": "In the past, the Japanese government promoted assimilation policies toward the Ainu people.",
+   "ja_r": "⟦昔|むかし⟧、⟦日本|にっぽん⟧の⟦政府|せいふ⟧はアイヌの人たちに⟦同化政策|どうかせいさく⟧をしました。"
   },
   {
    "t": "line",
    "ja": "アイヌの文化や言葉は大切にされず、長い間差別（さべつ）もありました。",
    "romaji": "",
-   "en": "As a result, Ainu culture and language were not respected, and discrimination continued for many years."
+   "en": "As a result, Ainu culture and language were not respected, and discrimination continued for many years.",
+   "ja_r": "アイヌの⟦文化|ぶんか⟧や⟦言葉|ことば⟧は⟦大切|たいせつ⟧にされず、⟦長|なが⟧い間⟦差別|さべつ⟧もありました。"
   },
   {
    "t": "line",
    "ja": "でも、今はアイヌ文化を守り、広めるための法律や支援（しえん）ができています。",
    "romaji": "",
-   "en": "Today, however, Japan is making efforts to protect and promote Ainu culture through new laws and support systems."
+   "en": "Today, however, Japan is making efforts to protect and promote Ainu culture through new laws and support systems.",
+   "ja_r": "でも、今はアイヌ⟦文化|ぶんか⟧を⟦守|まも⟧り、⟦広|ひろ⟧めるための⟦法律|ほうりつ⟧や⟦支援|しえん⟧ができています。"
   },
   {
    "t": "h3",
@@ -473,6 +610,10 @@
    "items": [
     "アイヌ施策推進法（2019年） — Ainu Policy Promotion Act (2019) → アイヌの人が文化にほこりを持って生きられる社会をつくるための法律（ほうりつ） → A law to create a society where Ainu people can live with pride in their culture.",
     "アイヌ政策推進交付金 — Ainu Policy Promotion Subsidies → アイヌ文化や観光（かんこう）、地域（ちいき）の仕事（しごと）などを応援（おうえん）するお金の制度（せいど） → Financial support for promoting Ainu culture, tourism, and local industries."
+   ],
+   "items_r": [
+    "アイヌ⟦施策|しさく⟧⟦推進法|すいしんほう⟧（2019年） — Ainu Policy Promotion Act (2019) → アイヌの人が⟦文化|ぶんか⟧にほこりを⟦持|も⟧って⟦生|い⟧きられる⟦社会|しゃかい⟧をつくるための⟦法律|ほうりつ⟧ → A law to create a society where Ainu people can live with pride in their culture.",
+    "アイヌ⟦政策|せいさく⟧⟦推進|すいしん⟧⟦交付金|こうふきん⟧ — Ainu Policy Promotion Subsidies → アイヌ⟦文化|ぶんか⟧や⟦観光|かんこう⟧、⟦地域|ちいき⟧の⟦仕事|しごと⟧などを⟦応援|おうえん⟧するお⟦金|かね⟧の⟦制度|せいど⟧ → Financial support for promoting Ainu culture, tourism, and local industries."
    ]
   },
   {
@@ -480,7 +621,8 @@
   },
   {
    "t": "h2",
-   "text": "8️⃣ ウポポイ（民族共生象徴空間）"
+   "text": "8️⃣ ウポポイ（民族共生象徴空間）",
+   "text_r": "8️⃣ ウポポイ（⟦民族|みんぞく⟧⟦共生|きょうせい⟧⟦象徴|しょうちょう⟧⟦空間|くうかん⟧）"
   },
   {
    "t": "p",
@@ -491,25 +633,29 @@
    "t": "line",
    "ja": "ウポポイは、アイヌ文化の国立（こくりつ）センターです。",
    "romaji": "",
-   "en": "Upopoy is Japan’s National Center for Ainu Culture."
+   "en": "Upopoy is Japan’s National Center for Ainu Culture.",
+   "ja_r": "ウポポイは、アイヌ⟦文化|ぶんか⟧の⟦国立|こくりつ⟧センターです。"
   },
   {
    "t": "line",
    "ja": "北海道白老町（しらおいちょう）のポロト湖（こ）のそばにあります。",
    "romaji": "",
-   "en": "It is located near Lake Poroto in Shiraoi Town, Hokkaido."
+   "en": "It is located near Lake Poroto in Shiraoi Town, Hokkaido.",
+   "ja_r": "⟦北海道|ほっかいどう⟧⟦白老町|しらおいちょう⟧のポロト⟦湖|こ⟧のそばにあります。"
   },
   {
    "t": "line",
    "ja": "2020年にオープンしました。",
    "romaji": "",
-   "en": "It opened in 2020."
+   "en": "It opened in 2020.",
+   "ja_r": "2020年にオープンしました。"
   },
   {
    "t": "line",
    "ja": "ここでは、アイヌの歴史、音楽、踊り、料理、生活などを見たり、聞いたり、体験（たいけん）したりできます。",
    "romaji": "",
-   "en": "At Upopoy, visitors can learn, experience, and enjoy Ainu history, music, dance, cuisine, and traditional lifestyle."
+   "en": "At Upopoy, visitors can learn, experience, and enjoy Ainu history, music, dance, cuisine, and traditional lifestyle.",
+   "ja_r": "ここでは、アイヌの⟦歴史|れきし⟧、⟦音楽|おんがく⟧、⟦踊|おど⟧り、⟦料理|りょうり⟧、⟦生活|せいかつ⟧などを⟦見|み⟧たり、⟦聞|き⟧いたり、⟦体験|たいけん⟧したりできます。"
   },
   {
    "t": "youtube",

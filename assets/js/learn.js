@@ -37,8 +37,21 @@
     if (!canSpeak) return;
     root.querySelectorAll(".jline .ja").forEach(function (p) {
       if (p.querySelector(".say")) return;
-      p.appendChild(speakBtn(p.textContent));
+      p.appendChild(speakBtn(sayText(p)));
     });
+  }
+
+  /* Japanese text without furigana (for reading aloud and the quiz) */
+  function sayText(p) {
+    if (p.getAttribute("data-say")) return p.getAttribute("data-say");
+    var c = p.cloneNode(true);
+    c.querySelectorAll("rt, rp, .say").forEach(function (x) { x.remove(); });
+    return c.textContent.trim();
+  }
+  function rubyHTML(p) {
+    var c = p.cloneNode(true);
+    c.querySelectorAll(".say").forEach(function (x) { x.remove(); });
+    return c.innerHTML.trim();
   }
 
   /* ---------- Lines of the lesson ---------- */
@@ -47,7 +60,7 @@
     document.querySelectorAll("article .jline").forEach(function (d) {
       var ja = d.querySelector(".ja"), en = d.querySelector(".en"), ro = d.querySelector(".romaji");
       if (ja && en && ja.textContent.trim() && en.textContent.trim())
-        out.push({ ja: ja.textContent.trim(), en: en.textContent.trim(), ro: ro ? ro.textContent.trim() : "" });
+        out.push({ ja: sayText(ja), html: rubyHTML(ja), en: en.textContent.trim(), ro: ro ? ro.textContent.trim() : "" });
     });
     return out;
   }
@@ -84,7 +97,8 @@
       var c = deck[0];
       card.classList.remove("flipped");
       front.innerHTML = ""; back.innerHTML = "";
-      front.appendChild(el("p", "fj", c.ja)); front.lang = "ja";
+      var fj = el("p", "fj"); fj.innerHTML = c.html || ""; if (!c.html) fj.textContent = c.ja;
+      front.appendChild(fj); front.lang = "ja";
       if (c.ro) back.appendChild(el("p", "fr", c.ro));
       back.appendChild(el("p", "fe", c.en));
     }
@@ -112,7 +126,7 @@
       count.textContent = T("Question " + (i + 1) + " of " + qs.length, qs.length + "問中 " + (i + 1) + "問目");
       fill.style.width = Math.round(i / qs.length * 100) + "%";
       var c = qs[i];
-      q.textContent = c.ja; if (canSpeak) q.appendChild(speakBtn(c.ja));
+      q.innerHTML = c.html || ""; if (!c.html) q.textContent = c.ja; if (canSpeak) q.appendChild(speakBtn(c.ja));
       fb.textContent = ""; fb.className = "quiz-fb"; next.hidden = true;
       var wrong = shuffle(lines.filter(function (x) { return x.en !== c.en; })).slice(0, 3);
       opts.innerHTML = "";
@@ -318,8 +332,82 @@
     try { var u = new URL(location.href); u.searchParams.delete("thanks"); history.replaceState(null, "", u.toString()); } catch (e) {}
   }
 
+  /* ---------- Furigana on/off + tap a kanji for its dictionary entry ---------- */
+  var KEY_FURI = "dn-furi", kanjiData = null, kanjiLoading = null;
+  function setFuri(on) {
+    document.documentElement.classList.toggle("furi-off", !on);
+    document.querySelectorAll('[data-act="furi"]').forEach(function (b) { b.setAttribute("aria-pressed", String(on)); b.classList.toggle("on", on); });
+    try { localStorage.setItem(KEY_FURI, on ? "1" : "0"); } catch (e) {}
+  }
+  function loadKanji() {
+    if (kanjiData) return Promise.resolve(kanjiData);
+    if (!kanjiLoading) kanjiLoading = fetch("data/kanji.json").then(function (r) { return r.json(); }).then(function (d) { kanjiData = d; return d; }).catch(function () { return {}; });
+    return kanjiLoading;
+  }
+  var pop = null;
+  function closePop() { if (pop) { pop.remove(); pop = null; } }
+  function jlptLabel(j) { return { "4": "N5", "3": "N4", "2": "N3–N2", "1": "N1" }[j] || ""; }
+  function showKanji(target) {
+    var isRuby = target.tagName === "RUBY";
+    var word = isRuby ? sayText(target) : target.textContent;
+    var reading = isRuby && target.querySelector("rt") ? target.querySelector("rt").textContent : "";
+    if (isRuby) target.classList.add("show");
+    closePop();
+    pop = el("div", "kpop"); pop.setAttribute("role", "dialog");
+    var x = el("button", "kpop-x", "×"); x.type = "button"; x.setAttribute("aria-label", T("Close", "閉じる"));
+    x.addEventListener("click", closePop);
+    var head = el("div", "kpop-head");
+    var w = el("p", "kpop-word", word); w.lang = "ja";
+    head.appendChild(w);
+    if (reading) head.appendChild(el("p", "kpop-read", reading));
+    if (canSpeak) head.appendChild(speakBtn(reading || word));
+    pop.appendChild(x); pop.appendChild(head);
+    var body = el("div", "kpop-body", T("Loading…", "読みこみ中…"));
+    pop.appendChild(body);
+    document.body.appendChild(pop);
+    var r = target.getBoundingClientRect();
+    var top = r.bottom + window.pageYOffset + 8, left = Math.max(12, Math.min(r.left + window.pageXOffset, window.pageXOffset + document.documentElement.clientWidth - 332));
+    pop.style.top = top + "px"; pop.style.left = left + "px";
+    loadKanji().then(function (d) {
+      body.innerHTML = "";
+      word.split("").filter(function (ch) { return /[\u4e00-\u9fff々]/.test(ch); }).forEach(function (ch) {
+        var e = d[ch]; if (!e) return;
+        var row = el("div", "kpop-k");
+        var big = el("span", "kpop-ch", ch); big.lang = "ja";
+        var info = el("div", "kpop-info");
+        if (e.m) info.appendChild(el("p", "kpop-mean", e.m.join(", ")));
+        if (e.on) info.appendChild(el("p", "kpop-r", T("On: ", "音読み：") + e.on.join("・")));
+        if (e.kun) info.appendChild(el("p", "kpop-r", T("Kun: ", "訓読み：") + e.kun.map(function (k) { return k.replace(/\.(.+)$/, "（$1）"); }).join("・")));
+        var meta = [e.s + T(" strokes", "画")];
+        if (e.j) meta.push("JLPT " + jlptLabel(e.j));
+        if (e.g) meta.push(T("Grade ", "学年 ") + e.g);
+        info.appendChild(el("p", "kpop-meta", meta.join(" · ")));
+        var a = el("a", "kpop-more", T("More on Jisho ↗", "Jishoで詳しく ↗"));
+        a.href = "https://jisho.org/search/" + encodeURIComponent(ch + " #kanji"); a.target = "_blank"; a.rel = "noopener";
+        info.appendChild(a);
+        row.appendChild(big); row.appendChild(info); body.appendChild(row);
+      });
+      if (!body.children.length) body.textContent = "";
+    });
+  }
+  function initKanji() {
+    var art = document.querySelector("article.culture");
+    if (!art) return;
+    var saved = "1"; try { saved = localStorage.getItem(KEY_FURI) || "1"; } catch (e) {}
+    setFuri(saved !== "0");
+    document.addEventListener("click", function (e) {
+      var b = e.target.closest('[data-act="furi"]');
+      if (b) { setFuri(document.documentElement.classList.contains("furi-off")); document.querySelectorAll("ruby.show").forEach(function (r) { r.classList.remove("show"); }); return; }
+      if (pop && pop.contains(e.target)) return;
+      var k = e.target.closest("article.culture ruby, article.culture .kj, .practice ruby, .practice .kj");
+      if (k && !e.target.closest(".say")) { e.preventDefault(); showKanji(k); return; }
+      closePop();
+    });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closePop(); });
+  }
+
   var started = false;
-  function start() { if (started) return; started = true; initLesson(); initIndex(); initPack(); initMatcha(); initThanks(); }
+  function start() { if (started) return; started = true; initLesson(); initIndex(); initPack(); initMatcha(); initThanks(); initKanji(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
   if (canSpeak) speechSynthesis.onvoiceschanged = function () {};
 })();

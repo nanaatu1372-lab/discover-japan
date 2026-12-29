@@ -18,13 +18,15 @@
    "t": "line",
    "ja": "納豆の歴史はとても古いです。",
    "romaji": "",
-   "en": "The history of natto is very old."
+   "en": "The history of natto is very old.",
+   "ja_r": "⟦納豆|なっとう⟧の⟦歴史|れきし⟧はとても⟦古|ふる⟧いです。"
   },
   {
    "t": "line",
    "ja": "平安時代、1100年代の武将、源義家が東北へ行きました。",
    "romaji": "",
-   "en": "In the Heian period, in the 1100s, the warrior Minamoto no Yoshiie went to the Tohoku region."
+   "en": "In the Heian period, in the 1100s, the warrior Minamoto no Yoshiie went to the Tohoku region.",
+   "ja_r": "⟦平安|へいあん⟧⟦時代|じだい⟧、1100年代の⟦武将|ぶしょう⟧、源義家が⟦東北|とうほく⟧へ⟦行|い⟧きました。"
   },
   {
    "t": "image",
@@ -36,7 +38,8 @@
    "t": "line",
    "ja": "そのとき、ゆでた大豆をワラで包んで運びました。",
    "romaji": "",
-   "en": "At that time, he carried boiled soybeans wrapped in straw."
+   "en": "At that time, he carried boiled soybeans wrapped in straw.",
+   "ja_r": "そのとき、ゆでた⟦大豆|だいず⟧をワラで⟦包|つつ⟧んで⟦運|はこ⟧びました。"
   },
   {
    "t": "image",
@@ -48,13 +51,15 @@
    "t": "line",
    "ja": "ある日、ゆで豆をワラに入れたままにしました。",
    "romaji": "",
-   "en": "One day, he left the boiled soybeans in the straw."
+   "en": "One day, he left the boiled soybeans in the straw.",
+   "ja_r": "ある日、ゆで⟦豆|まめ⟧をワラに⟦入|い⟧れたままにしました。"
   },
   {
    "t": "line",
    "ja": "数日後、その豆はねばねばになっていました。",
    "romaji": "",
-   "en": "A few days later, the beans had become sticky."
+   "en": "A few days later, the beans had become sticky.",
+   "ja_r": "数日後、その⟦豆|まめ⟧はねばねばになっていました。"
   },
   {
    "t": "image",
@@ -66,25 +71,29 @@
    "t": "line",
    "ja": "兵士たちはその豆を食べました。",
    "romaji": "",
-   "en": "The soldiers ate the beans."
+   "en": "The soldiers ate the beans.",
+   "ja_r": "⟦兵士|へいし⟧たちはその⟦豆|まめ⟧を⟦食|た⟧べました。"
   },
   {
    "t": "line",
    "ja": "すると、とてもおいしく、体にもよかったです。",
    "romaji": "",
-   "en": "They found it very tasty and good for their health."
+   "en": "They found it very tasty and good for their health.",
+   "ja_r": "すると、とてもおいしく、⟦体|からだ⟧にもよかったです。"
   },
   {
    "t": "line",
    "ja": "これが納豆の始まりと言われます。",
    "romaji": "",
-   "en": "This is said to be the beginning of natto."
+   "en": "This is said to be the beginning of natto.",
+   "ja_r": "これが⟦納豆|なっとう⟧の⟦始|はじ⟧まりと⟦言|い⟧われます。"
   },
   {
    "t": "line",
    "ja": "昔、「寺納豆」という食べ物がありました。",
    "romaji": "",
-   "en": "In the past, there was a food called “tera-natto”"
+   "en": "In the past, there was a food called “tera-natto”",
+   "ja_r": "⟦昔|むかし⟧、「寺納豆」という⟦食|た⟧べ⟦物|もの⟧がありました。"
   },
   {
    "t": "image",
@@ -96,7 +105,8 @@
    "t": "line",
    "ja": "寺納豆は乾燥していて、あまりねばねばしませんでした。",
    "romaji": "",
-   "en": "Temple natto was dry and not very sticky."
+   "en": "Temple natto was dry and not very sticky.",
+   "ja_r": "寺納豆は⟦乾燥|かんそう⟧していて、あまりねばねばしませんでした。"
   },
   {
    "t": "image",
@@ -108,19 +118,22 @@
    "t": "line",
    "ja": "時代とともに、今のねばねば納豆が生まれました。",
    "romaji": "",
-   "en": "Over time, the sticky natto we know today was created."
+   "en": "Over time, the sticky natto we know today was created.",
+   "ja_r": "⟦時代|じだい⟧とともに、今のねばねば⟦納豆|なっとう⟧が⟦生|う⟧まれました。"
   },
   {
    "t": "line",
    "ja": "納豆作りには「納豆菌」という菌を使います。",
    "romaji": "",
-   "en": "Making natto uses a bacteria called “natto-kin."
+   "en": "Making natto uses a bacteria called “natto-kin.",
+   "ja_r": "⟦納豆|なっとう⟧作りには「⟦納豆菌|なっとうきん⟧」という⟦菌|きん⟧を⟦使|つか⟧います。"
   },
   {
    "t": "line",
    "ja": "納豆菌はワラの中に自然にあります。",
    "romaji": "",
-   "en": "Natto bacteria exist naturally in straw."
+   "en": "Natto bacteria exist naturally in straw.",
+   "ja_r": "⟦納豆菌|なっとうきん⟧はワラの中に⟦自然|しぜん⟧にあります。"
   },
   {
    "t": "image",
@@ -132,19 +145,22 @@
    "t": "line",
    "ja": "昔の人はワラに大豆を包み、温かい場所に置きました。",
    "romaji": "",
-   "en": "People in the past wrapped soybeans in straw and placed them in a warm place."
+   "en": "People in the past wrapped soybeans in straw and placed them in a warm place.",
+   "ja_r": "⟦昔|むかし⟧の人はワラに⟦大豆|だいず⟧を⟦包|つつ⟧み、⟦温|あたた⟧かい⟦場所|ばしょ⟧に⟦置|お⟧きました。"
   },
   {
    "t": "line",
    "ja": "すると、自然に発酵が始まりました。",
    "romaji": "",
-   "en": "Then, fermentation started naturally."
+   "en": "Then, fermentation started naturally.",
+   "ja_r": "すると、⟦自然|しぜん⟧に⟦発酵|はっこう⟧が⟦始|はじ⟧まりました。"
   },
   {
    "t": "line",
    "ja": "今でも「わら納豆」は人気があります。",
    "romaji": "",
-   "en": "Even today, “straw natto” is popular."
+   "en": "Even today, “straw natto” is popular.",
+   "ja_r": "今でも「わら⟦納豆|なっとう⟧」は⟦人気|にんき⟧があります。"
   },
   {
    "t": "image",
@@ -156,13 +172,15 @@
    "t": "line",
    "ja": "納豆には体にいい成分が多いです。",
    "romaji": "",
-   "en": "Natto has many healthy nutrients."
+   "en": "Natto has many healthy nutrients.",
+   "ja_r": "⟦納豆|なっとう⟧には⟦体|からだ⟧にいい⟦成分|せいぶん⟧が⟦多|おお⟧いです。"
   },
   {
    "t": "line",
    "ja": "「ナットウキナーゼ」は血の流れをよくします。",
    "romaji": "",
-   "en": "“Nattokinase” helps improve blood flow."
+   "en": "“Nattokinase” helps improve blood flow.",
+   "ja_r": "「ナットウキナーゼ」は⟦血|ち⟧の⟦流|なが⟧れをよくします。"
   },
   {
    "t": "image",
@@ -174,31 +192,36 @@
    "t": "line",
    "ja": "納豆はタンパク質、ビタミンK、カルシウム、食物せんいも多いです。",
    "romaji": "",
-   "en": "Natto is also rich in protein, vitamin K, calcium, and dietary fiber."
+   "en": "Natto is also rich in protein, vitamin K, calcium, and dietary fiber.",
+   "ja_r": "⟦納豆|なっとう⟧はタンパク⟦質|しつ⟧、ビタミンK、カルシウム、⟦食物|しょくもつ⟧せんいも⟦多|おお⟧いです。"
   },
   {
    "t": "line",
    "ja": "毎日少し食べると健康にいいです。",
    "romaji": "",
-   "en": "Eating a little every day is good for your health."
+   "en": "Eating a little every day is good for your health.",
+   "ja_r": "⟦毎日|まいにち⟧少し⟦食|た⟧べると⟦健康|けんこう⟧にいいです。"
   },
   {
    "t": "line",
    "ja": "納豆は冷凍しても味や栄養がほとんど変わりません。",
    "romaji": "",
-   "en": "Even when frozen, natto’s taste and nutrition hardly change."
+   "en": "Even when frozen, natto’s taste and nutrition hardly change.",
+   "ja_r": "⟦納豆|なっとう⟧は⟦冷凍|れいとう⟧しても⟦味|あじ⟧や⟦栄養|えいよう⟧がほとんど⟦変|か⟧わりません。"
   },
   {
    "t": "line",
    "ja": "だから、長く保存できます。",
    "romaji": "",
-   "en": "So, it can be stored for a long time."
+   "en": "So, it can be stored for a long time.",
+   "ja_r": "だから、⟦長|なが⟧く⟦保存|ほぞん⟧できます。"
   },
   {
    "t": "line",
    "ja": "納豆は偶然から生まれた食べ物です。",
    "romaji": "",
-   "en": "Natto is a food that was born by chance."
+   "en": "Natto is a food that was born by chance.",
+   "ja_r": "⟦納豆|なっとう⟧は⟦偶然|ぐうぜん⟧から⟦生|う⟧まれた⟦食|た⟧べ⟦物|もの⟧です。"
   },
   {
    "t": "image",

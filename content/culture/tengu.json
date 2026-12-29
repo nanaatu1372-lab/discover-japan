@@ -16,43 +16,50 @@
  "blocks": [
   {
    "t": "h3",
-   "text": "天狗（てんぐ）って なに？ / What is a Tengu?"
+   "text": "天狗（てんぐ）って なに？ / What is a Tengu?",
+   "text_r": "⟦天狗|てんぐ⟧って なに？ / What is a Tengu?"
   },
   {
    "t": "line",
    "ja": "天狗は、日本の昔話に登場する不思議な生き物です。",
    "romaji": "",
-   "en": "A tengu is a mysterious creature that appears in Japanese folktales."
+   "en": "A tengu is a mysterious creature that appears in Japanese folktales.",
+   "ja_r": "⟦天狗|てんぐ⟧は、⟦日本|にっぽん⟧の⟦昔話|むかしばなし⟧に⟦登場|とうじょう⟧する⟦不思議|ふしぎ⟧な⟦生|い⟧き⟦物|もの⟧です。"
   },
   {
    "t": "line",
    "ja": "天狗は山に住んでいるといわれています。",
    "romaji": "",
-   "en": "It is said to live in the mountains."
+   "en": "It is said to live in the mountains.",
+   "ja_r": "⟦天狗|てんぐ⟧は⟦山|やま⟧に⟦住|す⟧んでいるといわれています。"
   },
   {
    "t": "line",
    "ja": "顔は赤く、鼻がとても高いのが特徴です。",
    "romaji": "",
-   "en": "Tengu have red faces and very tall noses."
+   "en": "Tengu have red faces and very tall noses.",
+   "ja_r": "⟦顔|かお⟧は⟦赤|あか⟧く、⟦鼻|はな⟧がとても⟦高|たか⟧いのが⟦特徴|とくちょう⟧です。"
   },
   {
    "t": "line",
    "ja": "大きな翼があり、空を飛ぶことができます。",
    "romaji": "",
-   "en": "They have large wings and can fly through the sky."
+   "en": "They have large wings and can fly through the sky.",
+   "ja_r": "⟦大|おお⟧きな⟦翼|つばさ⟧があり、⟦空|そら⟧を⟦飛|と⟧ぶことができます。"
   },
   {
    "t": "line",
    "ja": "時には悪いことをすることもありますが、人を助ける天狗もいます。",
    "romaji": "",
-   "en": "Sometimes they do bad things, but there are also tengu who help people."
+   "en": "Sometimes they do bad things, but there are also tengu who help people.",
+   "ja_r": "時には⟦悪|わる⟧いことをすることもありますが、人を⟦助|たす⟧ける⟦天狗|てんぐ⟧もいます。"
   },
   {
    "t": "line",
    "ja": "人間の間違いを教えるために現れることもあります。",
    "romaji": "",
-   "en": "They may appear to teach humans about their mistakes."
+   "en": "They may appear to teach humans about their mistakes.",
+   "ja_r": "⟦人間|にんげん⟧の⟦間違|まちが⟧いを⟦教|おし⟧えるために⟦現|あらわ⟧れることもあります。"
   },
   {
    "t": "image",
@@ -65,81 +72,94 @@
   },
   {
    "t": "h3",
-   "text": "2. 中国から来たことば / Words from China"
+   "text": "2. 中国から来たことば / Words from China",
+   "text_r": "2. ⟦中国|ちゅうごく⟧から⟦来|き⟧たことば / Words from China"
   },
   {
    "t": "line",
    "ja": "「天狗」ということばは、もともと中国にありました。",
    "romaji": "",
-   "en": "The word \"Tengu\" originally came from China."
+   "en": "The word \"Tengu\" originally came from China.",
+   "ja_r": "「⟦天狗|てんぐ⟧」ということばは、もともと⟦中国|ちゅうごく⟧にありました。"
   },
   {
    "t": "line",
    "ja": "中国では、天から落ちてくる星（流れ星）を「天狗」と呼びました。",
    "romaji": "",
-   "en": "In China, falling stars (meteors) were called \"Tengu.\""
+   "en": "In China, falling stars (meteors) were called \"Tengu.\"",
+   "ja_r": "⟦中国|ちゅうごく⟧では、⟦天|てん⟧から⟦落|お⟧ちてくる⟦星|ほし⟧（⟦流|なが⟧れ⟦星|ぼし⟧）を「⟦天狗|てんぐ⟧」と⟦呼|よ⟧びました。"
   },
   {
    "t": "line",
    "ja": "とても大きな音を立てて落ちるので、こわがられていました。",
    "romaji": "",
-   "en": "Because they fell with loud noise, people were afraid of them."
+   "en": "Because they fell with loud noise, people were afraid of them.",
+   "ja_r": "とても⟦大|おお⟧きな⟦音|おと⟧を⟦立|た⟧てて⟦落|お⟧ちるので、こわがられていました。"
   },
   {
    "t": "line",
    "ja": "中国の話では、「天狗」が太陽や月を食べるといわれていました。",
    "romaji": "",
-   "en": "According to Chinese stories, tengu were said to eat the sun or moon."
+   "en": "According to Chinese stories, tengu were said to eat the sun or moon.",
+   "ja_r": "⟦中国|ちゅうごく⟧の⟦話|はなし⟧では、「⟦天狗|てんぐ⟧」が⟦太陽|たいよう⟧や月を⟦食|た⟧べるといわれていました。"
   },
   {
    "t": "line",
    "ja": "だから、日食や月食のときに、「天狗が食べた」と思う人もいました。",
    "romaji": "",
-   "en": "So, during solar or lunar eclipses, some people believed a tengu had eaten the sun or moon."
+   "en": "So, during solar or lunar eclipses, some people believed a tengu had eaten the sun or moon.",
+   "ja_r": "だから、⟦日食|にっしょく⟧や⟦月食|げっしょく⟧のときに、「⟦天狗|てんぐ⟧が⟦食|た⟧べた」と⟦思|おも⟧う人もいました。"
   },
   {
    "t": "hr"
   },
   {
    "t": "h3",
-   "text": "3. 日本ではどうなった？ / What happened in Japan?"
+   "text": "3. 日本ではどうなった？ / What happened in Japan?",
+   "text_r": "3. ⟦日本|にっぽん⟧ではどうなった？ / What happened in Japan?"
   },
   {
    "t": "line",
    "ja": "日本で初めて「天狗」が出てくる本は、『日本書紀』という昔の本です。",
    "romaji": "",
-   "en": "The first Japanese book to mention \"Tengu\" is an old text called the Nihon Shoki."
+   "en": "The first Japanese book to mention \"Tengu\" is an old text called the Nihon Shoki.",
+   "ja_r": "⟦日本|にっぽん⟧で⟦初|はじ⟧めて「⟦天狗|てんぐ⟧」が⟦出|で⟧てくる本は、『⟦日本書紀|にほんしょき⟧』という⟦昔|むかし⟧の本です。"
   },
   {
    "t": "line",
    "ja": "その中で、空に大きな星が現れて、「これは天狗だ」という説があります。",
    "romaji": "",
-   "en": "In it, a large star appears in the sky and is called a \"Tengu.\""
+   "en": "In it, a large star appears in the sky and is called a \"Tengu.\"",
+   "ja_r": "その中で、⟦空|そら⟧に⟦大|おお⟧きな⟦星|ほし⟧が⟦現|あらわ⟧れて、「これは⟦天狗|てんぐ⟧だ」という⟦説|せつ⟧があります。"
   },
   {
    "t": "line",
    "ja": "でも、そのころの天狗は、いまのような姿ではありませんでした。",
    "romaji": "",
-   "en": "However, tengu at that time didn’t look like how we imagine them today."
+   "en": "However, tengu at that time didn’t look like how we imagine them today.",
+   "ja_r": "でも、そのころの⟦天狗|てんぐ⟧は、いまのような⟦姿|すがた⟧ではありませんでした。"
   },
   {
    "t": "line",
    "ja": "そのあと、平安時代や鎌倉時代になると、山にいる妖怪として天狗が登場するようになりました。",
    "romaji": "",
-   "en": "Later, in the Heian and Kamakura periods, tengu began to appear as mountain-dwelling yokai (spirits)."
+   "en": "Later, in the Heian and Kamakura periods, tengu began to appear as mountain-dwelling yokai (spirits).",
+   "ja_r": "そのあと、⟦平安|へいあん⟧⟦時代|じだい⟧や⟦鎌倉|かまくら⟧⟦時代|じだい⟧になると、⟦山|やま⟧にいる⟦妖怪|ようかい⟧として⟦天狗|てんぐ⟧が⟦登場|とうじょう⟧するようになりました。"
   },
   {
    "t": "hr"
   },
   {
    "t": "h3",
-   "text": "4. 天狗のすがた / What does a Tengu look like?"
+   "text": "4. 天狗のすがた / What does a Tengu look like?",
+   "text_r": "4. ⟦天狗|てんぐ⟧のすがた / What does a Tengu look like?"
   },
   {
    "t": "line",
    "ja": "いま私たちがよく知っている天狗の姿は、次のようなものです：",
    "romaji": "",
-   "en": "The tengu we know today usually look like this:"
+   "en": "The tengu we know today usually look like this:",
+   "ja_r": "いま⟦私|わたし⟧たちがよく⟦知|し⟧っている⟦天狗|てんぐ⟧の⟦姿|すがた⟧は、⟦次|つぎ⟧のようなものです："
   },
   {
    "t": "list",
@@ -151,6 +171,14 @@
     "一本歯の高下駄（高いげた）を履いている\nWearing tall, one-toothed wooden clogs",
     "うちわ（羽うちわ）を持っている\nHolding a feather fan",
     "空を自由に飛ぶことができる\nAble to fly freely through the sky"
+   ],
+   "items_r": [
+    "⟦赤|あか⟧い⟦顔|かお⟧\nA red face",
+    "とても⟦高|たか⟧い⟦鼻|はな⟧\nA very long nose",
+    "⟦山伏|やまぶし⟧という⟦修行者|しゅぎょうじゃ⟧の⟦服|ふく⟧を⟦着|き⟧ている\nWearing the robes of a mountain ascetic (yamabushi)",
+    "一本歯の⟦高下駄|たかげた⟧（⟦高|たか⟧いげた）を⟦履|は⟧いている\nWearing tall, one-toothed wooden clogs",
+    "うちわ（⟦羽|は⟧うちわ）を⟦持|も⟧っている\nHolding a feather fan",
+    "⟦空|そら⟧を⟦自由|じゆう⟧に⟦飛|と⟧ぶことができる\nAble to fly freely through the sky"
    ]
   },
   {
@@ -164,37 +192,43 @@
   },
   {
    "t": "h3",
-   "text": "5. 天狗のいろいろなかたち / Different Types of Tengu"
+   "text": "5. 天狗のいろいろなかたち / Different Types of Tengu",
+   "text_r": "5. ⟦天狗|てんぐ⟧のいろいろなかたち / Different Types of Tengu"
   },
   {
    "t": "line",
    "ja": "天狗にはいろいろな種類があります。",
    "romaji": "",
-   "en": "There are various types of tengu."
+   "en": "There are various types of tengu.",
+   "ja_r": "⟦天狗|てんぐ⟧にはいろいろな⟦種類|しゅるい⟧があります。"
   },
   {
    "t": "line",
    "ja": "鼻が高い「鼻高天狗（はなたかてんぐ）」",
    "romaji": "",
-   "en": "The long-nosed tengu, called \"Hanataka Tengu\""
+   "en": "The long-nosed tengu, called \"Hanataka Tengu\"",
+   "ja_r": "⟦鼻|はな⟧が⟦高|たか⟧い「⟦鼻高天狗|はなたかてんぐ⟧」"
   },
   {
    "t": "line",
    "ja": "この天狗は、赤い顔と長い鼻が特徴です。",
    "romaji": "",
-   "en": "This tengu is known for its red face and long nose."
+   "en": "This tengu is known for its red face and long nose.",
+   "ja_r": "この⟦天狗|てんぐ⟧は、⟦赤|あか⟧い⟦顔|かお⟧と⟦長|なが⟧い⟦鼻|はな⟧が⟦特徴|とくちょう⟧です。"
   },
   {
    "t": "line",
    "ja": "山の神のように思われたり、修行者として尊敬されたりします。",
    "romaji": "",
-   "en": "It is sometimes seen as a mountain god or respected as a spiritual hermit."
+   "en": "It is sometimes seen as a mountain god or respected as a spiritual hermit.",
+   "ja_r": "⟦山|やま⟧の⟦神|かみ⟧のように⟦思|おも⟧われたり、⟦修行者|しゅぎょうじゃ⟧として⟦尊敬|そんけい⟧されたりします。"
   },
   {
    "t": "line",
    "ja": "このように、天狗にはいろいろな姿や意味があり、時代や地域によって違います。",
    "romaji": "",
-   "en": "As you can see, tengu have many forms and meanings, which vary by time and region."
+   "en": "As you can see, tengu have many forms and meanings, which vary by time and region.",
+   "ja_r": "このように、⟦天狗|てんぐ⟧にはいろいろな⟦姿|すがた⟧や⟦意味|いみ⟧があり、⟦時代|じだい⟧や⟦地域|ちいき⟧によって⟦違|ちが⟧います。"
   },
   {
    "t": "image",
@@ -207,19 +241,24 @@
    "ordered": false,
    "items": [
     "くちばしがあって、鳥のような姿をしている「烏天狗（からすてんぐ）」\nThe \"Karasu Tengu\" has a beak and looks like a bird."
+   ],
+   "items_r": [
+    "くちばしがあって、⟦鳥|とり⟧のような⟦姿|すがた⟧をしている「⟦烏天狗|からすてんぐ⟧」\nThe \"Karasu Tengu\" has a beak and looks like a bird."
    ]
   },
   {
    "t": "line",
    "ja": "この天狗は、カラスのような黒い羽をもち、鋭い目とくちばしが特徴です。",
    "romaji": "",
-   "en": "This tengu has black feathers like a crow, with sharp eyes and a beak."
+   "en": "This tengu has black feathers like a crow, with sharp eyes and a beak.",
+   "ja_r": "この⟦天狗|てんぐ⟧は、カラスのような⟦黒|くろ⟧い⟦羽|はね⟧をもち、⟦鋭|するど⟧い目とくちばしが⟦特徴|とくちょう⟧です。"
   },
   {
    "t": "line",
    "ja": "鼻高天狗よりも古い形とされ、より動物的で野性的な印象があります。",
    "romaji": "",
-   "en": "It is considered an older form than the long-nosed tengu, with a more animalistic and wild image."
+   "en": "It is considered an older form than the long-nosed tengu, with a more animalistic and wild image.",
+   "ja_r": "⟦鼻高|はなたか⟧⟦天狗|てんぐ⟧よりも⟦古|ふる⟧い⟦形|かたち⟧とされ、より⟦動物的|どうぶつてき⟧で野性的な⟦印象|いんしょう⟧があります。"
   },
   {
    "t": "image",
@@ -232,19 +271,24 @@
    "ordered": false,
    "items": [
     "女の天狗「女天狗（にょてんぐ）」もいるといわれています。\nThere are also said to be female tengu, called \"Nyo-Tengu.\""
+   ],
+   "items_r": [
+    "⟦女|おんな⟧の⟦天狗|てんぐ⟧「⟦女天狗|にょてんぐ⟧」もいるといわれています。\nThere are also said to be female tengu, called \"Nyo-Tengu.\""
    ]
   },
   {
    "t": "line",
    "ja": "女天狗は、姿は人間の女性に近く、美しい顔立ちをしていることが多いです。",
    "romaji": "",
-   "en": "Female tengu often look more like human women and are said to have beautiful features."
+   "en": "Female tengu often look more like human women and are said to have beautiful features.",
+   "ja_r": "女天狗は、⟦姿|すがた⟧は⟦人間|にんげん⟧の⟦女性|じょせい⟧に⟦近|ちか⟧く、⟦美|うつく⟧しい⟦顔立|かおだ⟧ちをしていることが⟦多|おお⟧いです。"
   },
   {
    "t": "line",
    "ja": "ときには人間の前に現れて、知恵を授けたり、試練を与えたりすることもあります。",
    "romaji": "",
-   "en": "Sometimes they appear to humans to give wisdom or present challenges."
+   "en": "Sometimes they appear to humans to give wisdom or present challenges.",
+   "ja_r": "ときには⟦人間|にんげん⟧の前に⟦現|あらわ⟧れて、⟦知恵|ちえ⟧を⟦授|さず⟧けたり、⟦試練|しれん⟧を⟦与|あた⟧えたりすることもあります。"
   },
   {
    "t": "image",
@@ -257,37 +301,43 @@
   },
   {
    "t": "h3",
-   "text": "6. 天狗と山 / Tengu and the Mountains"
+   "text": "6. 天狗と山 / Tengu and the Mountains",
+   "text_r": "6. ⟦天狗|てんぐ⟧と⟦山|やま⟧ / Tengu and the Mountains"
   },
   {
    "t": "line",
    "ja": "日本では、山には神さまがいると信じられていました。",
    "romaji": "",
-   "en": "In Japan, people believed that gods lived in the mountains."
+   "en": "In Japan, people believed that gods lived in the mountains.",
+   "ja_r": "⟦日本|にっぽん⟧では、⟦山|やま⟧には⟦神|かみ⟧さまがいると⟦信|しん⟧じられていました。"
   },
   {
    "t": "line",
    "ja": "山に住んでいる天狗も、山の神さまのように恐れられていました。",
    "romaji": "",
-   "en": "Tengu who lived in the mountains were also feared like mountain gods."
+   "en": "Tengu who lived in the mountains were also feared like mountain gods.",
+   "ja_r": "⟦山|やま⟧に⟦住|す⟧んでいる⟦天狗|てんぐ⟧も、⟦山|やま⟧の⟦神|かみ⟧さまのように⟦恐|おそ⟧れられていました。"
   },
   {
    "t": "line",
    "ja": "ある山では、「天狗の松」といわれる長野県の大きな木があって、",
    "romaji": "",
-   "en": "In one mountain in Nagano Prefecture, there was a large tree called “Tengu no Matsu” (Tengu’s Pine Tree),"
+   "en": "In one mountain in Nagano Prefecture, there was a large tree called “Tengu no Matsu” (Tengu’s Pine Tree),",
+   "ja_r": "ある⟦山|やま⟧では、「⟦天狗|てんぐ⟧の⟦松|まつ⟧」といわれる⟦長野県|ながのけん⟧の⟦大|おお⟧きな⟦木|き⟧があって、"
   },
   {
    "t": "line",
    "ja": "天狗が住んでいると信じられていました。",
    "romaji": "",
-   "en": "and it was believed that a tengu lived there."
+   "en": "and it was believed that a tengu lived there.",
+   "ja_r": "⟦天狗|てんぐ⟧が⟦住|す⟧んでいると⟦信|しん⟧じられていました。"
   },
   {
    "t": "line",
    "ja": "天狗は山の精霊や守り神として、今でも多くの場所で語り継がれています。",
    "romaji": "",
-   "en": "Tengu are still told of as mountain spirits or guardian gods in many places today."
+   "en": "Tengu are still told of as mountain spirits or guardian gods in many places today.",
+   "ja_r": "⟦天狗|てんぐ⟧は⟦山|やま⟧の⟦精霊|せいれい⟧や⟦守|まも⟧り⟦神|がみ⟧として、今でも⟦多|おお⟧くの⟦場所|ばしょ⟧で⟦語|かた⟧り⟦継|つ⟧がれています。"
   },
   {
    "t": "image",
@@ -300,7 +350,8 @@
   },
   {
    "t": "h3",
-   "text": "7. 天狗のはなし / Stories About Tengu"
+   "text": "7. 天狗のはなし / Stories About Tengu",
+   "text_r": "7. ⟦天狗|てんぐ⟧のはなし / Stories About Tengu"
   },
   {
    "t": "list",
@@ -309,6 +360,11 @@
     "山で音がしたら、「天狗が通った」といわれる\nIf a sound is heard in the mountains, people say, “A tengu passed by.”",
     "火の玉が飛んでいたら、「天狗の火」といわれる\nIf a fireball is seen flying, it’s called “Tengu’s fire.”",
     "子どもが悪いことをすると、「天狗がさらっていくよ」といわれる\nWhen children misbehave, they are warned, “The tengu will take you away.”"
+   ],
+   "items_r": [
+    "⟦山|やま⟧で⟦音|おと⟧がしたら、「⟦天狗|てんぐ⟧が⟦通|とお⟧った」といわれる\nIf a sound is heard in the mountains, people say, “A tengu passed by.”",
+    "⟦火|ひ⟧の⟦玉|たま⟧が⟦飛|と⟧んでいたら、「⟦天狗|てんぐ⟧の⟦火|ひ⟧」といわれる\nIf a fireball is seen flying, it’s called “Tengu’s fire.”",
+    "⟦子|こ⟧どもが⟦悪|わる⟧いことをすると、「⟦天狗|てんぐ⟧がさらっていくよ」といわれる\nWhen children misbehave, they are warned, “The tengu will take you away.”"
    ]
   },
   {
@@ -318,7 +374,8 @@
    "t": "line",
    "ja": "天狗の話は、人間がよりよく生きるための気持ちや教訓を伝えるものでもあります。",
    "romaji": "",
-   "en": "Stories of tengu also teach feelings and lessons to help people live better lives."
+   "en": "Stories of tengu also teach feelings and lessons to help people live better lives.",
+   "ja_r": "⟦天狗|てんぐ⟧の⟦話|はなし⟧は、⟦人間|にんげん⟧がよりよく⟦生|い⟧きるための⟦気持|きも⟧ちや⟦教訓|きょうくん⟧を⟦伝|つた⟧えるものでもあります。"
   },
   {
    "t": "hr"
@@ -331,19 +388,22 @@
    "t": "line",
    "ja": "「天狗になる」ということばは、いまでは「自慢ばかりする人」という意味でも使われます。",
    "romaji": "",
-   "en": "The phrase “to become a tengu” is now used to describe someone who brags too much."
+   "en": "The phrase “to become a tengu” is now used to describe someone who brags too much.",
+   "ja_r": "「⟦天狗|てんぐ⟧になる」ということばは、いまでは「⟦自慢|じまん⟧ばかりする人」という⟦意味|いみ⟧でも⟦使|つか⟧われます。"
   },
   {
    "t": "line",
    "ja": "天狗の高い鼻は、「うぬぼれ（自慢しすぎ）」の象徴といわれています。",
    "romaji": "",
-   "en": "A tengu’s long nose is said to be a symbol of arrogance or conceit."
+   "en": "A tengu’s long nose is said to be a symbol of arrogance or conceit.",
+   "ja_r": "⟦天狗|てんぐ⟧の⟦高|たか⟧い⟦鼻|はな⟧は、「うぬぼれ（⟦自慢|じまん⟧しすぎ）」の⟦象徴|しょうちょう⟧といわれています。"
   },
   {
    "t": "line",
    "ja": "このように、天狗は昔話だけでなく、日常の言葉にも影響を与えています。",
    "romaji": "",
-   "en": "In this way, tengu influence not only folktales but also everyday language."
+   "en": "In this way, tengu influence not only folktales but also everyday language.",
+   "ja_r": "このように、⟦天狗|てんぐ⟧は⟦昔話|むかしばなし⟧だけでなく、⟦日常|にちじょう⟧の⟦言葉|ことば⟧にも⟦影響|えいきょう⟧を⟦与|あた⟧えています。"
   }
  ]
 }

@@ -111,6 +111,86 @@
      "むかしからつづいているスタイル",
      "traditional"
     ]
+   ],
+   "rows_r": [
+    [
+     "⟦漢字|かんじ⟧",
+     "よみかた",
+     "⟦意味|いみ⟧（やさしい⟦日本語|にほんご⟧）",
+     "英語訳"
+    ],
+    [
+     "⟦結婚式|けっこんしき⟧",
+     "けっこんしき",
+     "けっこんのおいわいのぎしき",
+     "wedding ceremony"
+    ],
+    [
+     "⟦披露宴|ひろうえん⟧",
+     "ひろうえん",
+     "けっこんのあとにひらくパーティー",
+     "wedding reception"
+    ],
+    [
+     "⟦神前|しんぜん⟧⟦結婚式|けっこんしき⟧",
+     "しんぜんけっこんしき",
+     "かみさまのまえでするけっこんしき",
+     "Shinto wedding ceremony"
+    ],
+    [
+     "⟦夫婦|ふうふ⟧",
+     "ふうふ",
+     "おっととつま",
+     "married couple"
+    ],
+    [
+     "⟦鏡開|かがみびら⟧き",
+     "かがみびらき",
+     "さけのたるをあけるしゅんかん",
+     "sake barrel opening ceremony"
+    ],
+    [
+     "⟦料理|りょうり⟧",
+     "りょうり",
+     "たべものをつくること、たべもの",
+     "food / cuisine"
+    ],
+    [
+     "⟦酒|さけ⟧",
+     "さけ",
+     "にほんのでんとうてきなおさけ（アルコール）",
+     "Japanese rice wine (sake)"
+    ],
+    [
+     "⟦神社|じんじゃ⟧",
+     "じんじゃ",
+     "しんとうのいれいをまつるばしょ",
+     "Shinto shrine"
+    ],
+    [
+     "⟦花嫁|はなよめ⟧",
+     "はなよめ",
+     "けっこんするおんなのひと",
+     "bride"
+    ],
+    [
+     "⟦緊張|きんちょう⟧",
+     "きんちょう",
+     "ドキドキして、しんけんになること",
+     "nervousness"
+    ],
+    [
+     "⟦準備|じゅんび⟧",
+     "じゅんび",
+     "なにかのまえによういすること",
+     "preparation"
+    ],
+    [
+     "⟦伝統的|でんとうてき⟧",
+     "でんとうてき",
+     "むかしからつづいているスタイル",
+     "traditional"
+    ]
    ]
   },
   {
@@ -124,7 +204,8 @@
   {
    "t": "p",
    "text": "➡ 決まりや予定、習慣を言うとき",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "➡ ⟦決|き⟧まりや⟦予定|よてい⟧、⟦習慣|しゅうかん⟧を⟦言|い⟧うとき"
   },
   {
    "t": "p",
@@ -134,19 +215,22 @@
   {
    "t": "p",
    "text": "📘 例文 / Examples:",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "📘 ⟦例文|れいぶん⟧ / Examples:"
   },
   {
    "t": "line",
    "ja": "日本の結婚式では、神社でおこなうことになっています。",
    "romaji": "",
-   "en": "In Japanese weddings, it is customary to be held at a shrine."
+   "en": "In Japanese weddings, it is customary to be held at a shrine.",
+   "ja_r": "⟦日本|にっぽん⟧の⟦結婚式|けっこんしき⟧では、⟦神社|じんじゃ⟧でおこなうことになっています。"
   },
   {
    "t": "line",
    "ja": "披露宴ではスピーチをすることになっています。",
    "romaji": "",
-   "en": "At the reception, it is customary to give a speech."
+   "en": "At the reception, it is customary to give a speech.",
+   "ja_r": "⟦披露宴|ひろうえん⟧ではスピーチをすることになっています。"
   },
   {
    "t": "hr"
@@ -158,7 +242,8 @@
   {
    "t": "p",
    "text": "➡ 目的・願い・アドバイス",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "➡ ⟦目的|もくてき⟧・⟦願|ねが⟧い・アドバイス"
   },
   {
    "t": "p",
@@ -168,19 +253,22 @@
   {
    "t": "p",
    "text": "📘 例文 / Examples:",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "📘 ⟦例文|れいぶん⟧ / Examples:"
   },
   {
    "t": "line",
    "ja": "ゲストに喜んでもらえるように、たくさん準備をしました。",
    "romaji": "",
-   "en": "We prepared a lot so that the guests would be pleased."
+   "en": "We prepared a lot so that the guests would be pleased.",
+   "ja_r": "ゲストに⟦喜|よろこ⟧んでもらえるように、たくさん⟦準備|じゅんび⟧をしました。"
   },
   {
    "t": "line",
    "ja": "緊張しないように、深呼吸をしました。",
    "romaji": "",
-   "en": "I took a deep breath so I wouldn't be nervous."
+   "en": "I took a deep breath so I wouldn't be nervous.",
+   "ja_r": "⟦緊張|きんちょう⟧しないように、⟦深呼吸|しんこきゅう⟧をしました。"
   },
   {
    "t": "hr"
@@ -192,7 +280,8 @@
   {
    "t": "p",
    "text": "➡ 逆接「〜でも」",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "➡ ⟦逆接|ぎゃくせつ⟧「〜でも」"
   },
   {
    "t": "p",
@@ -202,19 +291,22 @@
   {
    "t": "p",
    "text": "📘 例文 / Examples:",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "📘 ⟦例文|れいぶん⟧ / Examples:"
   },
   {
    "t": "line",
    "ja": "雨が降っても、神前式は行われます。",
    "romaji": "",
-   "en": "Even if it rains, the shrine ceremony will still be held."
+   "en": "Even if it rains, the shrine ceremony will still be held.",
+   "ja_r": "⟦雨|あめ⟧が⟦降|ふ⟧っても、神前式は⟦行|おこな⟧われます。"
   },
   {
    "t": "line",
    "ja": "お金がかかっても、すてきな思い出にしたいです。",
    "romaji": "",
-   "en": "Even if it costs money, I want it to be a wonderful memory."
+   "en": "Even if it costs money, I want it to be a wonderful memory.",
+   "ja_r": "お⟦金|かね⟧がかかっても、すてきな⟦思|おも⟧い⟦出|で⟧にしたいです。"
   },
   {
    "t": "hr"
@@ -226,7 +318,8 @@
   {
    "t": "p",
    "text": "➡ 推量・伝聞（聞いたこと）",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "➡ ⟦推量|すいりょう⟧・⟦伝聞|でんぶん⟧（⟦聞|き⟧いたこと）"
   },
   {
    "t": "p",
@@ -236,19 +329,22 @@
   {
    "t": "p",
    "text": "📘 例文 / Examples:",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "📘 ⟦例文|れいぶん⟧ / Examples:"
   },
   {
    "t": "line",
    "ja": "日本では、披露宴で鏡開きをするらしいです。",
    "romaji": "",
-   "en": "I heard that in Japan, they do \"kagami-biraki\" at wedding receptions."
+   "en": "I heard that in Japan, they do \"kagami-biraki\" at wedding receptions.",
+   "ja_r": "⟦日本|にっぽん⟧では、⟦披露宴|ひろうえん⟧で⟦鏡開|かがみびら⟧きをするらしいです。"
   },
   {
    "t": "line",
    "ja": "この神社は人気があるらしいですね。",
    "romaji": "",
-   "en": "It seems that this shrine is popular."
+   "en": "It seems that this shrine is popular.",
+   "ja_r": "この⟦神社|じんじゃ⟧は⟦人気|にんき⟧があるらしいですね。"
   },
   {
    "t": "hr"
@@ -260,7 +356,8 @@
   {
    "t": "p",
    "text": "➡ 経験・ときどきの出来事",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "➡ ⟦経験|けいけん⟧・ときどきの⟦出来事|できごと⟧"
   },
   {
    "t": "p",
@@ -270,19 +367,22 @@
   {
    "t": "p",
    "text": "📘 例文 / Examples:",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "📘 ⟦例文|れいぶん⟧ / Examples:"
   },
   {
    "t": "line",
    "ja": "わたしは外国の結婚式に行ったことがあります。",
    "romaji": "",
-   "en": "I have been to a wedding in a foreign country."
+   "en": "I have been to a wedding in a foreign country.",
+   "ja_r": "わたしは⟦外国|がいこく⟧の⟦結婚式|けっこんしき⟧に⟦行|い⟧ったことがあります。"
   },
   {
    "t": "line",
    "ja": "和服を着ることがありますか？",
    "romaji": "",
-   "en": "Do you sometimes wear traditional Japanese clothing?"
+   "en": "Do you sometimes wear traditional Japanese clothing?",
+   "ja_r": "⟦和服|わふく⟧を⟦着|き⟧ることがありますか？"
   },
   {
    "t": "hr"
@@ -294,7 +394,8 @@
   {
    "t": "p",
    "text": "➡ 直後の出来事",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "➡ ⟦直後|ちょくご⟧の⟦出来事|できごと⟧"
   },
   {
    "t": "p",
@@ -304,19 +405,22 @@
   {
    "t": "p",
    "text": "📘 例文 / Examples:",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "📘 ⟦例文|れいぶん⟧ / Examples:"
   },
   {
    "t": "line",
    "ja": "式が終わったばかりで、まだ少し緊張しています。",
    "romaji": "",
-   "en": "The ceremony just ended, and I’m still a bit nervous."
+   "en": "The ceremony just ended, and I’m still a bit nervous.",
+   "ja_r": "⟦式|しき⟧が⟦終|お⟧わったばかりで、まだ⟦少|すこ⟧し⟦緊張|きんちょう⟧しています。"
   },
   {
    "t": "line",
    "ja": "今、披露宴が始まったばかりです。",
    "romaji": "",
-   "en": "The reception has just started."
+   "en": "The reception has just started.",
+   "ja_r": "今、⟦披露宴|ひろうえん⟧が⟦始|はじ⟧まったばかりです。"
   },
   {
    "t": "hr"
@@ -328,7 +432,8 @@
   {
    "t": "p",
    "text": "➡ 比喩・見た目・様子",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "➡ ⟦比喩|ひゆ⟧・⟦見|み⟧た⟦目|め⟧・⟦様子|ようす⟧"
   },
   {
    "t": "p",
@@ -338,19 +443,22 @@
   {
    "t": "p",
    "text": "📘 例文 / Examples:",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "📘 ⟦例文|れいぶん⟧ / Examples:"
   },
   {
    "t": "line",
    "ja": "花嫁はお姫さまのようでした。",
    "romaji": "",
-   "en": "The bride looked like a princess."
+   "en": "The bride looked like a princess.",
+   "ja_r": "⟦花嫁|はなよめ⟧はお⟦姫|ひめ⟧さまのようでした。"
   },
   {
    "t": "line",
    "ja": "今日は夢のような一日でした。",
    "romaji": "",
-   "en": "Today was like a dream."
+   "en": "Today was like a dream.",
+   "ja_r": "⟦今日|きょう⟧は⟦夢|ゆめ⟧のような一日でした。"
   },
   {
    "t": "hr"
@@ -362,7 +470,8 @@
   {
    "t": "p",
    "text": "➡ 完了・後悔・強調",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "➡ ⟦完了|かんりょう⟧・⟦後悔|こうかい⟧・⟦強調|きょうちょう⟧"
   },
   {
    "t": "p",
@@ -372,28 +481,33 @@
   {
    "t": "p",
    "text": "📘 例文 / Examples:",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "📘 ⟦例文|れいぶん⟧ / Examples:"
   },
   {
    "t": "line",
    "ja": "緊張して、スピーチを忘れてしまいました。",
    "romaji": "",
-   "en": "I was nervous and ended up forgetting my speech."
+   "en": "I was nervous and ended up forgetting my speech.",
+   "ja_r": "⟦緊張|きんちょう⟧して、スピーチを⟦忘|わす⟧れてしまいました。"
   },
   {
    "t": "line",
    "ja": "たくさん食べてしまいました。",
    "romaji": "",
-   "en": "I ate a lot (more than I should have)."
+   "en": "I ate a lot (more than I should have).",
+   "ja_r": "たくさん⟦食|た⟧べてしまいました。"
   },
   {
    "t": "h2",
-   "text": "✍️【問題１：漢字の読み方】"
+   "text": "✍️【問題１：漢字の読み方】",
+   "text_r": "✍️【⟦問題|もんだい⟧１：⟦漢字|かんじ⟧の⟦読|よ⟧み⟦方|かた⟧】"
   },
   {
    "t": "p",
    "text": "カッコの中の漢字の読み方をひらがなで書きましょう。",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "カッコの中の⟦漢字|かんじ⟧の⟦読|よ⟧み⟦方|かた⟧をひらがなで⟦書|か⟧きましょう。"
   },
   {
    "t": "list",
@@ -403,6 +517,12 @@
     "披露宴では（夫婦）のはじまりをいわいました。 → ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿",
     "おいしい（料理）とおさけが出ました。 → ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿",
     "（結婚式）では、（伝統的）な服を着ます。 → ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿"
+   ],
+   "items_r": [
+    "（⟦結婚式|けっこんしき⟧）は⟦神社|じんじゃ⟧でおこなわれました。 → ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿",
+    "⟦披露宴|ひろうえん⟧では（⟦夫婦|ふうふ⟧）のはじまりをいわいました。 → ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿",
+    "おいしい（⟦料理|りょうり⟧）とおさけが⟦出|で⟧ました。 → ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿",
+    "（⟦結婚式|けっこんしき⟧）では、（⟦伝統的|でんとうてき⟧）な⟦服|ふく⟧を⟦着|き⟧ます。 → ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿"
    ]
   },
   {
@@ -410,12 +530,14 @@
   },
   {
    "t": "h2",
-   "text": "📚【問題２：語彙の意味】"
+   "text": "📚【問題２：語彙の意味】",
+   "text_r": "📚【⟦問題|もんだい⟧２：⟦語彙|ごい⟧の⟦意味|いみ⟧】"
   },
   {
    "t": "p",
    "text": "下のことばの意味に合うものを選びましょう。",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "下のことばの⟦意味|いみ⟧に⟦合|あ⟧うものを⟦選|えら⟧びましょう。"
   },
   {
    "t": "list",
@@ -424,6 +546,11 @@
     "「披露宴」にいちばん近い意味はどれですか。　A. けっこんをしないこと　B. けっこんのパーティー　C. けっこんのじゅんび",
     "「かがみびらき」のときに何をしますか？　A. 花を買います　B. 料理を食べます　C. 酒だるのふたを開けます",
     "「夫婦」とは何ですか？　A. おっととつまのこと　B. 兄弟のこと　C. しごとの仲間"
+   ],
+   "items_r": [
+    "「⟦披露宴|ひろうえん⟧」にいちばん⟦近|ちか⟧い⟦意味|いみ⟧はどれですか。　A. けっこんをしないこと　B. けっこんのパーティー　C. けっこんのじゅんび",
+    "「かがみびらき」のときに何をしますか？　A. ⟦花|はな⟧を⟦買|か⟧います　B. ⟦料理|りょうり⟧を⟦食|た⟧べます　C. ⟦酒|さか⟧だるのふたを⟦開|あ⟧けます",
+    "「⟦夫婦|ふうふ⟧」とは何ですか？　A. おっととつまのこと　B. ⟦兄弟|きょうだい⟧のこと　C. しごとの⟦仲間|なかま⟧"
    ]
   },
   {
@@ -431,12 +558,14 @@
   },
   {
    "t": "h2",
-   "text": "🧠【問題３：文法】"
+   "text": "🧠【問題３：文法】",
+   "text_r": "🧠【⟦問題|もんだい⟧３：⟦文法|ぶんぽう⟧】"
   },
   {
    "t": "p",
    "text": "下の文の（　）に入る最もよいものを A～Cから１つえらびましょう。",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "下の⟦文|ぶん⟧の（　）に⟦入|はい⟧る⟦最|もっと⟧もよいものを A～Cから１つえらびましょう。"
   },
   {
    "t": "list",
@@ -446,6 +575,12 @@
     "緊張しない（　　）、ゆっくり深呼吸をしてください。　A. ように　B. ことに　C. らしい",
     "わたしは日本の披露宴に行った（　　）があります。　A. そう　B. よう　C. こと",
     "花嫁はおひめさまの（　　　　）でした。　A. ため　B. よう　C. ばかり"
+   ],
+   "items_r": [
+    "⟦雨|あめ⟧がふっても、⟦結婚式|けっこんしき⟧は（　　　）ことになっています。　A. おこなう　B. おこなった　C. おこなわれる",
+    "⟦緊張|きんちょう⟧しない（　　）、ゆっくり⟦深呼吸|しんこきゅう⟧をしてください。　A. ように　B. ことに　C. らしい",
+    "わたしは⟦日本|にっぽん⟧の⟦披露宴|ひろうえん⟧に⟦行|い⟧った（　　）があります。　A. そう　B. よう　C. こと",
+    "⟦花嫁|はなよめ⟧はおひめさまの（　　　　）でした。　A. ため　B. よう　C. ばかり"
    ]
   }
  ]

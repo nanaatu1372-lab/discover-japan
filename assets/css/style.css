@@ -811,3 +811,31 @@ html.intro-done::before, html.intro-done::after { content: none; display: none; 
   .thanks { background: rgba(255,255,255,.94); }
 }
 @media print { .thanks { display: none !important; } }
+
+/* Furigana above kanji, and the kanji pop-up */
+article.culture ruby { ruby-position: over; cursor: pointer; }
+article.culture rt { font-size: 0.5em; font-weight: 400; color: #555; letter-spacing: 0; user-select: none; }
+article.culture p, article.culture li, article.culture td, .jline .ja { line-height: 2.15; }
+article.culture .kj { cursor: pointer; }
+article.culture ruby:hover, article.culture .kj:hover { background: #f6e6ea; border-radius: 3px; }
+html.furi-off article.culture rt, html.furi-off .practice rt { visibility: hidden; }
+html.furi-off article.culture ruby.show rt { visibility: visible; color: #bc002d; }
+.tool .sw { display: inline-block; width: 26px; height: 15px; border-radius: 99px; background: #ccc; position: relative; vertical-align: -2px; transition: background .2s; }
+.tool .sw::after { content: ""; position: absolute; top: 2px; left: 2px; width: 11px; height: 11px; border-radius: 50%; background: #fff; transition: transform .2s; }
+.tool[aria-pressed="true"] .sw { background: #bc002d; }
+.tool[aria-pressed="true"] .sw::after { transform: translateX(11px); }
+.lesson-tools .tool[data-act="furi"].on { background: #fff; color: #111; }
+.kanji-hint { font-size: 13px; color: #666; margin: -14px 0 22px; }
+.kanji-credit { font-size: 11px; color: #888; margin: 28px 0 0; }
+.kpop { position: absolute; z-index: 95; width: 320px; max-width: calc(100vw - 24px); background: #fff; border: 1.5px solid #111; border-radius: 16px; padding: 14px 16px 12px; animation: fab-in .2s ease; }
+.kpop-x { position: absolute; top: 6px; right: 8px; appearance: none; border: 0; background: none; font-size: 22px; cursor: pointer; color: #111; }
+.kpop-head { display: flex; align-items: baseline; gap: 10px; padding-right: 22px; margin-bottom: 6px; }
+.kpop-word { font-size: 26px; font-weight: 700; margin: 0; letter-spacing: 0.04em; }
+.kpop-read { font-size: 16px; color: #bc002d; font-weight: 700; margin: 0; }
+.kpop-k { display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 10px; padding: 10px 0; border-top: 1px solid #eee; }
+.kpop-ch { font-size: 44px; line-height: 1; font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; }
+.kpop-info p { margin: 0 0 2px; font-size: 13px; line-height: 1.5; }
+.kpop-mean { font-weight: 700; font-size: 14px !important; }
+.kpop-meta { color: #777; }
+.kpop-more { font-size: 12px; color: #bc002d; font-weight: 700; text-decoration: none; }
+@media print { .kpop, .kanji-hint, .kanji-credit { display: none !important; } html.furi-off article.culture rt { visibility: hidden; } }

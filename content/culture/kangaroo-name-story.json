@@ -23,7 +23,8 @@
    "t": "line",
    "ja": "この動物の名前を知っていますか。「カンガルー」です。",
    "romaji": "",
-   "en": "Do you know the name of this animal? It’s “kangaroo.”"
+   "en": "Do you know the name of this animal? It’s “kangaroo.”",
+   "ja_r": "この⟦動物|どうぶつ⟧の⟦名前|なまえ⟧を⟦知|し⟧っていますか。「カンガルー」です。"
   },
   {
    "t": "image",
@@ -35,13 +36,15 @@
    "t": "line",
    "ja": "この名前について、おもしろい話があります。",
    "romaji": "",
-   "en": "There is an interesting story about this name."
+   "en": "There is an interesting story about this name.",
+   "ja_r": "この⟦名前|なまえ⟧について、おもしろい⟦話|はなし⟧があります。"
   },
   {
    "t": "line",
    "ja": "1770年に、イギリスのキャプテン・クックは、はじめてオーストラリアへ行きました。",
    "romaji": "",
-   "en": "In 1770, the British Captain Cook went to Australia for the first time."
+   "en": "In 1770, the British Captain Cook went to Australia for the first time.",
+   "ja_r": "1770年に、イギリスのキャプテン・クックは、はじめてオーストラリアへ⟦行|い⟧きました。"
   },
   {
    "t": "image",
@@ -59,7 +62,8 @@
    "t": "line",
    "ja": "そして、この動物を見ました。",
    "romaji": "",
-   "en": "There, he saw this animal."
+   "en": "There, he saw this animal.",
+   "ja_r": "そして、この⟦動物|どうぶつ⟧を⟦見|み⟧ました。"
   },
   {
    "t": "image",
@@ -71,19 +75,22 @@
    "t": "line",
    "ja": "クックは、オーストラリアの人に動物の名前を聞きました。",
    "romaji": "",
-   "en": "Cook asked an Australian person the name of the animal."
+   "en": "Cook asked an Australian person the name of the animal.",
+   "ja_r": "クックは、オーストラリアの人に⟦動物|どうぶつ⟧の⟦名前|なまえ⟧を⟦聞|き⟧きました。"
   },
   {
    "t": "line",
    "ja": "しかし、オーストラリアの人は、クックの言葉がわかりませんでした。",
    "romaji": "",
-   "en": "However, the Australian person did not understand Cook’s language."
+   "en": "However, the Australian person did not understand Cook’s language.",
+   "ja_r": "しかし、オーストラリアの人は、クックの⟦言葉|ことば⟧がわかりませんでした。"
   },
   {
    "t": "line",
    "ja": "そして、自分の言葉で「わかりません」と答えました。",
    "romaji": "",
-   "en": "So he answered in his own language, meaning “I don’t know.”"
+   "en": "So he answered in his own language, meaning “I don’t know.”",
+   "ja_r": "そして、⟦自分|じぶん⟧の⟦言葉|ことば⟧で「わかりません」と⟦答|こた⟧えました。"
   },
   {
    "t": "image",
@@ -95,7 +102,8 @@
    "t": "line",
    "ja": "クックは、それが名前だと思い、「カンガルー」と呼びました。",
    "romaji": "",
-   "en": "Cook thought that was the name of the animal, and called it “kangaroo.”"
+   "en": "Cook thought that was the name of the animal, and called it “kangaroo.”",
+   "ja_r": "クックは、それが⟦名前|なまえ⟧だと⟦思|おも⟧い、「カンガルー」と⟦呼|よ⟧びました。"
   },
   {
    "t": "image",

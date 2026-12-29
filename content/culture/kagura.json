@@ -17,31 +17,36 @@
   {
    "t": "p",
    "text": "神楽（かぐら）のはじまりは、１４００年以上前（いじょうまえ）の神話（しんわ）からつくられました。",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "⟦神楽|かぐら⟧のはじまりは、１４００年⟦以上前|いじょうまえ⟧の⟦神話|しんわ⟧からつくられました。"
   },
   {
    "t": "line",
    "ja": "素戔嗚尊（すさのおのみこと）の暴虐武人の振る舞いに、",
    "romaji": "",
-   "en": "Because of Susanoo-no-Mikoto’s violent and reckless behavior,"
+   "en": "Because of Susanoo-no-Mikoto’s violent and reckless behavior,",
+   "ja_r": "⟦素戔嗚尊|すさのおのみこと⟧の⟦暴虐|ぼうぎゃく⟧⟦武人|ぶじん⟧の⟦振|ふ⟧る⟦舞|ま⟧いに、"
   },
   {
    "t": "line",
    "ja": "天照大神（あまてらすおおみかみ）が天の岩戸という洞窟に隠れました。",
    "romaji": "",
-   "en": "Amaterasu-Omikami hid herself in a cave called \"Ama-no-Iwato.\""
+   "en": "Amaterasu-Omikami hid herself in a cave called \"Ama-no-Iwato.\"",
+   "ja_r": "⟦天照大神|あまてらすおおみかみ⟧が⟦天|てん⟧の⟦岩戸|いわと⟧という⟦洞窟|どうくつ⟧に⟦隠|かく⟧れました。"
   },
   {
    "t": "line",
    "ja": "そのため、太陽がでなくなり、作物が育たず町の人たちは困りました。",
    "romaji": "",
-   "en": "As a result, the sun no longer shone, crops could not grow, and people in the land suffered."
+   "en": "As a result, the sun no longer shone, crops could not grow, and people in the land suffered.",
+   "ja_r": "そのため、⟦太陽|たいよう⟧がでなくなり、⟦作物|さくもつ⟧が⟦育|そだ⟧たず⟦町|まち⟧の人たちは⟦困|こま⟧りました。"
   },
   {
    "t": "line",
    "ja": "そのため、八百万の神々が天照大神を外に出すために踊りました。",
    "romaji": "",
-   "en": "Therefore, the eight million gods danced to lure Amaterasu out of the cave."
+   "en": "Therefore, the eight million gods danced to lure Amaterasu out of the cave.",
+   "ja_r": "そのため、⟦八百万|やおよろず⟧の⟦神々|かみがみ⟧が⟦天照|あまてらす⟧⟦大神|だいじん⟧を外に⟦出|だ⟧すために⟦踊|おど⟧りました。"
   },
   {
    "t": "image",
@@ -53,25 +58,29 @@
    "t": "line",
    "ja": "この踊りが、とてもおもしろくて、まわりの神様たちが笑いました。",
    "romaji": "",
-   "en": "The dance was so entertaining that the surrounding gods laughed with joy."
+   "en": "The dance was so entertaining that the surrounding gods laughed with joy.",
+   "ja_r": "この⟦踊|おど⟧りが、とてもおもしろくて、まわりの神様たちが⟦笑|わら⟧いました。"
   },
   {
    "t": "line",
    "ja": "その笑い声を聞いた天照大神が洞窟から出てきました。",
    "romaji": "",
-   "en": "Hearing the laughter, Amaterasu-Omikami came out of the cave."
+   "en": "Hearing the laughter, Amaterasu-Omikami came out of the cave.",
+   "ja_r": "その⟦笑|わら⟧い⟦声|ごえ⟧を⟦聞|き⟧いた⟦天照|あまてらす⟧⟦大神|だいじん⟧が⟦洞窟|どうくつ⟧から⟦出|で⟧てきました。"
   },
   {
    "t": "line",
    "ja": "そのあと、もとの明るい世界に戻りました。",
    "romaji": "",
-   "en": "After that, the bright world was restored once again."
+   "en": "After that, the bright world was restored once again.",
+   "ja_r": "そのあと、もとの⟦明|あか⟧るい⟦世界|せかい⟧に⟦戻|もど⟧りました。"
   },
   {
    "t": "line",
    "ja": "この踊りが、日本の伝統文化である「神楽」のはじまりだといわれています。",
    "romaji": "",
-   "en": "This dance is said to be the origin of \"Kagura,\" a traditional Japanese cultural performance."
+   "en": "This dance is said to be the origin of \"Kagura,\" a traditional Japanese cultural performance.",
+   "ja_r": "この⟦踊|おど⟧りが、⟦日本|にっぽん⟧の⟦伝統|でんとう⟧⟦文化|ぶんか⟧である「⟦神楽|かぐら⟧」のはじまりだといわれています。"
   },
   {
    "t": "image",
@@ -101,7 +110,8 @@
   },
   {
    "t": "h2",
-   "text": "広島（ひろしま）・島根（しまね）の神楽"
+   "text": "広島（ひろしま）・島根（しまね）の神楽",
+   "text_r": "⟦広島|ひろしま⟧・⟦島根|しまね⟧の⟦神楽|かぐら⟧"
   },
   {
    "t": "p",
@@ -112,31 +122,36 @@
    "t": "line",
    "ja": "神楽（かぐら）は日本中にありますが、特に有名なのが、広島県と島根県です。",
    "romaji": "",
-   "en": "Kagura is performed all over Japan, but it is especially famous in Hiroshima and Shimane Prefectures."
+   "en": "Kagura is performed all over Japan, but it is especially famous in Hiroshima and Shimane Prefectures.",
+   "ja_r": "⟦神楽|かぐら⟧は日本中にありますが、⟦特|とく⟧に⟦有名|ゆうめい⟧なのが、⟦広島県|ひろしまけん⟧と⟦島根県|しまねけん⟧です。"
   },
   {
    "t": "line",
    "ja": "広島県と島根県は農村文化が強く、五穀豊穣や悪霊退散を祈るための神事として、神楽が発展しました。",
    "romaji": "",
-   "en": "These regions have strong rural traditions, and Kagura developed as a ritual to pray for good harvests and protection from evil spirits."
+   "en": "These regions have strong rural traditions, and Kagura developed as a ritual to pray for good harvests and protection from evil spirits.",
+   "ja_r": "⟦広島県|ひろしまけん⟧と⟦島根県|しまねけん⟧は⟦農村|のうそん⟧⟦文化|ぶんか⟧が⟦強|つよ⟧く、⟦五穀|ごこく⟧⟦豊穣|ほうじょう⟧や⟦悪霊|あくりょう⟧⟦退散|たいさん⟧を⟦祈|いの⟧るための⟦神事|しんじ⟧として、⟦神楽|かぐら⟧が⟦発展|はってん⟧しました。"
   },
   {
    "t": "line",
    "ja": "広島県は「神楽どころ」として知られ、300近い神楽団がさかんに活動しています。",
    "romaji": "",
-   "en": "Hiroshima is known as a \"Kagura center,\" with nearly 300 active Kagura troupes."
+   "en": "Hiroshima is known as a \"Kagura center,\" with nearly 300 active Kagura troupes.",
+   "ja_r": "⟦広島県|ひろしまけん⟧は「⟦神楽|かぐら⟧どころ」として⟦知|し⟧られ、300⟦近|ちか⟧い神楽団がさかんに⟦活動|かつどう⟧しています。"
   },
   {
    "t": "line",
    "ja": "神楽団のひとは、仕事が終わった後や休みの日にみんなであつまって練習します。",
    "romaji": "",
-   "en": "Members of Kagura troupes gather to practice after work or on their days off."
+   "en": "Members of Kagura troupes gather to practice after work or on their days off.",
+   "ja_r": "神楽団のひとは、⟦仕事|しごと⟧が⟦終|お⟧わった後や⟦休|やす⟧みの日にみんなであつまって⟦練習|れんしゅう⟧します。"
   },
   {
    "t": "line",
    "ja": "また高校生の神楽大会もあります。",
    "romaji": "",
-   "en": "There are also Kagura competitions for high school students."
+   "en": "There are also Kagura competitions for high school students.",
+   "ja_r": "また⟦高校生|こうこうせい⟧の⟦神楽|かぐら⟧⟦大会|たいかい⟧もあります。"
   },
   {
    "t": "youtube",
@@ -164,42 +179,49 @@
   },
   {
    "t": "h2",
-   "text": "🎬 芸北神楽（Geihoku Kagura）"
+   "text": "🎬 芸北神楽（Geihoku Kagura）",
+   "text_r": "🎬 ⟦芸北|げいほく⟧⟦神楽|かぐら⟧（Geihoku Kagura）"
   },
   {
    "t": "h3",
-   "text": "1. 演目（Performances）"
+   "text": "1. 演目（Performances）",
+   "text_r": "1. ⟦演目|えんもく⟧（Performances）"
   },
   {
    "t": "line",
    "ja": "ひとつひとつの演目には、おはなしがあって、「善が悪を倒す」物語です。",
    "romaji": "",
-   "en": "Each performance tells a story, usually about “good defeating evil.”"
+   "en": "Each performance tells a story, usually about “good defeating evil.”",
+   "ja_r": "ひとつひとつの⟦演目|えんもく⟧には、おはなしがあって、「⟦善|ぜん⟧が⟦悪|あく⟧を⟦倒|たお⟧す」⟦物語|ものがたり⟧です。"
   },
   {
    "t": "hr"
   },
   {
    "t": "h3",
-   "text": "2. 衣装（Costumes）"
+   "text": "2. 衣装（Costumes）",
+   "text_r": "2. ⟦衣装|いしょう⟧（Costumes）"
   },
   {
    "t": "line",
    "ja": "衣装は金糸や銀糸を使って豪華に作られています。",
    "romaji": "",
-   "en": "The costumes are richly made using gold and silver threads."
+   "en": "The costumes are richly made using gold and silver threads.",
+   "ja_r": "⟦衣装|いしょう⟧は⟦金糸|きんし⟧や⟦銀糸|ぎんし⟧を⟦使|つか⟧って⟦豪華|ごうか⟧に⟦作|つく⟧られています。"
   },
   {
    "t": "line",
    "ja": "龍や炎の刺しゅうもあり、色やパターンがとてもきれいです。",
    "romaji": "",
-   "en": "They feature embroidery of dragons and flames, with vibrant colors and patterns."
+   "en": "They feature embroidery of dragons and flames, with vibrant colors and patterns.",
+   "ja_r": "⟦龍|りゅう⟧や⟦炎|ほのお⟧の⟦刺|し⟧しゅうもあり、⟦色|いろ⟧やパターンがとてもきれいです。"
   },
   {
    "t": "line",
    "ja": "衣装には重さがあり、大きなものだと約15kgにもなります。",
    "romaji": "",
-   "en": "These costumes can be quite heavy—some weigh up to about 15 kilograms."
+   "en": "These costumes can be quite heavy—some weigh up to about 15 kilograms.",
+   "ja_r": "⟦衣装|いしょう⟧には⟦重|おも⟧さがあり、⟦大|おお⟧きなものだと約15kgにもなります。"
   },
   {
    "t": "image",

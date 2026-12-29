@@ -18,19 +18,22 @@
    "t": "line",
    "ja": "広島県にある宮島は、日本三けいの一つに数えられています。",
    "romaji": "",
-   "en": "Miyajima, located in Hiroshima Prefecture, is considered one of the three most scenic spots in Japan."
+   "en": "Miyajima, located in Hiroshima Prefecture, is considered one of the three most scenic spots in Japan.",
+   "ja_r": "⟦広島県|ひろしまけん⟧にある⟦宮島|みやじま⟧は、日本三けいの一つに⟦数|かぞ⟧えられています。"
   },
   {
    "t": "line",
    "ja": "海にかこまれた島で、",
    "romaji": "",
-   "en": "It is an island surrounded by the sea,"
+   "en": "It is an island surrounded by the sea,",
+   "ja_r": "⟦海|うみ⟧にかこまれた⟦島|しま⟧で、"
   },
   {
    "t": "line",
    "ja": "しぜんが美しく、多くの人が見に行く場所です。",
    "romaji": "",
-   "en": "with beautiful nature, and it is a place many people visit to enjoy the scenery."
+   "en": "with beautiful nature, and it is a place many people visit to enjoy the scenery.",
+   "ja_r": "しぜんが⟦美|うつく⟧しく、⟦多|おお⟧くの人が⟦見|み⟧に⟦行|い⟧く⟦場所|ばしょ⟧です。"
   },
   {
    "t": "image",
@@ -42,13 +45,15 @@
    "t": "line",
    "ja": "正式な名前は「厳島」と書き、「神様を大切にまつる島」という意味があります。",
    "romaji": "",
-   "en": "The official name is written as “Itsukushima,” which means “an island where gods are respectfully enshrined.”"
+   "en": "The official name is written as “Itsukushima,” which means “an island where gods are respectfully enshrined.”",
+   "ja_r": "⟦正式|せいしき⟧な⟦名前|なまえ⟧は「⟦厳島|いつくしま⟧」と⟦書|か⟧き、「神様を⟦大切|たいせつ⟧にまつる⟦島|しま⟧」という⟦意味|いみ⟧があります。"
   },
   {
    "t": "line",
    "ja": "昔から神の島として人々に大切にされてきました。",
    "romaji": "",
-   "en": "Since ancient times, it has been cherished by people as a sacred island of the gods."
+   "en": "Since ancient times, it has been cherished by people as a sacred island of the gods.",
+   "ja_r": "⟦昔|むかし⟧から⟦神|かみ⟧の⟦島|しま⟧として⟦人々|ひとびと⟧に⟦大切|たいせつ⟧にされてきました。"
   },
   {
    "t": "image",
@@ -60,7 +65,8 @@
    "t": "line",
    "ja": "宮島には「厳島神社」という神社があります。",
    "romaji": "",
-   "en": "On Miyajima, there is a shrine called “Itsukushima Shrine.”"
+   "en": "On Miyajima, there is a shrine called “Itsukushima Shrine.”",
+   "ja_r": "⟦宮島|みやじま⟧には「⟦厳島神社|いつくしまじんじゃ⟧」という⟦神社|じんじゃ⟧があります。"
   },
   {
    "t": "image",
@@ -72,13 +78,15 @@
    "t": "line",
    "ja": "この神社は、今から1400年以上前の593年に作られたと言われています。",
    "romaji": "",
-   "en": "This shrine is said to have been built in the year 593, over 1,400 years ago."
+   "en": "This shrine is said to have been built in the year 593, over 1,400 years ago.",
+   "ja_r": "この⟦神社|じんじゃ⟧は、今から1400年以上前の593年に⟦作|つく⟧られたと⟦言|い⟧われています。"
   },
   {
    "t": "line",
    "ja": "ここにまつられている神様は、「宗像三女神（むなかたさんじょしん）」とよばれる三人の女の神様です。",
    "romaji": "",
-   "en": "The deities enshrined here are three female gods known as the “Munakata Sanjoshin” (Three Goddesses of Munakata)."
+   "en": "The deities enshrined here are three female gods known as the “Munakata Sanjoshin” (Three Goddesses of Munakata).",
+   "ja_r": "ここにまつられている神様は、「⟦宗像三女神|むなかたさんじょしん⟧」とよばれる三人の⟦女|おんな⟧の神様です。"
   },
   {
    "t": "image",
@@ -90,13 +98,15 @@
    "t": "line",
    "ja": "三人の名前は、「市杵島姫命（いちきしまひめのみこと）」「田心姫命（たごりひめのみこと）」「湍津姫命（たぎつひめのみこと）」です。",
    "romaji": "",
-   "en": "The names of the three goddesses are Ichikishimahime-no-Mikoto, Tagorihime-no-Mikoto, and Tagitsuhime-no-Mikoto."
+   "en": "The names of the three goddesses are Ichikishimahime-no-Mikoto, Tagorihime-no-Mikoto, and Tagitsuhime-no-Mikoto.",
+   "ja_r": "三人の⟦名前|なまえ⟧は、「⟦市杵島姫命|いちきしまひめのみこと⟧」「⟦田心姫命|たごりひめのみこと⟧」「⟦湍津姫命|たぎつひめのみこと⟧」です。"
   },
   {
    "t": "line",
    "ja": "この三女神は、海の安全や平和、商売がうまくいくように守ってくれる神様です。",
    "romaji": "",
-   "en": "These three goddesses are believed to protect the safety of the sea, bring peace, and ensure success in business."
+   "en": "These three goddesses are believed to protect the safety of the sea, bring peace, and ensure success in business.",
+   "ja_r": "この三女神は、⟦海|うみ⟧の⟦安全|あんぜん⟧や⟦平和|へいわ⟧、⟦商売|しょうばい⟧がうまくいくように⟦守|まも⟧ってくれる神様です。"
   },
   {
    "t": "image",
@@ -108,25 +118,29 @@
    "t": "line",
    "ja": "厳島神社の一番のとくちょうは、海の上に建てられていることです。",
    "romaji": "",
-   "en": "The most distinctive feature of Itsukushima Shrine is that it is built over the sea."
+   "en": "The most distinctive feature of Itsukushima Shrine is that it is built over the sea.",
+   "ja_r": "⟦厳島神社|いつくしまじんじゃ⟧の一番のとくちょうは、⟦海|うみ⟧の上に⟦建|た⟧てられていることです。"
   },
   {
    "t": "line",
    "ja": "水が多いときには、神社の建物や大きな鳥居が海にうかんでいるように見えます。",
    "romaji": "",
-   "en": "When the tide is high, the shrine buildings and the large torii gate appear to be floating on the water."
+   "en": "When the tide is high, the shrine buildings and the large torii gate appear to be floating on the water.",
+   "ja_r": "⟦水|みず⟧が⟦多|おお⟧いときには、⟦神社|じんじゃ⟧の⟦建物|たてもの⟧や⟦大|おお⟧きな⟦鳥居|とりい⟧が⟦海|うみ⟧にうかんでいるように⟦見|み⟧えます。"
   },
   {
    "t": "line",
    "ja": "赤い鳥居はとても目立ち、宮島のシンボルとなっています。",
    "romaji": "",
-   "en": "The bright red torii gate stands out and has become a symbol of Miyajima."
+   "en": "The bright red torii gate stands out and has become a symbol of Miyajima.",
+   "ja_r": "⟦赤|あか⟧い⟦鳥居|とりい⟧はとても⟦目立|めだ⟧ち、⟦宮島|みやじま⟧のシンボルとなっています。"
   },
   {
    "t": "line",
    "ja": "この建て方は、神様の土地をきれいなままにするという考えから生まれたものです。",
    "romaji": "",
-   "en": "This style of construction was born from the idea of keeping the sacred land of the gods pure and untouched."
+   "en": "This style of construction was born from the idea of keeping the sacred land of the gods pure and untouched.",
+   "ja_r": "この⟦建|た⟧て方は、神様の⟦土地|とち⟧をきれいなままにするという⟦考|かんが⟧えから⟦生|う⟧まれたものです。"
   },
   {
    "t": "image",
@@ -138,19 +152,22 @@
    "t": "line",
    "ja": "今のような大きな神社の形になったのは、1168年のことです。",
    "romaji": "",
-   "en": "The shrine took its current large form in the year 1168."
+   "en": "The shrine took its current large form in the year 1168.",
+   "ja_r": "今のような⟦大|おお⟧きな⟦神社|じんじゃ⟧の⟦形|かたち⟧になったのは、1168年のことです。"
   },
   {
    "t": "line",
    "ja": "この年に、平清盛（たいらのきよもり）という有名な人が神社を大きく作りなおしました。",
    "romaji": "",
-   "en": "That year, a famous figure named Taira no Kiyomori rebuilt and greatly expanded the shrine."
+   "en": "That year, a famous figure named Taira no Kiyomori rebuilt and greatly expanded the shrine.",
+   "ja_r": "この年に、⟦平清盛|たいらのきよもり⟧という⟦有名|ゆうめい⟧な人が⟦神社|じんじゃ⟧を⟦大|おお⟧きく⟦作|つく⟧りなおしました。"
   },
   {
    "t": "line",
    "ja": "平清盛は、当時の政治のリーダーで、神様の力を大切にして、神社に多くのお金と人を使いました。",
    "romaji": "",
-   "en": "Taira no Kiyomori was a political leader of that time who respected the power of the gods and devoted significant money and manpower to the shrine."
+   "en": "Taira no Kiyomori was a political leader of that time who respected the power of the gods and devoted significant money and manpower to the shrine.",
+   "ja_r": "⟦平清盛|たいらのきよもり⟧は、⟦当時|とうじ⟧の⟦政治|せいじ⟧のリーダーで、神様の⟦力|ちから⟧を⟦大切|たいせつ⟧にして、⟦神社|じんじゃ⟧に⟦多|おお⟧くのお⟦金|かね⟧と人を⟦使|つか⟧いました。"
   },
   {
    "t": "image",
@@ -162,13 +179,15 @@
    "t": "line",
    "ja": "安土桃山時代には、豊臣秀吉が「千畳閣（せんじょうかく）」という大きな建物を作ろうとしましたが、完成する前に亡くなり、今もそのまま残っています。",
    "romaji": "",
-   "en": "During the Azuchi-Momoyama period, Toyotomi Hideyoshi began constructing a large building called “Senjokaku,” but he died before it was completed, and it remains unfinished to this day."
+   "en": "During the Azuchi-Momoyama period, Toyotomi Hideyoshi began constructing a large building called “Senjokaku,” but he died before it was completed, and it remains unfinished to this day.",
+   "ja_r": "⟦安土|あづち⟧⟦桃山|ももやま⟧⟦時代|じだい⟧には、⟦豊臣秀吉|とよとみひでよし⟧が「⟦千畳閣|せんじょうかく⟧」という⟦大|おお⟧きな⟦建物|たてもの⟧を⟦作|つく⟧ろうとしましたが、⟦完成|かんせい⟧する前に⟦亡|な⟧くなり、今もそのまま⟦残|のこ⟧っています。"
   },
   {
    "t": "line",
    "ja": "その後、江戸時代になると、たくさんの人がこの神社におまいりに来るようになりました。",
    "romaji": "",
-   "en": "Later, in the Edo period, many people began to visit this shrine to offer prayers."
+   "en": "Later, in the Edo period, many people began to visit this shrine to offer prayers.",
+   "ja_r": "その後、⟦江戸|えど⟧⟦時代|じだい⟧になると、たくさんの人がこの⟦神社|じんじゃ⟧におまいりに⟦来|く⟧るようになりました。"
   },
   {
    "t": "image",
@@ -186,31 +205,36 @@
    "t": "line",
    "ja": "1996年には、厳島神社は世界遺産にえらばれました。",
    "romaji": "",
-   "en": "In 1996, Itsukushima Shrine was designated as a World Heritage Site."
+   "en": "In 1996, Itsukushima Shrine was designated as a World Heritage Site.",
+   "ja_r": "1996年には、⟦厳島神社|いつくしまじんじゃ⟧は⟦世界|せかい⟧⟦遺産|いさん⟧にえらばれました。"
   },
   {
    "t": "line",
    "ja": "今では日本だけでなく、外国からも多くの人が宮島をたずねています。",
    "romaji": "",
-   "en": "Today, not only people from Japan but also many visitors from abroad come to Miyajima."
+   "en": "Today, not only people from Japan but also many visitors from abroad come to Miyajima.",
+   "ja_r": "今では⟦日本|にっぽん⟧だけでなく、⟦外国|がいこく⟧からも⟦多|おお⟧くの人が⟦宮島|みやじま⟧をたずねています。"
   },
   {
    "t": "line",
    "ja": "宮島には、神様のつかいと言われる鹿（しか）が自由に歩いていて、とても人気です。",
    "romaji": "",
-   "en": "On Miyajima, deer—considered messengers of the gods—walk freely and are very popular."
+   "en": "On Miyajima, deer—considered messengers of the gods—walk freely and are very popular.",
+   "ja_r": "⟦宮島|みやじま⟧には、神様のつかいと⟦言|い⟧われる⟦鹿|しか⟧が⟦自由|じゆう⟧に⟦歩|ある⟧いていて、とても⟦人気|にんき⟧です。"
   },
   {
    "t": "line",
    "ja": "ロープウェーや山道を使って弥山（みせん）という山にも登れます。",
    "romaji": "",
-   "en": "You can also climb Mt. Misen using a ropeway or hiking trails."
+   "en": "You can also climb Mt. Misen using a ropeway or hiking trails.",
+   "ja_r": "ロープウェーや⟦山道|さんどう⟧を⟦使|つか⟧って⟦弥山|みせん⟧という⟦山|やま⟧にも⟦登|のぼ⟧れます。"
   },
   {
    "t": "line",
    "ja": "山の上から見る海と町のけしきはとてもすばらしいです。",
    "romaji": "",
-   "en": "The view of the sea and town from the top of the mountain is truly breathtaking."
+   "en": "The view of the sea and town from the top of the mountain is truly breathtaking.",
+   "ja_r": "⟦山|やま⟧の上から⟦見|み⟧る⟦海|うみ⟧と⟦町|まち⟧のけしきはとてもすばらしいです。"
   },
   {
    "t": "image",
@@ -220,7 +244,8 @@
   },
   {
    "t": "h2",
-   "text": "🏔 弥山（みせん）"
+   "text": "🏔 弥山（みせん）",
+   "text_r": "🏔 ⟦弥山|みせん⟧"
   },
   {
    "t": "h2",
@@ -230,13 +255,15 @@
    "t": "line",
    "ja": "弥山は、宮島の中央にある標高535メートルの山です。",
    "romaji": "",
-   "en": "Mt. Misen is a 535-meter-high mountain located in the center of Miyajima."
+   "en": "Mt. Misen is a 535-meter-high mountain located in the center of Miyajima.",
+   "ja_r": "⟦弥山|みせん⟧は、⟦宮島|みやじま⟧の⟦中央|ちゅうおう⟧にある⟦標高|ひょうこう⟧535メートルの⟦山|やま⟧です。"
   },
   {
    "t": "line",
    "ja": "山頂からは瀬戸内海や四国方面までみえる絶景（ぜっけい）スポットです。",
    "romaji": "",
-   "en": "From the summit, you can enjoy breathtaking views of the Seto Inland Sea and even Shikoku."
+   "en": "From the summit, you can enjoy breathtaking views of the Seto Inland Sea and even Shikoku.",
+   "ja_r": "⟦山頂|さんちょう⟧からは⟦瀬戸内海|せとないかい⟧や⟦四国|しこく⟧⟦方面|ほうめん⟧までみえる⟦絶景|ぜっけい⟧スポットです。"
   },
   {
    "t": "image",
@@ -249,13 +276,17 @@
    "ordered": false,
    "items": [
     "806年（平安時代） — In the year 806 (Heian period)"
+   ],
+   "items_r": [
+    "806年（⟦平安|へいあん⟧⟦時代|じだい⟧） — In the year 806 (Heian period)"
    ]
   },
   {
    "t": "line",
    "ja": "弘法大師（空海）が弥山で修行をしました。",
    "romaji": "",
-   "en": "Kobo Daishi (Kukai), a famous Buddhist monk, practiced spiritual training on Mt. Misen."
+   "en": "Kobo Daishi (Kukai), a famous Buddhist monk, practiced spiritual training on Mt. Misen.",
+   "ja_r": "⟦弘法|こうぼう⟧⟦大師|だいし⟧（⟦空海|くうかい⟧）が⟦弥山|みせん⟧で⟦修行|しゅぎょう⟧をしました。"
   },
   {
    "t": "image",
@@ -271,11 +302,13 @@
    "t": "line",
    "ja": "弥山には不思議な伝説や自然現象が多く伝えられています。",
    "romaji": "",
-   "en": "Mt. Misen is known for many mysterious legends and natural phenomena."
+   "en": "Mt. Misen is known for many mysterious legends and natural phenomena.",
+   "ja_r": "⟦弥山|みせん⟧には⟦不思議|ふしぎ⟧な⟦伝説|でんせつ⟧や⟦自然|しぜん⟧⟦現象|げんしょう⟧が⟦多|おお⟧く⟦伝|つた⟧えられています。"
   },
   {
    "t": "h3",
-   "text": "1. 消えずの火（きえずのひ）"
+   "text": "1. 消えずの火（きえずのひ）",
+   "text_r": "1. ⟦消|き⟧えずの⟦火|ひ⟧"
   },
   {
    "t": "h3",
@@ -285,7 +318,8 @@
    "t": "line",
    "ja": "弘法大師が灯した火が、1200年以上も燃え続けているとされ、今も「霊火堂」にあります。",
    "romaji": "",
-   "en": "It is said that a fire lit by Kobo Daishi has been burning continuously for over 1,200 years and can still be seen today in the “Reikado” (Hall of the Sacred Fire)."
+   "en": "It is said that a fire lit by Kobo Daishi has been burning continuously for over 1,200 years and can still be seen today in the “Reikado” (Hall of the Sacred Fire).",
+   "ja_r": "⟦弘法|こうぼう⟧⟦大師|だいし⟧が⟦灯|とも⟧した⟦火|ひ⟧が、1200年以上も⟦燃|も⟧え⟦続|つづ⟧けているとされ、今も「霊火堂」にあります。"
   },
   {
    "t": "image",
@@ -301,7 +335,8 @@
   },
   {
    "t": "h3",
-   "text": "2. しめ縄岩"
+   "text": "2. しめ縄岩",
+   "text_r": "2. しめ縄岩"
   },
   {
    "t": "h3",
@@ -311,7 +346,8 @@
    "t": "line",
    "ja": "岩のすきまに自然にしめ縄が巻かれているように見える岩。",
    "romaji": "",
-   "en": "A rock where the gaps naturally look as if a sacred rope (shimenawa) is wrapped around it"
+   "en": "A rock where the gaps naturally look as if a sacred rope (shimenawa) is wrapped around it",
+   "ja_r": "⟦岩|いわ⟧のすきまに⟦自然|しぜん⟧にしめ⟦縄|なわ⟧が⟦巻|ま⟧かれているように⟦見|み⟧える⟦岩|いわ⟧。"
   },
   {
    "t": "image",
@@ -321,7 +357,8 @@
   },
   {
    "t": "h3",
-   "text": "3. 拍手岩（かしわでいわ）"
+   "text": "3. 拍手岩（かしわでいわ）",
+   "text_r": "3. ⟦拍手岩|かしわでいわ⟧"
   },
   {
    "t": "h3",
@@ -331,19 +368,22 @@
    "t": "line",
    "ja": "たたくと手をたたいたような音が響く岩。",
    "romaji": "",
-   "en": "A rock that echoes with a sound like clapping when struck."
+   "en": "A rock that echoes with a sound like clapping when struck.",
+   "ja_r": "たたくと手をたたいたような⟦音|おと⟧が⟦響|ひび⟧く⟦岩|いわ⟧。"
   },
   {
    "t": "line",
    "ja": "カチーン、カチーン。人気のない深夜、どこからともなく拍子木の音が聞こえてくると云われています。",
    "romaji": "",
-   "en": "\"Kachiin, kachiin\"—it is said that on quiet nights, the sound of wooden clappers echoes mysteriously from somewhere."
+   "en": "\"Kachiin, kachiin\"—it is said that on quiet nights, the sound of wooden clappers echoes mysteriously from somewhere.",
+   "ja_r": "カチーン、カチーン。⟦人気|にんき⟧のない⟦深夜|しんや⟧、どこからともなく拍子木の⟦音|おと⟧が⟦聞|き⟧こえてくると⟦云|い⟧われています。"
   },
   {
    "t": "line",
    "ja": "それは弥山に棲む天狗の仕業だろうと語り継がれ、音が鳴っている間は家にこもっていないとたたりがあると恐れられていたそうです。",
    "romaji": "",
-   "en": "It has long been told that this is the work of a tengu (a mythical creature) living on Mt. Misen. People once believed that if you didn’t stay indoors while the sound was heard, you might be cursed."
+   "en": "It has long been told that this is the work of a tengu (a mythical creature) living on Mt. Misen. People once believed that if you didn’t stay indoors while the sound was heard, you might be cursed.",
+   "ja_r": "それは⟦弥山|みせん⟧に⟦棲|す⟧む⟦天狗|てんぐ⟧の⟦仕業|しわざ⟧だろうと⟦語|かた⟧り⟦継|つ⟧がれ、⟦音|おと⟧が⟦鳴|な⟧っている間は家にこもっていないとたたりがあると⟦恐|おそ⟧れられていたそうです。"
   },
   {
    "t": "image",

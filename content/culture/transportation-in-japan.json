@@ -16,13 +16,15 @@
  "blocks": [
   {
    "t": "h2",
-   "text": "時間に正確な日本の交通 / Punctual Japanese Transportation"
+   "text": "時間に正確な日本の交通 / Punctual Japanese Transportation",
+   "text_r": "⟦時間|じかん⟧に⟦正確|せいかく⟧な⟦日本|にっぽん⟧の⟦交通|こうつう⟧ / Punctual Japanese Transportation"
   },
   {
    "t": "line",
    "ja": "日本の電車とバスは、世界でも有名なほど時間に正確（せいかく）です。",
    "romaji": "",
-   "en": "Japan’s trains and buses are world-famous for their punctuality."
+   "en": "Japan’s trains and buses are world-famous for their punctuality.",
+   "ja_r": "⟦日本|にっぽん⟧の⟦電車|でんしゃ⟧とバスは、⟦世界|せかい⟧でも⟦有名|ゆうめい⟧なほど⟦時間|じかん⟧に⟦正確|せいかく⟧です。"
   },
   {
    "t": "image",
@@ -34,13 +36,15 @@
    "t": "line",
    "ja": "電車は1分でも遅れると「遅延証明書（ちえんしょめいしょ）」が出されることもあります。",
    "romaji": "",
-   "en": "If a train is even one minute late, a “delay certificate” may be issued."
+   "en": "If a train is even one minute late, a “delay certificate” may be issued.",
+   "ja_r": "⟦電車|でんしゃ⟧は1分でも⟦遅|おく⟧れると「⟦遅|ち⟧⟦延証明書|ちえんしょめいしょ⟧」が⟦出|だ⟧されることもあります。"
   },
   {
    "t": "line",
    "ja": "時刻表どおりに動くことで、人々の生活や社会がスムーズに進んでいます。",
    "romaji": "",
-   "en": "Running according to the timetable helps people’s daily lives and society function smoothly."
+   "en": "Running according to the timetable helps people’s daily lives and society function smoothly.",
+   "ja_r": "⟦時刻表|じこくひょう⟧どおりに⟦動|うご⟧くことで、⟦人々|ひとびと⟧の⟦生活|せいかつ⟧や⟦社会|しゃかい⟧がスムーズに⟦進|すす⟧んでいます。"
   },
   {
    "t": "image",
@@ -53,25 +57,29 @@
   },
   {
    "t": "h2",
-   "text": "鉄道の歴史と発展を支えた人 /The History of Railways and the People Who Supported Their Growth"
+   "text": "鉄道の歴史と発展を支えた人 /The History of Railways and the People Who Supported Their Growth",
+   "text_r": "⟦鉄道|てつどう⟧の⟦歴史|れきし⟧と⟦発展|はってん⟧を⟦支|ささ⟧えた人 /The History of Railways and the People Who Supported Their Growth"
   },
   {
    "t": "line",
    "ja": "日本で最初の鉄道は1872年（明治5年）にできました。",
    "romaji": "",
-   "en": "Japan’s first railway opened in 1872 (the 5th year of the Meiji era)."
+   "en": "Japan’s first railway opened in 1872 (the 5th year of the Meiji era).",
+   "ja_r": "⟦日本|にっぽん⟧で⟦最初|さいしょ⟧の⟦鉄道|てつどう⟧は1872年（⟦明治|めいじ⟧5年）にできました。"
   },
   {
    "t": "line",
    "ja": "新橋（東京）から横浜まで、約29kmです。",
    "romaji": "",
-   "en": "It ran about 29 kilometers from Shimbashi (Tokyo) to Yokohama."
+   "en": "It ran about 29 kilometers from Shimbashi (Tokyo) to Yokohama.",
+   "ja_r": "⟦新橋|しんばし⟧（⟦東京|とうきょう⟧）から⟦横浜|よこはま⟧まで、約29kmです。"
   },
   {
    "t": "line",
    "ja": "そして、日本の交通の発展に大きく関わった政治家がいます。",
    "romaji": "",
-   "en": "There was a politician who greatly contributed to the development of Japan’s transportation system."
+   "en": "There was a politician who greatly contributed to the development of Japan’s transportation system.",
+   "ja_r": "そして、⟦日本|にっぽん⟧の⟦交通|こうつう⟧の⟦発展|はってん⟧に⟦大|おお⟧きく⟦関|かか⟧わった⟦政治家|せいじか⟧がいます。"
   },
   {
    "t": "image",
@@ -83,7 +91,8 @@
    "t": "line",
    "ja": "田中角栄（たなか かくえい）",
    "romaji": "",
-   "en": "Kakuei Tanaka"
+   "en": "Kakuei Tanaka",
+   "ja_r": "⟦田中|たなか⟧⟦角栄|かくえい⟧（たなか かくえい）"
   },
   {
    "t": "list",
@@ -91,6 +100,10 @@
    "items": [
     "昭和の政治家で「列島改造論」を発表\nA Showa-era politician who announced the “Remodeling the Japanese Archipelago” plan.",
     "地方と都市に、新幹線・高速道路などをつくりました。\nDeveloped Shinkansen lines and expressways to connect rural and urban areas."
+   ],
+   "items_r": [
+    "⟦昭和|しょうわ⟧の⟦政治家|せいじか⟧で「⟦列島|れっとう⟧改造論」を⟦発表|はっぴょう⟧\nA Showa-era politician who announced the “Remodeling the Japanese Archipelago” plan.",
+    "⟦地方|ちほう⟧と⟦都市|とし⟧に、⟦新幹線|しんかんせん⟧・⟦高速道路|こうそくどうろ⟧などをつくりました。\nDeveloped Shinkansen lines and expressways to connect rural and urban areas."
    ]
   },
   {
@@ -105,6 +118,10 @@
    "items": [
     "上越新幹線、東北新幹線の建設\nBuilt the Joetsu Shinkansen and Tohoku Shinkansen.",
     "地方の発展と交通の平等化を目指しました\nAimed for regional development and equal access to transportation."
+   ],
+   "items_r": [
+    "⟦上越新幹線|じょうえつしんかんせん⟧、⟦東北新幹線|とうほくしんかんせん⟧の⟦建設|けんせつ⟧\nBuilt the Joetsu Shinkansen and Tohoku Shinkansen.",
+    "⟦地方|ちほう⟧の⟦発展|はってん⟧と⟦交通|こうつう⟧の平等化を⟦目指|めざ⟧しました\nAimed for regional development and equal access to transportation."
    ]
   },
   {
@@ -112,17 +129,22 @@
   },
   {
    "t": "h2",
-   "text": "電車・バスの種類とマナー / Types of Trains and Buses, and Manners"
+   "text": "電車・バスの種類とマナー / Types of Trains and Buses, and Manners",
+   "text_r": "⟦電車|でんしゃ⟧・バスの⟦種類|しゅるい⟧とマナー / Types of Trains and Buses, and Manners"
   },
   {
    "t": "h3",
-   "text": "🚃 電車 / Trains"
+   "text": "🚃 電車 / Trains",
+   "text_r": "🚃 ⟦電車|でんしゃ⟧ / Trains"
   },
   {
    "t": "list",
    "ordered": false,
    "items": [
     "改札で切符やICカード（Suica・ICOCAなど）を使えます。\nYou can use tickets or IC cards (such as Suica or ICOCA) at the ticket gates."
+   ],
+   "items_r": [
+    "⟦改札|かいさつ⟧で⟦切符|きっぷ⟧やICカード（Suica・ICOCAなど）を⟦使|つか⟧えます。\nYou can use tickets or IC cards (such as Suica or ICOCA) at the ticket gates."
    ]
   },
   {
@@ -136,6 +158,9 @@
    "ordered": false,
    "items": [
     "ホームでは列に並び、先に降りる人を待つ\nOn the platform, line up and wait for people to get off first."
+   ],
+   "items_r": [
+    "ホームでは⟦列|れつ⟧に⟦並|なら⟧び、先に⟦降|お⟧りる人を⟦待|ま⟧つ\nOn the platform, line up and wait for people to get off first."
    ]
   },
   {
@@ -149,6 +174,9 @@
    "ordered": false,
    "items": [
     "車内では静かにし、通話はしてはいけません\nInside the train, stay quiet and do not talk on the phone."
+   ],
+   "items_r": [
+    "⟦車内|しゃない⟧では⟦静|しず⟧かにし、⟦通話|つうわ⟧はしてはいけません\nInside the train, stay quiet and do not talk on the phone."
    ]
   },
   {
@@ -165,6 +193,11 @@
     "地域によって「前から乗る」「後ろから乗る」タイプがあります\nDepending on the region, you may board from the front or from the back.",
     "降りたいときは「降車（こうしゃ）ボタン」を押します\nPress the “stop” button when you want to get off.",
     "整理券やICカードで料金を払います\nPay the fare with a ticket or IC card."
+   ],
+   "items_r": [
+    "⟦地域|ちいき⟧によって「前から⟦乗|の⟧る」「⟦後|うし⟧ろから⟦乗|の⟧る」タイプがあります\nDepending on the region, you may board from the front or from the back.",
+    "⟦降|お⟧りたいときは「⟦降車|こうしゃ⟧ボタン」を⟦押|お⟧します\nPress the “stop” button when you want to get off.",
+    "⟦整理券|せいりけん⟧やICカードで⟦料金|りょうきん⟧を⟦払|はら⟧います\nPay the fare with a ticket or IC card."
    ]
   },
   {
@@ -172,17 +205,22 @@
   },
   {
    "t": "h2",
-   "text": "4　観光列車と高速バス / Sightseeing Trains and Highway Buses"
+   "text": "4　観光列車と高速バス / Sightseeing Trains and Highway Buses",
+   "text_r": "4　⟦観光|かんこう⟧⟦列車|れっしゃ⟧と⟦高速|こうそく⟧バス / Sightseeing Trains and Highway Buses"
   },
   {
    "t": "h3",
-   "text": "🚞 観光列車 / Sightseeing Trains"
+   "text": "🚞 観光列車 / Sightseeing Trains",
+   "text_r": "🚞 ⟦観光|かんこう⟧⟦列車|れっしゃ⟧ / Sightseeing Trains"
   },
   {
    "t": "list",
    "ordered": false,
    "items": [
     "トロッコ列車（嵯峨野、黒部峡谷）\nTrolley trains (Sagano, Kurobe Gorge)"
+   ],
+   "items_r": [
+    "トロッコ⟦列車|れっしゃ⟧（⟦嵯峨野|さがの⟧、⟦黒部峡谷|くろべきょうこく⟧）\nTrolley trains (Sagano, Kurobe Gorge)"
    ]
   },
   {
@@ -195,6 +233,9 @@
    "ordered": false,
    "items": [
     "SLやまぐち号（蒸気機関車）\nSL Yamaguchi (steam locomotive)"
+   ],
+   "items_r": [
+    "SLやまぐち⟦号|ごう⟧（⟦蒸気機関車|じょうききかんしゃ⟧）\nSL Yamaguchi (steam locomotive)"
    ]
   },
   {
@@ -204,13 +245,17 @@
   },
   {
    "t": "h3",
-   "text": "🚌 高速バス / Highway Buses"
+   "text": "🚌 高速バス / Highway Buses",
+   "text_r": "🚌 ⟦高速|こうそく⟧バス / Highway Buses"
   },
   {
    "t": "list",
    "ordered": false,
    "items": [
     "東京〜大阪などの長距離移動に人気\nPopular for long-distance travel such as Tokyo–Osaka."
+   ],
+   "items_r": [
+    "⟦東京|とうきょう⟧〜⟦大阪|おおさか⟧などの⟦長距離|ちょうきょり⟧⟦移動|いどう⟧に⟦人気|にんき⟧\nPopular for long-distance travel such as Tokyo–Osaka."
    ]
   },
   {
@@ -225,6 +270,10 @@
    "items": [
     "夜行バスでホテル代も節約できます。\nOvernight buses can save hotel costs.",
     "Wi-Fi・トイレ・女性専用席など快適な設備もあります。\nComfortable facilities such as Wi-Fi, toilets, and women-only seats."
+   ],
+   "items_r": [
+    "⟦夜行|やこう⟧バスでホテル⟦代|だい⟧も⟦節約|せつやく⟧できます。\nOvernight buses can save hotel costs.",
+    "Wi-Fi・トイレ・⟦女性|じょせい⟧専用席など⟦快適|かいてき⟧な⟦設備|せつび⟧もあります。\nComfortable facilities such as Wi-Fi, toilets, and women-only seats."
    ]
   },
   {
@@ -232,13 +281,15 @@
   },
   {
    "t": "h2",
-   "text": "5　地域による運営の違い / Differences in Operation by Region"
+   "text": "5　地域による運営の違い / Differences in Operation by Region",
+   "text_r": "5　⟦地域|ちいき⟧による⟦運営|うんえい⟧の⟦違|ちが⟧い / Differences in Operation by Region"
   },
   {
    "t": "line",
    "ja": "日本の鉄道は、地域によって会社が異なります。",
    "romaji": "",
-   "en": "Japan’s railways are operated by different companies depending on the region."
+   "en": "Japan’s railways are operated by different companies depending on the region.",
+   "ja_r": "⟦日本|にっぽん⟧の⟦鉄道|てつどう⟧は、⟦地域|ちいき⟧によって⟦会社|かいしゃ⟧が⟦異|こと⟧なります。"
   },
   {
    "t": "table",
@@ -261,24 +312,47 @@
      "大阪、広島",
      "ICOCA"
     ]
+   ],
+   "rows_r": [
+    [
+     "⟦地域|ちいき⟧",
+     "JR⟦会社|かいしゃ⟧",
+     "⟦主|おも⟧な⟦都市|とし⟧",
+     "ICカード⟦名|めい⟧"
+    ],
+    [
+     "⟦東日本|ひがしにほん⟧",
+     "JR東日本",
+     "⟦東京|とうきょう⟧、⟦仙台|せんだい⟧",
+     "Suica"
+    ],
+    [
+     "⟦西日本|にしにっぽん⟧",
+     "JR西日本",
+     "⟦大阪|おおさか⟧、⟦広島|ひろしま⟧",
+     "ICOCA"
+    ]
    ]
   },
   {
    "t": "line",
    "ja": "さらに、京急・阪急などの私鉄、地方のバス会社もたくさんあります。",
    "romaji": "",
-   "en": "In addition, there are many private railways such as Keikyu and Hankyu, and local bus companies."
+   "en": "In addition, there are many private railways such as Keikyu and Hankyu, and local bus companies.",
+   "ja_r": "さらに、⟦京急|けいきゅう⟧・⟦阪急|はんきゅう⟧などの⟦私鉄|してつ⟧、⟦地方|ちほう⟧のバス⟦会社|がいしゃ⟧もたくさんあります。"
   },
   {
    "t": "hr"
   },
   {
    "t": "h2",
-   "text": "6　お得なきっぷで日本を旅する / Traveling Japan with Discount Tickets"
+   "text": "6　お得なきっぷで日本を旅する / Traveling Japan with Discount Tickets",
+   "text_r": "6　お⟦得|とく⟧なきっぷで⟦日本|にっぽん⟧を⟦旅|たび⟧する / Traveling Japan with Discount Tickets"
   },
   {
    "t": "h3",
-   "text": "🚉 青春18きっぷ / Seishun 18 Ticket"
+   "text": "🚉 青春18きっぷ / Seishun 18 Ticket",
+   "text_r": "🚉 ⟦青春|せいしゅん⟧18きっぷ / Seishun 18 Ticket"
   },
   {
    "t": "list",
@@ -287,13 +361,19 @@
     "JRの普通列車・快速列車が1日中乗り放題\nUnlimited rides on JR local and rapid trains for one day.",
     "5日分セット（12,050円）で、1人で5回使っても、5人で1日ずつ使ってもOK\nSold as a 5-day set (12,050 yen); one person can use it for 5 days, or 5 people can use it for one day each.",
     "春・夏・冬の長期休みシーズン限定\nAvailable only during the long holiday seasons in spring, summer, and winter."
+   ],
+   "items_r": [
+    "JRの⟦普通|ふつう⟧⟦列車|れっしゃ⟧・⟦快速列車|かいそくれっしゃ⟧が1日中乗り⟦放題|ほうだい⟧\nUnlimited rides on JR local and rapid trains for one day.",
+    "5日分セット（12,050円）で、1人で5回使っても、5人で1日ずつ⟦使|つか⟧ってもOK\nSold as a 5-day set (12,050 yen); one person can use it for 5 days, or 5 people can use it for one day each.",
+    "⟦春|はる⟧・⟦夏|なつ⟧・⟦冬|ふゆ⟧の⟦長期|ちょうき⟧休みシーズン⟦限定|げんてい⟧\nAvailable only during the long holiday seasons in spring, summer, and winter."
    ]
   },
   {
    "t": "line",
    "ja": "→ 安くゆっくり旅したい学生や家族旅行に人気",
    "romaji": "",
-   "en": "→ Popular among students and families who want to travel slowly and cheaply."
+   "en": "→ Popular among students and families who want to travel slowly and cheaply.",
+   "ja_r": "→ ⟦安|やす⟧くゆっくり⟦旅|たび⟧したい⟦学生|がくせい⟧や⟦家族|かぞく⟧⟦旅行|りょこう⟧に⟦人気|にんき⟧"
   },
   {
    "t": "image",
@@ -306,7 +386,8 @@
   },
   {
    "t": "h3",
-   "text": "🌍 外国人旅行者向けパス（例：ジャパンレールパス） / Passes for Foreign Tourists (e.g., Japan Rail Pass)"
+   "text": "🌍 外国人旅行者向けパス（例：ジャパンレールパス） / Passes for Foreign Tourists (e.g., Japan Rail Pass)",
+   "text_r": "🌍 ⟦外国人|がいこくじん⟧⟦旅行者|りょこうしゃ⟧向けパス（⟦例|れい⟧：ジャパンレールパス） / Passes for Foreign Tourists (e.g., Japan Rail Pass)"
   },
   {
    "t": "link",
@@ -326,13 +407,19 @@
     "日本を観光する短期滞在者向けです。\nFor short-term visitors traveling in Japan.",
     "JR全線の新幹線・特急が数日間乗り放題（7日・14日・21日）\nUnlimited rides for a set period (7, 14, or 21 days) on all JR lines including Shinkansen and limited express trains.",
     "購入には日本国外でのパスポート＋観光ビザが必要です。\nPurchase requires a passport issued outside Japan and a tourist visa."
+   ],
+   "items_r": [
+    "⟦日本|にっぽん⟧を⟦観光|かんこう⟧する短期滞在者向けです。\nFor short-term visitors traveling in Japan.",
+    "JR⟦全線|ぜんせん⟧の⟦新幹線|しんかんせん⟧・⟦特急|とっきゅう⟧が⟦数日間|すうじつかん⟧乗り⟦放題|ほうだい⟧（7日・14日・21日）\nUnlimited rides for a set period (7, 14, or 21 days) on all JR lines including Shinkansen and limited express trains.",
+    "⟦購入|こうにゅう⟧には⟦日本|にっぽん⟧⟦国外|こくがい⟧でのパスポート＋⟦観光|かんこう⟧ビザが⟦必要|ひつよう⟧です。\nPurchase requires a passport issued outside Japan and a tourist visa."
    ]
   },
   {
    "t": "line",
    "ja": "→ 通常は高い新幹線の運賃が大幅に割引されます。",
    "romaji": "",
-   "en": "→ Usually expensive Shinkansen fares are greatly discounted."
+   "en": "→ Usually expensive Shinkansen fares are greatly discounted.",
+   "ja_r": "→ ⟦通常|つうじょう⟧は⟦高|たか⟧い⟦新幹線|しんかんせん⟧の⟦運賃|うんちん⟧が⟦大幅|おおはば⟧に⟦割引|わりびき⟧されます。"
   }
  ]
 }

@@ -18,19 +18,22 @@
    "t": "line",
    "ja": "日本では、江戸時代から「もったいない」という考え方があります。",
    "romaji": "",
-   "en": "In Japan, the idea of “mottainai” has existed since the Edo period."
+   "en": "In Japan, the idea of “mottainai” has existed since the Edo period.",
+   "ja_r": "⟦日本|にっぽん⟧では、⟦江戸|えど⟧⟦時代|じだい⟧から「もったいない」という⟦考|かんが⟧え⟦方|かた⟧があります。"
   },
   {
    "t": "line",
    "ja": "これは、物を大切に使おうという気持ちで、",
    "romaji": "",
-   "en": "It reflects the mindset of using things with care and not wasting them,"
+   "en": "It reflects the mindset of using things with care and not wasting them,",
+   "ja_r": "これは、物を⟦大切|たいせつ⟧に⟦使|つか⟧おうという⟦気持|きも⟧ちで、"
   },
   {
    "t": "line",
    "ja": "今のリサイクルの仕組みにもつながっています。",
    "romaji": "",
-   "en": "and it is connected to today’s recycling systems as well."
+   "en": "and it is connected to today’s recycling systems as well.",
+   "ja_r": "今のリサイクルの⟦仕組|しく⟧みにもつながっています。"
   },
   {
    "t": "image",
@@ -42,31 +45,36 @@
    "t": "line",
    "ja": "家庭のごみは、6つの種類に分けて出します。",
    "romaji": "",
-   "en": "Household garbage is separated into six categories."
+   "en": "Household garbage is separated into six categories.",
+   "ja_r": "⟦家庭|かてい⟧のごみは、6つの⟦種類|しゅるい⟧に⟦分|わ⟧けて⟦出|だ⟧します。"
   },
   {
    "t": "line",
    "ja": "たとえば、①燃やせるごみ（紙や食べもの）、",
    "romaji": "",
-   "en": "For example: ① burnable waste (paper and food),"
+   "en": "For example: ① burnable waste (paper and food),",
+   "ja_r": "たとえば、①⟦燃|も⟧やせるごみ（⟦紙|かみ⟧や⟦食|た⟧べもの）、"
   },
   {
    "t": "line",
    "ja": "②燃やせないごみ（ガラスなど）、",
    "romaji": "",
-   "en": "② non-burnable waste (such as glass),"
+   "en": "② non-burnable waste (such as glass),",
+   "ja_r": "②⟦燃|も⟧やせないごみ（ガラスなど）、"
   },
   {
    "t": "line",
    "ja": "③資源ごみ（缶・びん・ペットボトル）、",
    "romaji": "",
-   "en": "③ recyclable waste (cans, bottles, PET bottles),"
+   "en": "③ recyclable waste (cans, bottles, PET bottles),",
+   "ja_r": "③⟦資源|しげん⟧ごみ（⟦缶|かん⟧・びん・ペットボトル）、"
   },
   {
    "t": "line",
    "ja": "④プラスチック、⑤小さい金属、⑥大きなごみ（家具や家電）です。",
    "romaji": "",
-   "en": "④ plastics, ⑤ small metals, and ⑥ large waste (like furniture or appliances)."
+   "en": "④ plastics, ⑤ small metals, and ⑥ large waste (like furniture or appliances).",
+   "ja_r": "④プラスチック、⑤⟦小|ちい⟧さい⟦金属|きんぞく⟧、⑥⟦大|おお⟧きなごみ（⟦家具|かぐ⟧や⟦家電|かでん⟧）です。"
   },
   {
    "t": "image",
@@ -78,25 +86,29 @@
    "t": "line",
    "ja": "ごみは、決められた曜日に、名前を書いて、透明の袋やコンテナに出します。",
    "romaji": "",
-   "en": "Garbage must be put out on the assigned day, with your name written on it, in clear bags or containers."
+   "en": "Garbage must be put out on the assigned day, with your name written on it, in clear bags or containers.",
+   "ja_r": "ごみは、⟦決|き⟧められた⟦曜日|ようび⟧に、⟦名前|なまえ⟧を⟦書|か⟧いて、⟦透明|とうめい⟧の⟦袋|ふくろ⟧やコンテナに⟦出|だ⟧します。"
   },
   {
    "t": "line",
    "ja": "こうすることで、ごみのリサイクルがうまくいきます。",
    "romaji": "",
-   "en": "This helps the recycling system work effectively."
+   "en": "This helps the recycling system work effectively.",
+   "ja_r": "こうすることで、ごみのリサイクルがうまくいきます。"
   },
   {
    "t": "line",
    "ja": "ペットボトルは新しいボトルや服に、",
    "romaji": "",
-   "en": "PET bottles are recycled into new bottles or clothing,"
+   "en": "PET bottles are recycled into new bottles or clothing,",
+   "ja_r": "ペットボトルは⟦新|あたら⟧しいボトルや⟦服|ふく⟧に、"
   },
   {
    "t": "line",
    "ja": "古い紙は新聞やトイレットペーパーに生まれ変わります。",
    "romaji": "",
-   "en": "and old paper is turned into newspapers or toilet paper."
+   "en": "and old paper is turned into newspapers or toilet paper.",
+   "ja_r": "⟦古|ふる⟧い⟦紙|かみ⟧は⟦新聞|しんぶん⟧やトイレットペーパーに⟦生|う⟧まれ⟦変|か⟧わります。"
   },
   {
    "t": "image",
@@ -108,13 +120,15 @@
    "t": "line",
    "ja": "リサイクルできないごみは、土と芝でおおわれた土地にうめられて、",
    "romaji": "",
-   "en": "Non-recyclable waste is buried in land covered with soil and grass,"
+   "en": "Non-recyclable waste is buried in land covered with soil and grass,",
+   "ja_r": "リサイクルできないごみは、⟦土|つち⟧と⟦芝|しば⟧でおおわれた⟦土地|とち⟧にうめられて、"
   },
   {
    "t": "line",
    "ja": "そのあと公園や運動場、ショッピングセンターなどに使われることもあります。",
    "romaji": "",
-   "en": "and the land is sometimes later used for parks, sports fields, or shopping centers."
+   "en": "and the land is sometimes later used for parks, sports fields, or shopping centers.",
+   "ja_r": "そのあと⟦公園|こうえん⟧や⟦運動場|うんどうじょう⟧、ショッピングセンターなどに⟦使|つか⟧われることもあります。"
   },
   {
    "t": "link",
@@ -131,13 +145,15 @@
    "t": "line",
    "ja": "また、住民は町をそうじする日があります。",
    "romaji": "",
-   "en": "In addition, residents have community cleaning days."
+   "en": "In addition, residents have community cleaning days.",
+   "ja_r": "また、⟦住民|じゅうみん⟧は⟦町|まち⟧をそうじする日があります。"
   },
   {
    "t": "line",
    "ja": "その日は、みんなで道のどろを取り、空きかんなどを拾います。",
    "romaji": "",
-   "en": "On those days, everyone removes dirt from the streets and picks up things like empty cans."
+   "en": "On those days, everyone removes dirt from the streets and picks up things like empty cans.",
+   "ja_r": "その日は、みんなで道のどろを⟦取|と⟧り、⟦空|あ⟧きかんなどを⟦拾|ひろ⟧います。"
   },
   {
    "t": "image",
@@ -155,13 +171,15 @@
    "t": "line",
    "ja": "学校では子どもたちが「とうばん」をきめて、自分たちで教室やトイレなどをそうじします。",
    "romaji": "",
-   "en": "At school, children take turns as “cleaning monitors” and clean classrooms and toilets by themselves."
+   "en": "At school, children take turns as “cleaning monitors” and clean classrooms and toilets by themselves.",
+   "ja_r": "⟦学校|がっこう⟧では⟦子|こ⟧どもたちが「とうばん」をきめて、⟦自分|じぶん⟧たちで⟦教室|きょうしつ⟧やトイレなどをそうじします。"
   },
   {
    "t": "line",
    "ja": "これは「公共心（こうきょうしん）」「みんなのために行動する心」を育てるためです。",
    "romaji": "",
-   "en": "This is to cultivate a sense of public spirit — the mindset of acting for the good of everyone."
+   "en": "This is to cultivate a sense of public spirit — the mindset of acting for the good of everyone.",
+   "ja_r": "これは「⟦公共心|こうきょうしん⟧」「みんなのために⟦行動|こうどう⟧する⟦心|こころ⟧」を⟦育|そだ⟧てるためです。"
   },
   {
    "t": "image",
@@ -179,19 +197,22 @@
    "t": "line",
    "ja": "また、テレビや冷ぞうこなどをすてるときは、お金（リサイクル料金）をはらうルールがあるので、最近は「修理して長く使う人」もふえてきました。",
    "romaji": "",
-   "en": "In Japan, when disposing of items like TVs or refrigerators, people must pay a recycling fee, so more people now choose to repair and use them longer."
+   "en": "In Japan, when disposing of items like TVs or refrigerators, people must pay a recycling fee, so more people now choose to repair and use them longer.",
+   "ja_r": "また、テレビや⟦冷|れい⟧ぞうこなどをすてるときは、お⟦金|かね⟧（リサイクル⟦料金|りょうきん⟧）をはらうルールがあるので、⟦最近|さいきん⟧は「⟦修理|しゅうり⟧して⟦長|なが⟧く⟦使|つか⟧う人」もふえてきました。"
   },
   {
    "t": "line",
    "ja": "食べ物の残り（食品残さ）も、動物のえさや、たいひ、バイオガスなどに使われています。",
    "romaji": "",
-   "en": "Food waste is also used for animal feed, compost, and biogas."
+   "en": "Food waste is also used for animal feed, compost, and biogas.",
+   "ja_r": "⟦食|た⟧べ⟦物|もの⟧の⟦残|のこ⟧り（⟦食品|しょくひん⟧残さ）も、⟦動物|どうぶつ⟧のえさや、たいひ、バイオガスなどに⟦使|つか⟧われています。"
   },
   {
    "t": "line",
    "ja": "このように、日本では、国や会社、住民がいっしょになって、リサイクルや「循環型社会（じゅんかんがたしゃかい）」をつくろうとしています。",
    "romaji": "",
-   "en": "In this way, the government, companies, and citizens are working together in Japan to promote recycling and build a “circular society.”"
+   "en": "In this way, the government, companies, and citizens are working together in Japan to promote recycling and build a “circular society.”",
+   "ja_r": "このように、⟦日本|にっぽん⟧では、⟦国|くに⟧や⟦会社|かいしゃ⟧、⟦住民|じゅうみん⟧がいっしょになって、リサイクルや「⟦循環型社会|じゅんかんがたしゃかい⟧」をつくろうとしています。"
   },
   {
    "t": "image",
@@ -201,7 +222,8 @@
   },
   {
    "t": "h2",
-   "text": "🔷 テーマ1：あなたの国のごみの出し方"
+   "text": "🔷 テーマ1：あなたの国のごみの出し方",
+   "text_r": "🔷 テーマ1：あなたの⟦国|くに⟧のごみの⟦出|だ⟧し⟦方|かた⟧"
   },
   {
    "t": "p",
@@ -213,32 +235,37 @@
   },
   {
    "t": "h3",
-   "text": "❓質問例（Questions）"
+   "text": "❓質問例（Questions）",
+   "text_r": "❓質問例（Questions）"
   },
   {
    "t": "line",
    "ja": "1. あなたの国では、ごみをどうやって出しますか？",
    "romaji": "",
-   "en": "How do people throw away garbage in your country?"
+   "en": "How do people throw away garbage in your country?",
+   "ja_r": "1. あなたの⟦国|くに⟧では、ごみをどうやって⟦出|だ⟧しますか？"
   },
   {
    "t": "line",
    "ja": "2. ごみを分けるルールはありますか？",
    "romaji": "",
-   "en": "Are there any rules for separating garbage?"
+   "en": "Are there any rules for separating garbage?",
+   "ja_r": "2. ごみを⟦分|わ⟧けるルールはありますか？"
   },
   {
    "t": "line",
    "ja": "3. 日本のリサイクルの方法と、ちがうところはありますか？",
    "romaji": "",
-   "en": "Are there any differences between Japan’s recycling system and yours?"
+   "en": "Are there any differences between Japan’s recycling system and yours?",
+   "ja_r": "3. ⟦日本|にっぽん⟧のリサイクルの⟦方法|ほうほう⟧と、ちがうところはありますか？"
   },
   {
    "t": "hr"
   },
   {
    "t": "h3",
-   "text": "💬 使える語彙（Useful Vocabulary）"
+   "text": "💬 使える語彙（Useful Vocabulary）",
+   "text_r": "💬 ⟦使|つか⟧える⟦語彙|ごい⟧（Useful Vocabulary）"
   },
   {
    "t": "table",
@@ -315,6 +342,80 @@
      "住民（じゅうみん）",
      "residents"
     ]
+   ],
+   "rows_r": [
+    [
+     "⟦日本語|にほんご⟧",
+     "英語訳"
+    ],
+    [
+     "ごみを⟦出|だ⟧す",
+     "take out the trash"
+    ],
+    [
+     "⟦分|わ⟧ける（わける）",
+     "separate / sort"
+    ],
+    [
+     "⟦燃|も⟧やせるごみ",
+     "burnable waste"
+    ],
+    [
+     "⟦燃|も⟧やせないごみ",
+     "non-burnable waste"
+    ],
+    [
+     "⟦資源|しげん⟧ごみ",
+     "recyclable waste"
+    ],
+    [
+     "リサイクル",
+     "recycling"
+    ],
+    [
+     "ごみ⟦袋|ふくろ⟧",
+     "garbage bag"
+    ],
+    [
+     "⟦曜日|ようび⟧",
+     "day of the week"
+    ],
+    [
+     "ごみのルール",
+     "garbage rules"
+    ],
+    [
+     "⟦名前|なまえ⟧を⟦書|か⟧く",
+     "write your name"
+    ],
+    [
+     "とうめいな⟦袋|ふくろ⟧",
+     "transparent bag"
+    ],
+    [
+     "⟦回収|かいしゅう⟧",
+     "collection / pickup"
+    ],
+    [
+     "⟦大型|おおがた⟧ごみ",
+     "large waste items"
+    ],
+    [
+     "⟦家電|かでん⟧",
+     "home appliances"
+    ],
+    [
+     "⟦修理|しゅうり⟧する",
+     "repair"
+    ],
+    [
+     "⟦公共心|こうきょうしん⟧",
+     "public spirit"
+    ],
+    [
+     "⟦住民|じゅうみん⟧",
+     "residents"
+    ]
    ]
   },
   {
@@ -322,12 +423,14 @@
   },
   {
    "t": "h3",
-   "text": "✍️ 作文のヒント（Writing Tips）"
+   "text": "✍️ 作文のヒント（Writing Tips）",
+   "text_r": "✍️ ⟦作文|さくぶん⟧のヒント（Writing Tips）"
   },
   {
    "t": "p",
    "text": "文の構成例：",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "⟦文|ぶん⟧の構成例："
   },
   {
    "t": "list",
@@ -336,6 +439,11 @@
     "自分の国の方法を説明",
     "日本とのちがいを紹介",
     "自分の意見を入れる（便利・大変・いいアイディアなど）"
+   ],
+   "items_r": [
+    "⟦自分|じぶん⟧の⟦国|くに⟧の⟦方法|ほうほう⟧を⟦説明|せつめい⟧",
+    "⟦日本|にっぽん⟧とのちがいを⟦紹介|しょうかい⟧",
+    "⟦自分|じぶん⟧の⟦意見|いけん⟧を⟦入|い⟧れる（⟦便利|べんり⟧・⟦大変|たいへん⟧・いいアイディアなど）"
    ]
   },
   {
@@ -343,12 +451,14 @@
   },
   {
    "t": "h3",
-   "text": "📝 作文例（Example Writing）※N3レベル"
+   "text": "📝 作文例（Example Writing）※N3レベル",
+   "text_r": "📝 作文例（Example Writing）※N3レベル"
   },
   {
    "t": "p",
    "text": "私の国では、ごみを分けるルールはありますが、日本ほどきびしくありません。たとえば、プラスチックや紙は分けますが、ペットボトルは分けない人も多いです。日本では、ごみの種類がとても多くて、曜日も決まっていて、すごいと思いました。リサイクルもちゃんとしていて、びっくりしました。私の国でも、もっとリサイクルが進むといいと思います。",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "⟦私|わたくし⟧の⟦国|くに⟧では、ごみを⟦分|わ⟧けるルールはありますが、⟦日本|にっぽん⟧ほどきびしくありません。たとえば、プラスチックや⟦紙|かみ⟧は⟦分|わ⟧けますが、ペットボトルは⟦分|わ⟧けない人も⟦多|おお⟧いです。⟦日本|にっぽん⟧では、ごみの⟦種類|しゅるい⟧がとても⟦多|おお⟧くて、⟦曜日|ようび⟧も⟦決|き⟧まっていて、すごいと⟦思|おも⟧いました。リサイクルもちゃんとしていて、びっくりしました。⟦私|わたくし⟧の⟦国|くに⟧でも、もっとリサイクルが⟦進|すす⟧むといいと⟦思|おも⟧います。"
   }
  ]
 }

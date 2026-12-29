@@ -18,31 +18,36 @@
    "t": "line",
    "ja": "着物は、日本の伝統的な服でとても長い歴史があります。",
    "romaji": "",
-   "en": "Kimono is a traditional Japanese garment with a very long history."
+   "en": "Kimono is a traditional Japanese garment with a very long history.",
+   "ja_r": "⟦着物|きもの⟧は、⟦日本|にっぽん⟧の⟦伝統的|でんとうてき⟧な⟦服|ふく⟧でとても⟦長|なが⟧い⟦歴史|れきし⟧があります。"
   },
   {
    "t": "line",
    "ja": "始まりは奈良時代か、それよりも前と言われています。",
    "romaji": "",
-   "en": "It is said to have originated in the Nara period or even earlier."
+   "en": "It is said to have originated in the Nara period or even earlier.",
+   "ja_r": "⟦始|はじ⟧まりは⟦奈良|なら⟧⟦時代|じだい⟧か、それよりも前と⟦言|い⟧われています。"
   },
   {
    "t": "line",
    "ja": "中国から来た服の影響を受けて、日本で特別なスタイルになりました。",
    "romaji": "",
-   "en": "Kimono was influenced by clothing from China and developed into a unique Japanese style."
+   "en": "Kimono was influenced by clothing from China and developed into a unique Japanese style.",
+   "ja_r": "⟦中国|ちゅうごく⟧から⟦来|き⟧た⟦服|ふく⟧の⟦影響|えいきょう⟧を⟦受|う⟧けて、⟦日本|にっぽん⟧で⟦特別|とくべつ⟧なスタイルになりました。"
   },
   {
    "t": "line",
    "ja": "平安時代には、「小袖（こそで）」と呼ばれる形の着物が始まりました。",
    "romaji": "",
-   "en": "In the Heian period, a type of kimono called “kosode” began to appear."
+   "en": "In the Heian period, a type of kimono called “kosode” began to appear.",
+   "ja_r": "⟦平安|へいあん⟧⟦時代|じだい⟧には、「⟦小袖|こそで⟧」と⟦呼|よ⟧ばれる⟦形|かたち⟧の⟦着物|きもの⟧が⟦始|はじ⟧まりました。"
   },
   {
    "t": "line",
    "ja": "これが、今の着物の元になりました。",
    "romaji": "",
-   "en": "This became the foundation of the modern kimono."
+   "en": "This became the foundation of the modern kimono.",
+   "ja_r": "これが、今の⟦着物|きもの⟧の⟦元|もと⟧になりました。"
   },
   {
    "t": "image",
@@ -60,13 +65,15 @@
    "t": "line",
    "ja": "江戸時代になると、人の仕事や住んでいる場所で、模様や素材が違ってきました。",
    "romaji": "",
-   "en": "In the Edo period, kimono patterns and materials began to vary depending on a person’s job and where they lived."
+   "en": "In the Edo period, kimono patterns and materials began to vary depending on a person’s job and where they lived.",
+   "ja_r": "⟦江戸|えど⟧⟦時代|じだい⟧になると、人の⟦仕事|しごと⟧や⟦住|す⟧んでいる⟦場所|ばしょ⟧で、⟦模様|もよう⟧や⟦素材|そざい⟧が⟦違|ちが⟧ってきました。"
   },
   {
    "t": "line",
    "ja": "特に女の人は、着物を「おしゃれ」として楽しみました。",
    "romaji": "",
-   "en": "Women especially enjoyed wearing kimono as a form of fashion."
+   "en": "Women especially enjoyed wearing kimono as a form of fashion.",
+   "ja_r": "⟦特|とく⟧に⟦女|おんな⟧の人は、⟦着物|きもの⟧を「おしゃれ」として⟦楽|たの⟧しみました。"
   },
   {
    "t": "image",
@@ -84,13 +91,15 @@
    "t": "line",
    "ja": "季節や行事、家紋（かもん）など、着物の模様には意味があります。",
    "romaji": "",
-   "en": "Kimono patterns often have meanings related to the seasons, events, or family crests (kamon)."
+   "en": "Kimono patterns often have meanings related to the seasons, events, or family crests (kamon).",
+   "ja_r": "⟦季節|きせつ⟧や⟦行事|ぎょうじ⟧、⟦家紋|かもん⟧など、⟦着物|きもの⟧の⟦模様|もよう⟧には⟦意味|いみ⟧があります。"
   },
   {
    "t": "line",
    "ja": "言葉を使わずに気持ちを伝える「非言語の美しさ」としての役割もありました。",
    "romaji": "",
-   "en": "They also played a role as a form of “nonverbal beauty,” expressing feelings without using words."
+   "en": "They also played a role as a form of “nonverbal beauty,” expressing feelings without using words.",
+   "ja_r": "⟦言葉|ことば⟧を⟦使|つか⟧わずに⟦気持|きも⟧ちを⟦伝|つた⟧える「非言語の⟦美|うつく⟧しさ」としての⟦役割|やくわり⟧もありました。"
   },
   {
    "t": "image",
@@ -108,19 +117,22 @@
    "t": "line",
    "ja": "特に、「家紋」は家族や家のマークとして、大切な意味がありました。",
    "romaji": "",
-   "en": "In particular, “kamon” (family crests) had an important meaning as symbols of a family or household."
+   "en": "In particular, “kamon” (family crests) had an important meaning as symbols of a family or household.",
+   "ja_r": "⟦特|とく⟧に、「⟦家紋|かもん⟧」は⟦家族|かぞく⟧や家のマークとして、⟦大切|たいせつ⟧な⟦意味|いみ⟧がありました。"
   },
   {
    "t": "line",
    "ja": "家紋は鎌倉時代に武士の間で発展し、江戸時代には町の人にも広まりました。",
    "romaji": "",
-   "en": "Kamon developed among samurai during the Kamakura period and later spread to townspeople during the Edo period."
+   "en": "Kamon developed among samurai during the Kamakura period and later spread to townspeople during the Edo period.",
+   "ja_r": "⟦家紋|かもん⟧は⟦鎌倉|かまくら⟧⟦時代|じだい⟧に⟦武士|ぶし⟧の間で⟦発展|はってん⟧し、⟦江戸|えど⟧⟦時代|じだい⟧には⟦町|まち⟧の人にも⟦広|ひろ⟧まりました。"
   },
   {
    "t": "line",
    "ja": "特別な着物には、背中や胸に家紋を入れて、「○○家の人です」と分かるようにしました。",
    "romaji": "",
-   "en": "On special kimono, the crest was placed on the back or chest to show “This person belongs to the ○○ family.”"
+   "en": "On special kimono, the crest was placed on the back or chest to show “This person belongs to the ○○ family.”",
+   "ja_r": "⟦特別|とくべつ⟧な⟦着物|きもの⟧には、⟦背中|せなか⟧や⟦胸|むね⟧に⟦家紋|かもん⟧を⟦入|い⟧れて、「○○家の人です」と⟦分|わ⟧かるようにしました。"
   },
   {
    "t": "image",
@@ -132,13 +144,15 @@
    "t": "line",
    "ja": "今の日本では、結婚式や成人式など、特別な日に着物を着ることが多いです。",
    "romaji": "",
-   "en": "In modern Japan, people often wear kimono on special occasions such as weddings and Coming-of-Age ceremonies."
+   "en": "In modern Japan, people often wear kimono on special occasions such as weddings and Coming-of-Age ceremonies.",
+   "ja_r": "今の⟦日本|にっぽん⟧では、⟦結婚式|けっこんしき⟧や⟦成人式|せいじんしき⟧など、⟦特別|とくべつ⟧な日に⟦着物|きもの⟧を⟦着|き⟧ることが⟦多|おお⟧いです。"
   },
   {
    "t": "line",
    "ja": "着物は、「伝統をまとう」ものとして、大事にされています。",
    "romaji": "",
-   "en": "Kimono is cherished as something that \"wears tradition.\""
+   "en": "Kimono is cherished as something that \"wears tradition.\"",
+   "ja_r": "⟦着物|きもの⟧は、「⟦伝統|でんとう⟧をまとう」ものとして、⟦大事|だいじ⟧にされています。"
   },
   {
    "t": "image",
@@ -150,19 +164,22 @@
    "t": "line",
    "ja": "でも、びっくりする人も多いのが、着物の値段の高さです。",
    "romaji": "",
-   "en": "However, many people are surprised by how expensive kimono can be."
+   "en": "However, many people are surprised by how expensive kimono can be.",
+   "ja_r": "でも、びっくりする人も⟦多|おお⟧いのが、⟦着物|きもの⟧の⟦値段|ねだん⟧の⟦高|たか⟧さです。"
   },
   {
    "t": "line",
    "ja": "いい絹の糸を使って、手で染めたり、刺しゅうしたり、金のかざりなどを使います。",
    "romaji": "",
-   "en": "They use high-quality silk threads, hand-dye the fabric, add embroidery, and sometimes use gold decorations."
+   "en": "They use high-quality silk threads, hand-dye the fabric, add embroidery, and sometimes use gold decorations.",
+   "ja_r": "いい⟦絹|きぬ⟧の⟦糸|いと⟧を⟦使|つか⟧って、手で⟦染|そ⟧めたり、⟦刺|し⟧しゅうしたり、金のかざりなどを⟦使|つか⟧います。"
   },
   {
    "t": "line",
    "ja": "だから、できあがるまでに何か月〜一年以上かかることもあります。",
    "romaji": "",
-   "en": "Because of this, it can take several months to over a year to complete one kimono."
+   "en": "Because of this, it can take several months to over a year to complete one kimono.",
+   "ja_r": "だから、できあがるまでに何か⟦月|げつ⟧〜一年以上かかることもあります。"
   },
   {
    "t": "image",
@@ -174,19 +191,22 @@
    "t": "line",
    "ja": "それに、着物を作る職人が少なくなっています。",
    "romaji": "",
-   "en": "In addition, the number of artisans who make kimono is decreasing."
+   "en": "In addition, the number of artisans who make kimono is decreasing.",
+   "ja_r": "それに、⟦着物|きもの⟧を⟦作|つく⟧る⟦職人|しょくにん⟧が⟦少|すく⟧なくなっています。"
   },
   {
    "t": "line",
    "ja": "あとをつぐ人も少なくて、これも値段に影響しています。",
    "romaji": "",
-   "en": "There are few successors to take over the craft, which also affects the price."
+   "en": "There are few successors to take over the craft, which also affects the price.",
+   "ja_r": "あとをつぐ人も⟦少|すく⟧なくて、これも⟦値段|ねだん⟧に⟦影響|えいきょう⟧しています。"
   },
   {
    "t": "line",
    "ja": "今は、着物を作る体制を続けることも簡単ではありません。",
    "romaji": "",
-   "en": "Today, it is not easy to maintain the system for making kimono."
+   "en": "Today, it is not easy to maintain the system for making kimono.",
+   "ja_r": "今は、⟦着物|きもの⟧を⟦作|つく⟧る⟦体制|たいせい⟧を⟦続|つづ⟧けることも⟦簡単|かんたん⟧ではありません。"
   },
   {
    "t": "hr"
@@ -195,13 +215,15 @@
    "t": "line",
    "ja": "このように、今の着物には、ただの服だけではなく、「文化の価値」や「伝える意味」があります。",
    "romaji": "",
-   "en": "In this way, modern kimono is more than just clothing—it carries cultural value and meaning."
+   "en": "In this way, modern kimono is more than just clothing—it carries cultural value and meaning.",
+   "ja_r": "このように、今の⟦着物|きもの⟧には、ただの⟦服|ふく⟧だけではなく、「⟦文化|ぶんか⟧の⟦価値|かち⟧」や「⟦伝|つた⟧える⟦意味|いみ⟧」があります。"
   },
   {
    "t": "line",
    "ja": "そして、家紋が表すように、「家の記おく」もこめられています。",
    "romaji": "",
-   "en": "As family crests (kamon) show, kimono also preserves family memories and heritage."
+   "en": "As family crests (kamon) show, kimono also preserves family memories and heritage.",
+   "ja_r": "そして、⟦家紋|かもん⟧が⟦表|あらわ⟧すように、「家の⟦記|き⟧おく」もこめられています。"
   },
   {
    "t": "h2",
@@ -347,6 +369,148 @@
     ],
     [
      "継承",
+     "けいしょう",
+     "inheritance / passing down"
+    ]
+   ],
+   "rows_r": [
+    [
+     "⟦日本語|にほんご⟧",
+     "ふりがな",
+     "英語訳"
+    ],
+    [
+     "⟦着物|きもの⟧",
+     "きもの",
+     "kimono"
+    ],
+    [
+     "⟦伝統的|でんとうてき⟧な",
+     "でんとうてきな",
+     "traditional"
+    ],
+    [
+     "⟦歴史|れきし⟧",
+     "れきし",
+     "history"
+    ],
+    [
+     "⟦奈良|なら⟧⟦時代|じだい⟧",
+     "ならじだい",
+     "Nara period"
+    ],
+    [
+     "⟦平安|へいあん⟧⟦時代|じだい⟧",
+     "へいあんじだい",
+     "Heian period"
+    ],
+    [
+     "⟦小袖|こそで⟧",
+     "こそで",
+     "kosode (early form of kimono)"
+    ],
+    [
+     "⟦模様|もよう⟧",
+     "もよう",
+     "pattern"
+    ],
+    [
+     "⟦素材|そざい⟧",
+     "そざい",
+     "material"
+    ],
+    [
+     "おしゃれ",
+     "ー",
+     "fashion / stylish"
+    ],
+    [
+     "⟦季節|きせつ⟧",
+     "きせつ",
+     "season"
+    ],
+    [
+     "⟦行事|ぎょうじ⟧",
+     "ぎょうじ",
+     "event / ceremony"
+    ],
+    [
+     "⟦家紋|かもん⟧",
+     "かもん",
+     "family crest"
+    ],
+    [
+     "非言語",
+     "ひげんご",
+     "nonverbal"
+    ],
+    [
+     "⟦武士|ぶし⟧",
+     "ぶし",
+     "samurai"
+    ],
+    [
+     "⟦背中|せなか⟧",
+     "せなか",
+     "back (of the body)"
+    ],
+    [
+     "⟦結婚式|けっこんしき⟧",
+     "けっこんしき",
+     "wedding ceremony"
+    ],
+    [
+     "⟦成人式|せいじんしき⟧",
+     "せいじんしき",
+     "coming-of-age ceremony"
+    ],
+    [
+     "⟦絹|きぬ⟧",
+     "きぬ",
+     "silk"
+    ],
+    [
+     "⟦染|そ⟧める",
+     "そめる",
+     "to dye"
+    ],
+    [
+     "⟦刺繍|ししゅう⟧",
+     "ししゅう",
+     "embroidery"
+    ],
+    [
+     "金の⟦飾|かざ⟧り",
+     "きんのかざり",
+     "gold decoration"
+    ],
+    [
+     "⟦職人|しょくにん⟧",
+     "しょくにん",
+     "artisan / craftsman"
+    ],
+    [
+     "後を⟦継|つ⟧ぐ",
+     "あとをつぐ",
+     "to succeed (a role/business)"
+    ],
+    [
+     "⟦体制|たいせい⟧",
+     "たいせい",
+     "system / structure"
+    ],
+    [
+     "⟦文化|ぶんか⟧の⟦価値|かち⟧",
+     "ぶんかのかち",
+     "cultural value"
+    ],
+    [
+     "⟦記憶|きおく⟧",
+     "きおく",
+     "memory / remembrance"
+    ],
+    [
+     "⟦継承|けいしょう⟧",
      "けいしょう",
      "inheritance / passing down"
     ]

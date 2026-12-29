@@ -18,37 +18,43 @@
    "t": "line",
    "ja": "日本の家のいちばんよいところは、四季といっしょにくらせることです。",
    "romaji": "",
-   "en": "The best thing about Japanese houses is that you can live together with the four seasons."
+   "en": "The best thing about Japanese houses is that you can live together with the four seasons.",
+   "ja_r": "⟦日本|にっぽん⟧の家のいちばんよいところは、⟦四季|しき⟧といっしょにくらせることです。"
   },
   {
    "t": "line",
    "ja": "日本の夏はあつくて、冬はさむいです。",
    "romaji": "",
-   "en": "Japan's summer is hot, and winter is cold."
+   "en": "Japan's summer is hot, and winter is cold.",
+   "ja_r": "⟦日本|にっぽん⟧の⟦夏|なつ⟧はあつくて、⟦冬|ふゆ⟧はさむいです。"
   },
   {
    "t": "line",
    "ja": "だから、日本の家には木や畳（たたみ）、しっくいのかべなど、しぜんのものが使われています。",
    "romaji": "",
-   "en": "So, Japanese houses use natural materials like wood, tatami, and plaster walls."
+   "en": "So, Japanese houses use natural materials like wood, tatami, and plaster walls.",
+   "ja_r": "だから、⟦日本|にっぽん⟧の家には⟦木|き⟧や⟦畳|たたみ⟧、しっくいのかべなど、しぜんのものが⟦使|つか⟧われています。"
   },
   {
    "t": "line",
    "ja": "これらは、へやのしっけをちょうどよくしてくれます。",
    "romaji": "",
-   "en": "These help keep the room's humidity just right."
+   "en": "These help keep the room's humidity just right.",
+   "ja_r": "これらは、へやのしっけをちょうどよくしてくれます。"
   },
   {
    "t": "line",
    "ja": "しょうじやふすまは、ひかりやおとをやわらかくして、へやをしずかであかるくします。",
    "romaji": "",
-   "en": "Shoji and fusuma soften light and sound, making the room quiet and bright."
+   "en": "Shoji and fusuma soften light and sound, making the room quiet and bright.",
+   "ja_r": "しょうじやふすまは、ひかりやおとをやわらかくして、へやをしずかであかるくします。"
   },
   {
    "t": "line",
    "ja": "ひきどを使うと、へやをひろくしたりせまくしたりできて、とてもべんりです。",
    "romaji": "",
-   "en": "Sliding doors can make a room larger or smaller, so they are very convenient."
+   "en": "Sliding doors can make a room larger or smaller, so they are very convenient.",
+   "ja_r": "ひきどを⟦使|つか⟧うと、へやをひろくしたりせまくしたりできて、とてもべんりです。"
   },
   {
    "t": "image",
@@ -60,13 +66,15 @@
    "t": "line",
    "ja": "縁側（えんがわ）や雨戸（あまど）など、しぜんを近くにかんじられる工夫もあります。",
    "romaji": "",
-   "en": "There are also features like engawa (veranda) and amado (storm shutters) that help you feel close to nature."
+   "en": "There are also features like engawa (veranda) and amado (storm shutters) that help you feel close to nature.",
+   "ja_r": "⟦縁側|えんがわ⟧や⟦雨戸|あまど⟧など、しぜんを⟦近|ちか⟧くにかんじられる⟦工夫|くふう⟧もあります。"
   },
   {
    "t": "line",
    "ja": "屋根（やね）の瓦（かわら）は、雨や日（ひ）ざしをふせぎます。",
    "romaji": "",
-   "en": "The roof tiles (kawara) protect the house from rain and sunlight."
+   "en": "The roof tiles (kawara) protect the house from rain and sunlight.",
+   "ja_r": "⟦屋根|やね⟧の⟦瓦|かわら⟧は、⟦雨|あめ⟧や⟦日|ひ⟧ざしをふせぎます。"
   },
   {
    "t": "image",
@@ -78,13 +86,15 @@
    "t": "line",
    "ja": "そして、見た目（みため）にも重（おも）みがあって、きれいです。",
    "romaji": "",
-   "en": "They also look beautiful and give the house a strong appearance."
+   "en": "They also look beautiful and give the house a strong appearance.",
+   "ja_r": "そして、⟦見|み⟧た⟦目|め⟧にも⟦重|おも⟧みがあって、きれいです。"
   },
   {
    "t": "line",
    "ja": "このように、日本の家はしぜんといっしょに、こころがやすらぐ生活ができます。",
    "romaji": "",
-   "en": "In this way, Japanese houses let you live peacefully with nature."
+   "en": "In this way, Japanese houses let you live peacefully with nature.",
+   "ja_r": "このように、⟦日本|にっぽん⟧の家はしぜんといっしょに、こころがやすらぐ⟦生活|せいかつ⟧ができます。"
   },
   {
    "t": "image",
@@ -102,25 +112,29 @@
    "t": "line",
    "ja": "日本の家には、「床の間（とこのま）」があることが多いです。",
    "romaji": "",
-   "en": "Many Japanese houses have a \"tokonoma\" (alcove)."
+   "en": "Many Japanese houses have a \"tokonoma\" (alcove).",
+   "ja_r": "⟦日本|にっぽん⟧の家には、「⟦床|ゆか⟧の⟦間|とこのま⟧」があることが⟦多|おお⟧いです。"
   },
   {
    "t": "line",
    "ja": "「床（とこ）」は、すわる場所やねる場所という意味があります。",
    "romaji": "",
-   "en": "\"Toko\" means a place to sit or sleep."
+   "en": "\"Toko\" means a place to sit or sleep.",
+   "ja_r": "「⟦床|とこ⟧」は、すわる⟦場所|ばしょ⟧やねる⟦場所|ばしょ⟧という⟦意味|いみ⟧があります。"
   },
   {
    "t": "line",
    "ja": "床の間のはじまりは、なら時代（710年～794年ごろ）です。",
    "romaji": "",
-   "en": "The tokonoma started in the Nara period (around 710–794)."
+   "en": "The tokonoma started in the Nara period (around 710–794).",
+   "ja_r": "⟦床|とこ⟧の⟦間|ま⟧のはじまりは、なら⟦時代|じだい⟧（710年～794年ごろ）です。"
   },
   {
    "t": "line",
    "ja": "そのとき、身分（みぶん）の高い人たちが、すごす場所でした。",
    "romaji": "",
-   "en": "At that time, it was a place for high-ranking people to spend time."
+   "en": "At that time, it was a place for high-ranking people to spend time.",
+   "ja_r": "そのとき、⟦身分|みぶん⟧の⟦高|たか⟧い人たちが、すごす⟦場所|ばしょ⟧でした。"
   },
   {
    "t": "image",
@@ -132,19 +146,22 @@
    "t": "line",
    "ja": "今の床の間は、たたみのへやにあります。たたみよりも、少し高い場所です。",
    "romaji": "",
-   "en": "Today, the tokonoma is in a tatami room, raised a little above the floor."
+   "en": "Today, the tokonoma is in a tatami room, raised a little above the floor.",
+   "ja_r": "今の⟦床|とこ⟧の⟦間|ま⟧は、たたみのへやにあります。たたみよりも、⟦少|すこ⟧し⟦高|たか⟧い⟦場所|ばしょ⟧です。"
   },
   {
    "t": "line",
    "ja": "来客（らいきゃく）をもてなすために使われます。",
    "romaji": "",
-   "en": "It is used to welcome and show respect to guests."
+   "en": "It is used to welcome and show respect to guests.",
+   "ja_r": "⟦来客|らいきゃく⟧をもてなすために⟦使|つか⟧われます。"
   },
   {
    "t": "line",
    "ja": "床の間には、かけじくや、季節（きせつ）の花などがかざられます。",
    "romaji": "",
-   "en": "In the tokonoma, a hanging scroll or seasonal flowers are displayed."
+   "en": "In the tokonoma, a hanging scroll or seasonal flowers are displayed.",
+   "ja_r": "⟦床|とこ⟧の⟦間|ま⟧には、かけじくや、⟦季節|きせつ⟧の⟦花|はな⟧などがかざられます。"
   },
   {
    "t": "image",
@@ -160,7 +177,8 @@
   },
   {
    "t": "h2",
-   "text": "文型説明"
+   "text": "文型説明",
+   "text_r": "⟦文型|ぶんけい⟧⟦説明|せつめい⟧"
   },
   {
    "t": "h3",
@@ -169,18 +187,23 @@
   {
    "t": "p",
    "text": "意味： 能力や可能をあらわします。",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "⟦意味|いみ⟧： ⟦能力|のうりょく⟧や⟦可能|かのう⟧をあらわします。"
   },
   {
    "t": "p",
    "text": "例文：",
-   "style": "bold"
+   "style": "bold",
+   "text_r": "⟦例文|れいぶん⟧："
   },
   {
    "t": "list",
    "ordered": false,
    "items": [
     "日本の家では、四季といっしょにくらすことができます。 → You can live together with the four seasons in a Japanese house."
+   ],
+   "items_r": [
+    "⟦日本|にっぽん⟧の家では、⟦四季|しき⟧といっしょにくらすことができます。 → You can live together with the four seasons in a Japanese house."
    ]
   },
   {
@@ -198,18 +221,23 @@
   {
    "t": "p",
    "text": "意味： いくつかの行動や状態を例としてあげます。",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "⟦意味|いみ⟧： いくつかの⟦行動|こうどう⟧や⟦状態|じょうたい⟧を⟦例|れい⟧としてあげます。"
   },
   {
    "t": "p",
    "text": "例文：",
-   "style": "bold"
+   "style": "bold",
+   "text_r": "⟦例文|れいぶん⟧："
   },
   {
    "t": "list",
    "ordered": false,
    "items": [
     "ひきどを使うと、へやをひろくしたり、せまくしたりします。 → Using sliding doors, you can do things like make the room bigger or smaller."
+   ],
+   "items_r": [
+    "ひきどを⟦使|つか⟧うと、へやをひろくしたり、せまくしたりします。 → Using sliding doors, you can do things like make the room bigger or smaller."
    ]
   },
   {
@@ -227,18 +255,23 @@
   {
    "t": "p",
    "text": "意味： 目的や希望のために何かをすることをあらわします。",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "⟦意味|いみ⟧： ⟦目的|もくてき⟧や⟦希望|きぼう⟧のために何かをすることをあらわします。"
   },
   {
    "t": "p",
    "text": "例文：",
-   "style": "bold"
+   "style": "bold",
+   "text_r": "⟦例文|れいぶん⟧："
   },
   {
    "t": "list",
    "ordered": false,
    "items": [
     "来客をもてなすように、床の間に花をかざります。 → Flowers are displayed in the tokonoma so that guests can be welcomed."
+   ],
+   "items_r": [
+    "⟦来客|らいきゃく⟧をもてなすように、⟦床|とこ⟧の⟦間|ま⟧に⟦花|はな⟧をかざります。 → Flowers are displayed in the tokonoma so that guests can be welcomed."
    ]
   },
   {

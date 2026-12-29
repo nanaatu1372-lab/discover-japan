@@ -22,78 +22,91 @@
    "t": "line",
    "ja": "「まあまあ」は、「とてもよいわけではないけれど、悪くもない」という意味です。",
    "romaji": "",
-   "en": "“Mā mā” means “not very good, but not bad either.”"
+   "en": "“Mā mā” means “not very good, but not bad either.”",
+   "ja_r": "「まあまあ」は、「とてもよいわけではないけれど、⟦悪|わる⟧くもない」という⟦意味|いみ⟧です。"
   },
   {
    "t": "line",
    "ja": "評価が50点くらいのときに使われる言葉で、「ふつう」と同じような意味になります。",
    "romaji": "",
-   "en": "It is often used when something is around 50 out of 100 — so, it’s similar to saying “so-so” or “average.”"
+   "en": "It is often used when something is around 50 out of 100 — so, it’s similar to saying “so-so” or “average.”",
+   "ja_r": "⟦評価|ひょうか⟧が50⟦点|てん⟧くらいのときに⟦使|つか⟧われる⟦言葉|ことば⟧で、「ふつう」と⟦同|おな⟧じような⟦意味|いみ⟧になります。"
   },
   {
    "t": "line",
    "ja": "感想をやわらかく言いたいときによく使います。",
    "romaji": "",
-   "en": "People often use it when they want to express their opinion gently."
+   "en": "People often use it when they want to express their opinion gently.",
+   "ja_r": "⟦感想|かんそう⟧をやわらかく⟦言|い⟧いたいときによく⟦使|つか⟧います。"
   },
   {
    "t": "p",
    "text": "🗣 使い方の例 / Examples of Use",
-   "style": "bold"
+   "style": "bold",
+   "text_r": "🗣 ⟦使|つか⟧い⟦方|かた⟧の⟦例|れい⟧ / Examples of Use"
   },
   {
    "t": "line",
    "ja": "Q: この映画はどうだった？",
    "romaji": "",
-   "en": "Q: How was the movie?"
+   "en": "Q: How was the movie?",
+   "ja_r": "Q: この⟦映画|えいが⟧はどうだった？"
   },
   {
    "t": "line",
    "ja": "A: まあまあおもしろかったよ。",
    "romaji": "",
-   "en": "A: It was so-so interesting. (Not bad, but not great.)"
+   "en": "A: It was so-so interesting. (Not bad, but not great.)",
+   "ja_r": "A: まあまあおもしろかったよ。"
   },
   {
    "t": "line",
    "ja": "Q: 試験の出来はどうだった？",
    "romaji": "",
-   "en": "Q: How did the exam go?"
+   "en": "Q: How did the exam go?",
+   "ja_r": "Q: ⟦試験|しけん⟧の⟦出来|でき⟧はどうだった？"
   },
   {
    "t": "line",
    "ja": "A: まあまあできました。",
    "romaji": "",
-   "en": "A: I did okay. (Not perfect, but not terrible either.)"
+   "en": "A: I did okay. (Not perfect, but not terrible either.)",
+   "ja_r": "A: まあまあできました。"
   },
   {
    "t": "line",
    "ja": "Q: 料理の味はどうだった？",
    "romaji": "",
-   "en": "Q: How did the food taste?"
+   "en": "Q: How did the food taste?",
+   "ja_r": "Q: ⟦料理|りょうり⟧の⟦味|あじ⟧はどうだった？"
   },
   {
    "t": "line",
    "ja": "A: まあまあおいしかったよ。",
    "romaji": "",
-   "en": "A: It was fairly good. (Tasted fine, but not amazing.)"
+   "en": "A: It was fairly good. (Tasted fine, but not amazing.)",
+   "ja_r": "A: まあまあおいしかったよ。"
   },
   {
    "t": "line",
    "ja": "Q: 今日の仕事は？",
    "romaji": "",
-   "en": "Q: How was work today?"
+   "en": "Q: How was work today?",
+   "ja_r": "Q: ⟦今日|きょう⟧の⟦仕事|しごと⟧は？"
   },
   {
    "t": "line",
    "ja": "A: まあまあ進んだと思います。",
    "romaji": "",
-   "en": "A: I think I made some progress. (Not a lot, but not nothing.)"
+   "en": "A: I think I made some progress. (Not a lot, but not nothing.)",
+   "ja_r": "A: まあまあ⟦進|すす⟧んだと⟦思|おも⟧います。"
   },
   {
    "t": "line",
    "ja": "このように、「まあまあ」は何かをやわらかく評価するときによく使われる表現です。",
    "romaji": "",
-   "en": "In this way, “mā mā” is a useful expression when giving a soft or moderate opinion."
+   "en": "In this way, “mā mā” is a useful expression when giving a soft or moderate opinion.",
+   "ja_r": "このように、「まあまあ」は何かをやわらかく⟦評価|ひょうか⟧するときによく⟦使|つか⟧われる⟦表現|ひょうげん⟧です。"
   },
   {
    "t": "image",
@@ -107,59 +120,69 @@
   {
    "t": "p",
    "text": "✅「まずまず」の意味 / Meaning of “Mazu mazu”",
-   "style": "bold"
+   "style": "bold",
+   "text_r": "✅「まずまず」の⟦意味|いみ⟧ / Meaning of “Mazu mazu”"
   },
   {
    "t": "line",
    "ja": "「まずまず」は、「完全によいわけではないけれど、悪くはない」という意味です。",
    "romaji": "",
-   "en": "“Mazu mazu” means “not perfect, but not bad either.”"
+   "en": "“Mazu mazu” means “not perfect, but not bad either.”",
+   "ja_r": "「まずまず」は、「⟦完全|かんぜん⟧によいわけではないけれど、⟦悪|わる⟧くはない」という⟦意味|いみ⟧です。"
   },
   {
    "t": "line",
    "ja": "少しフォーマルな言い方で、ビジネスの場でも使われます。",
    "romaji": "",
-   "en": "It is slightly more formal than “まあまあ” and is often used in business settings."
+   "en": "It is slightly more formal than “まあまあ” and is often used in business settings.",
+   "ja_r": "⟦少|すこ⟧しフォーマルな⟦言|い⟧い⟦方|かた⟧で、ビジネスの⟦場|ば⟧でも⟦使|つか⟧われます。"
   },
   {
    "t": "line",
    "ja": "「期待より少し下だけれど、失敗ではなかった」ときによく使われます。",
    "romaji": "",
-   "en": "It’s often used when the result is slightly below expectations, but not a failure."
+   "en": "It’s often used when the result is slightly below expectations, but not a failure.",
+   "ja_r": "「⟦期待|きたい⟧より⟦少|すこ⟧し下だけれど、⟦失敗|しっぱい⟧ではなかった」ときによく⟦使|つか⟧われます。"
   },
   {
    "t": "p",
    "text": "🗣 使い方の例 / Examples of Use",
-   "style": "bold"
+   "style": "bold",
+   "text_r": "🗣 ⟦使|つか⟧い⟦方|かた⟧の⟦例|れい⟧ / Examples of Use"
   },
   {
    "t": "line",
    "ja": "Q: 今回のプロジェクトはどうでしたか？",
    "romaji": "",
-   "en": "Q: How was this project?"
+   "en": "Q: How was this project?",
+   "ja_r": "Q: ⟦今回|こんかい⟧のプロジェクトはどうでしたか？"
   },
   {
    "t": "line",
    "ja": "A: まずまずの結果でした。",
    "romaji": "",
-   "en": "A: The result was fairly acceptable. (Not a great success, but okay.)"
+   "en": "A: The result was fairly acceptable. (Not a great success, but okay.)",
+   "ja_r": "A: まずまずの⟦結果|けっか⟧でした。"
   },
   {
    "t": "line",
    "ja": "Q: 会議の内容は？",
    "romaji": "",
-   "en": "Q: How was the meeting?"
+   "en": "Q: How was the meeting?",
+   "ja_r": "Q: ⟦会議|かいぎ⟧の⟦内容|ないよう⟧は？"
   },
   {
    "t": "line",
    "ja": "A: まずまずの内容でした。新しい提案も出ました。",
    "romaji": "",
-   "en": "A: It was reasonably productive. There were also some new proposals."
+   "en": "A: It was reasonably productive. There were also some new proposals.",
+   "ja_r": "A: まずまずの⟦内容|ないよう⟧でした。⟦新|あたら⟧しい⟦提案|ていあん⟧も⟦出|で⟧ました。"
   },
   {
    "t": "p",
    "text": "「まずまずうまくいきましたが、ともかく今後の方針を決める必要があります。」",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "「まずまずうまくいきましたが、ともかく⟦今後|こんご⟧の⟦方針|ほうしん⟧を⟦決|き⟧める⟦必要|ひつよう⟧があります。」"
   },
   {
    "t": "image",
@@ -172,36 +195,42 @@
   },
   {
    "t": "h2",
-   "text": "✅「そこそこ」の意味 / Meaning of “Soko soko”"
+   "text": "✅「そこそこ」の意味 / Meaning of “Soko soko”",
+   "text_r": "✅「そこそこ」の⟦意味|いみ⟧ / Meaning of “Soko soko”"
   },
   {
    "t": "line",
    "ja": "「そこそこ」は、「期待したほどすごくはないけれど、けっこうできている」「ある程度のレベルがある」という意味です。",
    "romaji": "",
-   "en": "“Soko soko” means “not outstanding, but fairly good” or “at a decent level.”"
+   "en": "“Soko soko” means “not outstanding, but fairly good” or “at a decent level.”",
+   "ja_r": "「そこそこ」は、「⟦期待|きたい⟧したほどすごくはないけれど、けっこうできている」「ある⟦程度|ていど⟧のレベルがある」という⟦意味|いみ⟧です。"
   },
   {
    "t": "line",
    "ja": "「意外とよい」というニュアンスがあることもあります。",
    "romaji": "",
-   "en": "It sometimes carries the nuance of “better than expected.”"
+   "en": "It sometimes carries the nuance of “better than expected.”",
+   "ja_r": "「⟦意外|いがい⟧とよい」というニュアンスがあることもあります。"
   },
   {
    "t": "p",
    "text": "🗣 使い方の例 / Examples of Use",
-   "style": "bold"
+   "style": "bold",
+   "text_r": "🗣 ⟦使|つか⟧い⟦方|かた⟧の⟦例|れい⟧ / Examples of Use"
   },
   {
    "t": "line",
    "ja": "❓Q: 英語は話せますか？",
    "romaji": "",
-   "en": "❓Q: Can you speak English?"
+   "en": "❓Q: Can you speak English?",
+   "ja_r": "❓Q: ⟦英語|えいご⟧は⟦話|はな⟧せますか？"
   },
   {
    "t": "line",
    "ja": "A: そこそこ話せます。",
    "romaji": "",
-   "en": "A: I can speak it fairly well."
+   "en": "A: I can speak it fairly well.",
+   "ja_r": "A: そこそこ⟦話|はな⟧せます。"
   },
   {
    "t": "p",
@@ -212,13 +241,15 @@
    "t": "line",
    "ja": "🏪「あの店、人気あるね。」",
    "romaji": "",
-   "en": "🏪 “That store is popular, huh?”"
+   "en": "🏪 “That store is popular, huh?”",
+   "ja_r": "🏪「あの⟦店|みせ⟧、⟦人気|にんき⟧あるね。」"
   },
   {
    "t": "line",
    "ja": "「うん、そこそこね。」",
    "romaji": "",
-   "en": "“Yeah, kind of.”"
+   "en": "“Yeah, kind of.”",
+   "ja_r": "「うん、そこそこね。」"
   },
   {
    "t": "p",
@@ -229,7 +260,8 @@
    "t": "line",
    "ja": "🧑‍🤝‍🧑「あの人、地味だけどそこそこもてるらしいよ。」",
    "romaji": "",
-   "en": "🧑‍🤝‍🧑“That person is plain-looking, but apparently somewhat popular.”"
+   "en": "🧑‍🤝‍🧑“That person is plain-looking, but apparently somewhat popular.”",
+   "ja_r": "🧑‍🤝‍🧑「あの人、⟦地味|じみ⟧だけどそこそこもてるらしいよ。」"
   },
   {
    "t": "p",
@@ -240,7 +272,8 @@
    "t": "line",
    "ja": "💻「ユーチューブの副業でそこそこの広告収入があるよ。」",
    "romaji": "",
-   "en": "💻“He earns a decent amount of ad revenue from YouTube as a side job.”"
+   "en": "💻“He earns a decent amount of ad revenue from YouTube as a side job.”",
+   "ja_r": "💻「ユーチューブの⟦副業|ふくぎょう⟧でそこそこの⟦広告|こうこく⟧⟦収入|しゅうにゅう⟧があるよ。」"
   },
   {
    "t": "p",
@@ -258,13 +291,15 @@
   },
   {
    "t": "h2",
-   "text": "✅ ３つの言葉の共通点 / Common Ground"
+   "text": "✅ ３つの言葉の共通点 / Common Ground",
+   "text_r": "✅ ３つの⟦言葉|ことば⟧の⟦共通点|きょうつうてん⟧ / Common Ground"
   },
   {
    "t": "line",
    "ja": "「まあまあ」「まずまず」「そこそこ」^_^はすべて、「完璧ではないけれど、悪くもない」ことを表す表現です。",
    "romaji": "",
-   "en": "All three expressions — “mā mā”, “mazu mazu”, and “soko soko” — mean something is not perfect, but not bad either."
+   "en": "All three expressions — “mā mā”, “mazu mazu”, and “soko soko” — mean something is not perfect, but not bad either.",
+   "ja_r": "「まあまあ」「まずまず」「そこそこ」^_^はすべて、「⟦完璧|かんぺき⟧ではないけれど、⟦悪|わる⟧くもない」ことを⟦表|あらわ⟧す⟦表現|ひょうげん⟧です。"
   },
   {
    "t": "list",
@@ -273,27 +308,36 @@
     "「まあまあ」 → いちばん中立で、日常会話向け。 Most neutral. Casual and common in daily speech.",
     "「まずまず」 → 少しかたい言い方で、仕事や結果に合う。 Slightly formal. Fits business or results-based contexts.",
     "「そこそこ」 → 意外と良いという感じがある。 Slightly positive. Often used for skills or performance."
+   ],
+   "items_r": [
+    "「まあまあ」 → いちばん⟦中立|ちゅうりつ⟧で、⟦日常|にちじょう⟧⟦会話|かいわ⟧向け。 Most neutral. Casual and common in daily speech.",
+    "「まずまず」 → ⟦少|すこ⟧しかたい⟦言|い⟧い⟦方|かた⟧で、⟦仕事|しごと⟧や⟦結果|けっか⟧に⟦合|あ⟧う。 Slightly formal. Fits business or results-based contexts.",
+    "「そこそこ」 → ⟦意外|いがい⟧と⟦良|よ⟧いという⟦感|かん⟧じがある。 Slightly positive. Often used for skills or performance."
    ]
   },
   {
    "t": "line",
    "ja": "覚えておくと、場面や相手に合わせて自然に使い分けができます！",
    "romaji": "",
-   "en": "Knowing these differences will help you sound more natural and appropriate in different situations!"
+   "en": "Knowing these differences will help you sound more natural and appropriate in different situations!",
+   "ja_r": "⟦覚|おぼ⟧えておくと、⟦場面|ばめん⟧や⟦相手|あいて⟧に⟦合|あ⟧わせて⟦自然|しぜん⟧に⟦使|つか⟧い⟦分|わ⟧けができます！"
   },
   {
    "t": "h3",
-   "text": "【問題１】"
+   "text": "【問題１】",
+   "text_r": "【⟦問題|もんだい⟧１】"
   },
   {
    "t": "p",
    "text": "A：「このアパート、駅から遠いけどどう？」",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "A：「このアパート、⟦駅|えき⟧から⟦遠|とお⟧いけどどう？」"
   },
   {
    "t": "p",
    "text": "B：「うん、ちょっと不便だけど、________に気に入ってるよ。」",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "B：「うん、ちょっと⟦不便|ふべん⟧だけど、________に⟦気|き⟧に⟦入|い⟧ってるよ。」"
   },
   {
    "t": "p",
@@ -315,17 +359,20 @@
   },
   {
    "t": "h3",
-   "text": "【問題２】"
+   "text": "【問題２】",
+   "text_r": "【⟦問題|もんだい⟧２】"
   },
   {
    "t": "p",
    "text": "A：「試合、勝ったんだって？」",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "A：「⟦試合|しあい⟧、⟦勝|か⟧ったんだって？」"
   },
   {
    "t": "p",
    "text": "B：「うん、________の結果だったけど、全体的にはいい試合だったよ。」",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "B：「うん、________の⟦結果|けっか⟧だったけど、⟦全体的|ぜんたいてき⟧にはいい⟦試合|しあい⟧だったよ。」"
   },
   {
    "t": "p",
@@ -347,17 +394,20 @@
   },
   {
    "t": "h3",
-   "text": "【問題３】"
+   "text": "【問題３】",
+   "text_r": "【⟦問題|もんだい⟧３】"
   },
   {
    "t": "p",
    "text": "A：「最近どう？仕事は忙しい？」",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "A：「⟦最近|さいきん⟧どう？⟦仕事|しごと⟧は⟦忙|いそが⟧しい？」"
   },
   {
    "t": "p",
    "text": "B：「毎日________に忙しいけど、ちゃんと休めてるよ。」",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "B：「⟦毎日|まいにち⟧________に⟦忙|いそが⟧しいけど、ちゃんと⟦休|やす⟧めてるよ。」"
   },
   {
    "t": "p",

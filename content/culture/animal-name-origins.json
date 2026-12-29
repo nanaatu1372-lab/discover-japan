@@ -21,12 +21,14 @@
   {
    "t": "p",
    "text": "猫（ねこ）は、「ねー、ねー」と鳴（な）くので「ねこ」とよばれるようになったという説があります。",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "⟦猫|ねこ⟧は、「ねー、ねー」と⟦鳴|な⟧くので「ねこ」とよばれるようになったという⟦説|せつ⟧があります。"
   },
   {
    "t": "p",
    "text": "また、猫はよく寝（ね）る動物（どうぶつ）なので、「寝る子（ねるこ）」→「ねこ」になったという説もあります。",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "また、⟦猫|ねこ⟧はよく⟦寝|ね⟧る⟦動物|どうぶつ⟧なので、「⟦寝|ね⟧る⟦子|こ⟧」→「ねこ」になったという⟦説|せつ⟧もあります。"
   },
   {
    "t": "p",
@@ -51,17 +53,20 @@
   {
    "t": "p",
    "text": "たぬきは、人をばける動物と昔（むかし）から言われてきました。",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "たぬきは、人をばける⟦動物|どうぶつ⟧と⟦昔|むかし⟧から⟦言|い⟧われてきました。"
   },
   {
    "t": "p",
    "text": "「たぬき」は「たましいをぬく（魂を抜く）」という言葉からきたと言われています。",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "「たぬき」は「たましいをぬく（⟦魂|たましい⟧を⟦抜|ぬ⟧く）」という⟦言葉|ことば⟧からきたと⟦言|い⟧われています。"
   },
   {
    "t": "p",
    "text": "「たまぬき」→「たぬき」になったという説です。",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "「たまぬき」→「たぬき」になったという⟦説|せつ⟧です。"
   },
   {
    "t": "p",
@@ -91,7 +96,8 @@
   {
    "t": "p",
    "text": "犬（いぬ）は、「いぬぬ（鳴き声）」という言葉が短くなって「いぬ」になったとも言われています。",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "⟦犬|いぬ⟧は、「いぬぬ（⟦鳴|な⟧き⟦声|ごえ⟧）」という⟦言葉|ことば⟧が⟦短|みじか⟧くなって「いぬ」になったとも⟦言|い⟧われています。"
   },
   {
    "t": "p",
@@ -111,17 +117,20 @@
   {
    "t": "p",
    "text": "猿（さる）は、「さる」は、「まさる（勝る）」という言葉から来たと言われています。",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "⟦猿|さる⟧は、「さる」は、「まさる（⟦勝|まさ⟧る）」という⟦言葉|ことば⟧から⟦来|き⟧たと⟦言|い⟧われています。"
   },
   {
    "t": "p",
    "text": "「まさる」は「他の動物より頭がいい」という意味です。",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "「まさる」は「⟦他|た⟧の⟦動物|どうぶつ⟧より⟦頭|あたま⟧がいい」という⟦意味|いみ⟧です。"
   },
   {
    "t": "p",
    "text": "それが変化して「まさる」→「さる」になったと言われています。",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "それが⟦変化|へんか⟧して「まさる」→「さる」になったと⟦言|い⟧われています。"
   },
   {
    "t": "p",
@@ -151,22 +160,26 @@
   {
    "t": "p",
    "text": "「いのしし」の語源には、いくつかの説（せつ）がありますが、",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "「いのしし」の⟦語源|ごげん⟧には、いくつかの⟦説|せつ⟧がありますが、"
   },
   {
    "t": "p",
    "text": "有力（ゆうりょく）な説",
-   "style": "bold"
+   "style": "bold",
+   "text_r": "⟦有力|ゆうりょく⟧な⟦説|せつ⟧"
   },
   {
    "t": "p",
    "text": "は、鳴き声「ウィー」が変化して、昔の言葉「ヰ（ゐ）」になったというものです。",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "は、⟦鳴|な⟧き⟦声|ごえ⟧「ウィー」が⟦変化|へんか⟧して、⟦昔|むかし⟧の⟦言葉|ことば⟧「ヰ（ゐ）」になったというものです。"
   },
   {
    "t": "p",
    "text": "それが「ゐのしし」→「いのしし」となったと言われています。",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "それが「ゐのしし」→「いのしし」となったと⟦言|い⟧われています。"
   },
   {
    "t": "p",
@@ -195,7 +208,8 @@
   },
   {
    "t": "h3",
-   "text": "① 「ウ」に「サギ」がついたという説"
+   "text": "① 「ウ」に「サギ」がついたという説",
+   "text_r": "① 「ウ」に「サギ」がついたという⟦説|せつ⟧"
   },
   {
    "t": "list",
@@ -205,6 +219,12 @@
     "「サギ」は、白い鳥の「さぎ」から来たと言われています。→ ウサギの白い毛がサギににているからです。",
     "また、ウサギの足の形（うちまた）が、サギの歩き方ににているため、「サギ」がつけ加えられたという説もあります。",
     "古代インドの言葉で、ウサギを「サカ」と言いました。→ それが変化して「うさぎ」になった、という説もあります。"
+   ],
+   "items_r": [
+    "「ウ」は、⟦十二支|じゅうにし⟧の一つ、「⟦卯|う⟧」のことです。⟦昔|むかし⟧から、「ウ」という⟦名前|なまえ⟧でこの⟦動物|どうぶつ⟧を⟦呼|よ⟧んでいたと⟦考|かんが⟧えられています。",
+    "「サギ」は、⟦白|しろ⟧い⟦鳥|とり⟧の「さぎ」から⟦来|き⟧たと⟦言|い⟧われています。→ ウサギの⟦白|しろ⟧い⟦毛|け⟧がサギににているからです。",
+    "また、ウサギの⟦足|あし⟧の⟦形|うちまた⟧が、サギの⟦歩|ある⟧き方ににているため、「サギ」がつけ⟦加|くわ⟧えられたという⟦説|せつ⟧もあります。",
+    "⟦古代|こだい⟧インドの⟦言葉|ことば⟧で、ウサギを「サカ」と⟦言|い⟧いました。→ それが⟦変化|へんか⟧して「うさぎ」になった、という⟦説|せつ⟧もあります。"
    ]
   },
   {
@@ -216,6 +236,11 @@
    "ordered": false,
    "items": [
     "“U” refers to “Usagi” (rabbit) as one of the twelve zodiac signs, represented by the character “卯 (u).” It is believed that this animal has been called “U” since ancient times.",
+    "“Sagi” is said to come from the white bird called a heron (sagi in Japanese), because the white fur of rabbits resembles the heron’s feathers.",
+    "Another theory says the word “sagi” was added because the shape of a rabbit’s legs (inward-pointing or \"uchimata\") resembles the way a heron walks."
+   ],
+   "items_r": [
+    "“U” refers to “Usagi” (rabbit) as one of the twelve zodiac signs, represented by the character “⟦卯|う⟧ (u).” It is believed that this animal has been called “U” since ancient times.",
     "“Sagi” is said to come from the white bird called a heron (sagi in Japanese), because the white fur of rabbits resembles the heron’s feathers.",
     "Another theory says the word “sagi” was added because the shape of a rabbit’s legs (inward-pointing or \"uchimata\") resembles the way a heron walks."
    ]

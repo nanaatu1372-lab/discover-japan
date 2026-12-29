@@ -18,7 +18,8 @@
    "t": "line",
    "ja": "日本の文化の中で、茶道はとても大切です",
    "romaji": "Nihon no bunka no naka de, sadō wa totemo taisetsu desu.",
-   "en": "Among Japanese cultures, the tea ceremony is very important."
+   "en": "Among Japanese cultures, the tea ceremony is very important.",
+   "ja_r": "⟦日本|にっぽん⟧の⟦文化|ぶんか⟧の中で、⟦茶道|さどう⟧はとても⟦大切|たいせつ⟧です"
   },
   {
    "t": "image",
@@ -30,7 +31,8 @@
    "t": "line",
    "ja": "茶道では、お茶をのむだけでなく、きものや花、たたみの部屋、ていねいなうごきなど、いろいろなことが大切です。",
    "romaji": "Sadō dewa, ocha o nomu dake de naku, kimono ya hana, tatami no heya, teinei na ugoki nado, iroiro na koto ga taisetsu desu.",
-   "en": "In tea ceremony, not only drinking tea, but also kimono, flowers, tatami rooms, and graceful movements are important."
+   "en": "In tea ceremony, not only drinking tea, but also kimono, flowers, tatami rooms, and graceful movements are important.",
+   "ja_r": "⟦茶道|さどう⟧では、お⟦茶|ちゃ⟧をのむだけでなく、きものや⟦花|はな⟧、たたみの⟦部屋|へや⟧、ていねいなうごきなど、いろいろなことが⟦大切|たいせつ⟧です。"
   },
   {
    "t": "image",
@@ -48,13 +50,15 @@
    "t": "line",
    "ja": "茶室には小さい入り口があって、だれでも頭をさげて入ります。",
    "romaji": "Chashitsu ni wa chiisai iriguchi ga atte, dare demo atama o sagete hairimasu.",
-   "en": "The tea room has a small entrance, and everyone must bow to enter."
+   "en": "The tea room has a small entrance, and everyone must bow to enter.",
+   "ja_r": "⟦茶室|ちゃしつ⟧には⟦小|ちい⟧さい⟦入|い⟧り⟦口|ぐち⟧があって、だれでも⟦頭|あたま⟧をさげて⟦入|はい⟧ります。"
   },
   {
    "t": "line",
    "ja": "これで、みんなが平等になります。",
    "romaji": "Kore de, minna ga byōdō ni narimasu.",
-   "en": "This way, everyone becomes equal."
+   "en": "This way, everyone becomes equal.",
+   "ja_r": "これで、みんなが⟦平等|びょうどう⟧になります。"
   },
   {
    "t": "image",
@@ -72,7 +76,8 @@
    "t": "line",
    "ja": "茶道では、思いやりの心を大切にします。",
    "romaji": "Sadō dewa, omoiyari no kokoro o taisetsu ni shimasu.",
-   "en": "In tea ceremony, compassion is valued."
+   "en": "In tea ceremony, compassion is valued.",
+   "ja_r": "⟦茶道|さどう⟧では、⟦思|おも⟧いやりの⟦心|こころ⟧を⟦大切|たいせつ⟧にします。"
   },
   {
    "t": "image",
@@ -84,11 +89,13 @@
    "t": "line",
    "ja": "そして、「一期一会」のように、一つ一つの出会いをたいせつにします。",
    "romaji": "Soshite, \"ichigo ichie\" no yō ni, hitotsu hitotsu no deai o taisetsu ni shimasu.",
-   "en": "And like the phrase “ichigo ichie,” each encounter is cherished."
+   "en": "And like the phrase “ichigo ichie,” each encounter is cherished.",
+   "ja_r": "そして、「一期一会」のように、一つ一つの⟦出会|であ⟧いをたいせつにします。"
   },
   {
    "t": "h2",
-   "text": "💡 文型説明（N4レベル）"
+   "text": "💡 文型説明（N4レベル）",
+   "text_r": "💡 ⟦文型|ぶんけい⟧⟦説明|せつめい⟧（N4レベル）"
   },
   {
    "t": "h3",
@@ -97,18 +104,21 @@
   {
    "t": "p",
    "text": "意味： Not only A, but also B",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "⟦意味|いみ⟧： Not only A, but also B"
   },
   {
    "t": "p",
    "text": "例文：",
-   "style": "bold"
+   "style": "bold",
+   "text_r": "⟦例文|れいぶん⟧："
   },
   {
    "t": "line",
    "ja": "茶道では、お茶だけでなく、花やきものも大切です。",
    "romaji": "Sadō dewa, ocha dake de naku, hana ya kimono mo taisetsu desu.",
-   "en": "In tea ceremony, not only tea but also flowers and kimono are important."
+   "en": "In tea ceremony, not only tea but also flowers and kimono are important.",
+   "ja_r": "⟦茶道|さどう⟧では、お⟦茶|ちゃ⟧だけでなく、⟦花|はな⟧やきものも⟦大切|たいせつ⟧です。"
   },
   {
    "t": "hr"
@@ -120,18 +130,21 @@
   {
    "t": "p",
    "text": "意味： Must do ~ / Have to ~",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "⟦意味|いみ⟧： Must do ~ / Have to ~"
   },
   {
    "t": "p",
    "text": "例文：",
-   "style": "bold"
+   "style": "bold",
+   "text_r": "⟦例文|れいぶん⟧："
   },
   {
    "t": "line",
    "ja": "茶室に入るとき、頭をさげなければなりません。",
    "romaji": "Chashitsu ni hairu toki, atama o sage nakereba narimasen.",
-   "en": "You must bow your head when entering the tea room."
+   "en": "You must bow your head when entering the tea room.",
+   "ja_r": "⟦茶室|ちゃしつ⟧に⟦入|はい⟧るとき、⟦頭|あたま⟧をさげなければなりません。"
   },
   {
    "t": "hr"
@@ -143,25 +156,29 @@
   {
    "t": "p",
    "text": "意味： Like ~ / So that ~",
-   "style": "plain"
+   "style": "plain",
+   "text_r": "⟦意味|いみ⟧： Like ~ / So that ~"
   },
   {
    "t": "p",
    "text": "例文：",
-   "style": "bold"
+   "style": "bold",
+   "text_r": "⟦例文|れいぶん⟧："
   },
   {
    "t": "line",
    "ja": "「一期一会」のように、出会いをたいせつにします。",
    "romaji": "\"Ichigo ichie\" no yō ni, deai o taisetsu ni shimasu.",
-   "en": "Like “ichigo ichie,” we treasure each meeting."
+   "en": "Like “ichigo ichie,” we treasure each meeting.",
+   "ja_r": "「一期一会」のように、⟦出会|であ⟧いをたいせつにします。"
   },
   {
    "t": "hr"
   },
   {
    "t": "h2",
-   "text": "★あなたの国の文化を１つ教えてください"
+   "text": "★あなたの国の文化を１つ教えてください",
+   "text_r": "★あなたの⟦国|くに⟧の⟦文化|ぶんか⟧を１つ⟦教|おし⟧えてください"
   },
   {
    "t": "p",

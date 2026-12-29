@@ -187,9 +187,28 @@ def queries():
     return q
 
 
+RUBY = re.compile(r"⟦([^|⟧]+)\|([^⟧]+)⟧")
+
+
+KJ = re.compile(r"[\u4e00-\u9fff々]")
+
+
 def _rich(t):
     t = esc(t or "")
-    return t.replace("\n", "<br>")
+    parts = re.split(r"(⟦[^⟧]*⟧)", t)
+    out = []
+    for part in parts:
+        m = RUBY.fullmatch(part)
+        if m:
+            out.append(f"<ruby>{m.group(1)}<rt>{m.group(2)}</rt></ruby>")
+        else:
+            out.append(KJ.sub(lambda k: f'<span class="kj">{k.group(0)}</span>', part))
+    return "".join(out).replace("\n", "<br>")
+
+
+def plain(t):
+    """Text without furigana markup."""
+    return RUBY.sub(lambda m: m.group(1), t or "")
 
 
 def page_html(p, cards, prev, nxt, h):
@@ -215,18 +234,20 @@ def page_html(p, cards, prev, nxt, h):
                f'<button type="button" class="tool" data-act="print">{B("Print / PDF", "印刷・PDF")}</button>'
                + (f'<button type="button" class="tool" data-act="cards">{B("Flashcards", "フラッシュカード")}</button>'
                   f'<button type="button" class="tool" data-act="quiz">{B("Quick quiz", "小テスト")}</button>' if len(lines) >= 4 else "")
+               + f'<button type="button" class="tool" data-act="furi" aria-pressed="true">{B("Furigana", "ふりがな")} <span class="sw" aria-hidden="true"></span></button>'
                + f'<button type="button" class="tool learned" data-act="learned" aria-pressed="false">{B("Mark as learned", "学習済みにする")}</button>'
                '</div>\n')
+    out.append(f'<p class="kanji-hint no-print">{B("Tip: tap any kanji to see its reading, meaning and stroke count.", "ヒント：漢字をタップすると、読み方・意味・画数が見られます。")}</p>\n')
     ids = by_id()
     n_img = 0
     for b in p["blocks"]:
         t = b["t"]
         if t in ("h2", "h3"):
-            out.append(f'<{t}>{_rich(b["text"])}</{t}>\n')
+            out.append(f'<{t}>{_rich(b.get("text_r") or b["text"])}</{t}>\n')
         elif t == "line":
             parts = []
             if b.get("ja"):
-                parts.append(f'<p class="ja" lang="ja">{_rich(b["ja"])}</p>')
+                parts.append(f'<p class="ja" lang="ja" data-say="{esc(plain(b.get("ja_r") or b["ja"]))}">{_rich(b.get("ja_r") or b["ja"])}</p>')
             if b.get("romaji"):
                 parts.append(f'<p class="romaji">{_rich(b["romaji"])}</p>')
             if b.get("en"):
@@ -234,7 +255,7 @@ def page_html(p, cards, prev, nxt, h):
             if parts:
                 out.append('<div class="jline">' + "".join(parts) + "</div>\n")
         elif t == "p":
-            s = _rich(b.get("text"))
+            s = _rich(b.get("text_r") or b.get("text"))
             if not s:
                 continue
             st = b.get("style")
@@ -242,9 +263,9 @@ def page_html(p, cards, prev, nxt, h):
             out.append(f"<p>{s}</p>\n")
         elif t == "list":
             tag = "ol" if b.get("ordered") else "ul"
-            out.append(f"<{tag}>" + "".join(f"<li>{_rich(i)}</li>" for i in b.get("items", [])) + f"</{tag}>\n")
+            out.append(f"<{tag}>" + "".join(f"<li>{_rich(i)}</li>" for i in (b.get("items_r") or b.get("items", []))) + f"</{tag}>\n")
         elif t == "table":
-            rows = b.get("rows") or []
+            rows = b.get("rows_r") or b.get("rows") or []
             if rows:
                 body = "".join("<tr>" + "".join(f"<td>{_rich(c)}</td>" for c in r) + "</tr>" for r in rows)
                 out.append(f'<div class="table-wrap"><table>{body}</table></div>\n')
@@ -269,6 +290,8 @@ def page_html(p, cards, prev, nxt, h):
                 out.append(h["item_figure"](x))
     out.append(worksheet(p, lines))
     out.append(support_box())
+    out.append('<p class="credit kanji-credit">Kanji dictionary: <a href="https://www.edrdg.org/wiki/index.php/KANJIDIC_Project" target="_blank" rel="noopener">KANJIDIC2</a> by the Electronic Dictionary Research and Development Group, used under its '
+               '<a href="https://www.edrdg.org/edrdg/licence.html" target="_blank" rel="noopener">licence</a> (CC BY-SA 4.0).</p>\n')
     nav = ['<nav class="culture-nav">']
     if prev:
         nav.append(f'<a href="culture-{esc(prev["slug"])}.html">← {B(prev["title_en"], prev["title_ja"])}</a>')
@@ -301,7 +324,7 @@ def worksheet(p, lines):
     if not lines:
         return ""
     pick = lines[:10]
-    rows = "".join(f'<li><p class="ja" lang="ja">{_rich(b["ja"])}</p><p class="write">______________________________________________</p></li>' for b in pick)
+    rows = "".join(f'<li><p class="ja" lang="ja">{_rich(b.get("ja_r") or b["ja"])}</p><p class="write">______________________________________________</p></li>' for b in pick)
     keys = "".join(f'<li>{_rich(b["en"])}</li>' for b in pick)
     qr = qr_svg(f'{SITE}culture-{p["slug"]}.html#practice')
     return ('<section class="worksheet print-only">'

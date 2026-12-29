@@ -18,31 +18,36 @@
    "t": "line",
    "ja": "山口県岩国市にある錦帯橋（きんたいきょう）は、日本の歴史を感じさせる美しい木の橋です。",
    "romaji": "",
-   "en": "Kintaikyo Bridge in Iwakuni City, Yamaguchi Prefecture, is a beautiful wooden bridge that reflects the history of Japan."
+   "en": "Kintaikyo Bridge in Iwakuni City, Yamaguchi Prefecture, is a beautiful wooden bridge that reflects the history of Japan.",
+   "ja_r": "⟦山口県岩国市|やまぐちけんいわくにし⟧にある⟦錦帯橋|きんたいきょう⟧は、⟦日本|にっぽん⟧の⟦歴史|れきし⟧を⟦感|かん⟧じさせる⟦美|うつく⟧しい⟦木|き⟧の⟦橋|はし⟧です。"
   },
   {
    "t": "line",
    "ja": "この橋は、江戸時代のはじめ、岩国藩（いわくにはん）をおさめていた吉川広家（きっかわ ひろいえ）によって作られました。",
    "romaji": "",
-   "en": "This bridge was built in the early Edo period by Hiroie Kikkawa, who governed the Iwakuni domain."
+   "en": "This bridge was built in the early Edo period by Hiroie Kikkawa, who governed the Iwakuni domain.",
+   "ja_r": "この⟦橋|はし⟧は、⟦江戸|えど⟧⟦時代|じだい⟧のはじめ、⟦岩国藩|いわくにはん⟧をおさめていた⟦吉川|よしかわ⟧⟦広家|ひろいえ⟧（きっかわ ひろいえ）によって⟦作|つく⟧られました。"
   },
   {
    "t": "line",
    "ja": "当時、錦帯橋がかかる錦川（にしきがわ）は、増水によって橋がたびたび流されてしまう厄介な川でした。",
    "romaji": "",
-   "en": "At the time, the Nishiki River, over which the Kintaikyo Bridge crosses, was troublesome because floods often washed away the bridges."
+   "en": "At the time, the Nishiki River, over which the Kintaikyo Bridge crosses, was troublesome because floods often washed away the bridges.",
+   "ja_r": "⟦当時|とうじ⟧、⟦錦帯橋|きんたいきょう⟧がかかる⟦錦川|にしきがわ⟧は、⟦増水|ぞうすい⟧によって⟦橋|はし⟧がたびたび⟦流|なが⟧されてしまう⟦厄介|やっかい⟧な⟦川|かわ⟧でした。"
   },
   {
    "t": "line",
    "ja": "そこで吉川広家は、「絶対に流されない橋を作ろう」と決意し、試行錯誤の末、5つの木の橋が連なる特別な構造を考案しました。",
    "romaji": "",
-   "en": "Determined to build a bridge that would never be swept away, Hiroie Kikkawa developed a unique structure consisting of five connected wooden arches after much trial and error."
+   "en": "Determined to build a bridge that would never be swept away, Hiroie Kikkawa developed a unique structure consisting of five connected wooden arches after much trial and error.",
+   "ja_r": "そこで⟦吉川|よしかわ⟧⟦広家|ひろいえ⟧は、「⟦絶対|ぜったい⟧に⟦流|なが⟧されない⟦橋|はし⟧を⟦作|つく⟧ろう」と⟦決意|けつい⟧し、⟦試行錯誤|しこうさくご⟧の⟦末|すえ⟧、5つの⟦木|き⟧の⟦橋|はし⟧が⟦連|つら⟧なる⟦特別|とくべつ⟧な⟦構造|こうぞう⟧を⟦考案|こうあん⟧しました。"
   },
   {
    "t": "line",
    "ja": "その中でも、中央の3つはアーチの形になっており、これは日本でも世界でも非常に珍しい技術です。",
    "romaji": "",
-   "en": "Among them, the central three spans are arch-shaped—a construction technique that is extremely rare not only in Japan but also around the world."
+   "en": "Among them, the central three spans are arch-shaped—a construction technique that is extremely rare not only in Japan but also around the world.",
+   "ja_r": "その中でも、⟦中央|ちゅうおう⟧の3つはアーチの⟦形|かたち⟧になっており、これは⟦日本|にっぽん⟧でも⟦世界|せかい⟧でも⟦非常|ひじょう⟧に⟦珍|めずら⟧しい⟦技術|ぎじゅつ⟧です。"
   },
   {
    "t": "image",
@@ -54,13 +59,15 @@
    "t": "line",
    "ja": "このような立派な橋を作ることができたのは、岩国が「三万石（さんまんごく）」の城下町だったという事実があります。",
    "romaji": "",
-   "en": "One of the reasons such a magnificent bridge could be built is that Iwakuni was a castle town with a value of 30,000 koku."
+   "en": "One of the reasons such a magnificent bridge could be built is that Iwakuni was a castle town with a value of 30,000 koku.",
+   "ja_r": "このような⟦立派|りっぱ⟧な⟦橋|はし⟧を⟦作|つく⟧ることができたのは、⟦岩国|いわくに⟧が「⟦三万石|さんまんごく⟧」の⟦城下町|じょうかまち⟧だったという⟦事実|じじつ⟧があります。"
   },
   {
    "t": "line",
    "ja": "では、この「三万石」とは何でしょうか？",
    "romaji": "",
-   "en": "So, what does “30,000 koku” mean?"
+   "en": "So, what does “30,000 koku” mean?",
+   "ja_r": "では、この「三万石」とは何でしょうか？"
   },
   {
    "t": "hr"
@@ -70,6 +77,9 @@
    "ordered": false,
    "items": [
     "三万石（さんまんごく）とは、江戸時代の日本で使われていた「石高（こくだか）」という土地の価値を表す単位のひとつです。 — 30,000 koku refers to a unit of land value called “kokudaka” used in Japan during the Edo period."
+   ],
+   "items_r": [
+    "⟦三万石|さんまんごく⟧とは、⟦江戸|えど⟧⟦時代|じだい⟧の⟦日本|にっぽん⟧で⟦使|つか⟧われていた「⟦石高|こくだか⟧」という⟦土地|とち⟧の⟦価値|かち⟧を⟦表|あらわ⟧す⟦単位|たんい⟧のひとつです。 — 30,000 koku refers to a unit of land value called “kokudaka” used in Japan during the Edo period."
    ]
   },
   {
@@ -79,13 +89,15 @@
    "t": "line",
    "ja": "1石（いっこく）は、およそ1人が1年間に食べるお米の量です。",
    "romaji": "",
-   "en": "One “koku” was about the amount of rice one person would consume in a year."
+   "en": "One “koku” was about the amount of rice one person would consume in a year.",
+   "ja_r": "⟦1石|いっこく⟧は、およそ1人が1⟦年間|ねんかん⟧に⟦食|た⟧べるお⟦米|こめ⟧の⟦量|りょう⟧です。"
   },
   {
    "t": "line",
    "ja": "つまり、三万石とは「3万人を1年間食べさせることができるくらいの土地の力がある」ということです。",
    "romaji": "",
-   "en": "So, 30,000 koku means the land had enough production to feed 30,000 people for a year."
+   "en": "So, 30,000 koku means the land had enough production to feed 30,000 people for a year.",
+   "ja_r": "つまり、三万石とは「3万人を1⟦年間|ねんかん⟧食べさせることができるくらいの⟦土地|とち⟧の⟦力|ちから⟧がある」ということです。"
   },
   {
    "t": "image",
@@ -97,43 +109,50 @@
    "t": "line",
    "ja": "石高とは、ある土地がどれだけお米をつくれるかを数字で表したもので、",
    "romaji": "",
-   "en": "“Kokudaka” was a system that expressed how much rice a piece of land could produce, using numbers."
+   "en": "“Kokudaka” was a system that expressed how much rice a piece of land could produce, using numbers.",
+   "ja_r": "⟦石高|こくだか⟧とは、ある⟦土地|とち⟧がどれだけお⟦米|こめ⟧をつくれるかを⟦数字|すうじ⟧で⟦表|あらわ⟧したもので、"
   },
   {
    "t": "line",
    "ja": "大名や武士の領地や給料の大きさも、この石高で決まりました。",
    "romaji": "",
-   "en": "The size of a domain and the income of samurai and feudal lords were also determined by this kokudaka."
+   "en": "The size of a domain and the income of samurai and feudal lords were also determined by this kokudaka.",
+   "ja_r": "⟦大名|だいみょう⟧や⟦武士|ぶし⟧の⟦領地|りょうち⟧や⟦給料|きゅうりょう⟧の⟦大|おお⟧きさも、この⟦石高|こくだか⟧で⟦決|き⟧まりました。"
   },
   {
    "t": "line",
    "ja": "「石（こく）」は、お米の量の単位です。",
    "romaji": "",
-   "en": "“Koku” is a unit used to measure the amount of rice."
+   "en": "“Koku” is a unit used to measure the amount of rice.",
+   "ja_r": "「⟦石|こく⟧」は、お⟦米|こめ⟧の⟦量|りょう⟧の⟦単位|たんい⟧です。"
   },
   {
    "t": "line",
    "ja": "1石（いっこく）はお米およそ150キログラムで、大人1人が1年間に食べる量とされていました。",
    "romaji": "",
-   "en": "One koku is about 150 kilograms of rice—considered enough to feed one adult for a year."
+   "en": "One koku is about 150 kilograms of rice—considered enough to feed one adult for a year.",
+   "ja_r": "⟦1石|いっこく⟧はお⟦米|こめ⟧およそ150キログラムで、⟦大人|おとな⟧1人が1⟦年間|ねんかん⟧に⟦食|た⟧べる⟦量|りょう⟧とされていました。"
   },
   {
    "t": "line",
    "ja": "つまり、石高は「この土地で何人分の生活を支えられるか」という意味でもありました。",
    "romaji": "",
-   "en": "In other words, kokudaka also represented how many people the land could support."
+   "en": "In other words, kokudaka also represented how many people the land could support.",
+   "ja_r": "つまり、⟦石高|こくだか⟧は「この⟦土地|とち⟧で何人分の⟦生活|せいかつ⟧を⟦支|ささ⟧えられるか」という⟦意味|いみ⟧でもありました。"
   },
   {
    "t": "line",
    "ja": "岩国藩の三万石は、約4,500トンのお米が毎年とれる計算です。",
    "romaji": "",
-   "en": "The 30,000 koku of the Iwakuni domain equals about 4,500 tons of rice produced each year."
+   "en": "The 30,000 koku of the Iwakuni domain equals about 4,500 tons of rice produced each year.",
+   "ja_r": "岩国藩の三万石は、約4,500トンのお⟦米|こめ⟧が⟦毎年|まいとし⟧とれる⟦計算|けいさん⟧です。"
   },
   {
    "t": "line",
    "ja": "これは約3万人を1年間支えられるだけの力を持った土地ということです。",
    "romaji": "",
-   "en": "This means the land had the capacity to support around 30,000 people for a full year."
+   "en": "This means the land had the capacity to support around 30,000 people for a full year.",
+   "ja_r": "これは約3万人を1⟦年間|ねんかん⟧支えられるだけの⟦力|ちから⟧を⟦持|も⟧った⟦土地|とち⟧ということです。"
   },
   {
    "t": "image",
@@ -143,7 +162,8 @@
   },
   {
    "t": "h2",
-   "text": "💰 お米の価格はどれくらい？"
+   "text": "💰 お米の価格はどれくらい？",
+   "text_r": "💰 お⟦米|こめ⟧の⟦価格|かかく⟧はどれくらい？"
   },
   {
    "t": "h2",
@@ -153,18 +173,23 @@
    "t": "line",
    "ja": "最近の日本では、60kgあたり26,485円（2025年2月、前年から73%上昇）というデータがあります。",
    "romaji": "",
-   "en": "According to recent data from February 2025, 60 kilograms of rice cost ¥26,485 in Japan—a 73% increase from the previous year."
+   "en": "According to recent data from February 2025, 60 kilograms of rice cost ¥26,485 in Japan—a 73% increase from the previous year.",
+   "ja_r": "⟦最近|さいきん⟧の⟦日本|にっぽん⟧では、60kgあたり26,485円（2025年2月、⟦前年|ぜんねん⟧から73%⟦上昇|じょうしょう⟧）というデータがあります。"
   },
   {
    "t": "line",
    "ja": "この数字をもとに計算すると：",
    "romaji": "",
-   "en": "Based on this number:"
+   "en": "Based on this number:",
+   "ja_r": "この⟦数字|すうじ⟧をもとに⟦計算|けいさん⟧すると："
   },
   {
    "t": "list",
    "ordered": false,
    "items": [
+    "1kgあたり ≒ 26,485円 ÷ 60kg ≒ 441円／kg — Per kilogram ≒ ¥441/kg"
+   ],
+   "items_r": [
     "1kgあたり ≒ 26,485円 ÷ 60kg ≒ 441円／kg — Per kilogram ≒ ¥441/kg"
    ]
   },
@@ -184,6 +209,9 @@
    "ordered": false,
    "items": [
     "4,500,000kg × 441円／kg = 約1,984,500,000円（約20億円） — 4.5 million kg × ¥441 = approx. ¥1,984,500,000 (about 2 billion yen)"
+   ],
+   "items_r": [
+    "4,500,000kg × 441円／kg = 約1,984,500,000円（約20億円） — 4.5 million kg × ¥441 = approx. ¥1,984,500,000 (about 2 billion yen)"
    ]
   },
   {
@@ -191,7 +219,8 @@
   },
   {
    "t": "h2",
-   "text": "三万石＝約20億円！"
+   "text": "三万石＝約20億円！",
+   "text_r": "三万石＝約20億円！"
   },
   {
    "t": "h2",
@@ -201,7 +230,8 @@
    "t": "line",
    "ja": "このような石高を持つ大名は「大名」として認められ、城を持ち、町をつくり、軍を育てることが許されていたのです。",
    "romaji": "",
-   "en": "A feudal lord with this level of kokudaka was officially recognized as a “daimyo” and was allowed to build a castle, establish a town, and maintain a military force."
+   "en": "A feudal lord with this level of kokudaka was officially recognized as a “daimyo” and was allowed to build a castle, establish a town, and maintain a military force.",
+   "ja_r": "このような⟦石高|こくだか⟧を⟦持|も⟧つ⟦大名|だいみょう⟧は「⟦大名|だいみょう⟧」として⟦認|みと⟧められ、⟦城|しろ⟧を⟦持|も⟧ち、⟦町|まち⟧をつくり、⟦軍|ぐん⟧を⟦育|そだ⟧てることが⟦許|ゆる⟧されていたのです。"
   },
   {
    "t": "hr"
@@ -210,7 +240,8 @@
    "t": "line",
    "ja": "📊 ちなみに岩国市の現在の歳入（収入）は約1,181億円。",
    "romaji": "",
-   "en": "For comparison, the current annual revenue of Iwakuni City is about ¥118.1 billion."
+   "en": "For comparison, the current annual revenue of Iwakuni City is about ¥118.1 billion.",
+   "ja_r": "📊 ちなみに⟦岩国市|いわくにし⟧の⟦現在|げんざい⟧の⟦歳入|さいにゅう⟧（⟦収入|しゅうにゅう⟧）は約1,181億円。"
   },
   {
    "t": "image",
@@ -222,7 +253,8 @@
    "t": "line",
    "ja": "吉川広家は、関ヶ原の戦いのあと、以前もっていた12万石からは減りましたが、岩国の3万石を与えられ、独自（どくじ）に城下町をつくりました。",
    "romaji": "",
-   "en": "After the Battle of Sekigahara, Hiroie Kikkawa was reduced from his previous 120,000 koku but was granted 30,000 koku in Iwakuni, where he independently established a castle town."
+   "en": "After the Battle of Sekigahara, Hiroie Kikkawa was reduced from his previous 120,000 koku but was granted 30,000 koku in Iwakuni, where he independently established a castle town.",
+   "ja_r": "⟦吉川|よしかわ⟧⟦広家|ひろいえ⟧は、⟦関ヶ原|せきがはら⟧の⟦戦|たたか⟧いのあと、⟦以前|いぜん⟧もっていた12万石からは⟦減|へ⟧りましたが、⟦岩国|いわくに⟧の3万石を⟦与|あた⟧えられ、⟦独自|どくじ⟧に⟦城下町|じょうかまち⟧をつくりました。"
   },
   {
    "t": "image",
@@ -234,7 +266,8 @@
    "t": "line",
    "ja": "このように、橋のかたちの美しさの裏には、土地の力＝石高、そして大名の知恵と責任が隠れています。",
    "romaji": "",
-   "en": "In this way, behind the beauty of the bridge’s design lies the power of the land—its kokudaka (rice yield)—as well as the wisdom and responsibility of the feudal lord."
+   "en": "In this way, behind the beauty of the bridge’s design lies the power of the land—its kokudaka (rice yield)—as well as the wisdom and responsibility of the feudal lord.",
+   "ja_r": "このように、⟦橋|はし⟧のかたちの⟦美|うつく⟧しさの⟦裏|うら⟧には、⟦土地|とち⟧の⟦力|ちから⟧＝⟦石高|こくだか⟧、そして⟦大名|だいみょう⟧の⟦知恵|ちえ⟧と⟦責任|せきにん⟧が⟦隠|かく⟧れています。"
   },
   {
    "t": "hr"
@@ -243,7 +276,8 @@
    "t": "line",
    "ja": "錦帯橋は、単なる交通のための橋ではなく、三万石の藩（はん）を支える政治・経済・文化のシンボルでもあったのです。",
    "romaji": "",
-   "en": "Kintaikyo was not merely a bridge for transportation; it was a symbol of politics, economy, and culture that supported a 30,000-koku domain."
+   "en": "Kintaikyo was not merely a bridge for transportation; it was a symbol of politics, economy, and culture that supported a 30,000-koku domain.",
+   "ja_r": "⟦錦帯橋|きんたいきょう⟧は、⟦単|たん⟧なる⟦交通|こうつう⟧のための⟦橋|はし⟧ではなく、三万石の⟦藩|はん⟧を⟦支|ささ⟧える⟦政治|せいじ⟧・⟦経済|けいざい⟧・⟦文化|ぶんか⟧のシンボルでもあったのです。"
   }
  ]
 }
