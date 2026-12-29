@@ -1,0 +1,452 @@
+{
+ "slug": "japanese-wedding",
+ "notion_id": "242bd3115e18815f8cdbc062a61c1255",
+ "order": 10,
+ "emoji": "👸",
+ "level": "N3",
+ "title_en": "Japanese Wedding",
+ "title_ja": "日本の結婚式",
+ "seo_en": "Japanese wedding customs in easy Japanese with English: Shinto shrine weddings, receptions, kagami-biraki, wedding vocabulary and N3 grammar quizzes.",
+ "seo_ja": "日本の結婚式とは？神前式・披露宴・鏡開きを、やさしい日本語と英語で。結婚式の語彙表とN3文法（ことになっている・ように・らしい）の練習問題つき。",
+ "excerpt_en": "From a Shinto shrine ceremony to opening a sake barrel at the reception — learn the words of a Japanese wedding.",
+ "excerpt_ja": "花嫁はお姫さまのようでした。今日は夢のような一日でした。",
+ "photo_query": "Shinto wedding Japan shrine shiromuku",
+ "photo_label_en": "A Shinto wedding procession at a shrine",
+ "photo_label_ja": "神社での神前式の花嫁行列",
+ "blocks": [
+  {
+   "t": "image",
+   "desc_en": "A Shinto wedding ceremony at a shrine",
+   "desc_ja": "神社での神前結婚式",
+   "photo_query": "Shinto wedding Japan shrine shiromuku"
+  },
+  {
+   "t": "p",
+   "text": "Click the link below　↓",
+   "style": "bold"
+  },
+  {
+   "t": "link",
+   "url": "https://app.bookcreator.com/library/-O15jcQnDo8KCF7uW18o/okG6yyhu3BfMKHuzWgY85mdjHuf2/9Wdv0y01RjuGBHPukI3LHQ/zFlreyE9Q4GKKYBPibyqag",
+   "text": "Japanese wedding (Book Creator)"
+  },
+  {
+   "t": "table",
+   "rows": [
+    [
+     "漢字",
+     "よみかた",
+     "意味（やさしい日本語）",
+     "英語訳"
+    ],
+    [
+     "結婚式",
+     "けっこんしき",
+     "けっこんのおいわいのぎしき",
+     "wedding ceremony"
+    ],
+    [
+     "披露宴",
+     "ひろうえん",
+     "けっこんのあとにひらくパーティー",
+     "wedding reception"
+    ],
+    [
+     "神前結婚式",
+     "しんぜんけっこんしき",
+     "かみさまのまえでするけっこんしき",
+     "Shinto wedding ceremony"
+    ],
+    [
+     "夫婦",
+     "ふうふ",
+     "おっととつま",
+     "married couple"
+    ],
+    [
+     "鏡開き",
+     "かがみびらき",
+     "さけのたるをあけるしゅんかん",
+     "sake barrel opening ceremony"
+    ],
+    [
+     "料理",
+     "りょうり",
+     "たべものをつくること、たべもの",
+     "food / cuisine"
+    ],
+    [
+     "酒",
+     "さけ",
+     "にほんのでんとうてきなおさけ（アルコール）",
+     "Japanese rice wine (sake)"
+    ],
+    [
+     "神社",
+     "じんじゃ",
+     "しんとうのいれいをまつるばしょ",
+     "Shinto shrine"
+    ],
+    [
+     "花嫁",
+     "はなよめ",
+     "けっこんするおんなのひと",
+     "bride"
+    ],
+    [
+     "緊張",
+     "きんちょう",
+     "ドキドキして、しんけんになること",
+     "nervousness"
+    ],
+    [
+     "準備",
+     "じゅんび",
+     "なにかのまえによういすること",
+     "preparation"
+    ],
+    [
+     "伝統的",
+     "でんとうてき",
+     "むかしからつづいているスタイル",
+     "traditional"
+    ]
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "📘 Grammar Explanations"
+  },
+  {
+   "t": "h3",
+   "text": "❶ 〜ことになっている"
+  },
+  {
+   "t": "p",
+   "text": "➡ 決まりや予定、習慣を言うとき",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "➡ Used to express rules, schedules, or customs.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "📘 例文 / Examples:",
+   "style": "plain"
+  },
+  {
+   "t": "line",
+   "ja": "日本の結婚式では、神社でおこなうことになっています。",
+   "romaji": "",
+   "en": "In Japanese weddings, it is customary to be held at a shrine."
+  },
+  {
+   "t": "line",
+   "ja": "披露宴ではスピーチをすることになっています。",
+   "romaji": "",
+   "en": "At the reception, it is customary to give a speech."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "❷ 〜ように"
+  },
+  {
+   "t": "p",
+   "text": "➡ 目的・願い・アドバイス",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "➡ Used to express purpose, hope, or advice.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "📘 例文 / Examples:",
+   "style": "plain"
+  },
+  {
+   "t": "line",
+   "ja": "ゲストに喜んでもらえるように、たくさん準備をしました。",
+   "romaji": "",
+   "en": "We prepared a lot so that the guests would be pleased."
+  },
+  {
+   "t": "line",
+   "ja": "緊張しないように、深呼吸をしました。",
+   "romaji": "",
+   "en": "I took a deep breath so I wouldn't be nervous."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "❸ 〜ても"
+  },
+  {
+   "t": "p",
+   "text": "➡ 逆接「〜でも」",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "➡ Expresses contrast or unexpected result (even if...).",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "📘 例文 / Examples:",
+   "style": "plain"
+  },
+  {
+   "t": "line",
+   "ja": "雨が降っても、神前式は行われます。",
+   "romaji": "",
+   "en": "Even if it rains, the shrine ceremony will still be held."
+  },
+  {
+   "t": "line",
+   "ja": "お金がかかっても、すてきな思い出にしたいです。",
+   "romaji": "",
+   "en": "Even if it costs money, I want it to be a wonderful memory."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "❹ 〜らしい"
+  },
+  {
+   "t": "p",
+   "text": "➡ 推量・伝聞（聞いたこと）",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "➡ Indicates conjecture or hearsay.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "📘 例文 / Examples:",
+   "style": "plain"
+  },
+  {
+   "t": "line",
+   "ja": "日本では、披露宴で鏡開きをするらしいです。",
+   "romaji": "",
+   "en": "I heard that in Japan, they do \"kagami-biraki\" at wedding receptions."
+  },
+  {
+   "t": "line",
+   "ja": "この神社は人気があるらしいですね。",
+   "romaji": "",
+   "en": "It seems that this shrine is popular."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "❺ 〜ことがある"
+  },
+  {
+   "t": "p",
+   "text": "➡ 経験・ときどきの出来事",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "➡ Expresses experience or occasional events.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "📘 例文 / Examples:",
+   "style": "plain"
+  },
+  {
+   "t": "line",
+   "ja": "わたしは外国の結婚式に行ったことがあります。",
+   "romaji": "",
+   "en": "I have been to a wedding in a foreign country."
+  },
+  {
+   "t": "line",
+   "ja": "和服を着ることがありますか？",
+   "romaji": "",
+   "en": "Do you sometimes wear traditional Japanese clothing?"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "❻ 〜たばかり"
+  },
+  {
+   "t": "p",
+   "text": "➡ 直後の出来事",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "➡ Indicates something just happened.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "📘 例文 / Examples:",
+   "style": "plain"
+  },
+  {
+   "t": "line",
+   "ja": "式が終わったばかりで、まだ少し緊張しています。",
+   "romaji": "",
+   "en": "The ceremony just ended, and I’m still a bit nervous."
+  },
+  {
+   "t": "line",
+   "ja": "今、披露宴が始まったばかりです。",
+   "romaji": "",
+   "en": "The reception has just started."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "❼ 〜ようだ"
+  },
+  {
+   "t": "p",
+   "text": "➡ 比喩・見た目・様子",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "➡ Used to express similes, appearances, or impressions.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "📘 例文 / Examples:",
+   "style": "plain"
+  },
+  {
+   "t": "line",
+   "ja": "花嫁はお姫さまのようでした。",
+   "romaji": "",
+   "en": "The bride looked like a princess."
+  },
+  {
+   "t": "line",
+   "ja": "今日は夢のような一日でした。",
+   "romaji": "",
+   "en": "Today was like a dream."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "❽ 〜てしまう"
+  },
+  {
+   "t": "p",
+   "text": "➡ 完了・後悔・強調",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "➡ Indicates completion, regret, or emphasis.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "📘 例文 / Examples:",
+   "style": "plain"
+  },
+  {
+   "t": "line",
+   "ja": "緊張して、スピーチを忘れてしまいました。",
+   "romaji": "",
+   "en": "I was nervous and ended up forgetting my speech."
+  },
+  {
+   "t": "line",
+   "ja": "たくさん食べてしまいました。",
+   "romaji": "",
+   "en": "I ate a lot (more than I should have)."
+  },
+  {
+   "t": "h2",
+   "text": "✍️【問題１：漢字の読み方】"
+  },
+  {
+   "t": "p",
+   "text": "カッコの中の漢字の読み方をひらがなで書きましょう。",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": true,
+   "items": [
+    "（結婚式）は神社でおこなわれました。 → ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿",
+    "披露宴では（夫婦）のはじまりをいわいました。 → ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿",
+    "おいしい（料理）とおさけが出ました。 → ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿",
+    "（結婚式）では、（伝統的）な服を着ます。 → ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿"
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "📚【問題２：語彙の意味】"
+  },
+  {
+   "t": "p",
+   "text": "下のことばの意味に合うものを選びましょう。",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": true,
+   "items": [
+    "「披露宴」にいちばん近い意味はどれですか。　A. けっこんをしないこと　B. けっこんのパーティー　C. けっこんのじゅんび",
+    "「かがみびらき」のときに何をしますか？　A. 花を買います　B. 料理を食べます　C. 酒だるのふたを開けます",
+    "「夫婦」とは何ですか？　A. おっととつまのこと　B. 兄弟のこと　C. しごとの仲間"
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "🧠【問題３：文法】"
+  },
+  {
+   "t": "p",
+   "text": "下の文の（　）に入る最もよいものを A～Cから１つえらびましょう。",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": true,
+   "items": [
+    "雨がふっても、結婚式は（　　　）ことになっています。　A. おこなう　B. おこなった　C. おこなわれる",
+    "緊張しない（　　）、ゆっくり深呼吸をしてください。　A. ように　B. ことに　C. らしい",
+    "わたしは日本の披露宴に行った（　　）があります。　A. そう　B. よう　C. こと",
+    "花嫁はおひめさまの（　　　　）でした。　A. ため　B. よう　C. ばかり"
+   ]
+  }
+ ]
+}

@@ -549,8 +549,10 @@ def render(page, slugs):
     first_p = next((b["p"] for b in blocks if "p" in b and len(b["p"]) > 40), "")
     desc = (first_p[:150] + "…") if len(first_p) > 150 else first_p or f"{title}: Discover Nippon guide."
     out = [head(title, desc)]
+    if page["slug"] == "japanese-culture":
+        first_img = ""      # the theme cards carry the pictures; the grid has its own title
     hero = local_photo(first_img)
-    cp = None if hero else commons_photo(page["slug"])
+    cp = None if hero or page["slug"] == "japanese-culture" else commons_photo(page["slug"])
     if cp:
         hero = cp["src"]
     if not hero and page["slug"].startswith("sightseeing-"):
@@ -565,7 +567,7 @@ def render(page, slugs):
     out.append('<div class="wrap"><article class="prose article">\n')
     if cp:
         out.append(f'<p class="credit photo-credit"><span data-lang="en">Photo</span><span data-lang="ja">写真</span>: <a href="{esc(cp["page"])}" target="_blank" rel="noopener noreferrer">{esc(cp["credit"])}</a>, via Wikimedia Commons</p>\n')
-    if not hero:
+    if not hero and page["slug"] != "japanese-culture":
         out.append(f'<h1 class="page-title">{bi(title)}</h1>\n')
     pc, px = pref_of(page["slug"]) if page["slug"].startswith("sightseeing-") else (None, None)
     if px:
@@ -611,6 +613,11 @@ def render(page, slugs):
     pending_map = [None]
     GENERIC_H = re.compile(r"meet the makers|where to|related|history|highlights|places to|crafts|local secrets|only in|souvenir|recommended", re.I)
     for bi_, b in enumerate(blocks):
+        if "culture_grid" in b:
+            import culture
+            _, cc = culture.index_blocks(json.load(open(os.path.join(ROOT, "content", "japanese-culture.json"), encoding="utf-8"))["blocks"])
+            out.append(culture.grid(cc, local_photo, item_photo))
+            continue
         if "a" in b:
             a = b["a"] or {}
             url = new_link(clean_url(a.get("url", "")), slugs)
@@ -704,6 +711,12 @@ def main():
             for x in inline_photos(p["slug"]):
                 if not os.path.exists(os.path.join(ROOT, x["local"])):
                     save_commons(x["remote"], x["local"])
+    import culture
+    culture_cards = {}
+    for p in pages:
+        if p["slug"] == "japanese-culture":
+            p["blocks"], culture_cards = culture.index_blocks(p.get("blocks", []))
+            p["blocks"].insert(0, {"culture_grid": True})
     slugs = {p["slug"] for p in pages}
     guide = []
     guide_info = {}
@@ -741,6 +754,9 @@ def main():
             + map_section(guide_info) + "</div>\n" + FOOT)
     with open(os.path.join(ROOT, "japan-travel-guide.html"), "w", encoding="utf-8") as fh:
         fh.write(hub)
+    n_culture = culture.build(culture_cards, {"head": head, "FOOT": FOOT, "local_photo": local_photo,
+                                              "item_photo": item_photo, "item_figure": item_figure, "yt": yt})
+    print(f"Built {n_culture} culture pages")
     import stamp_assets
     stamp_assets.stamp()
     print(f"Built {len(pages)} pages + japan-travel-guide.html")

@@ -1,0 +1,583 @@
+{
+ "slug": "japanese-suit-culture",
+ "notion_id": "242bd3115e1881d68076f0c772a9a9cf",
+ "order": 55,
+ "emoji": "👖",
+ "level": "",
+ "title_en": "Japan's Suit Culture",
+ "title_ja": "日本のスーツ文化",
+ "seo_en": "Japanese suit culture explained in Japanese with English: recruit suits, job interviews, made-in-Japan tailoring, and N3 grammar によって, ばかりでなく, たびに, はずだ.",
+ "seo_ja": "日本のスーツ文化 とは。リクルートスーツ、面接の服装、日本製スーツ、老舗オーダースーツ店、文法「〜によって」「〜ばかりでなく」「〜たびに」「〜はずだ」「〜ても」を例文と英訳で学ぶ。",
+ "excerpt_en": "Why do Japanese people wear suits even in the summer heat? A suit shows respect as well as good manners.",
+ "excerpt_ja": "スーツは、社会人のマナーであるばかりでなく、相手への敬意を表すものでもあります。",
+ "photo_query": "Tokyo salarymen business suits street",
+ "photo_label_en": "Office workers in suits on a Tokyo street",
+ "photo_label_ja": "東京の通りを歩くスーツ姿の会社員",
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "🏛 スーツ文化の歴史と日本"
+  },
+  {
+   "t": "p",
+   "text": "明治時代、日本は西洋の文化を多く取り入れました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "スーツもその一つで、政府や会社で働く人によって広まりました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "「スーツを着る＝まじめ」というイメージがありました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "スーツのスタイルは、イギリスなどの寒い国のものですが、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "日本の夏の暑さに合っていなくても、日本人はスーツをそのままの形が使いました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Men in Western suits in the Meiji era",
+   "desc_ja": "明治時代の洋服（スーツ）姿 |",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "👔 スーツを着る場面と意味"
+  },
+  {
+   "t": "p",
+   "text": "日本では、以下のようなときにスーツを着ます。",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "就職活動（リクルートスーツ）",
+    "面接・入社式・卒業式",
+    "結婚のあいさつ",
+    "結婚式やお葬式などのフォーマルな行事"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Recruit suits for job hunting (caption: リクルートスーツ)",
+   "desc_ja": "リクルートスーツ |",
+   "photo_query": ""
+  },
+  {
+   "t": "image",
+   "desc_en": "What to wear to the interview (caption: 面接時の服装; source: nextinjapan.com)",
+   "desc_ja": "面接時の服装（nextinjapan.com サイトより） |",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "面接時の服装：What to wear to the interview",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "このような場面のたびに、多くの人はスーツを着ます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "暑くても、失礼がないように着用することが多いのです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "スーツは、社会人のマナーであるばかりでなく、相手への敬意を表すものでもあります。そのため、スーツを着ていれば「信頼できる人のはずだ」と思われることがあります。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "🧵 日本製スーツとは？"
+  },
+  {
+   "t": "p",
+   "text": "多くの人は「日本製スーツ」と聞くと、日本の生地を使って日本で作られたスーツを想像するはずです。しかし、実際には日本で縫製（ほうせい）されたかどうかによって「日本製」と呼ばれるかどうかが決まります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "たとえば：",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "イタリアの生地を使って日本で縫製 → 日本製",
+    "日本の生地を使って外国で縫製 → 日本製ではない"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "このように、「どこで縫ったか」によって、原産国が決まるのです。",
+   "style": "plain"
+  },
+  {
+   "t": "h2",
+   "text": "日本の老舗オーダースーツ店"
+  },
+  {
+   "t": "h2",
+   "text": "👔  HANABISHI（花菱）"
+  },
+  {
+   "t": "link",
+   "url": "https://www.hanabishi-housei.co.jp/",
+   "text": "https://www.hanabishi-housei.co.jp/"
+  },
+  {
+   "t": "p",
+   "text": "創業年：1935年（昭和10年）",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "本社：青森県弘前市（ひろさきし）",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "💴 価格帯："
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "スーツ上下：46,200円（税込）〜",
+    "シャツ：8,000円〜"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "🧵 特徴："
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "完全国内縫製。自社工場で一着ずつ丁寧に仕立てる",
+    "約60項目の採寸により、ぴったり合うスーツを実現",
+    "納期は約3週間",
+    "若手ビジネスマンからベテラン経営者まで幅広く支持"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "🌟 利用者："
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "企業役員、就活生、俳優など",
+    "テレビ番組やドラマ衣装としても使用されることがある"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "📌 ポイント：コストパフォーマンスが高く、はじめてのオーダーにもおすすめ。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A made-to-order suit from a Japanese tailor",
+   "desc_ja": "日本の店のオーダースーツ",
+   "photo_query": "tailor made suit fabric"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "👑  銀座テーラー（GINZA TAILOR）"
+  },
+  {
+   "t": "link",
+   "url": "https://www.gintei.com/",
+   "text": "https://www.gintei.com/"
+  },
+  {
+   "t": "p",
+   "text": "創業年：1935年",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "本店：東京都中央区銀座",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "💴 価格帯："
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "フルオーダースーツ：198,000円（税込）〜",
+    "ハンドメイド最高級仕立て：50万円以上も"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "🧵 特徴："
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "皇室関係者や各国大使も愛用する超一流の格式",
+    "英国やイタリアの最高級生地（ドーメル、ロロ・ピアーナなど）を使用",
+    "熟練の職人が1着ずつハンドメイド",
+    "フィッティングの美しさと耐久性に定評あり"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "🌟 利用者："
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "皇室関係者、政治家、企業トップ、大使",
+    "国際的なセレモニーや晩餐会用スーツの依頼も多数"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "📌 ポイント：一生モノのスーツを作りたい人に最適。まさに「着る芸術」。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A hand-tailored suit from a Ginza tailor",
+   "desc_ja": "銀座のテーラーの手作りスーツ",
+   "photo_query": "Ginza Tokyo tailor shop"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "✏️ 文法まとめ（意味・例文・英語訳）"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "1. ～による／～によって"
+  },
+  {
+   "t": "p",
+   "text": "意味：原因・理由・手段・基準を表す。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Meaning: Expresses cause, reason, method, or basis.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "例文｜Example Sentences",
+   "style": "bold"
+  },
+  {
+   "t": "line",
+   "ja": "スーツのスタイルは国によってちがいます。",
+   "romaji": "",
+   "en": "Suit styles differ depending on the country."
+  },
+  {
+   "t": "line",
+   "ja": "スーツの印象は着こなしによって変わります。",
+   "romaji": "",
+   "en": "The impression of a suit changes depending on how you wear it."
+  },
+  {
+   "t": "line",
+   "ja": "製品の原産国は生産場所によって決まります。",
+   "romaji": "",
+   "en": "The country of origin is decided based on where the item is produced."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "2. ～ばかりでなく"
+  },
+  {
+   "t": "p",
+   "text": "意味：AだけでなくBもそうであることを表す。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Meaning: Not only A, but also B.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "例文｜Example Sentences",
+   "style": "bold"
+  },
+  {
+   "t": "line",
+   "ja": "スーツはマナーばかりでなく、信頼を表すものです。",
+   "romaji": "",
+   "en": "A suit represents not only manners but also trust."
+  },
+  {
+   "t": "line",
+   "ja": "このブランドはデザインばかりでなく、着心地もいいです。",
+   "romaji": "",
+   "en": "This brand is not only stylish but also comfortable."
+  },
+  {
+   "t": "line",
+   "ja": "彼は営業ばかりでなく、商品開発も担当しています。",
+   "romaji": "",
+   "en": "He is in charge of not only sales but also product development."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "3. ～たびに"
+  },
+  {
+   "t": "p",
+   "text": "意味：あることをするたびに、同じことが起こることを表す。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Meaning: Every time something happens, something else also occurs.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "例文｜Example Sentences",
+   "style": "bold"
+  },
+  {
+   "t": "line",
+   "ja": "結婚のあいさつのたびに、スーツを着ました。",
+   "romaji": "",
+   "en": "I wore a suit every time I visited for a marriage greeting."
+  },
+  {
+   "t": "line",
+   "ja": "面接のたびに、緊張します。",
+   "romaji": "",
+   "en": "I get nervous every time I have an interview."
+  },
+  {
+   "t": "line",
+   "ja": "会議のたびにネクタイをしめます。",
+   "romaji": "",
+   "en": "I put on a tie every time I have a meeting."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "4. ～はずだ"
+  },
+  {
+   "t": "p",
+   "text": "意味：常識や経験、理由から考えて当然のこと。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Meaning: Indicates something is expected or natural based on logic or experience.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "例文｜Example Sentences",
+   "style": "bold"
+  },
+  {
+   "t": "line",
+   "ja": "面接にはスーツを着るはずです。",
+   "romaji": "",
+   "en": "You’re expected to wear a suit to an interview."
+  },
+  {
+   "t": "line",
+   "ja": "このスーツは日本で作られたはずだ。",
+   "romaji": "",
+   "en": "This suit should have been made in Japan."
+  },
+  {
+   "t": "line",
+   "ja": "彼は今日会社にいるはずだ。",
+   "romaji": "",
+   "en": "He should be at the office today."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "5. ～ても"
+  },
+  {
+   "t": "p",
+   "text": "意味：逆の条件でも同じことが起きる。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Meaning: Even if something happens, the result doesn't change.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "例文｜Example Sentences",
+   "style": "bold"
+  },
+  {
+   "t": "line",
+   "ja": "暑くても、スーツを着ます。",
+   "romaji": "",
+   "en": "Even if it’s hot, I wear a suit."
+  },
+  {
+   "t": "line",
+   "ja": "忙しくても、服装には気をつけます。",
+   "romaji": "",
+   "en": "Even if I’m busy, I pay attention to my outfit."
+  },
+  {
+   "t": "line",
+   "ja": "遅くなっても、お客さんにはあいさつします。",
+   "romaji": "",
+   "en": "Even if I’m late, I still greet customers."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "6. ～たら"
+  },
+  {
+   "t": "p",
+   "text": "意味：仮定の条件、またはあることが終わった後を表す。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Meaning: Expresses a condition or something that happens after an event.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "例文｜Example Sentences",
+   "style": "bold"
+  },
+  {
+   "t": "line",
+   "ja": "店に行ったら、スーツを試着しましょう。",
+   "romaji": "",
+   "en": "When you go to the store, try on a suit."
+  },
+  {
+   "t": "line",
+   "ja": "面接が終わったら、ネクタイを外していいです。",
+   "romaji": "",
+   "en": "You can remove your tie once the interview is over."
+  },
+  {
+   "t": "line",
+   "ja": "雨が降ったら、このスーツはぬれてしまいます。",
+   "romaji": "",
+   "en": "If it rains, this suit will get wet."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "7. ～とき"
+  },
+  {
+   "t": "p",
+   "text": "意味：時間や状況を表す。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Meaning: Indicates the time or situation when something happens.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "例文｜Example Sentences",
+   "style": "bold"
+  },
+  {
+   "t": "line",
+   "ja": "結婚のあいさつに行くとき、スーツを着ました。",
+   "romaji": "",
+   "en": "I wore a suit when I went to greet my partner’s parents."
+  },
+  {
+   "t": "line",
+   "ja": "面接のとき、落ち着いて話せませんでした。",
+   "romaji": "",
+   "en": "I couldn’t speak calmly during the interview."
+  },
+  {
+   "t": "line",
+   "ja": "スーツを買うとき、色をよく選びます。",
+   "romaji": "",
+   "en": "When I buy a suit, I choose the color carefully."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "💬 ディスカッション問題"
+  },
+  {
+   "t": "h3",
+   "text": "Q：あなたの国では、スーツやフォーマルな服を着るのはどんなときですか？服のスタイルや選び方は人によってちがいますか？どんな時でもスーツを着る人は信頼できる人のはずだと思いますか？"
+  },
+  {
+   "t": "p",
+   "text": "（ヒント：～とき、～によって、～ばかりでなく、～たびに、～はずだ、～ても、～たらを使って話してみましょう）",
+   "style": "plain"
+  }
+ ]
+}

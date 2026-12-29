@@ -532,3 +532,23 @@ html.intro-done::before, html.intro-done::after { content: none; display: none; 
 .a8-label { display: inline-block; margin: 0; padding: 1px 8px; border: 1px solid #6b6b6b; border-radius: 4px; font-size: 11px; font-weight: 700; color: #6b6b6b; }
 .a8-note { margin: 8px 0 0; font-size: 12px; color: #6b6b6b; }
 .a8-px { position: absolute; width: 1px; height: 1px; border: 0; opacity: 0; }
+
+/* Japanese culture lessons */
+.culture-intro { margin: 32px 0 28px; }
+.culture-intro h1 { font-size: 32px; line-height: 1.25; letter-spacing: -0.01em; margin: 6px 0 10px; }
+.culture-grid { margin-bottom: 56px; }
+.culture-card .sub { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.6; }
+.culture-card .thumb img { transition: transform .5s ease, opacity .2s; }
+.culture-card:hover .thumb img { transform: scale(1.04); }
+.article.culture .jline { margin: 18px 0; padding-left: 14px; border-left: 3px solid #bc002d; }
+.article.culture .jline p { margin: 0; }
+.article.culture .jline .ja { font-size: 18px; line-height: 1.7; }
+.article.culture .jline .romaji { font-size: 14px; color: #555; font-style: italic; }
+.article.culture .jline .en { font-size: 15px; font-weight: 700; }
+.article.culture hr { border: 0; border-top: 1px solid #e5e5e5; margin: 28px 0; }
+.article.culture .table-wrap { overflow-x: auto; margin: 16px 0; }
+.article.culture table { border-collapse: collapse; min-width: 60%; }
+.article.culture td { border: 1px solid #ddd; padding: 6px 10px; vertical-align: top; }
+.article.culture tr:first-child td { font-weight: 700; background: #fafafa; }
+.culture-nav { display: flex; flex-wrap: wrap; gap: 10px 20px; justify-content: space-between; margin: 48px 0 16px; padding-top: 18px; border-top: 1px solid #e5e5e5; font-size: 14px; }
+.culture-nav .all { font-weight: 700; }

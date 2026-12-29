@@ -1,0 +1,222 @@
+{
+ "slug": "nachi-fire-festival",
+ "notion_id": "242bd3115e18817b98d5ea95ab588f99",
+ "order": 42,
+ "emoji": "🪨",
+ "level": "",
+ "title_en": "The Nachi Fire Festival",
+ "title_ja": "那智の火祭り",
+ "seo_en": "Nachi Fire Festival (Ogi Matsuri) at Kumano Nachi Taisha and Nachi Falls, Wakayama, every July 14: history, giant torches and how to get there.",
+ "seo_ja": "那智の火祭り（扇祭）とは？和歌山・熊野那智大社と那智の滝で毎年7月14日に行われるお祭りの由来、大松明、扇神輿、行き方をやさしい日本語で紹介。日本の祭り",
+ "excerpt_en": "Every July 14, twelve men carry huge burning torches to send the gods home to Nachi Falls, Japan's most famous waterfall.",
+ "excerpt_ja": "毎年7月14日、12本の大きな松明が、神様を那智の滝へ送ります。",
+ "photo_query": "Nachi Fire Festival torches Nachi Falls",
+ "photo_label_en": "Giant torches at the Nachi Fire Festival",
+ "photo_label_ja": "那智の火祭りの大松明",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "「那智の火祭り」は、和歌山県の那智勝浦町（なちかつうらちょう）で行われる有名なお祭りです。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Giant torches at the Nachi Fire Festival",
+   "desc_ja": "那智の火祭りの大松明",
+   "photo_query": "Nachi Fire Festival"
+  },
+  {
+   "t": "p",
+   "text": "正式な名前は「扇祭（おうぎまつり）」ですが、「那智の火祭り」とよばれることが多いです。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Torches in front of Nachi Falls",
+   "desc_ja": "那智の滝の前の松明",
+   "photo_query": "Nachi no Hi Matsuri torches waterfall"
+  },
+  {
+   "t": "p",
+   "text": "このお祭りは毎年7月14日に、熊野那智大社（くまのなちたいしゃ）という神社で行われます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "大きな火を使い、山の上から神様を滝（たき）の前まで送るお祭りです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "那智の火祭り（なちのひまつり）のはじまりは、約1700年前といわれています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "神話の中で、神武天皇（じんむてんのう）が、九州から東へむかって旅をしました。この旅の途中で、神武天皇は、今の和歌山県にある那智の滝（なちのたき）を見つけました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "そのとき、滝はとても美しく光っていて、「ここには神様がいる」と感じたそうです。神武天皇は、その滝をとても大切に思い、神様がすむ場所として、祈りました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "その後、人々はこの滝を「神様がすむところ」と考え、そばに神社を作りました。それが熊野那智大社です。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Nachi Falls",
+   "desc_ja": "那智の滝",
+   "photo_query": "Nachi Falls Wakayama"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "image",
+   "desc_en": "Kumano Nachi Taisha shrine",
+   "desc_ja": "熊野那智大社",
+   "photo_query": "Kumano Nachi Taisha"
+  },
+  {
+   "t": "h3",
+   "text": "12の神様と扇神輿（おうぎみこし）"
+  },
+  {
+   "t": "p",
+   "text": "熊野那智大社では、12の神様（じゅうにのかみさま）がまつられています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "これらの神様は、「熊野十二所権現（くまのじゅうにしょごんげん）」とよばれます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "昔の人たちは、「一年に一度、神様をもとの場所（那智の滝）に帰すことが大切」と考えました。そのため、毎年7月14日に、神様を神輿（みこし）にのせて、滝の前まで送るお祭りを行うようになりました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "この神輿は、扇（おうぎ）のような形をしています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "そのため、このお祭りは「扇祭（おうぎまつり）」ともよばれます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "The fan-shaped portable shrines (ogi mikoshi)",
+   "desc_ja": "扇神輿",
+   "photo_query": "Nachi Ogi Matsuri ogi mikoshi"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "p",
+   "text": "お祭りでは、大きな火（たいまつ）を使います。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "これは、神様の通る道をきれいにするためです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "火は「けがれ（よごれたもの）」をなくす力があると考えられています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "12人の男たちが、12本の大きな松明（たいまつ）をかかえて、神様の神輿（みこし）が通る道を清めます。",
+   "style": "plain"
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/cJgPzespSpc?si=1XDdPXydCE2LdG6a"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "p",
+   "text": "このお祭りは和歌山県の文化財（ぶんかざい）になっています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "また、「那智田楽（なちでんがく）」というおどりは、ユネスコの無形文化遺産（むけいぶんかいさん）にもえらばれました。",
+   "style": "plain"
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/UaASIQmRFkc?si=tiyX3TsBUlVhTtZf"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "水と火の力"
+  },
+  {
+   "t": "p",
+   "text": "那智の滝は「水の神様」です。そして、松明(たいまつ）の火は「火の神様」を表しています。",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "神様の里帰り（さとがえり）"
+  },
+  {
+   "t": "p",
+   "text": "このお祭りでは、神様が一年に一度、ふるさとの滝に帰ります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "これは「里帰り」と呼ばれます。人間と同じように、神様もふるさとに帰ってきて、また神社へ戻っていきます。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "行き方"
+  },
+  {
+   "t": "p",
+   "text": "大阪からは「特急くろしお」で紀伊勝浦駅まで行きます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "そこからバスかタクシーで那智山まで行けます。全部で3時間半くらいかかります。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Map / route from Osaka to Nachi",
+   "desc_ja": "大阪から那智までの行き方",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "image",
+   "desc_en": "Nachi Falls with the three-storied pagoda of Seiganto-ji",
+   "desc_ja": "那智の滝と青岸渡寺の三重塔",
+   "photo_query": "Nachi Falls Seiganto-ji pagoda"
+  }
+ ]
+}

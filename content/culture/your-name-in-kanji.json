@@ -1,0 +1,430 @@
+{
+ "slug": "your-name-in-kanji",
+ "notion_id": "242bd3115e188197987fefefd46b8eb7",
+ "order": 4,
+ "emoji": "📖",
+ "level": "N4",
+ "title_en": "How Would Your Name Be Written in Kanji?",
+ "title_ja": "あなたの名前を漢字で書くと？",
+ "seo_en": "Your name in kanji: how Japanese names work, family name order, ateji and kanji meanings, in easy Japanese with English and Sailor Moon examples.",
+ "seo_ja": "名前を漢字にすると？日本人の名前の構成・名前に使われる漢字の意味・当て字を、やさしい日本語と英語で。セーラームーンの名前の例つき（N4）。",
+ "excerpt_en": "In Japan a name is not just a label — each kanji carries the parents’ wishes for their child.",
+ "excerpt_ja": "日本では、名前は単なるラベルではなく、「その人の個性や未来を表すもの」と考えられています。",
+ "photo_query": "Japanese calligraphy shodo kanji brush",
+ "photo_label_en": "Kanji written with a calligraphy brush",
+ "photo_label_ja": "筆で書いた漢字（書道）",
+ "blocks": [
+  {
+   "t": "h3",
+   "text": "🔤 1. 日本人の名前の構成"
+  },
+  {
+   "t": "p",
+   "text": "Structure of Japanese Names",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "日本人の名前は、通常「名字（苗字）＋名前」の順で書かれます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "名前の部分には、意味のある漢字（かんじ）が使われるのが一般的です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "例：田中 美咲（たなか みさき）→「田中 = 苗字」「美咲 = 名前」",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Japanese names are usually written in the order: family name + given name.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Kanji with specific meanings are commonly used in given names.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Example: Tanaka Misaki → “Tanaka” (family name) + “Misaki” (given name)",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "💮 2. 名前に使われる漢字"
+  },
+  {
+   "t": "p",
+   "text": "Kanji Used in Names",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "名前に使われる漢字には、それぞれ意味があり、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "「美しさ」「強さ」「優しさ」「希望」「自然」「光」「未来」など、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "親が子どもに込める願いが反映されています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Each kanji used in a name has a meaning.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Common themes include beauty, strength, kindness, hope, nature, light, and future.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "These kanji reflect the parents’ wishes for their child.",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "📘 3. 読み方（よみかた）"
+  },
+  {
+   "t": "p",
+   "text": "Pronunciation (Yomikata)",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "同じ漢字でも読み方が違うことがあります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "また、名前には「当て字（あてじ）」といって、意味より音を優先して使われる漢字もあります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "The same kanji can have different readings.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Sometimes, kanji are chosen for their sound rather than their meaning — this is called “ateji.”",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "🌱 4. 名前の意味と文化"
+  },
+  {
+   "t": "p",
+   "text": "Meaning and Cultural Significance",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "日本では、名前は単なるラベルではなく、「その人の個性や未来を表すもの」と考えられています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "「一生名前を使う」ため、良い意味を持つ漢字が好まれます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "In Japanese culture, a name is not just a label — it’s believed to represent one’s personality and destiny.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Since the name will be used for life, kanji with positive meanings are preferred.",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "📝 5. 男女で違う名前の傾向"
+  },
+  {
+   "t": "p",
+   "text": "Tendencies in Male and Female Names",
+   "style": "bold"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "男の子：力強さ・正義・大きな夢を連想させる漢字（翔、太、陽、真 など）",
+    "女の子：やさしさ・美しさ・自然や花に関する漢字（美、花、菜、音 など）"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Boys' names often include kanji that suggest strength, justice, or great ambition (e.g., 翔, 太, 陽).",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Girls' names often use kanji related to kindness, beauty, or nature (e.g., 美, 花, 菜, 音).",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Sailor Moon character (anime image)",
+   "desc_ja": "セーラームーンのキャラクター（アニメの画像）",
+   "photo_query": ""
+  },
+  {
+   "t": "h3",
+   "text": "① 月野 うさぎ（つきの うさぎ）"
+  },
+  {
+   "t": "p",
+   "text": "Tsukino Usagi",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "🌕 セーラームーン（Sailor Moon）",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "月野（つきの）：「月」＝moon（月）、「野」＝field（野原） → 「月のように輝く広い心」 — “Tsuki” means “moon,” and “no” means “field.” Together, it evokes the image of a glowing, open moonlit field.",
+    "うさぎ（兎）：日本では月には「うさぎが餅をついている」という伝説があり、月とウサギはセットの象徴。 — “Usagi” means “rabbit.” In Japanese folklore, a rabbit lives on the moon making rice cakes — linking the name to the moon strongly."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "👉 名前のイメージ：",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "「月」と「うさぎ」で、やさしくかわいらしく、月に守られた主人公にふさわしい名前。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "→ A gentle, cute name that fits a moon-blessed heroine.",
+   "style": "italic"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "image",
+   "desc_en": "Sailor Mercury (anime image)",
+   "desc_ja": "セーラーマーキュリー（アニメの画像）",
+   "photo_query": ""
+  },
+  {
+   "t": "h3",
+   "text": "② 水野 亜美（みずの あみ）"
+  },
+  {
+   "t": "p",
+   "text": "Mizuno Ami",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "💧 セーラーマーキュリー（Sailor Mercury）",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "水野（みずの）：「水」＝water（冷静さ、知性の象徴）、「野」＝field（開かれたイメージ） — “Mizu” means “water,” symbolizing calmness and intelligence. “No” again means “field.”",
+    "亜美（あみ）：「亜」＝Asiaや「次ぐ存在」、控えめでやさしい印象 「美」＝beauty（美しさ） — “A” (亜) often suggests a secondary or modest role. “Mi” (美) means “beauty.”"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "👉 名前のイメージ：",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "知的でやさしく、美しい内面を持つ少女にぴったりの名前。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "→ Perfect for a smart, gentle, and quietly beautiful character.",
+   "style": "italic"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "image",
+   "desc_en": "Sailor Mars (anime image)",
+   "desc_ja": "セーラーマーズ（アニメの画像）",
+   "photo_query": ""
+  },
+  {
+   "t": "h3",
+   "text": "③ 火野 レイ（ひの れい）"
+  },
+  {
+   "t": "p",
+   "text": "Hino Rei",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "🔥 セーラーマーズ（Sailor Mars）",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "火野（ひの）：「火」＝fire（情熱・強さ）、「野」＝field（自然や広がり） — “Hi” means “fire,” symbolizing passion and strength. “No” again implies an open field or nature.",
+    "レイ（霊 or 礼）：漢字は作中では出ませんが、霊＝spirit（スピリチュアルな力）、礼＝礼儀（respect）と読める可能性あり — Although not written in kanji in the series, “Rei” can mean “spirit” (霊) or “courtesy” (礼)."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "👉 名前のイメージ：",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "強く神秘的で、精神的な力を持つ少女にふさわしい名前。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "→ Fitting for a strong, spiritual girl with mysterious power.",
+   "style": "italic"
+  },
+  {
+   "t": "p",
+   "text": "もし、あなたの名前の「リザ」を漢字にしたら❔",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "① 理咲（りざ）"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "理：reason, logic（理性・知的な意味）",
+    "咲：to bloom（花が咲く、明るく元気な印象）"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "💡「知性があり、美しく花のように咲く女性」というイメージです。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "② 莉沙（りざ）"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "莉：jasmine（ジャスミンの花の漢字、可憐なイメージ）",
+    "沙：sand, gentle（やわらかく、落ち着いた印象）"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "💡「優しく、花のように香る心を持つ人」というイメージです。かわいらしく、女性の名前に人気の組み合わせです。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "③ 梨彩（りざ）"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "梨：pear（果物の梨。みずみずしく、実りの象徴）",
+    "彩：color（いろどり、個性豊かな意味）"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "💡「実りある人生を彩る女性」というイメージです。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "④ 凛咲（りざ）"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "凛：dignified, cool（きりっとした、凛とした強さ）",
+    "咲：bloom（花が咲く）"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "💡「凛とした強さと、美しさをあわせ持つ人」というイメージです。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "⑤ 理紗（りざ）"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "理：logic, reason（知性・考える力）",
+    "紗：silk gauze（やわらかく繊細で、気品のある印象）"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "💡「知性と優しさを兼ね備えた、上品な女性」というイメージです。",
+   "style": "plain"
+  }
+ ]
+}

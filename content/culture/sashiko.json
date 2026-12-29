@@ -1,0 +1,328 @@
+{
+ "slug": "sashiko",
+ "notion_id": "242bd3115e1881df8309fd611f0c8e89",
+ "order": 53,
+ "emoji": "🪡",
+ "level": "",
+ "title_en": "Sashiko Stitching",
+ "title_ja": "刺し子",
+ "seo_en": "What is sashiko? Japanese traditional stitching and visible mending explained in easy Japanese: Tohoku origins, Sashiko Gals, sneakers and modern fashion.",
+ "seo_ja": "刺し子 とは 日本の伝統的な針仕事をやさしい日本語で。東北のくらしのちえ、サシコギャルズ、スニーカーやジーンズのファッション、海外の人気、販売サイト。sashiko embroidery",
+ "excerpt_en": "Sashiko began in Tohoku as a way to mend and warm clothes. Today it decorates jackets, jeans and even sneakers.",
+ "excerpt_ja": "さしこ（刺し子）は、日本の伝統的な針仕事です。昔の人の「くらしのちえ」として、東北の地方で始まりました。",
+ "photo_query": "sashiko stitching indigo fabric",
+ "photo_label_en": "White sashiko stitches on indigo cloth",
+ "photo_label_ja": "藍色の布に白い糸の刺し子",
+ "blocks": [
+  {
+   "t": "h3",
+   "text": "刺し子とは？"
+  },
+  {
+   "t": "image",
+   "desc_en": "Sashiko stitching on indigo fabric",
+   "desc_ja": "藍色の布の刺し子",
+   "photo_query": "sashiko indigo fabric"
+  },
+  {
+   "t": "p",
+   "text": "さしこ（刺し子）は、日本の伝統的（でんとうてき）な針仕事（はりしごと）です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "やぶれたふくをなおしたり、あたたかくしたりするために、糸（いと）でぬいます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "昔の人の「くらしのちえ」として、東北（とうほく）の地方で始まりました。",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "いまのファッションにどう使われていますか？"
+  },
+  {
+   "t": "h3",
+   "text": "👕 ふくに使われています"
+  },
+  {
+   "t": "p",
+   "text": "さしこは、いまのふくにも使われています。",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "ジャケットやジーンズにさしこをぬいます",
+    "色やもようがきれいで、おしゃれになります"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Jacket and jeans with sashiko",
+   "desc_ja": "刺し子のジャケットとジーンズ",
+   "photo_query": "sashiko jacket denim"
+  },
+  {
+   "t": "h3",
+   "text": "👟 スニーカーにもさしこ！"
+  },
+  {
+   "t": "p",
+   "text": "日本では、スニーカーにさしこをぬうプロジェクトがあります。「さしこギャルズ」というチームが作りました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "🧵 「サシコギャルズ」— 震災（しんさい）から生まれた刺し子ブランドの挑戦\n東日本大震災をきっかけに岩手県（いわてけん）ではじまった刺し子プロジェクトが、今では「サシコギャルズ」というブランドとして世界に向けて発信されています。15人のお母さんたちが中心となり、刺し子を通じて",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "地域（ちいき）の復興（ふっこう）と文化（ぶんか）の継承（けいしょう）",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "をしています。",
+   "style": "plain"
+  },
+  {
+   "t": "h2",
+   "text": "🌱 プロジェクトのはじまり"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "2011年の震災後（しんさいご）、避難所（ひなんじょ）で過ごす女性たちの「仕事（しごと）」を作るために刺し子活動（かつどう）がスタート"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Women doing sashiko together",
+   "desc_ja": "いっしょに刺し子をする女性たち",
+   "photo_query": "sashiko needlework hands"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "針と糸があれば始められる刺し子は、限（かぎ）られたスペースでもできる手仕事（てしごと）として注目（ちゅうもく）された"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "「ジャスティン・ティンバーレイクがオーダーしたことでも注目を集めました",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Sneakers decorated with sashiko",
+   "desc_ja": "刺し子のスニーカー",
+   "photo_query": "sashiko sneakers"
+  },
+  {
+   "t": "image",
+   "desc_en": "Sashiko sneaker details",
+   "desc_ja": "刺し子スニーカーのもよう",
+   "photo_query": "sashiko sneakers"
+  },
+  {
+   "t": "h3",
+   "text": "♻️ むだにしない、ながく使う"
+  },
+  {
+   "t": "p",
+   "text": "さしこをすると、やぶれたふくをなおして、また使えるようになります。",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "🌍 海外でも人気です"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "日本のさしこは、アートやデザインとしても人気です"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "🌍 世界でも人気！"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "ヨーロッパでは、古い服を刺し子でなおす「リペアサービス」が人気。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Clothes repaired with sashiko",
+   "desc_ja": "刺し子でなおした服",
+   "photo_query": "sashiko visible mending repair"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "刺し子の模様（もよう）は、アート作品としても評価（ひょうか）されています。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Sashiko patterns as artwork",
+   "desc_ja": "アート作品の刺し子のもよう",
+   "photo_query": "sashiko pattern"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "海外（かいがい）ブランドも刺し子を使った服（ふく）を作っています。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Clothing with sashiko by overseas brands",
+   "desc_ja": "海外ブランドの刺し子の服",
+   "photo_query": "sashiko clothing"
+  },
+  {
+   "t": "p",
+   "text": "刺し子は、自分のセンスで作れるから、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "アートとしても楽しめます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Sashiko handwork",
+   "desc_ja": "刺し子の作品",
+   "photo_query": "sashiko embroidery"
+  },
+  {
+   "t": "image",
+   "desc_en": "Sashiko handwork",
+   "desc_ja": "刺し子の作品",
+   "photo_query": "sashiko embroidery hitomezashi"
+  },
+  {
+   "t": "h2",
+   "text": "🛒刺し子アイテムの販売サイト"
+  },
+  {
+   "t": "table",
+   "rows": [
+    [
+     "サイト名",
+     "特徴"
+    ],
+    [
+     "BLUE BLUE JAPAN",
+     "刺し子ジャケットやジーンズなど、伝統とモダンを融合したアイテムが豊富"
+    ],
+    [
+     "銀座亜紀枝刺子の店 BASE店",
+     "刺し子糸・布・針などの材料がそろう専門店。海外発送も対応"
+    ],
+    [
+     "飛騨さしこ オンラインストア",
+     "刺し子キットや雑貨が充実。プレゼントにもおすすめ"
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "1. 伝統とリメイクについて"
+  },
+  {
+   "t": "p",
+   "text": "質問：",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "あなたは、古い服をなおして使うことについてどう思いますか？",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "リメイクされた服を着たいと思いますか？その理由も話してください。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "💡ヒント：もったいない文化・リユース・デザイン性・エコ・お金の面",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "2. 刺し子のファッション利用について"
+  },
+  {
+   "t": "p",
+   "text": "質問：",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "刺し子を使ったファッション（ジャケットやスニーカーなど）を見たことがありますか？",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "伝統的なものが現代のファッションに使われることについて、どう思いますか？",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "💡ヒント：伝統とトレンドのバランス・おしゃれ・日本文化の新しい形",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "3. 刺し子と地域復興（ふっこう）について"
+  },
+  {
+   "t": "p",
+   "text": "質問：",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "「サシコギャルズ」は、震災のあとに地域のお母さんたちが始めたブランドです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "あなたの国や地域でも、手仕事やアートを使って社会や地域の活動がありますか？",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "似ている活動があれば教えてください。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "💡ヒント：ボランティア、地元のクラフト、社会貢献活動、文化の力",
+   "style": "plain"
+  }
+ ]
+}

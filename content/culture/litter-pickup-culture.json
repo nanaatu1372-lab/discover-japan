@@ -1,0 +1,213 @@
+{
+ "slug": "litter-pickup-culture",
+ "notion_id": "242bd3115e18816f9bcae7f6ffb63697",
+ "order": 52,
+ "emoji": "🚯",
+ "level": "",
+ "title_en": "Japan's Culture of Picking Up Trash",
+ "title_ja": "ゴミ拾いの文化",
+ "seo_en": "Why do Japanese people pick up trash? Clean-up days, school cleaning, SpoGomi and World Cup fans in easy Japanese: leave it cleaner than you found it.",
+ "seo_ja": "日本 ゴミ拾い 文化 なぜ？「来たときよりもうつくしく」の心、地域清掃デー、学校の掃除、スポGOMI、ワールドカップの日本人サポーターをやさしい日本語で。日本文化 マナー",
+ "excerpt_en": "\"Leave it more beautiful than when you came\": how clean-up days, school cleaning and sports fans keep Japan clean.",
+ "excerpt_ja": "「来たときよりもうつくしく」。日本人はなぜゴミを拾うのでしょうか？",
+ "photo_query": "volunteers litter pick up park Japan",
+ "photo_label_en": "Volunteers picking up litter in a Japanese town",
+ "photo_label_ja": "町でゴミを拾うボランティア",
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "☆彡「来たときよりもうつくしく」☆彡"
+  },
+  {
+   "t": "h3",
+   "text": "(1) 定期清掃（ていきせいそう）"
+  },
+  {
+   "t": "p",
+   "text": "多くの町（まち）では、毎月（まいつき）または年数回（ねんすうかい）、「地域清掃デー」があります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "自治会（じちかい）や環境ボランティアが中心（ちゅうしん）となり、公園（こうえん）、歩道（ほどう）、川沿（かわぞ）いなどをみんなで歩（ある）いて、ごみや落ち葉（おちば）を拾（ひろ）います。参加（さんか）は子ども、小学生から高年齢（こうねんれい）まで幅（はば）広く、地域の交流（こうりゅう）にもなっています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Neighborhood clean-up day",
+   "desc_ja": "地域清掃デー",
+   "photo_query": "community clean up Japan volunteers"
+  },
+  {
+   "t": "h3",
+   "text": "(2) 通学路のゴミ拾い"
+  },
+  {
+   "t": "p",
+   "text": "地域（ちいき）の学校では子どもたちも、ポケットにゴミ袋（ぶくろ）を入れて、ゴミをひろい町をきれいにすることを習慣にしています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Children picking up trash on the way to school",
+   "desc_ja": "通学路でゴミを拾う子どもたち",
+   "photo_query": "Japanese schoolchildren walking to school"
+  },
+  {
+   "t": "h3",
+   "text": "(3) スポGOMIイベント"
+  },
+  {
+   "t": "p",
+   "text": "2008年から広（ひろ）がった「スポGOMI」は、ゴミ拾いをゲームにした環境（かんきょう）イベントです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "参加者（さんかしゃ）同士（どうし）でチームを組み、時間（じかん）とルールにそってゴミを拾い、重さ（おもさ）や分別（ぶんべつ）などで結果を競（きそ）います。これにより、「ごみを拾うのは楽しい」と感じる人がふえています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Teams at a SpoGomi trash-pickup event",
+   "desc_ja": "スポGOMIのチーム",
+   "photo_query": "litter picking event Japan"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "3. なぜ日本人はゴミを拾うのか？"
+  },
+  {
+   "t": "h3",
+   "text": "(1) 教育の影響"
+  },
+  {
+   "t": "p",
+   "text": "日本の小学校（しょうがっこう）では、朝（あさ）の掃除（そうじ）時間が毎日あります。教室（きょうしつ）、廊下（ろうか）、トイレをみんなで掃除することで、「自分の場（ば）は、自分で守る」という意識が身につきます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Students cleaning their classroom",
+   "desc_ja": "教室を掃除する生徒",
+   "photo_query": "Japanese school classroom cleaning"
+  },
+  {
+   "t": "h3",
+   "text": "(2) 公共意識（こうきょういしき）の育成"
+  },
+  {
+   "t": "p",
+   "text": "戦後（せんご）からの清掃法や廃棄物処理法により、「町をきれいにする」のは国民（こくみん）の義務（ぎむ）になりました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "また、1964年の東京オリンピックでは、公衆道徳（こうしゅうどうとく）とマナーが強調（きょうちょう）されました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "日本人の公共意識が高まり、「人に見られている」「恥（は）ずかしくない行動（こうどう）」を意識する文化が育ちました。",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "(3) 地域の絆（きずな）と顔の見える関係（かんけい）"
+  },
+  {
+   "t": "p",
+   "text": "近所（きんじょ）の人の顔（かお）を知っているから、ごみをポイ捨て（す）ることは「恥ずかしい行為（こうい）」になります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "「地域のために、自分も役に立（た）ちたい」という気持ちが、自然（しぜん）にゴミ拾いに向かいます。",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "(4) 国際的評価（こくさいてきひょうか）"
+  },
+  {
+   "t": "p",
+   "text": "ワールドカップや国際試合で、日本人サポーターが試合後（しあいご）に観客席（かんきゃくせき）でゴミを拾う様子が、外国（がいこく）のメディアでも称賛（しょうさん）されました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "「来たときよりもうつくしく」が世界にも知られることで、日本人自身（じしん）にも誇（ほこ）りと責任感（せきにんかん）が芽生（めば）えています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Japanese fans cleaning the stadium stands after a match",
+   "desc_ja": "試合後に観客席を片づける日本人サポーター",
+   "photo_query": "Japan football supporters cleaning stadium"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "4. 「来たときよりもうつくしく」の心"
+  },
+  {
+   "t": "p",
+   "text": "この言葉（ことば）は、日本のもてなしや自然保護（しぜんほご）の精神（せいしん）ともつながっています。",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "「来たときよりも美しく」：旅行者（りょこうしゃ）やお客様（きゃくさま）が使った場所（ばしょ）を、もとの状態（じょうたい）よりきれいに戻す。例として、観光地（かんこうち）でのごみ拾いや片づけ。",
+    "森林（しんりん）や海（うみ）の清掃：登山（とざん）やビーチイベントのあと、ごみを持ち帰ったり拾ったりする人が多いです。",
+    "祭（まつり）や行事後（ぎょうじご）の清掃：地元の祭りや夏祭り、花火大会（はなびたいかい）などが終わったあと、主催者（しゅさいしゃ）主導（しゅどう）で清掃活動が行われ、ボランティアが参加します。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "こうした習慣は、ひとびとの心を豊かにし、景観（けいかん）や環境を守（まも）る力になります。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Beach clean-up",
+   "desc_ja": "海岸の清掃",
+   "photo_query": "beach clean up Japan"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "環境の美化（びか）"
+  },
+  {
+   "t": "p",
+   "text": "定期的（ていきてき）なごみ拾いにより、公園や河川敷（かせんじき）は常（つね）にきれいに保たれ、虫（むし）、鳥（とり）、魚（さかな）などの",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "環境保護（かんきょうほご）になります。",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "防犯（ぼうはん）にもつながる"
+  },
+  {
+   "t": "p",
+   "text": "夜間（やかん）のパトロールやごみ拾い活動が、地域の防犯にも役立ちます。顔見知り（かおみしり）と道を歩くことで不審者（ふしんしゃ）が近づきにくくなります。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "slug": "kami-hotoke-world-religions",
+ "notion_id": "242bd3115e18814f820dca80bc0cd28c",
+ "order": 30,
+ "emoji": "🔔",
+ "level": "",
+ "title_en": "Japanese Gods, Buddhas and World Religions",
+ "title_ja": "神仏と世界の宗教",
+ "seo_en": "Kami and hotoke: the difference between Shinto gods and Buddha, Shotoku Taishi, Kukai and Nichiren, and how Japan differs from world religions.",
+ "seo_ja": "神 仏 違い 神道 仏教 聖徳太子 空海 日蓮 一神教 日本人の宗教観 世界の宗教 やさしい日本語",
+ "excerpt_en": "In Japan, kami and hotoke feel close: people visit shrines at New Year and temples at Obon. How is that different from world religions?",
+ "excerpt_ja": "日本では、「神さま」「仏さま」はとても身近な存在です。",
+ "photo_query": "Koyasan Danjo Garan pagoda",
+ "photo_label_en": "The great pagoda at Mount Koya (Koyasan)",
+ "photo_label_ja": "高野山の根本大塔",
+ "blocks": [
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "1. はじめに"
+  },
+  {
+   "t": "p",
+   "text": "日本では、「神さま」「仏さま」はとても身近な存在です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "たとえば、初詣では神社に行き、お彼岸やお盆にはお寺で先祖のおまいりをします。日本人の多くは、神と仏の両方を自然に信じ、どちらにも手を合わせます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "しかし、世界には「神はひとつだけ」という宗教もあります。ここでは、日本の神と仏のちがい、歴史上の人物の考え、そして世界の宗教とのちがいを、やさしく学びます。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "2. 神と仏のちがい"
+  },
+  {
+   "t": "p",
+   "text": "日本の神道では、「神」は自然の中にある見えない力です。山や川、火や風、太陽や月などに神がいると考えます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "このように、自然とともに生きる心を大切にしてきました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "神は人間のように命令したり裁いたりする存在ではなく、私たちを静かに見守る存在です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "一方、仏教の「仏（ほとけ）」は、修行をして心の苦しみをこえて「さとり」を開いた人のことです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "仏は、人に正しい生き方を教え、心をやすらかにしてくれる存在です。仏教では、誰でも努力すれば仏になれると考えます。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "3. 歴史上の人物と神仏の教え"
+  },
+  {
+   "t": "image",
+   "desc_en": "Portrait of Prince Shotoku (Shotoku Taishi)",
+   "desc_ja": "聖徳太子の肖像",
+   "photo_query": ""
+  },
+  {
+   "t": "h3",
+   "text": "聖徳太子（しょうとくたいし）"
+  },
+  {
+   "t": "p",
+   "text": "飛鳥時代の政治家。仏教を大切にしながらも、神道も尊重しました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "「和をもって貴し（たっとし）とする（人と人の調和が大切）」という考えで、社会をまとめようとしました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "※和をもって貴し（たっとし）とする…何事をやる にも，みんなが仲良くやり，いさかいを起こさない のが良いということ",
+   "style": "bold"
+  },
+  {
+   "t": "image",
+   "desc_en": "Portrait of the monk Kukai",
+   "desc_ja": "僧・空海の肖像",
+   "photo_query": ""
+  },
+  {
+   "t": "h3",
+   "text": "空海（くうかい）"
+  },
+  {
+   "t": "p",
+   "text": "平安時代の僧。真言宗をひらき、高野山で修行しました。仏の教えと自然の力を信じ、人々の生活の中で仏教を広めました。井戸をつくるなど社会にも貢献しました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Portrait of the monk Nichiren",
+   "desc_ja": "僧・日蓮の肖像",
+   "photo_query": ""
+  },
+  {
+   "t": "h3",
+   "text": "日蓮（にちれん）"
+  },
+  {
+   "t": "p",
+   "text": "鎌倉時代の僧。「南無妙法蓮華経」を唱えて、人々の苦しみをへらすことを目指しました。「すべての人が幸せになれる」と教えました。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "4. 世界の宗教とのちがい"
+  },
+  {
+   "t": "h3",
+   "text": "キリスト教、イスラム教、ユダヤ教の神"
+  },
+  {
+   "t": "p",
+   "text": "これらの宗教では、「神（God）」はただ一人で、すべてのものを作った創造主（the Creator）です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "神はとても力が強く、人間はその神にしたがって生きるべきだと考えられています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "たとえば、キリスト教の聖書では、神は6日で天地と人間（アダムとイブ）をつくり、7日目に休んだとされています。神は人に教えをあたえ、正しい行いをするように求めます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "このような考え方を「一神教（いっしんきょう）」といいます。一つの神を信じる宗教です。",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "日本の考えとのちがい"
+  },
+  {
+   "t": "p",
+   "text": "日本では、「神はたくさんいる」と考えます。自然の中にいる神は、命令するのではなく、見守る存在です。仏も、人間の心の中に生まれる存在であり、努力によって到達できる目標です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "つまり、西洋の宗教では神は「人の上にいる存在」であり、日本では神や仏は「人とともにある存在」と考えられてきました。",
+   "style": "plain"
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "slug": "conversation-covid-times",
+ "notion_id": "242bd3115e18817886a1cb6408123e2d",
+ "order": 49,
+ "emoji": "💬",
+ "level": "",
+ "title_en": "Conversation: During COVID",
+ "title_ja": "会話：コロナの時",
+ "seo_en": "Japanese conversation practice about life during COVID: telework, masks and online drinking parties, with grammar 〜そうです, 〜ていただけませんか, 〜やすい/にくい.",
+ "seo_ja": "日本語 会話 練習「コロナの時」。テレワーク・マスク・オンライン飲み会の会話で文法「〜そうです」「〜ていただけませんか」「〜やすい／にくい」と語彙リストを学ぶ。",
+ "excerpt_en": "Two friends meet again and talk about life during COVID: masks, telework, and an invitation to an online drinking party.",
+ "excerpt_ja": "「コロナの時は大変でしたね。」久しぶりに会った二人の会話で、「〜やすい／にくい」を学びます。",
+ "photo_query": "Tokyo commuters wearing face masks train station 2020",
+ "photo_label_en": "Masked commuters at a Tokyo station during the pandemic",
+ "photo_label_ja": "コロナの時、マスクをして駅を歩く人たち",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "文法（「〜そうです」「〜ていただけませんか」「〜やすい／にくい」",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "会話：コロナの時"
+  },
+  {
+   "t": "p",
+   "text": "登場人物：",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "田中さん（会社員）",
+   "style": "italic"
+  },
+  {
+   "t": "p",
+   "text": "佐藤さん（友人）",
+   "style": "italic"
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/MJ_3zFJYuwM"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "p",
+   "text": "田中：佐藤さん、久しぶりですね。最近、どうですか？",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "佐藤：元気ですよ。でも、コロナの時は大変でしたね。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "田中：ええ、本当に。仕事もしにくかったし、人にも会いにくかったです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "佐藤：そうですね。マスクをつけるのがあたりまえになりましたし、外食もしにくかったです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "田中：そういえば、テレワークはどうでしたか？",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "佐藤：最初は慣れなかったですけど、今はもう慣れましたよ。家で働きやすくなりました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "田中：そうですか。うらやましいですね。私の仕事はテレワークができないんです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "佐藤：そうですか…。ところで、今度オンライン飲み会をしようと思っているんですが、参加していただけませんか？",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "田中：いいですね。ぜひ参加させてください。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "佐藤：じゃあ、今週の金曜日はどうですか？",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "田中：金曜日なら大丈夫です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "佐藤：よかった！楽しみにしています。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "📝語彙リスト"
+  },
+  {
+   "t": "table",
+   "rows": [
+    [
+     "単語・表現",
+     "意味",
+     "英語訳"
+    ],
+    [
+     "久しぶり（ひさしぶり）",
+     "長い間会っていなかった",
+     "Long time no see"
+    ],
+    [
+     "元気（げんき）",
+     "健康で活発なこと",
+     "Healthy, energetic"
+    ],
+    [
+     "大変（たいへん）",
+     "困難でつらいこと",
+     "Tough, difficult"
+    ],
+    [
+     "仕事（しごと）",
+     "働くこと、職業",
+     "Work, job"
+    ],
+    [
+     "会いにくい",
+     "会うのが難しい",
+     "Hard to meet"
+    ],
+    [
+     "あたりまえ",
+     "普通のこと、当然",
+     "Commonplace, natural"
+    ],
+    [
+     "外食（がいしょく）",
+     "外で食事をすること",
+     "Eating out"
+    ],
+    [
+     "慣れる（なれる）",
+     "習慣になって自然にできるようになる",
+     "To get used to"
+    ],
+    [
+     "働きやすい",
+     "働くのに都合がよい",
+     "Easy to work"
+    ],
+    [
+     "うらやましい",
+     "他人のことがよく見えて、そうなりたいと思う",
+     "Envious, jealous"
+    ],
+    [
+     "テレワーク",
+     "自宅などから仕事をすること",
+     "Telework, remote work"
+    ],
+    [
+     "オンライン飲み会",
+     "インターネットを使った飲み会",
+     "Online drinking party"
+    ],
+    [
+     "参加する（さんか）",
+     "イベントなどに加わること",
+     "To participate"
+    ],
+    [
+     "金曜日（きんようび）",
+     "週の5番目の日",
+     "Friday"
+    ],
+    [
+     "楽しみにしています",
+     "楽しいことを待ち望むこと",
+     "Looking forward to it"
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "質問"
+  },
+  {
+   "t": "h2",
+   "text": "コロナの時、あなたの生活はどう変わりましたか？"
+  },
+  {
+   "t": "p",
+   "text": "例：仕事、学校、買い物、人間関係など",
+   "style": "plain"
+  },
+  {
+   "t": "h2",
+   "text": "あなたの国の対応でどうでしたか？"
+  }
+ ]
+}

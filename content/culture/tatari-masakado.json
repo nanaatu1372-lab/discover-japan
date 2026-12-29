@@ -1,0 +1,115 @@
+{
+ "slug": "tatari-masakado",
+ "notion_id": "242bd3115e1881d6860ce44d1135f933",
+ "order": 33,
+ "emoji": "👹",
+ "level": "",
+ "title_en": "What Is Tatari? Taira no Masakado and His Head Mound",
+ "title_ja": "祟りとは？平将門と首塚",
+ "seo_en": "What is tatari (curse) in Japan? The legend of Taira no Masakado and the Masakado Kubizuka in Otemachi, Tokyo, told in easy Japanese.",
+ "seo_ja": "祟り（たたり）とは？平将門の首塚の伝説と神田明神、東京・大手町の将門塚をやさしい日本語で紹介。日本の伝説 怖い話 日本文化",
+ "excerpt_en": "Legend says Masakado's head flew through the night sky. Why do people in Tokyo still fear—and pray at—his small mound?",
+ "excerpt_ja": "将門の首が夜に光って空を飛んだという伝説。東京・大手町の首塚には、今も多くの人が手をあわせます。",
+ "photo_query": "Masakado Kubizuka Otemachi Tokyo",
+ "photo_label_en": "The Masakado Kubizuka mound in Otemachi, Tokyo",
+ "photo_label_ja": "東京・大手町の将門塚",
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "平将門（たいらのまさかど）と首塚（くびづか）"
+  },
+  {
+   "t": "p",
+   "text": "平将門（たいらのまさかど）は、1000年くらい前の日本（へいあん時代）に生きた人です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "関東（今の東京や千葉）で、悪い政治をしていた人たちを止めるために戦いました。でも、朝廷（ちょうてい＝天皇の政府）にさからったので、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "「はんらんしゃ」（反乱をおこした人）として殺されてしまいました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "そのあと、将門の首（くび）は京都に送られて、町の中に見せられました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "しかし、伝説では、将門の首が夜に光って空を飛び、関東（むさしのくに）に落ちたと言われています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "そこに人々はおそろしい力（たたり）を感じて、小さな「塚（つか）」をつくって、供養（くよう）しました。これが「将門の首塚（くびづか）」です。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "👻 たたりの伝説（でんせつ）"
+  },
+  {
+   "t": "p",
+   "text": "将門の首塚をこわしたり、無くそうとすると、事故（じこ）や病気が続くと言われています。",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "例："
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "1923年、関東大しんさいのあと、役所が塚をこわして建物をたてました。すると、大臣（だいじん）や役人がたくさん亡くなりました。",
+    "1970年代にビルをたてたときも、工事の人が何人も事故で死んだそうです。",
+    "戦争のあと、アメリカの軍隊（GHQ）がこの塚をなくそうとしたとき、工事でブルドーザーがこわれて人が亡くなりました。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "人々は「これは将門のたたりだ」と考え、塚を元に戻しておまいりを続けました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "The Masakado Kubizuka mound among office buildings in Otemachi",
+   "desc_ja": "大手町のビルの間にある将門の首塚",
+   "photo_query": "Masakado Kubizuka Otemachi Tokyo"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "⛩️ 今の信仰（しんこう）"
+  },
+  {
+   "t": "p",
+   "text": "今の日本では、将門のことを「民（たみ）のために戦ったヒーロー」と考える人がふえました。",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "神田明神（かんだみょうじん）という神社では、将門をまつっています。",
+    "商売や仕事でがんばりたい人たちが、「勝負運（しょうぶうん）」や「商売繁盛（しょうばいはんじょう）の神様」としておまいりします。",
+    "東京の大手町（おおてまち）という町の中に、今も小さな塚（将門塚）が残っています。多くの会社員や観光客が、しずかに手をあわせています。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Kanda Myojin shrine in Tokyo",
+   "desc_ja": "東京の神田明神",
+   "photo_query": "Kanda Myojin shrine Tokyo"
+  }
+ ]
+}

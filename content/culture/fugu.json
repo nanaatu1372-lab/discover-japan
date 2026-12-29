@@ -1,0 +1,243 @@
+{
+ "slug": "fugu",
+ "notion_id": "242bd3115e18813f8fadebf7e9f4dbfe",
+ "order": 41,
+ "emoji": "🐟",
+ "level": "",
+ "title_en": "Fugu (Pufferfish): Scary but Delicious",
+ "title_ja": "ふぐ ― こわいけど、おいしい魚",
+ "seo_en": "Fugu pufferfish in Japan explained in easy Japanese: tetrodotoxin poison, licensed chefs, tessa sashimi, tecchiri hot pot, Shimonoseki and the kanji 河豚.",
+ "seo_ja": "ふぐとは？毒（テトロドトキシン）、ふぐ調理師免許、てっさ・てっちり・ひれ酒、下関のふく、漢字「河豚」の意味をやさしい日本語で紹介。日本料理 日本文化",
+ "excerpt_en": "Fugu has a deadly poison, yet Japanese people have eaten it for 3,000 years. Why is it written \"river pig\" in kanji?",
+ "excerpt_ja": "フグには毒があります。それでも日本人は3000年前から食べてきました。漢字の「河豚」は「川にすむぶた」？",
+ "photo_query": "fugu sashimi tessa plate",
+ "photo_label_en": "Thinly sliced fugu sashimi (tessa)",
+ "photo_label_ja": "ふぐのさしみ（てっさ）",
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "日本人とフグ：こわいけど、おいしい魚"
+  },
+  {
+   "t": "h3",
+   "text": "1. フグってどんな魚？"
+  },
+  {
+   "t": "p",
+   "text": "フグは日本で人気のある魚です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "でも、フグには毒（どく）があります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "だから、料理のしかたをまちがえると、とてもあぶないです。",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "フグの毒はテトロドトキシンといって、人が死んでしまうこともあります。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A pufferfish (fugu)",
+   "desc_ja": "フグ",
+   "photo_query": "Takifugu rubripes pufferfish"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "2. 昔からフグを食べていた"
+  },
+  {
+   "t": "p",
+   "text": "日本では、３０００年前の縄文時代（じょうもんじだい）のころからフグを食べていました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "昔の人はフグの毒についてよく知りませんでした。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "江戸時代（えどじだい）や明治時代（めいじじだい）には、フグを食べて死んだ人もたくさんいました。そのため、フグを食べることを禁止（きんし）した時代もありました。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "明治時代の首相（しゅしょう）・伊藤博文（いとうひろぶみ）が、山口県（やまぐちけん）の下関（しものせき）でフグを食べて、「とてもおいしい！」といいました。これがきっかけで、またフグを食べるようになりました。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "今では、フグは特別な免許（めんきょ）を持った料理人だけが料理してよいことになっています。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "4. フグ料理"
+  },
+  {
+   "t": "h3",
+   "text": "● てっさ"
+  },
+  {
+   "t": "p",
+   "text": "とても薄く切ったフグのさしみです。ポン酢（ぽんず）やねぎといっしょに食べます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Tessa: thinly sliced fugu sashimi",
+   "desc_ja": "てっさ（ふぐのさしみ）",
+   "photo_query": "fugu sashimi tessa"
+  },
+  {
+   "t": "h3",
+   "text": "● てっちり（フグのなべ）"
+  },
+  {
+   "t": "p",
+   "text": "フグとやさいをなべで煮（に）て食べます。さむい季節にぴったりです。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Tecchiri: fugu hot pot",
+   "desc_ja": "てっちり（ふぐなべ）",
+   "photo_query": "fugu chiri hot pot"
+  },
+  {
+   "t": "h3",
+   "text": "● フグのからあげ"
+  },
+  {
+   "t": "p",
+   "text": "フグの身をあげた料理です。ジューシーで、こどもにも人気があります。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Deep-fried fugu (karaage)",
+   "desc_ja": "フグのからあげ",
+   "photo_query": "fugu karaage"
+  },
+  {
+   "t": "h3",
+   "text": "● ヒレ酒（ひれざけ）"
+  },
+  {
+   "t": "p",
+   "text": "フグのひれをやいて、おさけに入れた飲み物です。いいかおりがします。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Hirezake: hot sake with a grilled fugu fin",
+   "desc_ja": "ヒレ酒",
+   "photo_query": "hirezake fugu fin sake"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "5. フグのまち・下関（しものせき）"
+  },
+  {
+   "t": "p",
+   "text": "山口県の下関は、フグで有名なまちです。フグのことを「福（ふく）」とよびます。しあわせをよぶ魚といわれています。",
+   "style": "plain"
+  },
+  {
+   "t": "h2",
+   "text": "「フグ（河豚）」"
+  },
+  {
+   "t": "p",
+   "text": "フグは、漢字で「河豚（ふぐ）」と書きます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "この漢字には、川（かわ）にすむ ぶたという意味があります。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "1. 「河（かわ）」の意味"
+  },
+  {
+   "t": "p",
+   "text": "「河」は「大きな川」という意味です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "フグは川にも海にもいます。昔の中国では、川や川の近くにいる魚として、フグを「河」の魚と考えました。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "2. 「豚（ぶた）」の意味"
+  },
+  {
+   "t": "p",
+   "text": "「豚」は「ぶた」のことです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "フグの体はふくらんで、丸くて、おなかが出ていて、ぶたににていると思われていました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "だから、魚なのに「豚（ぶた）」という漢字が使われています。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "3. なぜ「ふぐ」と読むの？"
+  },
+  {
+   "t": "p",
+   "text": "昔、日本ではフグが「ふく」「ぶく」「ふくべ」などとも呼ばれていました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "「ふく」は「ふくらむ」という意味です。フグは、こわいときに体をふくらませる魚だからです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "この「ふく」が「ふぐ」になったとも言われています。",
+   "style": "plain"
+  }
+ ]
+}

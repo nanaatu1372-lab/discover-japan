@@ -1,0 +1,157 @@
+{
+ "slug": "hotaru-no-hikari",
+ "notion_id": "242bd3115e1881d28e13e615b0ff219f",
+ "order": 17,
+ "emoji": "🎤",
+ "level": "N3",
+ "title_en": "The song 'Hotaru no Hikari' is played as a signal for closing",
+ "title_ja": "閉店の合図に流れる「蛍の光」",
+ "seo_en": "Why Japanese stores play Hotaru no Hikari (Auld Lang Syne) at closing time: the 3/4 waltz rhythm and graduation songs, in easy N3 Japanese.",
+ "seo_ja": "蛍の光 閉店 音楽 なぜ 別れのワルツ オールド・ラング・サイン 卒業式 日本文化 やさしい日本語 N3",
+ "excerpt_en": "Just before closing, Japanese supermarkets and bookstores play \"Hotaru no Hikari\" – and everyone knows it's time to go home.",
+ "excerpt_ja": "日本のスーパーや本屋などの店では、閉店の少し前になると「蛍の光」という音楽が流れます。",
+ "photo_query": "Japanese supermarket interior evening",
+ "photo_label_en": "A Japanese supermarket near closing time",
+ "photo_label_ja": "閉店前の日本のスーパー",
+ "blocks": [
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/d88PIlmNKF0?si=saIsr7C0HNdtxnxD"
+  },
+  {
+   "t": "p",
+   "text": "日本(にほん)のスーパーや本屋(ほんや)などの店(みせ)では、閉店(へいてん)の少(すこ)し前(まえ)になると「蛍(ほたる)の光(ひかり)」という音楽(おんがく)が流(なが)れます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration of a treble clef (music)",
+   "desc_ja": "ト音記号（音楽）のイラスト",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "そのため、日本人(にほんじん)はこの曲を聞(き)くと「そろそろ終(お)わりの時間(じかん)だ」と自然(しぜん)に感(かん)じます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration of a shop with a CLOSED sign",
+   "desc_ja": "「CLOSED」の札がかかった店のイラスト",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "戦後(せんご)、店(みせ)はお客(きゃく)さんに直接(ちょくせつ)「帰(かえ)ってください」と言(い)う代(か)わりに、この音楽を静(しず)かに流しました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration of a shop clerk in an apron",
+   "desc_ja": "エプロンをつけた店員のイラスト",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "閉店十五分前(じゅうごふんまえ)になるとゆっくりした「蛍(ほたる）の光」が流れ、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "店をに締(し)める合図(あいず)になります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "この音楽（おんがく）を聞(き)くと、たいていの人(ひと)は「もうすぐ閉店だから帰(かえ)ろう」と思(おも)います。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "実(じつ)は、それには2つの理由(りゆう)があります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "1つ目(め)の理由は、リズムのちがいです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "「別れのワルツ」も「蛍の光」も、3拍子(さんびょうし)の音楽です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "でも、日本の音楽(おんがく)はたいてい4拍子(よんびょうし)です。",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "だから、日本人(にほんじん)にとって、3拍子はちょっとふしぎなリズムに聞こえます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "店(みせ)の中(なか)でこのリズムが流(なが)れると、「そろそろ帰る時間(じかん)かな」",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "と思(おも)ってしまうのです。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration of a customer leaving a shop",
+   "desc_ja": "店から出ていくお客さんのイラスト",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "2つ目の理由は、「蛍の光」が卒業式(そつぎょうしき)でよく使(つか)われるからです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "この曲(きょく)は、もともと外国(がいこく)の民謡(みんよう)「オールド・ラング・サイン」という歌(うた)が元(もと)になっています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "明治(めいじ)時代(じだい)に日本語(にほんご)の歌詞(かし)がつけられて、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "学校(がっこう)の卒業式や終(お)わりの行事(ぎょうじ)などで歌われるようになりました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "そのため、日本人は「蛍の光」を聞くと、「今日(きょう)の時間(じかん)はここまで」と自然(しぜん)に思(おも)うようになったのです。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration of students at a graduation ceremony with cherry blossoms",
+   "desc_ja": "桜と卒業式の学生のイラスト",
+   "photo_query": "Japanese school graduation ceremony cherry blossoms"
+  },
+  {
+   "t": "p",
+   "text": "また、昔(むかし)は主婦(しゅふ)たちが夕方(ゆうがた)に安(やす)くなった惣菜(そうざい)を買(か)いに来(き)て、閉店直前(へいてんちょくぜん)まで店に残(のこ)ることが多(おお)くありました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "「蛍の光」を使(つか)うと、お客さんは時計(とけい)を見(み)てレジへ向(む)かい、店員(てんいん)も片付(かたづ)けを始(はじ)めやすくなりました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "そのためいまでも日本のお店では蛍（ほたる）の光（ひかり）が流れているお店があるのです。",
+   "style": "plain"
+  }
+ ]
+}

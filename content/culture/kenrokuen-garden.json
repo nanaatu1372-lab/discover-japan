@@ -1,0 +1,158 @@
+{
+ "slug": "kenrokuen-garden",
+ "notion_id": "246bd3115e1880958d90c36320150d15",
+ "order": 25,
+ "emoji": "🏯",
+ "level": "",
+ "title_en": "Kenrokuen",
+ "title_ja": "兼六園（金沢）",
+ "seo_en": "Kenrokuen Garden in Kanazawa, one of Japan's Three Great Gardens: the six qualities, Kotoji-toro lantern, yukitsuri and seasonal highlights.",
+ "seo_ja": "兼六園 金沢 日本三名園 名前の由来 ことじ灯籠 霞ヶ池 雪吊り 見どころ 四季 観光",
+ "excerpt_en": "Kenrokuen means \"Garden of Six Qualities\" – a Kanazawa garden of elegant bridges, streams and the famous Kotoji-toro lantern.",
+ "excerpt_ja": "兼六園は「六つの景観をかねそなえた庭」。金沢にある日本三名園のひとつで、ことじ灯籠が有名です。",
+ "photo_query": "Kenrokuen Kotoji-toro lantern Kasumigaike",
+ "photo_label_en": "Kotoji-toro lantern by Kasumigaike Pond, Kenrokuen",
+ "photo_label_ja": "兼六園の霞ヶ池とことじ灯籠",
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "What is Kenrokuen?"
+  },
+  {
+   "t": "p",
+   "text": "Kenrokuen Garden is a historic daimyo (feudal lord) garden located in Kanazawa City, Ishikawa Prefecture.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Together with Kairakuen and Korakuen, it is recognized as one of Japan’s Three Great Gardens.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Renowned for its stunning seasonal views and refined design, Kenrokuen embodies the classical aesthetics of Japanese landscaping.",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Kenrokuen Garden in Kanazawa",
+   "desc_ja": "金沢の兼六園",
+   "photo_query": "Kenrokuen garden Kanazawa"
+  },
+  {
+   "t": "h2",
+   "text": "Historical Background and Purpose"
+  },
+  {
+   "t": "p",
+   "text": "Kenrokuen was originally part of the outer garden of Kanazawa Castle, developed by the Maeda clan, rulers of the Kaga Domain.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Its major development began under Maeda Tsunanori in 1676 and continued through successive generations.",
+   "style": "plain"
+  },
+  {
+   "t": "h2",
+   "text": "🔍 Origins"
+  },
+  {
+   "t": "p",
+   "text": "The garden's name, “Kenrokuen,” means \"Garden of Six Qualities\", derived from Chinese landscape ideals.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "It combines six essential elements: spaciousness, seclusion, artificiality, antiquity, water features, and panoramic views.",
+   "style": "plain"
+  },
+  {
+   "t": "h2",
+   "text": "🏯 Garden of Six Elements"
+  },
+  {
+   "t": "p",
+   "text": "Kenrokuen was designed to be a showcase of the perfect garden. With elegant bridges, flowing streams, scenic viewpoints, and delicate seasonal planning, it exemplifies refined feudal-era culture.",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Bridges and streams in Kenrokuen",
+   "desc_ja": "兼六園の橋と小川",
+   "photo_query": "Kenrokuen stream bridge"
+  },
+  {
+   "t": "h2",
+   "text": "💬 Highlights and Design Mastery"
+  },
+  {
+   "t": "p",
+   "text": "Kenrokuen features many famous spots:",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "Kotoji-toro: a two-legged stone lantern symbolizing the garden",
+    "Kasumigaike Pond: with a small island and reflection views",
+    "Japan’s oldest fountain, using natural water pressure",
+    "Yukitsuri: rope structures to protect pine branches from snow"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "The garden also includes tea houses, cherry blossom spots, and walking paths that reveal new scenery with every turn.",
+   "style": "plain"
+  },
+  {
+   "t": "h2",
+   "text": "Meaning Behind the Name “Kenrokuen”"
+  },
+  {
+   "t": "p",
+   "text": "From the Chinese text \"Records of Famous Gardens in Luoyang\", the name Kenrokuen signifies a garden possessing the six qualities required for landscape perfection.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "This reflects the Maeda clan’s commitment to elegance and idealism in governance and aesthetics.",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Yukitsuri ropes on pine trees at Kenrokuen",
+   "desc_ja": "兼六園の雪吊り",
+   "photo_query": "Kenrokuen yukitsuri"
+  },
+  {
+   "t": "h2",
+   "text": "Seasonal Beauty and Cultural Significance"
+  },
+  {
+   "t": "p",
+   "text": "Kenrokuen is a true year-round destination:",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "Spring: Cherry blossoms, especially along the hillside paths",
+    "Summer: Verdant foliage and cool streams",
+    "Autumn: Fiery maple trees",
+    "Winter: Snow-covered trees and elegant Yukitsuri displays"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "The garden remains a cultural treasure, preserving the spirit of Japanese beauty and balance.",
+   "style": "plain"
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/ajvbZQeEvDE?si=llrQGfBLyHb4V5lJ"
+  }
+ ]
+}

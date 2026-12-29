@@ -1,0 +1,194 @@
+{
+ "slug": "mothers-day",
+ "notion_id": "242bd3115e18810caa89fecc76f38a63",
+ "order": 2,
+ "emoji": "👱‍♀️",
+ "level": "N4",
+ "title_en": "Mother’s Day",
+ "title_ja": "母の日",
+ "seo_en": "Mother's Day in Japan (haha no hi) in easy Japanese with English: its history, why people give carnations, and how children say thank you.",
+ "seo_ja": "母の日とは？日本の母の日の由来・歴史とカーネーションを贈る理由を、やさしい日本語と英語で。世界の母の日も紹介（N4）。",
+ "excerpt_en": "In Japan, Mother’s Day is the second Sunday of May — a day to say “thank you,” often with red carnations.",
+ "excerpt_ja": "この日は、お母さんに「ありがとう」の気もちを伝える日です。",
+ "photo_query": "red carnations bouquet Mother's Day",
+ "photo_label_en": "A bouquet of red carnations",
+ "photo_label_ja": "赤いカーネーションの花束",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "世界の母の日：",
+   "style": "bold"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "アメリカ：5月の第2日曜日。1907年にアンナ・ジャービスが始め、1914年に国の祝日になりました。",
+    "メキシコ：毎年5月10日。1922年に新聞記者のラファエル・アルドゥシンが提案し、国民的な祝日となりました。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "日本の母の日：",
+   "style": "bold"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "日本では、1949年からアメリカと同じく5月の第2日曜日に母の日を祝うようになりました。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "母の日のはじまり"
+  },
+  {
+   "t": "p",
+   "text": "The Origin of Mother's Day",
+   "style": "bold"
+  },
+  {
+   "t": "line",
+   "ja": "日本の母の日は、5月の第2日曜日です。",
+   "romaji": "",
+   "en": "Mother's Day in Japan is on the second Sunday of May."
+  },
+  {
+   "t": "line",
+   "ja": "この日は、お母さんに「ありがとう」の気もちを伝える日です。",
+   "romaji": "",
+   "en": "This is the day to say “Thank you” to mothers."
+  },
+  {
+   "t": "line",
+   "ja": "子どもたちは、かんしゃの気持ちをこめて、いろいろなことをします。",
+   "romaji": "",
+   "en": "Children do many things to show their thanks."
+  },
+  {
+   "t": "line",
+   "ja": "母の日の始まりは、アメリカです。",
+   "romaji": "",
+   "en": "Mother’s Day started in the United States."
+  },
+  {
+   "t": "line",
+   "ja": "1900年ごろ、ある女の人が、自分のお母さんが亡くなったあと、その人を思って、教会でおいのりをしました。",
+   "romaji": "",
+   "en": "Around 1900, a woman prayed in church after her mother died."
+  },
+  {
+   "t": "image",
+   "desc_en": "A church (illustration)",
+   "desc_ja": "教会（イラスト）",
+   "photo_query": "old church building United States"
+  },
+  {
+   "t": "line",
+   "ja": "そして、「生きているお母さんにも感謝をしよう」と考えて、母の日を作りました。",
+   "romaji": "",
+   "en": "She thought, “Let’s thank living mothers too,” and made Mother’s Day."
+  },
+  {
+   "t": "line",
+   "ja": "この考えが広がり、アメリカでは1914年に国の行事として母の日が決まりました。",
+   "romaji": "",
+   "en": "This idea spread, and in 1914, Mother’s Day became a national event in the U.S."
+  },
+  {
+   "t": "image",
+   "desc_en": "Mother’s Day in the United States",
+   "desc_ja": "アメリカの母の日",
+   "photo_query": "Mother's Day flowers United States"
+  },
+  {
+   "t": "line",
+   "ja": "日本では、昭和のはじめごろに、キリスト教の学校などで母の日を行いました。",
+   "romaji": "",
+   "en": "In Japan, Christian schools started Mother’s Day around the early Showa period."
+  },
+  {
+   "t": "line",
+   "ja": "そして、だんだん全国に広がっていきました。",
+   "romaji": "",
+   "en": "Then it slowly spread all over Japan."
+  },
+  {
+   "t": "line",
+   "ja": "はじめは、昭和天皇のお母さまの誕生日だった3月6日が母の日でした。",
+   "romaji": "",
+   "en": "At first, Mother’s Day was on March 6, the birthday of the emperor’s mother."
+  },
+  {
+   "t": "line",
+   "ja": "でも、戦後はアメリカと同じように、5月の第2日曜日になりました。",
+   "romaji": "",
+   "en": "After the war, it changed to the second Sunday of May, like in America."
+  },
+  {
+   "t": "image",
+   "desc_en": "Red carnations for Mother’s Day",
+   "desc_ja": "母の日の赤いカーネーション",
+   "photo_query": "red carnations bouquet"
+  },
+  {
+   "t": "line",
+   "ja": "今の日本では、母の日にカーネーションの花をお母さんにプレゼントすることが多いです。",
+   "romaji": "",
+   "en": "Today, in Japan, people often give carnations to their mothers."
+  },
+  {
+   "t": "line",
+   "ja": "カーネーションは「母への愛」をあらわす花として知られています。",
+   "romaji": "",
+   "en": "Carnations are known as a flower of love for mothers."
+  },
+  {
+   "t": "image",
+   "desc_en": "A handmade Mother’s Day card",
+   "desc_ja": "手作りの母の日カード",
+   "photo_query": "handmade Mother's Day card"
+  },
+  {
+   "t": "line",
+   "ja": "また、手作りのカードを書いたり、お母さんのために料理をつくったりします。",
+   "romaji": "",
+   "en": "They also make cards or cook food for their mothers."
+  },
+  {
+   "t": "line",
+   "ja": "家の仕事を手伝ったりする子どももいます。",
+   "romaji": "",
+   "en": "Some children help with housework too."
+  },
+  {
+   "t": "line",
+   "ja": "最近では、お店やインターネットで母の日のプレゼントがたくさん売られています。",
+   "romaji": "",
+   "en": "Now, many Mother’s Day gifts are sold in stores and online."
+  },
+  {
+   "t": "line",
+   "ja": "このように、母の日は、お母さんを大切にする気持ちをあらわす大切な日です。",
+   "romaji": "",
+   "en": "So, Mother’s Day is an important day to show love to mothers."
+  },
+  {
+   "t": "line",
+   "ja": "家族のあたたかさを感じることができるすてきな行事です。",
+   "romaji": "",
+   "en": "It is a warm and happy event for families."
+  },
+  {
+   "t": "image",
+   "desc_en": "A family celebrating Mother’s Day",
+   "desc_ja": "母の日を祝う家族",
+   "photo_query": ""
+  },
+  {
+   "t": "h2",
+   "text": "★When is Mother’s Day in your country? What do you do on Mother’s Day?"
+  }
+ ]
+}

@@ -1,0 +1,356 @@
+{
+ "slug": "kimono",
+ "notion_id": "242bd3115e1881c48a5cde3cac4e4e51",
+ "order": 9,
+ "emoji": "👘",
+ "level": "N3",
+ "title_en": "Kimono",
+ "title_ja": "着物",
+ "seo_en": "Kimono history explained in easy Japanese with English: kosode, Edo fashion, kamon family crests, why kimono is expensive, plus a vocabulary list (N3).",
+ "seo_ja": "着物とは？着物の歴史（小袖・江戸のおしゃれ）、家紋の意味、着物が高い理由を、やさしい日本語と英語で。着物の語彙リストつき（N3）。",
+ "excerpt_en": "A kimono can take months — even over a year — to make, and its crest carries a family’s memory.",
+ "excerpt_ja": "着物は、「伝統をまとう」ものとして、大事にされています。",
+ "photo_query": "kimono silk pattern Japan",
+ "photo_label_en": "A colorful silk kimono",
+ "photo_label_ja": "色あざやかな絹の着物",
+ "blocks": [
+  {
+   "t": "line",
+   "ja": "着物は、日本の伝統的な服でとても長い歴史があります。",
+   "romaji": "",
+   "en": "Kimono is a traditional Japanese garment with a very long history."
+  },
+  {
+   "t": "line",
+   "ja": "始まりは奈良時代か、それよりも前と言われています。",
+   "romaji": "",
+   "en": "It is said to have originated in the Nara period or even earlier."
+  },
+  {
+   "t": "line",
+   "ja": "中国から来た服の影響を受けて、日本で特別なスタイルになりました。",
+   "romaji": "",
+   "en": "Kimono was influenced by clothing from China and developed into a unique Japanese style."
+  },
+  {
+   "t": "line",
+   "ja": "平安時代には、「小袖（こそで）」と呼ばれる形の着物が始まりました。",
+   "romaji": "",
+   "en": "In the Heian period, a type of kimono called “kosode” began to appear."
+  },
+  {
+   "t": "line",
+   "ja": "これが、今の着物の元になりました。",
+   "romaji": "",
+   "en": "This became the foundation of the modern kimono."
+  },
+  {
+   "t": "image",
+   "desc_en": "Edo-period townspeople in kimono (illustration)",
+   "desc_ja": "着物を着た江戸時代の人たち（イラスト）",
+   "photo_query": ""
+  },
+  {
+   "t": "image",
+   "desc_en": "An early kosode-style kimono",
+   "desc_ja": "昔の小袖",
+   "photo_query": "kosode Edo period museum"
+  },
+  {
+   "t": "line",
+   "ja": "江戸時代になると、人の仕事や住んでいる場所で、模様や素材が違ってきました。",
+   "romaji": "",
+   "en": "In the Edo period, kimono patterns and materials began to vary depending on a person’s job and where they lived."
+  },
+  {
+   "t": "line",
+   "ja": "特に女の人は、着物を「おしゃれ」として楽しみました。",
+   "romaji": "",
+   "en": "Women especially enjoyed wearing kimono as a form of fashion."
+  },
+  {
+   "t": "image",
+   "desc_en": "Edo-period kimono fashion",
+   "desc_ja": "江戸時代の着物のおしゃれ",
+   "photo_query": "Edo period kosode kimono textile"
+  },
+  {
+   "t": "image",
+   "desc_en": "Kimono patterns and fabrics",
+   "desc_ja": "着物の模様と生地",
+   "photo_query": "kimono fabric pattern"
+  },
+  {
+   "t": "line",
+   "ja": "季節や行事、家紋（かもん）など、着物の模様には意味があります。",
+   "romaji": "",
+   "en": "Kimono patterns often have meanings related to the seasons, events, or family crests (kamon)."
+  },
+  {
+   "t": "line",
+   "ja": "言葉を使わずに気持ちを伝える「非言語の美しさ」としての役割もありました。",
+   "romaji": "",
+   "en": "They also played a role as a form of “nonverbal beauty,” expressing feelings without using words."
+  },
+  {
+   "t": "image",
+   "desc_en": "Men’s kimono with haori and hakama",
+   "desc_ja": "羽織と袴の男性の着物",
+   "photo_query": "haori hakama men's kimono"
+  },
+  {
+   "t": "image",
+   "desc_en": "Formal kimono for a special occasion",
+   "desc_ja": "特別な日の着物",
+   "photo_query": "furisode kimono"
+  },
+  {
+   "t": "line",
+   "ja": "特に、「家紋」は家族や家のマークとして、大切な意味がありました。",
+   "romaji": "",
+   "en": "In particular, “kamon” (family crests) had an important meaning as symbols of a family or household."
+  },
+  {
+   "t": "line",
+   "ja": "家紋は鎌倉時代に武士の間で発展し、江戸時代には町の人にも広まりました。",
+   "romaji": "",
+   "en": "Kamon developed among samurai during the Kamakura period and later spread to townspeople during the Edo period."
+  },
+  {
+   "t": "line",
+   "ja": "特別な着物には、背中や胸に家紋を入れて、「○○家の人です」と分かるようにしました。",
+   "romaji": "",
+   "en": "On special kimono, the crest was placed on the back or chest to show “This person belongs to the ○○ family.”"
+  },
+  {
+   "t": "image",
+   "desc_en": "Japanese family crests (kamon)",
+   "desc_ja": "家紋",
+   "photo_query": "kamon Japanese family crest"
+  },
+  {
+   "t": "line",
+   "ja": "今の日本では、結婚式や成人式など、特別な日に着物を着ることが多いです。",
+   "romaji": "",
+   "en": "In modern Japan, people often wear kimono on special occasions such as weddings and Coming-of-Age ceremonies."
+  },
+  {
+   "t": "line",
+   "ja": "着物は、「伝統をまとう」ものとして、大事にされています。",
+   "romaji": "",
+   "en": "Kimono is cherished as something that \"wears tradition.\""
+  },
+  {
+   "t": "image",
+   "desc_en": "Kimono at a Coming-of-Age ceremony",
+   "desc_ja": "成人式の振袖",
+   "photo_query": "Coming of Age Day furisode"
+  },
+  {
+   "t": "line",
+   "ja": "でも、びっくりする人も多いのが、着物の値段の高さです。",
+   "romaji": "",
+   "en": "However, many people are surprised by how expensive kimono can be."
+  },
+  {
+   "t": "line",
+   "ja": "いい絹の糸を使って、手で染めたり、刺しゅうしたり、金のかざりなどを使います。",
+   "romaji": "",
+   "en": "They use high-quality silk threads, hand-dye the fabric, add embroidery, and sometimes use gold decorations."
+  },
+  {
+   "t": "line",
+   "ja": "だから、できあがるまでに何か月〜一年以上かかることもあります。",
+   "romaji": "",
+   "en": "Because of this, it can take several months to over a year to complete one kimono."
+  },
+  {
+   "t": "image",
+   "desc_en": "A kimono artisan at work",
+   "desc_ja": "着物を作る職人",
+   "photo_query": "yuzen kimono dyeing artisan"
+  },
+  {
+   "t": "line",
+   "ja": "それに、着物を作る職人が少なくなっています。",
+   "romaji": "",
+   "en": "In addition, the number of artisans who make kimono is decreasing."
+  },
+  {
+   "t": "line",
+   "ja": "あとをつぐ人も少なくて、これも値段に影響しています。",
+   "romaji": "",
+   "en": "There are few successors to take over the craft, which also affects the price."
+  },
+  {
+   "t": "line",
+   "ja": "今は、着物を作る体制を続けることも簡単ではありません。",
+   "romaji": "",
+   "en": "Today, it is not easy to maintain the system for making kimono."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "line",
+   "ja": "このように、今の着物には、ただの服だけではなく、「文化の価値」や「伝える意味」があります。",
+   "romaji": "",
+   "en": "In this way, modern kimono is more than just clothing—it carries cultural value and meaning."
+  },
+  {
+   "t": "line",
+   "ja": "そして、家紋が表すように、「家の記おく」もこめられています。",
+   "romaji": "",
+   "en": "As family crests (kamon) show, kimono also preserves family memories and heritage."
+  },
+  {
+   "t": "h2",
+   "text": "👘 Kimono-Related Vocabulary List"
+  },
+  {
+   "t": "table",
+   "rows": [
+    [
+     "日本語",
+     "ふりがな",
+     "英語訳"
+    ],
+    [
+     "着物",
+     "きもの",
+     "kimono"
+    ],
+    [
+     "伝統的な",
+     "でんとうてきな",
+     "traditional"
+    ],
+    [
+     "歴史",
+     "れきし",
+     "history"
+    ],
+    [
+     "奈良時代",
+     "ならじだい",
+     "Nara period"
+    ],
+    [
+     "平安時代",
+     "へいあんじだい",
+     "Heian period"
+    ],
+    [
+     "小袖",
+     "こそで",
+     "kosode (early form of kimono)"
+    ],
+    [
+     "模様",
+     "もよう",
+     "pattern"
+    ],
+    [
+     "素材",
+     "そざい",
+     "material"
+    ],
+    [
+     "おしゃれ",
+     "ー",
+     "fashion / stylish"
+    ],
+    [
+     "季節",
+     "きせつ",
+     "season"
+    ],
+    [
+     "行事",
+     "ぎょうじ",
+     "event / ceremony"
+    ],
+    [
+     "家紋",
+     "かもん",
+     "family crest"
+    ],
+    [
+     "非言語",
+     "ひげんご",
+     "nonverbal"
+    ],
+    [
+     "武士",
+     "ぶし",
+     "samurai"
+    ],
+    [
+     "背中",
+     "せなか",
+     "back (of the body)"
+    ],
+    [
+     "結婚式",
+     "けっこんしき",
+     "wedding ceremony"
+    ],
+    [
+     "成人式",
+     "せいじんしき",
+     "coming-of-age ceremony"
+    ],
+    [
+     "絹",
+     "きぬ",
+     "silk"
+    ],
+    [
+     "染める",
+     "そめる",
+     "to dye"
+    ],
+    [
+     "刺繍",
+     "ししゅう",
+     "embroidery"
+    ],
+    [
+     "金の飾り",
+     "きんのかざり",
+     "gold decoration"
+    ],
+    [
+     "職人",
+     "しょくにん",
+     "artisan / craftsman"
+    ],
+    [
+     "後を継ぐ",
+     "あとをつぐ",
+     "to succeed (a role/business)"
+    ],
+    [
+     "体制",
+     "たいせい",
+     "system / structure"
+    ],
+    [
+     "文化の価値",
+     "ぶんかのかち",
+     "cultural value"
+    ],
+    [
+     "記憶",
+     "きおく",
+     "memory / remembrance"
+    ],
+    [
+     "継承",
+     "けいしょう",
+     "inheritance / passing down"
+    ]
+   ]
+  }
+ ]
+}

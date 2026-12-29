@@ -1,0 +1,195 @@
+{
+ "slug": "summer-vacation",
+ "notion_id": "242bd3115e1881278a5bc8cef894f8f4",
+ "order": 34,
+ "emoji": "🎐",
+ "level": "",
+ "title_en": "Summer Vacation for Japanese Elementary and Junior High Students",
+ "title_ja": "日本の小中学生の夏休み",
+ "seo_en": "Summer vacation in Japan for school kids: festivals, fireworks, club activities and summer homework like jiyu kenkyu, explained in easy Japanese.",
+ "seo_ja": "日本の小学生・中学生の夏休みとは？夏祭り・花火・部活・自由研究・読書感想文などの宿題をやさしい日本語で紹介。日本の学校 日本文化",
+ "excerpt_en": "About 40 days of festivals, fireworks, club practice—and a mountain of homework. How do Japanese kids spend summer?",
+ "excerpt_ja": "夏休みは、普通7月の下旬から8月の終わりまでの約40日間です。",
+ "photo_query": "Japanese summer festival yukata fireworks",
+ "photo_label_en": "Children in yukata at a Japanese summer festival",
+ "photo_label_ja": "夏祭りで浴衣を着た子どもたち",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "日本では、小学校と中学校の生徒にとって、夏休みは一年の中でも特に楽しみにしている時期です。夏休みは、普通7月の下旬から8月の終わりまでの約40日間です。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: tear-off calendars showing the start and end of summer vacation",
+   "desc_ja": "夏休みの始まりと終わりを表すカレンダーの絵",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "この期間、学校は休みになりますが、生徒たちは家で過ごしたり、旅行に行ったり、または夏休みの宿題をしたりして過ごします。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "夏休みはちょうど日本の夏祭りや花火大会の時期と重なっています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "そのため、多くの子どもたちは家族や友達と一緒に浴衣を着て、地域の夏祭りに行ったり、花火を見に行ったりします。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Children in yukata at a summer festival with fireworks",
+   "desc_ja": "浴衣を着て夏祭りや花火に行く子どもたち",
+   "photo_query": "Japanese summer festival fireworks yukata"
+  },
+  {
+   "t": "p",
+   "text": "また、田舎に住んでいる祖父母の家に帰省する家族も多く、自然の中で昆虫を捕まえたり、川で泳いだりすることができます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "また、夏休みには学校の部活動やスポーツクラブも続けられることが多く、特に中学生は毎日のように部活に参加することもあります。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Students practicing in a school sports club",
+   "desc_ja": "部活動で練習する生徒たち",
+   "photo_query": "Japanese high school baseball practice"
+  },
+  {
+   "t": "p",
+   "text": "野球部やサッカー部などの運動部では、夏の暑い中でも練習が続けられ、大会に向けて頑張っています。文化部でも合唱や吹奏楽、演劇の練習が行われ、学校の発表会に向けて準備します。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A school brass band or chorus practicing",
+   "desc_ja": "吹奏楽部や合唱部の練習",
+   "photo_query": "Japanese school brass band"
+  },
+  {
+   "t": "p",
+   "text": "一方、夏休みにはたくさんの宿題が出されます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "これは、長い休みの間に勉強を忘れないようにするためです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "宿題の内容はさまざまですが、よく出されるのはドリル（練習問題）や漢字練習、計算問題などです。また、読書感想文や自由研究も定番です。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: a child doing summer homework drills",
+   "desc_ja": "夏休みのドリルをする子どもの絵",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "読書感想文は、決められた本、または自分で選んだ本を読んで、感想を書くものです。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: a child reading a book and writing a book report",
+   "desc_ja": "本を読んで感想文を書く子どもの絵",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "自由研究では、自分の興味のあることを調べたり、実験したりして、それをレポートにまとめます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: a child doing a science experiment for a free research project",
+   "desc_ja": "自由研究で実験をする子どもの絵",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "さらに、夏休みの日記を書く宿題もあります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "これは、毎日何をしたかを簡単に書くもので、文章を書く練習になります。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: a child writing a summer diary",
+   "desc_ja": "夏休みの日記を書く子どもの絵",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "また、絵やポスターを描いて提出する課題もあり、特に夏休みのポスターコンクールに出す作品を作る子どももいます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: a child drawing a poster",
+   "desc_ja": "ポスターを描く子どもの絵",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "夏休みの宿題は量が多いので、毎日少しずつ進めることが大切です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "しかし、中には最初の数日は遊んでしまい、最後の1週間であわてて全部の宿題をやる子もいます。そうならないように、保護者が一緒にスケジュールを立てたり、毎日どのくらい進めたかを確認したりすることもあります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "最近では、夏休みの宿題の一部がタブレットやパソコンを使ってオンラインで提出できる学校も増えてきました。これにより、子どもたちはより楽しく宿題に取り組むことができ、また先生も簡単にチェックできるようになっています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "このように、日本の小中学生の夏休みは、宿題をして規則正しい毎日を過ごすようにしています。",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "問題："
+  },
+  {
+   "t": "h3",
+   "text": "「規則正しい（きそくただしい）」の意味として正しいものはどれですか？"
+  },
+  {
+   "t": "p",
+   "text": "A. いつもいそがしい生活をすること",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "B. 毎日同じように、きちんと生活すること",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "C. 学校に行かないで、自由に遊ぶこと",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "D. 好きな時間にねて起きること",
+   "style": "plain"
+  }
+ ]
+}

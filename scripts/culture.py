@@ -1,0 +1,247 @@
+"""Japanese culture theme pages, rebuilt from the owner's own lesson pages
+(content/culture/<slug>.json), so visitors stay on the site.
+
+Used by build_pages.py:
+  culture.index_blocks(blocks)  -> (blocks without the old outside links, card pictures)
+  culture.grid(cards)           -> the theme cards (photo + level + title + short excerpt)
+  culture.build(helpers, cards) -> writes culture-<slug>.html for every theme
+"""
+import glob, html, json, os, re
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+esc = html.escape
+NOTION_ID = re.compile(r"notion\.site/(?:[^?#]*-)?([0-9a-f]{32})")
+LEVEL = re.compile(r"[（(]\s*(N[1-5])\s*[）)]")
+
+
+def pages():
+    out = []
+    for f in glob.glob(os.path.join(ROOT, "content", "culture", "*.json")):
+        with open(f, encoding="utf-8") as fh:
+            out.append(json.load(fh))
+    return sorted(out, key=lambda p: p.get("order", 999))
+
+
+def by_id():
+    return {p["notion_id"]: p for p in pages()}
+
+
+def B(en, ja):
+    return f'<span data-lang="en">{esc(en)}</span><span data-lang="ja">{esc(ja or en)}</span>'
+
+
+def norm(s):
+    s = LEVEL.sub("", s or "")
+    return re.sub(r"[^a-z]", "", s.lower())
+
+
+def index_blocks(blocks):
+    """Take the theme links out of the culture page. Returns the blocks left and,
+    for each theme found, the owner's picture that stood beside it and its level."""
+    ids = by_id()
+    titles = {norm(p["title_en"]): p["notion_id"] for p in ids.values()}
+    titles.update({norm(p["slug"]): p["notion_id"] for p in ids.values()})
+    cards = {}          # notion id -> {"img": src, "level": "N4", "seq": n}
+    keep = [None] * len(blocks)
+    seq = 0
+    for i, b in enumerate(blocks):
+        keep[i] = b
+    i = 0
+    while i < len(blocks):
+        b = blocks[i]
+        nid = None
+        if "a" in b:
+            m = NOTION_ID.search((b["a"] or {}).get("url", ""))
+            nid = m.group(1) if m and m.group(1) in ids else None
+            text = (b["a"] or {}).get("text", "")
+        elif "h" in b and norm(b["h"]) in titles and i > 0 and "img" in blocks[i - 1]:
+            nid = titles[norm(b["h"])]
+            text = b["h"]
+        if nid:
+            keep[i] = None
+            img = ""
+            for back in (1, 2):
+                j = i - back
+                if j >= 0 and keep[j] is not None and "h" in blocks[j] and back == 1 and "a" in b:
+                    keep[j] = None          # heading that only repeats the theme name
+                    continue
+                if j >= 0 and keep[j] is not None and "img" in blocks[j]:
+                    img = (blocks[j]["img"] or {}).get("src", "")
+                    keep[j] = None
+                    break
+            lv = LEVEL.search(text or "")
+            if nid not in cards:
+                seq += 1
+                cards[nid] = {"img": img, "level": lv.group(1) if lv else "", "seq": seq}
+            # a short line that only describes the theme belongs to the card now
+            if i + 1 < len(blocks) and "p" in blocks[i + 1] and "This page introduces" in blocks[i + 1]["p"]:
+                keep[i + 1] = None
+                i += 1
+        i += 1
+    left = [b for b in keep if b is not None]
+    left = [b for b in left if not ("h" in b and "Three Greatest Gardens" in b["h"])]   # the gardens are cards now
+    # drop headings left with nothing under them
+    tidy = []
+    for k, b in enumerate(left):
+        nxt = left[k + 1] if k + 1 < len(left) else None
+        if "h" in b and (nxt is None or "h" in nxt) and not (nxt and norm(nxt["h"]).startswith(norm(b["h"]))):
+            continue
+        if "h" in b and nxt and "h" in nxt and norm(nxt["h"]).startswith(norm(b["h"])):
+            continue        # "Dance Koshien" right above "Dance Koshien – A Cultural ..."
+        tidy.append(b)
+    return tidy, cards
+
+
+def ordered(cards):
+    ps = pages()
+    first = sorted((p for p in ps if p["notion_id"] in cards), key=lambda p: cards[p["notion_id"]]["seq"])
+    rest = [p for p in ps if p["notion_id"] not in cards]
+    return first + rest
+
+
+def level(p, cards):
+    return (cards.get(p["notion_id"]) or {}).get("level") or (p.get("level") if re.match(r"N[1-5]$", p.get("level") or "") else "")
+
+
+def card_photo(p, cards, local_photo, item_photo):
+    """The owner's own picture from the old culture page, else a free Commons photo."""
+    src = local_photo((cards.get(p["notion_id"]) or {}).get("img", ""))
+    if src:
+        return {"src": src, "alt": p["title_en"], "own": True}
+    x = item_photo("culture", p["slug"])
+    if x:
+        return {"src": x["local"], "alt": x["en"], "alt_ja": x["ja"], "page": x["page"],
+                "credit": f'{x["author"]}, {x["license"]}', "own": False}
+    return None
+
+
+def grid(cards, local_photo, item_photo):
+    out = ['<section class="culture-intro"><p class="eyebrow">Japanese culture · 日本の文化 · Learn Japanese</p>'
+           f'<h1>{B("Japanese Culture in Easy Japanese", "日本の文化をやさしい日本語で")}</h1>'
+           f'<p class="lead">{B("Short lessons on Japanese culture, traditions, food and places, written in easy Japanese with romaji and English. For beginner to intermediate learners (JLPT N5–N3).", "日本の文化・伝統・食べもの・場所を、やさしい日本語とローマ字、英語で読む短いレッスン。初級から中級（JLPT N5〜N3）の学習者向けです。")}</p></section>\n'
+           '<div class="grid three culture-grid">']
+    for p in ordered(cards):
+        ph = card_photo(p, cards, local_photo, item_photo)
+        thumb = (f'<img src="{esc(ph["src"])}" alt="{esc(ph["alt"])}" loading="lazy" referrerpolicy="no-referrer">' if ph
+                 else f'<span class="placeholder">{esc(p["title_en"])}</span>')
+        lv = level(p, cards)
+        code = "Japanese culture" + (f" · {lv}" if lv else "")
+        code_ja = "日本の文化" + (f" · {lv}" if lv else "")
+        out.append(f'<a class="card culture-card" href="culture-{esc(p["slug"])}.html"><div class="thumb">{thumb}</div>'
+                   f'<div class="meta"><div class="code">{B(code, code_ja)}</div>'
+                   f'<h3 class="name">{B(p["title_en"], p["title_ja"])}</h3>'
+                   f'<p class="sub">{B(p.get("excerpt_en", ""), p.get("excerpt_ja", ""))}</p></div></a>')
+    out.append("</div>\n")
+    return "".join(out)
+
+
+def queries():
+    """Free-photo searches for data/item-queries.json: a card photo for themes with no
+    picture of the owner's, and up to two photos inside each theme page."""
+    q = {"culture": {}}
+    for p in pages():
+        if p.get("photo_query"):
+            q["culture"][p["slug"]] = {"q": p["photo_query"], "en": p.get("photo_label_en") or p["title_en"],
+                                       "ja": p.get("photo_label_ja") or p["title_ja"]}
+        n = 0
+        for b in p["blocks"]:
+            if b["t"] == "image" and b.get("photo_query") and n < 2:
+                n += 1
+                q.setdefault("culture-" + p["slug"], {})[f"img{n}"] = {
+                    "q": b["photo_query"], "en": b.get("desc_en") or p["title_en"], "ja": b.get("desc_ja") or p["title_ja"]}
+    return q
+
+
+def _rich(t):
+    t = esc(t or "")
+    return t.replace("\n", "<br>")
+
+
+def page_html(p, cards, prev, nxt, h):
+    """h: helpers from build_pages (head, FOOT, local_photo, item_photo, item_figure, yt)."""
+    lv = level(p, cards)
+    title = f'{p["title_en"]}: Japanese Culture in Easy Japanese | {p["title_ja"]}'
+    desc = f'{p.get("seo_en", "")} {p.get("seo_ja", "")}'.strip()
+    out = [h["head"](title, desc)]
+    ph = card_photo(p, cards, h["local_photo"], h["item_photo"])
+    if ph:
+        out.append(f'<section class="hero hero-page"><figure><img src="{esc(ph["src"])}" alt="{esc(ph["alt"])}" fetchpriority="high" referrerpolicy="no-referrer"></figure>'
+                   f'<div class="caption"><h1>{B(p["title_en"], p["title_ja"])}</h1></div></section>\n')
+    out.append('<div class="wrap"><article class="prose article culture">\n')
+    if ph and not ph["own"]:
+        out.append(f'<p class="credit photo-credit">{B("Photo", "写真")}: <a href="{esc(ph["page"])}" target="_blank" rel="noopener noreferrer">{esc(ph["credit"])}</a>, via Wikimedia Commons</p>\n')
+    eb = "Japanese culture" + (f" · JLPT {lv}" if lv else "")
+    out.append(f'<p class="eyebrow">{B(eb, "日本の文化" + (f" · {lv}" if lv else ""))}</p>\n')
+    if not ph:
+        out.append(f'<h1 class="page-title">{B(p["title_en"], p["title_ja"])}</h1>\n')
+    out.append(f'<p class="lead">{B(p.get("excerpt_en", ""), p.get("excerpt_ja", ""))}</p>\n')
+    ids = by_id()
+    n_img = 0
+    for b in p["blocks"]:
+        t = b["t"]
+        if t in ("h2", "h3"):
+            out.append(f'<{t}>{_rich(b["text"])}</{t}>\n')
+        elif t == "line":
+            parts = []
+            if b.get("ja"):
+                parts.append(f'<p class="ja" lang="ja">{_rich(b["ja"])}</p>')
+            if b.get("romaji"):
+                parts.append(f'<p class="romaji">{_rich(b["romaji"])}</p>')
+            if b.get("en"):
+                parts.append(f'<p class="en">{_rich(b["en"])}</p>')
+            if parts:
+                out.append('<div class="jline">' + "".join(parts) + "</div>\n")
+        elif t == "p":
+            s = _rich(b.get("text"))
+            if not s:
+                continue
+            st = b.get("style")
+            s = f"<strong>{s}</strong>" if st == "bold" else f"<em>{s}</em>" if st == "italic" else s
+            out.append(f"<p>{s}</p>\n")
+        elif t == "list":
+            tag = "ol" if b.get("ordered") else "ul"
+            out.append(f"<{tag}>" + "".join(f"<li>{_rich(i)}</li>" for i in b.get("items", [])) + f"</{tag}>\n")
+        elif t == "table":
+            rows = b.get("rows") or []
+            if rows:
+                body = "".join("<tr>" + "".join(f"<td>{_rich(c)}</td>" for c in r) + "</tr>" for r in rows)
+                out.append(f'<div class="table-wrap"><table>{body}</table></div>\n')
+        elif t == "hr":
+            out.append("<hr>\n")
+        elif t == "youtube":
+            v = h["yt"](b.get("url", ""))
+            if v:
+                out.append(f'<div class="video"><iframe src="{esc(v)}" title="YouTube video" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>\n')
+        elif t == "link":
+            url = b.get("url", "")
+            if url.startswith("https://") and "notion." not in url:
+                out.append(f'<ul class="link-list"><li><a class="btn-out" href="{esc(url)}" target="_blank" rel="noopener noreferrer">{_rich(b.get("text") or url)} ↗</a></li></ul>\n')
+        elif t == "notion_ref":
+            q = ids.get(b.get("notion_id"))
+            if q:
+                out.append(f'<ul class="link-list"><li><a href="culture-{esc(q["slug"])}.html">{B(q["title_en"], q["title_ja"])} →</a></li></ul>\n')
+        elif t == "image" and b.get("photo_query") and n_img < 2:
+            n_img += 1
+            x = h["item_photo"]("culture-" + p["slug"], f"img{n_img}")
+            if x:
+                out.append(h["item_figure"](x))
+    nav = ['<nav class="culture-nav">']
+    if prev:
+        nav.append(f'<a href="culture-{esc(prev["slug"])}.html">← {B(prev["title_en"], prev["title_ja"])}</a>')
+    nav.append(f'<a class="all" href="japanese-culture.html">{B("All Japanese culture lessons", "日本の文化のレッスン一覧")}</a>')
+    if nxt:
+        nav.append(f'<a href="culture-{esc(nxt["slug"])}.html">{B(nxt["title_en"], nxt["title_ja"])} →</a>')
+    nav.append("</nav>\n")
+    out.append("".join(nav))
+    out.append("</article></div>\n")
+    out.append(h["FOOT"])
+    return "".join(out)
+
+
+def build(cards, h):
+    ps = ordered(cards)
+    for i, p in enumerate(ps):
+        doc = page_html(p, cards, ps[i - 1] if i else None, ps[i + 1] if i + 1 < len(ps) else None, h)
+        with open(os.path.join(ROOT, f'culture-{p["slug"]}.html'), "w", encoding="utf-8") as f:
+            f.write(doc)
+    return len(ps)

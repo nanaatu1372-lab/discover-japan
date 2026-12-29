@@ -1,0 +1,205 @@
+{
+ "slug": "funny-japanese-commercials",
+ "notion_id": "246bd3115e18807fbdfcf51fcfba264c",
+ "order": 22,
+ "emoji": "🎌",
+ "level": "",
+ "title_en": "Funny Japanese Commercials",
+ "title_ja": "おもしろい日本のCM",
+ "seo_en": "Funny and catchy Japanese TV commercial jingles: Don Quijote, Chocoball, Noboribetsu Bear Park, Hokuto Kinoko no Uta and Takemoto Piano.",
+ "seo_ja": "日本のCM おもしろい CMソング 有名 ドン・キホーテ チョコボール のぼりべつクマ牧場 きのこの歌 タケモトピアノ",
+ "excerpt_en": "\"Don Don Don♪ Donki♪\" – catchy Japanese jingles that get stuck in your head immediately!",
+ "excerpt_ja": "「ドンドンドン♪ドンキ♪」一度聞いたら頭からはなれない、日本の有名なCMソング。",
+ "photo_query": "Don Quijote store Japan exterior",
+ "photo_label_en": "A Don Quijote discount store in Japan",
+ "photo_label_ja": "ドン・キホーテの店",
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "🏪 Don Quijote (Donki)"
+  },
+  {
+   "t": "image",
+   "desc_en": "Don Quijote (Donki) discount store",
+   "desc_ja": "ディスカウントストアのドン・キホーテ",
+   "photo_query": "Don Quijote store Japan"
+  },
+  {
+   "t": "p",
+   "text": "🎶 \"Don Don Don♪ Donki♪ Don Quijote~♪\"",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "This jingle plays inside all Don Quijote discount stores across Japan.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "With its repetitive rhythm and catchy melody, it's known to get stuck in your head immediately!",
+   "style": "plain"
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/Q4KDA8r2aps?si=ERp6vnBfv2SsYI0T"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/J_MPAGCXMX8?si=jmll9syhZf8p3Fbe"
+  },
+  {
+   "t": "h2",
+   "text": "🍫 Morinaga Chocoball"
+  },
+  {
+   "t": "image",
+   "desc_en": "Morinaga Chocoball chocolate snack",
+   "desc_ja": "森永チョコボール",
+   "photo_query": "Morinaga Chocoball"
+  },
+  {
+   "t": "p",
+   "text": "Morinaga's famous chocolate snack “Chocoball” comes with a jingle that plays in their commercials and at stores.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Its cheerful tone and memorable repetition make it a classic in Japanese candy advertising.",
+   "style": "plain"
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/tFXxZos9P90?si=An2cs6uxMlOAYL-2"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "🐻 Noboribetsu Bear Park"
+  },
+  {
+   "t": "image",
+   "desc_en": "Noboribetsu Bear Park in Hokkaido",
+   "desc_ja": "北海道ののぼりべつクマ牧場",
+   "photo_query": "Noboribetsu Bear Park"
+  },
+  {
+   "t": "p",
+   "text": "A well-known local tourism jingle from Hokkaido, used in 2011 to promote the Noboribetsu Bear Park.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "The slow and exaggerated pronunciation of “No-boribetsu~ Kuma Bokujou~” makes it impossible to forget!",
+   "style": "plain"
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/nMMl_45Bnns?si=FE9pUZXihICmCUU0"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "🍽 Hiroshima – Tokugawa Okonomiyaki"
+  },
+  {
+   "t": "image",
+   "desc_en": "Tokugawa okonomiyaki restaurant in Hiroshima",
+   "desc_ja": "広島のお好み焼き 徳川",
+   "photo_query": "Hiroshima okonomiyaki"
+  },
+  {
+   "t": "p",
+   "text": "A regional jingle from Hiroshima for the restaurant chain Tokugawa Okonomiyaki.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Simple melody, retro-style singing, and a local vibe — a beloved earworm for locals.",
+   "style": "plain"
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/3P9NB6jx2o0?si=CHqXXsrnDUMViHgA"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "🍄 Hokuto – “Kinoko no Uta”"
+  },
+  {
+   "t": "image",
+   "desc_en": "Hokuto mushrooms (eringi, maitake, shimeji)",
+   "desc_ja": "ホクトのきのこ（エリンギ・まいたけ・しめじ）",
+   "photo_query": "eringi maitake shimeji mushrooms"
+  },
+  {
+   "t": "h3",
+   "text": "🎵 \"Kinoko no ko no ko Genki no ko~♪\""
+  },
+  {
+   "t": "p",
+   "text": "A rhythmic commercial jingle for Hokuto mushrooms, featuring the names of different mushroom types like Eringi, Maitake, Bunashimeji, and Bunapii.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "It's popular among children and even used in schools as a learning song!",
+   "style": "plain"
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/57j0fwRTpwg?si=EEoDGBDHiNhTMAQi"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "🎹 Takemoto Piano"
+  },
+  {
+   "t": "image",
+   "desc_en": "Takemoto Piano commercial",
+   "desc_ja": "タケモトピアノのCM",
+   "photo_query": "upright piano"
+  },
+  {
+   "t": "p",
+   "text": "A legendary piano purchase CM jingle.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Known nationwide in Japan for its deep baritone singing:",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "🎶 “Takemoto Piano~!” followed by the unforgettable line:",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "“Call us now!”",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "So iconic, it even became popular for calming crying babies!",
+   "style": "plain"
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/dM0C4Bjzoac?si=U_sxhJtroYclTnk-"
+  }
+ ]
+}

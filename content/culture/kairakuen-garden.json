@@ -1,0 +1,166 @@
+{
+ "slug": "kairakuen-garden",
+ "notion_id": "246bd3115e1880ff869ee39ac8b403a0",
+ "order": 24,
+ "emoji": "🏯",
+ "level": "",
+ "title_en": "Kairakuen",
+ "title_ja": "偕楽園（水戸）",
+ "seo_en": "Kairakuen Garden in Mito, Ibaraki, one of Japan's Three Great Gardens: 3,000 plum trees, Kobuntei, history and the best season to visit.",
+ "seo_ja": "偕楽園 水戸 日本三名園 梅まつり 梅 3000本 好文亭 徳川斉昭 歴史 見どころ 観光",
+ "excerpt_en": "Kairakuen in Mito is famous for 3,000 plum trees and was open to samurai and citizens alike.",
+ "excerpt_ja": "水戸の偕楽園は日本三名園のひとつ。約3000本の梅で有名で、武士も町の人も楽しめる庭でした。",
+ "photo_query": "Kairakuen plum blossoms Mito",
+ "photo_label_en": "Plum blossoms at Kairakuen in Mito",
+ "photo_label_ja": "水戸・偕楽園の梅",
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "What is Kairakuen?"
+  },
+  {
+   "t": "p",
+   "text": "Kairakuen Garden is a traditional Japanese landscape garden located in Mito City, Ibaraki Prefecture.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "It stands proudly alongside Kenrokuen in Kanazawa and Korakuen in Okayama as one of Japan’s Three Great Gardens.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Known for its vast plum grove and public accessibility since its early days, Kairakuen blends nature, learning, and the spirit of shared enjoyment.",
+   "style": "plain"
+  },
+  {
+   "t": "h2",
+   "text": "Historical Background and Purpose"
+  },
+  {
+   "t": "p",
+   "text": "Kairakuen was commissioned by Tokugawa Nariaki, the ninth feudal lord of the Mito Domain, in 1842.",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Kairakuen Garden in Mito",
+   "desc_ja": "水戸の偕楽園",
+   "photo_query": "Kairakuen Mito garden"
+  },
+  {
+   "t": "h2",
+   "text": "🔍 Origins"
+  },
+  {
+   "t": "p",
+   "text": "Nariaki believed that rulers and people should enjoy nature together. Inspired by Confucian teachings, he envisioned a garden not only for personal use but also for educational and cultural enrichment, reflecting the idea of shared joy and public welfare.",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Plum blossoms at Kairakuen",
+   "desc_ja": "偕楽園の梅の花",
+   "photo_query": "Kairakuen plum blossoms"
+  },
+  {
+   "t": "h2",
+   "text": "🏯 Built for the People"
+  },
+  {
+   "t": "p",
+   "text": "Unlike most gardens of the time, Kairakuen was open to samurai and citizens alike during special seasons. It was created as a companion space to Kodokan, Mito’s educational center, combining leisure with moral cultivation.",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Kodokan in Mito",
+   "desc_ja": "水戸の弘道館",
+   "photo_query": "Kodokan Mito"
+  },
+  {
+   "t": "h2",
+   "text": "💬 Garden Design and Highlights"
+  },
+  {
+   "t": "p",
+   "text": "Kairakuen covers about 300 hectares, making it one of the largest gardens in Japan.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "It is famous for its 3,000 plum trees across 100 varieties, creating a stunning display in early spring.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "The garden also features:",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "Bamboo groves and cedar forests",
+    "The historical Kobuntei, a 3-story wooden pavilion used for poetry and gatherings",
+    "Trails designed for quiet reflection and seasonal viewing"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Kobuntei pavilion at Kairakuen",
+   "desc_ja": "偕楽園の好文亭",
+   "photo_query": "Kobuntei Kairakuen"
+  },
+  {
+   "t": "h2",
+   "text": "Meaning Behind the Name “Kairakuen”"
+  },
+  {
+   "t": "p",
+   "text": "The name comes from Confucian philosophy, meaning:",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "\"Enjoy together\" – a place where both the ruler and the people can find delight.",
+   "style": "italic"
+  },
+  {
+   "t": "p",
+   "text": "This name reflects Tokugawa Nariaki’s progressive ideals about governance and community well-being.",
+   "style": "plain"
+  },
+  {
+   "t": "h2",
+   "text": "Seasonal Beauty and Cultural Significance"
+  },
+  {
+   "t": "p",
+   "text": "Kairakuen is a seasonal wonder:",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "Spring: Plum blossoms (February–March)",
+    "Summer: Lush green bamboo and shaded paths",
+    "Autumn: Colorful leaves in the cedar forest",
+    "Winter: Tranquil snowscapes over stone paths and Kobuntei"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Kairakuen continues to symbolize openness, harmony, and cultural learning.",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/EzqkHL5_5mA?si=E2iMXe0sTSJO24ua"
+  }
+ ]
+}

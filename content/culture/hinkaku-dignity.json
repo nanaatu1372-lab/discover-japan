@@ -1,0 +1,284 @@
+{
+ "slug": "hinkaku-dignity",
+ "notion_id": "242bd3115e1881b4a9eedaf5923d3d85",
+ "order": 57,
+ "emoji": "👘",
+ "level": "",
+ "title_en": "Hinkaku: Grace and Dignity in Japan",
+ "title_ja": "品格",
+ "seo_en": "What is hinkaku? Japanese dignity and grace in Japanese with English: wa, tea ceremony, bushido, reading the air, rugby manners, grammar さえ, こそ, ために.",
+ "seo_ja": "品格 とは 意味。日本人が大切にしてきた「和」、茶道のおもてなし、武士道、空気を読む、ラグビー日本代表のマナー。文法「〜さえ」「〜こそ」「〜ため（に）」を例文と英訳で学ぶ。",
+ "excerpt_en": "A person with hinkaku is admired not for showing off but for quiet grace, care for others and careful words and actions.",
+ "excerpt_ja": "「あの人は品格がある」と言うとき、それは外見だけではなく、人としての中身や行動、考え方が立派であることを意味します。",
+ "photo_query": "Japanese tea ceremony matcha bowl tatami",
+ "photo_label_en": "A quiet Japanese tea ceremony",
+ "photo_label_ja": "静かな茶道のお点前",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "日本人が大切にしてきたもの",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "日本語には、「品格（ひんかく）」という言葉があります。「あの人は品格がある」と言うとき、それは外見だけではなく、人としての中身や行動、考え方が立派であることを意味します。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A graceful person in kimono",
+   "desc_ja": "着物姿の品のある人 |",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "日本では昔から、「静かで目立たないけれど、どこか気品を感じる人」が理想とされてきました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "派手に自分を見せるよりも、相手を思いやり、言葉や行動に気をつける人こそ、尊敬されるのです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "■ 日本文化と「品格」",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "日本では、「和（わ）」の文化がとても大切にされてきました。「和」は、争いを避けて、まわりの人とよい関係を保とうとする気持ちです。この考え方は、茶道（さどう）や武道、書道など、日本の伝統文化の中にも表れています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "茶道では、「おもてなしの心」が大切にされます。お茶を出す人は、来た人の気持ちを考えて、一つ一つの動作に心をこめます。その動きはとても静かですが、静けさの中にこそ、美しさと品格があるのです。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Serving tea at a tea ceremony",
+   "desc_ja": "茶道でお茶を出すようす",
+   "photo_query": "Japanese tea ceremony"
+  },
+  {
+   "t": "p",
+   "text": "また、日本の武士道では、強さだけでなく、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "礼儀や節度、感謝の気持ちを大切にすることが求められました。自分さえよければいい、という考えは「恥」とされてきたのです。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A samurai and the spirit of bushido",
+   "desc_ja": "武士と武士道",
+   "photo_query": "samurai armor"
+  },
+  {
+   "t": "p",
+   "text": "■ 日常生活に見られる「品格」",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "現代の日本でも、「品格」は大切にされています。たとえば、電車の中では、静かに座ってスマホを見る人が多いです。話し声が大きいと、まわりに迷惑がかかると考えるからです。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Quiet passengers on a Japanese train",
+   "desc_ja": "静かな電車の乗客",
+   "photo_query": "Tokyo train passengers interior"
+  },
+  {
+   "t": "p",
+   "text": "また、学校や職場では、まわりの空気を読む力（＝空気を読む）が大事にされます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "これは、相手の気持ちを考えて、自分の行動を調整することです。自分の意見を強く主張するよりも、まわりと調和することこそ、日本人にとっての「品格」あるふるまい」とされています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "スポーツで見せた品格",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "スポーツの世界でも、品格はとても大切にされています。2019年のラグビーワールドカップで日本代表チームが大活躍したことを覚えている人も多いでしょう。彼らは強いだけでなく、相手チームへのリスペクトや、試合後のロッカールームの掃除など、日本人らしいマナーを大切にしました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Japan's national rugby team at the 2019 Rugby World Cup",
+   "desc_ja": "2019年ラグビーワールドカップの日本代表",
+   "photo_query": "Rugby World Cup 2019 Japan stadium"
+  },
+  {
+   "t": "p",
+   "text": "その行動は、海外メディアからも高く評価されました。勝ったから立派なのではなく、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "試合の中でも外でも丁寧なふるまいを見せたこと",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "こそが、日本代表の「品格」を世界に示したのです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "スポーツで勝つことはもちろん素晴らしいですが、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "勝った後の行動さえも、その人の品格を見せるチャンスなのです。",
+   "style": "plain"
+  },
+  {
+   "t": "h2",
+   "text": "◆ 文法①：〜さえ（even）"
+  },
+  {
+   "t": "p",
+   "text": "「〜さえ」は、極端な例を出して、それすらもそうである、という強調を表すときに使います。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "基本的には名詞や動詞の連用形（Vて）に接続します。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "✏️ 例文：",
+   "style": "bold"
+  },
+  {
+   "t": "line",
+   "ja": "忙しくて、昨日はごはんを食べる時間さえありませんでした。",
+   "romaji": "",
+   "en": "I was so busy that I didn’t even have time to eat."
+  },
+  {
+   "t": "line",
+   "ja": "その問題は、先生でさえすぐに答えられませんでした。",
+   "romaji": "",
+   "en": "Even the teacher couldn’t answer the question immediately."
+  },
+  {
+   "t": "line",
+   "ja": "名前さえ書いていないレポートは、提出したとは言えません。",
+   "romaji": "",
+   "en": "A report that doesn’t even have a name can’t be considered submitted."
+  },
+  {
+   "t": "h2",
+   "text": "◆ 文法②：〜こそ（emphasis, precisely this）"
+  },
+  {
+   "t": "p",
+   "text": "「〜こそ」は、前にある言葉を強く強調したいときに使います。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "「これこそ本当だ」「あなたこそありがとう」というふうに、「まさにこれが重要だ」と言いたいときに使います。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "✏️ 例文：",
+   "style": "bold"
+  },
+  {
+   "t": "line",
+   "ja": "今こそ、みんなで協力するべきです。",
+   "romaji": "",
+   "en": "Now is exactly the time for everyone to cooperate."
+  },
+  {
+   "t": "line",
+   "ja": "あなたの言葉こそ、私が聞きたかったものです。",
+   "romaji": "",
+   "en": "Your words are exactly what I wanted to hear."
+  },
+  {
+   "t": "line",
+   "ja": "努力したからこそ、成功できたのです。",
+   "romaji": "",
+   "en": "It’s precisely because I worked hard that I was able to succeed."
+  },
+  {
+   "t": "h2",
+   "text": "◆ 文法③：〜ため（に）（for the sake of / because of）"
+  },
+  {
+   "t": "p",
+   "text": "「〜ために」は、目的（for）や原因（because of）を表す文法です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "前に来るのは、名詞や動詞の辞書形が多いです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "目的の場合と原因の場合で文の意味が少し変わります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "✏️ 例文（目的）：",
+   "style": "bold"
+  },
+  {
+   "t": "line",
+   "ja": "健康のために、毎朝ジョギングをしています。",
+   "romaji": "",
+   "en": "I jog every morning for my health."
+  },
+  {
+   "t": "line",
+   "ja": "将来の夢をかなえるために、日本語を勉強しています。",
+   "romaji": "",
+   "en": "I study Japanese to achieve my future dream."
+  },
+  {
+   "t": "line",
+   "ja": "みんなの安全のために、このイベントは中止になりました。",
+   "romaji": "",
+   "en": "This event was canceled for everyone’s safety."
+  },
+  {
+   "t": "p",
+   "text": "💬 ディスカッション問題",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "あなたの国では、「品格がある人」とはどのような人ですか？",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "日本の「品格」とどんなところが似ていますか？",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "違いますか？",
+   "style": "bold"
+  }
+ ]
+}

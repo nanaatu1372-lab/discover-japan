@@ -1,0 +1,259 @@
+{
+ "slug": "japanese-animals-10-6",
+ "notion_id": "242bd3115e1881d2ac45eec1601539e6",
+ "order": 37,
+ "emoji": "🐕",
+ "level": "",
+ "title_en": "Interesting Animals of Japan: No. 10 to No. 6",
+ "title_ja": "日本のおもしろい動物：10位-6位",
+ "seo_en": "Interesting wild animals of Japan ranked 10 to 6: badger, Japanese macaque snow monkey, wild boar, flying squirrel and brown bear, in easy Japanese.",
+ "seo_ja": "日本のおもしろい動物ランキング10位〜6位。アナグマ・ニホンザル・イノシシ・ムササビ・ヒグマの生態と名前の由来をやさしい日本語で紹介。日本の動物",
+ "excerpt_en": "Monkeys that wash their sweet potatoes, squirrels that glide like gliders, bears that hide their food: meet Japan's wild animals.",
+ "excerpt_ja": "イモをあらって食べるサル、グライダーのように空をすべるムササビ。日本のおもしろい動物10位〜6位！",
+ "photo_query": "Japanese macaque snow monkey hot spring",
+ "photo_label_en": "Japanese macaques (snow monkeys) in a hot spring",
+ "photo_label_ja": "温泉に入るニホンザル",
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "10位：アナグマ"
+  },
+  {
+   "t": "image",
+   "desc_en": "A Japanese badger (anaguma)",
+   "desc_ja": "アナグマ",
+   "photo_query": "Japanese badger Meles anakuma"
+  },
+  {
+   "t": "p",
+   "text": "アナグマは、日本の山や草原（くさはら）にすんでいる動物（どうぶつ）で、土をほるのがとくいです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "アナグマは、とてもふくざつなトンネルを作ります。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A badger at the entrance of its burrow",
+   "desc_ja": "巣あなのアナグマ",
+   "photo_query": "Japanese badger burrow"
+  },
+  {
+   "t": "p",
+   "text": "そのトンネルは10メートルもあります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "ねるところやトイレなどわけられています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "また、10年いじょうおなじトンネルにすんでいるアナグマもいます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "アナグマという名まえは「あなにすむクマのようなどうぶつ」といういみです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "でもクマではなく、イタチのなかまです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "夜に動く「やこうせい」で、ひるはトンネルの中にいます。",
+   "style": "plain"
+  },
+  {
+   "t": "h2",
+   "text": "9位：ニホンザル"
+  },
+  {
+   "t": "image",
+   "desc_en": "A Japanese macaque",
+   "desc_ja": "ニホンザル",
+   "photo_query": "Japanese macaque"
+  },
+  {
+   "t": "p",
+   "text": "ニホンザルは、日本にすんでいるサルで、山や森にくらしています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A Japanese macaque washing a sweet potato",
+   "desc_ja": "イモをあらうニホンザル",
+   "photo_query": "Japanese macaque Koshima sweet potato washing"
+  },
+  {
+   "t": "p",
+   "text": "おもしろいのは、「イモをあらって食べる」ことです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "ある島のサルが、川の水でイモのよごれをあらって食べるようになり、それを子どものさるにも教えるようになりました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "ニホンザルは学んだことをなかまに教えることができるのです。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Snow monkeys bathing in a hot spring",
+   "desc_ja": "温泉に入るニホンザル",
+   "photo_query": "Jigokudani snow monkey onsen"
+  },
+  {
+   "t": "p",
+   "text": "また、雪がふるところにすむことができ、おんせんに入ってあたたまる行動も見られます。名まえの「ニホンザル」は、なまえのとおり「日本にすんでいるサル」といういみです。",
+   "style": "plain"
+  },
+  {
+   "t": "h2",
+   "text": "8位：ニホンイノシシ"
+  },
+  {
+   "t": "image",
+   "desc_en": "A Japanese wild boar",
+   "desc_ja": "ニホンイノシシ",
+   "photo_query": "Japanese wild boar Sus scrofa leucomystax"
+  },
+  {
+   "t": "p",
+   "text": "ニホンイノシシは、日本の山や森にすんでいて、においをかぎわけるのがつよい動物です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "イノシシは鼻で土をほってエサをさがします。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A wild boar digging the ground with its nose",
+   "desc_ja": "鼻で土をほるイノシシ",
+   "photo_query": "wild boar rooting soil"
+  },
+  {
+   "t": "p",
+   "text": "土の中の虫や木の根っこ、たねなどを、においで見つけて、ほりおこして食べます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "また、秋にはドングリやいもなどをたくさん食べて、冬はとうみんします。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "「イノシシ」という名前は、むかしの言葉「いの（猪）」＋「しし（けもの）」がくっついてできました。",
+   "style": "plain"
+  },
+  {
+   "t": "h2",
+   "text": "7位：ムササビ"
+  },
+  {
+   "t": "image",
+   "desc_en": "A Japanese giant flying squirrel (musasabi)",
+   "desc_ja": "ムササビ",
+   "photo_query": "Japanese giant flying squirrel Petaurista leucogenys"
+  },
+  {
+   "t": "p",
+   "text": "ムササビは、日本の山や森にすんでいて、木の上から木の上へとすべるようにとびます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "体のよこにあるうすいかわをひろげて風にのることです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "グライダーのように空をすべるのです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "木のえだからえだへと、10メートルもいどうできます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A flying squirrel gliding between trees",
+   "desc_ja": "木から木へとぶムササビ",
+   "photo_query": "Japanese giant flying squirrel gliding"
+  },
+  {
+   "t": "p",
+   "text": "夜にうごいて、ひるは木のあなでねむっています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "「ムササビ」という名まえは、「むさ＝ふくらむ」「さび＝けもの」で、はやい動きといういみもあります。",
+   "style": "plain"
+  },
+  {
+   "t": "h2",
+   "text": "6位：ヒグマ"
+  },
+  {
+   "t": "image",
+   "desc_en": "A Hokkaido brown bear (higuma)",
+   "desc_ja": "ヒグマ",
+   "photo_query": "Hokkaido brown bear Ursus arctos yesoensis"
+  },
+  {
+   "t": "p",
+   "text": "ヒグマは、北海道にすんでいる日本でいちばん大きなクマです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "ヒグマは、食べものをかくしておきます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "木のうらや土の中に、つかまえた魚や木の実をかくして、あとで食べます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "また、子グマは冬にうまれ、母グマのよこでねながらそだてられます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A mother brown bear with her cub",
+   "desc_ja": "母グマと子グマ",
+   "photo_query": "brown bear mother cub Hokkaido"
+  },
+  {
+   "t": "p",
+   "text": "ヒグマは冬になると、あなの中にこもります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "「ヒグマ」の「ヒ」は「大きな」という意味があり、「大きなクマ」といういみです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "においをかぎ分ける力がとてもすぐれています。",
+   "style": "plain"
+  }
+ ]
+}

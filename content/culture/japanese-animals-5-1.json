@@ -1,0 +1,301 @@
+{
+ "slug": "japanese-animals-5-1",
+ "notion_id": "242bd3115e1881a78b8af13ac6d72d60",
+ "order": 38,
+ "emoji": "🐕",
+ "level": "",
+ "title_en": "Interesting Animals of Japan: No. 5 to No. 1",
+ "title_ja": "日本のおもしろい動物：5位-1位",
+ "seo_en": "Interesting wild animals of Japan ranked 5 to 1: tanuki raccoon dog, sika deer, Japanese serow, Japanese river otter and the Japanese dormouse.",
+ "seo_ja": "日本のおもしろい動物ランキング5位〜1位。タヌキ・ニホンジカ・カモシカ・ニホンカワウソ・ヤマネの生態と名前の由来をやさしい日本語で紹介。日本の動物",
+ "excerpt_en": "A tanuki that plays dead, a serow that stares back, and a tiny dormouse that sleeps for half a year. Who is No. 1?",
+ "excerpt_ja": "死んだふりをするタヌキ、じーっと見つめるカモシカ、半年以上ねむるヤマネ。1位はだれ？",
+ "photo_query": "Japanese dormouse Glirulus japonicus",
+ "photo_label_en": "A Japanese dormouse (yamane)",
+ "photo_label_ja": "ヤマネ",
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "5位：タヌキ"
+  },
+  {
+   "t": "image",
+   "desc_en": "A Japanese raccoon dog (tanuki)",
+   "desc_ja": "タヌキ",
+   "photo_query": "Japanese raccoon dog tanuki"
+  },
+  {
+   "t": "p",
+   "text": "タヌキは、日本の山や森、町のちかくにもすんでいる動物です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "なんでも食べることができて、くだものや虫、鳥のたまご、人のだすゴミまでたべます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "タヌキは、よるにうごく「やこうせい」の動物です。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A tanuki at night",
+   "desc_ja": "夜のタヌキ",
+   "photo_query": "tanuki raccoon dog night"
+  },
+  {
+   "t": "p",
+   "text": "タヌキのふしぎな行動は、あぶないときに「死んだふり」をすることです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "これは、てきからまもることができます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "「タヌキ」という名まえは、「田んぼにあらわれるけもの（田のけもの）」がもとになったといわれています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A tanuki as it appears in old Japanese folk tales",
+   "desc_ja": "むかしばなしに出てくるタヌキ",
+   "photo_query": "Shigaraki tanuki statue"
+  },
+  {
+   "t": "p",
+   "text": "むかしばなしにもよく出てくる、おなじみのどうぶつです。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "4位：ニホンジカ"
+  },
+  {
+   "t": "image",
+   "desc_en": "A male sika deer with antlers",
+   "desc_ja": "つののあるオスのニホンジカ",
+   "photo_query": "sika deer stag Japan"
+  },
+  {
+   "t": "p",
+   "text": "ニホンジカは、日本の山や森にすんでいて、オスには大きなつのがあります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "このつのは、秋になると大きくなって、オスどうしでぶつかって力くらべをします。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Two male deer fighting with their antlers",
+   "desc_ja": "つのでたたかうオスのシカ",
+   "photo_query": "sika deer stags fighting"
+  },
+  {
+   "t": "p",
+   "text": "春になると、そのつのはぬけて、またあたらしいつのがはえてきます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A deer with new antlers growing in",
+   "desc_ja": "あたらしいつのがはえたシカ",
+   "photo_query": "sika deer velvet antlers"
+  },
+  {
+   "t": "p",
+   "text": "このように、つのが毎年はえかわるのはめずらしいです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "また、あぶないときは、しっぽをピンとのばしてなかまにあいずを送ります。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A deer signaling danger with its white rump",
+   "desc_ja": "しっぽであいずをするシカ",
+   "photo_query": "sika deer white rump"
+  },
+  {
+   "t": "p",
+   "text": "「ニホンジカ」という名まえは、「日本にすんでいるシカ」という意味です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "北海道にすむシカは、もっと大きくて「エゾジカ」とよばれています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "An Ezo sika deer in Hokkaido",
+   "desc_ja": "北海道のエゾジカ",
+   "photo_query": "Ezo sika deer Hokkaido"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "3位：ニホンカモシカ"
+  },
+  {
+   "t": "image",
+   "desc_en": "A Japanese serow (kamoshika)",
+   "desc_ja": "ニホンカモシカ",
+   "photo_query": "Japanese serow Capricornis crispus"
+  },
+  {
+   "t": "p",
+   "text": "ニホンカモシカは、日本の高い山にすんでいるウシのなかまです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "毛がふかくて、さむいところでも元気にくらしています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "足がじょうぶで、岩の上もすべらずにあるけます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A serow staring from a rock",
+   "desc_ja": "岩の上からこちらを見るカモシカ",
+   "photo_query": "Japanese serow on rock"
+  },
+  {
+   "t": "p",
+   "text": "ふしぎな行動は、「人と出あっても、すぐににげずにじーっと見つめる」ことです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "山道を歩いていると、カモシカが高い岩の上から見てくることがあります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "「カモシカ」という名まえは、シカににているといういみです。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "2位：ニホンカワウソ"
+  },
+  {
+   "t": "image",
+   "desc_en": "A Japanese river otter",
+   "desc_ja": "ニホンカワウソ",
+   "photo_query": "Japanese river otter Lutra nippon"
+  },
+  {
+   "t": "p",
+   "text": "ニホンカワウソは、むかし日本の川や海の近くにすんでいた動物です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "水の中で泳ぐのがとても上手で、魚やカニをとって食べていました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "カワウソは、あるいたあとに足あとといっしょに「しっぽのあと」もつけます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "また、自分のなわばりしらせるために、魚のほねやふんを、見えるところにおいておきます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "An otter by the water",
+   "desc_ja": "水辺のカワウソ",
+   "photo_query": "otter river"
+  },
+  {
+   "t": "p",
+   "text": "カワウソのゆびのつめが小さいことから「コツメカワウソ」とよばれるようになりました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "1979年をさいごに見つからなくなり、2012年に日本ではぜつめつしたとされました。",
+   "style": "plain"
+  },
+  {
+   "t": "h2",
+   "text": "1位：ヤマネ"
+  },
+  {
+   "t": "image",
+   "desc_en": "A Japanese dormouse (yamane)",
+   "desc_ja": "ヤマネ",
+   "photo_query": "Japanese dormouse Glirulus japonicus"
+  },
+  {
+   "t": "p",
+   "text": "ヤマネは、日本の山にすんでいる、とても小さな動物です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "体の大きさは大人の人の指くらいで、重さはたまご1こぶんくらいしかありません。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "ヤマネは、「とても長いあいだねむる」ことです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "ヤマネは、冬になる前に木のあなや落ち葉の中にかくれて、ぐっすりとねむります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "なんと半年以上ねていることもあります。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A dormouse curled up hibernating",
+   "desc_ja": "まるくなって冬眠するヤマネ",
+   "photo_query": "Japanese dormouse hibernating"
+  },
+  {
+   "t": "p",
+   "text": "「ヤマネ」という名前は、「山にすむネズミのような小さいどうぶつ」といういみです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "じっさいにはネズミとはちがうなかまで、日本にしかいないとても大切などうぶつです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "国の天然記念物（てんねんきねんぶつ）にもなっています。",
+   "style": "plain"
+  }
+ ]
+}

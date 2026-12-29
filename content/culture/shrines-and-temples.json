@@ -1,0 +1,600 @@
+{
+ "slug": "shrines-and-temples",
+ "notion_id": "242bd3115e1881f0b1dce69632f5bbc8",
+ "order": 20,
+ "emoji": "🛕",
+ "level": "N3",
+ "title_en": "Shrines and Temples",
+ "title_ja": "神社とお寺",
+ "seo_en": "Difference between Japanese shrines and temples: torii, temizu, how to pray, osaisen coins, manners and what to wear, in easy N3 Japanese.",
+ "seo_ja": "神社 お寺 違い 参拝 マナー 鳥居 手水 二礼二拍手一礼 お賽銭 服装 日本文化 やさしい日本語 N3",
+ "excerpt_en": "Shrines belong to Shinto, temples to Buddhism. Learn the torii, temizu and \"two bows, two claps, one bow\" before your visit.",
+ "excerpt_ja": "神社は、日本の古い宗教「神道」の場所です。お寺は「仏教」の場所です。",
+ "photo_query": "Fushimi Inari shrine torii gates",
+ "photo_label_en": "Red torii gates at a Shinto shrine",
+ "photo_label_ja": "神社の赤い鳥居",
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "1．神社とお寺のちがい"
+  },
+  {
+   "t": "h3",
+   "text": "神社は、日本の古い宗教「神道（しんとう）」の場所です。"
+  },
+  {
+   "t": "p",
+   "text": "山、川、海、木などの自然（しぜん）を神（かみ）として考えていました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "はじめは、神さまのいる場所(ばしょ）には建物（たてもの）がなく、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "山や森そのものをまつる「自然信仰（しぜんしんこう）」でした。",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "人々は、その場所にしめなわをはったり、石をならべてけい意（い）を",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "あらわしました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Shimenawa rope at a sacred place in nature",
+   "desc_ja": "自然の神聖な場所にはったしめなわ",
+   "photo_query": "shimenawa sacred tree shrine"
+  },
+  {
+   "t": "p",
+   "text": "神社（じんじゃ）には「鳥居（とりい）」という",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "赤（あか）い門（もん）があり、それをくぐって入ります。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A red torii gate at a shrine",
+   "desc_ja": "神社の赤い鳥居",
+   "photo_query": "red torii gate shrine Japan"
+  },
+  {
+   "t": "p",
+   "text": "「鳥居（とりい）」の前（まえ）で軽（かる）くおじぎをします",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Bowing lightly in front of a torii",
+   "desc_ja": "鳥居の前で軽くおじぎをする",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "鳥居（とりい）をくぐったあとは、「参道（さんどう）」を歩きますが、道のまんなかは神さまの通（とお）る道（みち）とされているため、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "できるだけはじを歩きます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "The sando approach path to a shrine",
+   "desc_ja": "神社の参道",
+   "photo_query": "shrine sando approach path Japan"
+  },
+  {
+   "t": "h2",
+   "text": "✅ 手水の順番（神社の場合）"
+  },
+  {
+   "t": "list",
+   "ordered": true,
+   "items": [
+    "ひしゃくで水をくんで左手（ひだりて）を洗う",
+    "次に右手（みぎて）を洗（あら）う",
+    "もう一度（いちど）左手（ひだりて）で水（みず）をくんで、口（くち）に水（みず）\nを少（すこ）しふくんですすぐ（のんではいけません）",
+    "もう一度左手をあらう",
+    "最後(さいご）にひしゃくを立（た）てて残（のこ）った水（みず）で柄（え）を\nきれいにする"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "これは、けがれをはらって心をしずめるための作法（さほう）です。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Purifying hands at a temizuya water basin",
+   "desc_ja": "手水舎で手を清める",
+   "photo_query": "temizuya chozuya shrine water basin"
+  },
+  {
+   "t": "p",
+   "text": "建物には「本殿（ほんでん）」があり、神さまがそこにいるとされています。",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "本殿の前で、おさい銭を入れて鈴をならします（ある場合）。",
+    "「二礼二拍手一礼（にれいにはくしゅいちれい）」の作法（さほう）でおまいりします。",
+    "感謝（かんしゃ）をささげます。"
+   ]
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/MHmPzl56IzM?si=7Iy6DFHpTCx_DbE2"
+  },
+  {
+   "t": "h2",
+   "text": "お賽銭（さいせん）の決まりは？"
+  },
+  {
+   "t": "h3",
+   "text": "✅ お金の額（がく）に決まりはない"
+  },
+  {
+   "t": "p",
+   "text": "神社（じんじゃ）でおまいりするときに入れるお賽銭（さいせん）に",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "決（き）まりはありません。大切なのは「金額」よりも「心（こころ）」です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "でも、よく使われるお金や、げんをかつぐ意味（いみ）や縁起（えんぎ）が",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "ある言いかたがあります",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "5円（ごえん）：「ご縁（えん）がありますように」と語呂（ごろ）がいい",
+    "15円：「十分ご縁（じゅうぶんごえん）」",
+    "25円：「二重のご縁（にじゅうのごえん）」",
+    "45円：「始終ご縁（しじゅうごえん）」",
+    "65円：「ろうごまでご縁（老後までご縁）」"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "ただし、「10円（遠縁）」や「500円（ご縁が遠い）」などは、避（さ）ける人もいますが、そこまで気にしなくても大丈夫です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "心からの感謝があれば、どんな金額でも失礼（しつれい）にはなりません。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "🥬 昔のお賽銭（さいせん）は、なぜ食べものだった"
+  },
+  {
+   "t": "p",
+   "text": "昔の人は、お金を使うよりも、田んぼや畑でとれた物、自然からのめぐみをそのまま神さまにささげていました。",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "米 → 五穀豊穣（ごこくほうじょう）への感謝",
+    "野菜や果物 → 季節の恵み",
+    "酒や魚 → 特別な日のおもてなし",
+    "塩や水 → 清らかさのしるし"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "こうした供え物は、神前に並べたあと神職（しんしょく）や参拝者でいただく",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "「直会（なおらい）」という行事につながることもあります。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Food offerings placed before the gods at a shrine",
+   "desc_ja": "神前に供えた食べ物",
+   "photo_query": "shinsen shrine food offerings"
+  },
+  {
+   "t": "p",
+   "text": "神社には、いろいろな行事でおまいりに行く機会（きかい）があります",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "新年の初詣（はつもうで）"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Hatsumode New Year shrine visit",
+   "desc_ja": "初詣",
+   "photo_query": "hatsumode shrine New Year crowd"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "半年のけがれをおとす夏越の大祓（なごしのおおはらえ）"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Chinowa grass ring for Nagoshi no Oharae",
+   "desc_ja": "夏越の大祓の茅の輪",
+   "photo_query": "chinowa nagoshi no harae shrine"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "子どもの成長をねがう七五三（しちごさん）"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Children dressed for Shichi-Go-San",
+   "desc_ja": "七五三の子どもたち",
+   "photo_query": "Shichi-Go-San shrine kimono"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "災いをふせぐ厄払い（やくばらい）"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Yakubarai purification at a shrine",
+   "desc_ja": "神社での厄払い",
+   "photo_query": "shrine purification ritual priest"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "赤ちゃんや家族のしあわせをねがう安産祈願（あんざんきがん）・お宮参り（おみやまいり）",
+    "試験やしごとの成功をねがう合格祈願（ごうかくきがん）",
+    "就職祈願（しゅうしょくきがん）"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Ema wooden plaques with prayers for success",
+   "desc_ja": "合格祈願などの絵馬",
+   "photo_query": "ema plaques shrine"
+  },
+  {
+   "t": "p",
+   "text": "どの行事も、神さまへの感謝とお願いの気持ちをこめておこないます。",
+   "style": "plain"
+  },
+  {
+   "t": "h2",
+   "text": "お寺"
+  },
+  {
+   "t": "image",
+   "desc_en": "A Buddhist temple in Japan",
+   "desc_ja": "日本のお寺",
+   "photo_query": "Japanese Buddhist temple main hall"
+  },
+  {
+   "t": "p",
+   "text": "お寺は「仏教（ぶっきょう）」の場所（ばしょ）です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "仏教は、もともとインドから始まり、中国（ちゅうごく）や朝鮮（ちょうせん）から日本に伝（つた）わりました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "お寺では「お葬式（おそうしき）」や「法事（ほうじ）」、「お盆（おぼん）」などの行事をおこない、亡(な）くなった人のたましいを大切にします。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "先祖（せんぞ）をうやまい、供養（くよう）をする気もちがとても大切にされています。",
+   "style": "plain"
+  },
+  {
+   "t": "h2",
+   "text": "最古（さいこ）のお寺と国のためのお寺"
+  },
+  {
+   "t": "p",
+   "text": "日本で一番古いお寺の一つは、飛鳥寺（あすかでら）です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "そして、もっとも有名で大きい古いお寺が、法隆寺（ほうりゅうじ）です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "法隆寺は奈良県にあり、世界最古の木造建築（もくぞうけんちく）として知られています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Horyu-ji Temple in Nara",
+   "desc_ja": "奈良の法隆寺",
+   "photo_query": "Horyu-ji pagoda Nara"
+  },
+  {
+   "t": "p",
+   "text": "その後、聖徳太子（しょうとくたいし）が仏教を広め、日本中にお寺がふえるようになりました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "奈良県には東大寺（とうだいじ）という大きなお寺が建てられました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "このお寺には、大仏（だいぶつ）があり、国の平和（へいわ）と安全（あんぜん）をねがって作られました。",
+   "style": "plain"
+  },
+  {
+   "t": "link",
+   "url": "https://www2.nhk.or.jp/school/watch/clip/?das_id=D0005310022_00000",
+   "text": "NHK for School（動画）"
+  },
+  {
+   "t": "p",
+   "text": "合掌→一礼→お線香→合掌→一礼",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "お寺では、静かに手をあわせる「合掌（がっしょう）」が基本です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "拍手（はくしゅ）はしません。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "もし線香（せんこう）やろうそくをあげる場所があれば、火をつけて供えます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "このとき、火を口でふきけすのは失礼なので、手であおいでけします。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "お寺では、「音をたてない」「走らない」「しゃべらない」という気もちがとても大切です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "仏さまや先祖を大切にする心を行動であらわすことが、もっとも大事なマナーです。",
+   "style": "plain"
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/mpF0BVKm2n8?si=r7MwC4WTKxfqs5Xo"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "歴史と背景"
+  },
+  {
+   "t": "p",
+   "text": "昔の日本では、山や木、川や火など、自然のすべてに神がいると考えられていました。これが神道の始まりです。やがて6世紀ごろ、中国や朝鮮から「仏教」が伝わってきました。仏教は、人の生き方や死後の世界についての教えをもち、人々の心をいやす宗教として広まりました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "日本では長い間、神道と仏教がいっしょに大切にされてきました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "このことを「神仏習合（しんぶつしゅうごう）」といいます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "つまり、神社に仏さまがいたり、お寺に神さまをまつったりしていました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "しかし、明治時代になると「神仏分離（しんぶつぶんり）」が行われ、神社は神道、お寺は仏教と分けられるようになりました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "現在でも、全国には約10万社の神社と約7万か所のお寺があります。それぞれが日本人の生活に深くかかわっていて、行事やしゅうかんとして今も続いています。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "日本人の考え方と信仰"
+  },
+  {
+   "t": "p",
+   "text": "神社では、「初詣（はつもうで）」や「七五三（しちごさん）」など、人生のしあわせや健康を神さまにお願いする行事がおこなわれます。また、家を建てるときの「地鎮祭（じちんさい）」や結婚式も神社でおこなわれることが多いです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "一方、お寺では「お葬式（おそうしき）」や「法事（ほうじ）」、「お盆（おぼん）」などの行事をおこない、亡くなった人のたましいを大切にします。先祖をうやまい、供養（くよう）をする気もちがとても大切にされています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "日本人は特定の宗教にかたよることは少なく、神社にもお寺にもおまいりします。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "つまり、「自然や目に見えない力を大切にする」「いのちに感謝する」「先祖に感謝する」といった気もちが、日本人の心の中にあります。",
+   "style": "plain"
+  },
+  {
+   "t": "h2",
+   "text": "気をつけること"
+  },
+  {
+   "t": "p",
+   "text": "神社でもお寺でも、共通して気をつけることがあります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "まず、大きな声を出さないことです。まわりの人や神さま仏さまに失礼にならないよう、静かな気もちでいましょう。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "つぎに、写真をとるときは注意が必要です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "場所によっては「写真きんし」のところもあるので、事前に確認するか、まわりの人をよく見て行動しましょう。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "また、鳥居や仏像にさわらないこと、ものを投げたりふざけたりしないこと、ゴミを出さないことも大切です。",
+   "style": "plain"
+  },
+  {
+   "t": "h2",
+   "text": "👔 お寺と神社に行くときの服は？"
+  },
+  {
+   "t": "h3",
+   "text": "✅ 基本は「清潔（せいけつ）な服」"
+  },
+  {
+   "t": "p",
+   "text": "神さまや仏さまに会いに行く気持ちで、しめつけすぎず、ラフすぎない、落ちついた色や形の服がすすめられます。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "🙅‍♂️ さけた方がいい服装"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "肩や胸が大きく見えるノースリーブ、ミニスカート、短パン",
+    "サンダルやビーチサンダル（特に寺院ではNG）",
+    "大きなロゴや派手すぎる色の服",
+    "帽子をかぶったまま（本殿や本堂ではぬぐのが礼儀です）"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "こうした服装は、しんせいな場所にふさわしくないとされることがあります。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "🙆‍♀️ よいとされる服装の例"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "男性： シャツと長ズボン、きれいなスニーカーや革靴",
+    "女性： 長めのスカートやパンツスタイル、カーディガンなど",
+    "冬： 落ちついたコートやマフラー（本堂・本殿の前で脱ぐのがよい）",
+    "和服： 着物や浴衣での参拝も歓迎されます（ただし動きやすいように）"
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "👶 子どもはどうする？"
+  },
+  {
+   "t": "p",
+   "text": "子どももなるべく、清潔で静かな色の服をえらびましょう。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "お宮参りや七五三では、着物やフォーマルな服がよく着られます。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "✅ 特別な行事ではよりフォーマルに"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "お宮参り、七五三、結婚式、葬儀などでは、フォーマルな服装が基本です。",
+    "黒・白・グレーなど、落ちついた色でまとめると安心です。",
+    "礼服（れいふく）、スーツ、訪問着（ほうもんぎ）などが使われます。"
+   ]
+  }
+ ]
+}

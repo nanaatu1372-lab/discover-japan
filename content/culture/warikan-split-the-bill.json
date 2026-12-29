@@ -1,0 +1,153 @@
+{
+ "slug": "warikan-split-the-bill",
+ "notion_id": "242bd3115e188166a170fb4a6cb16de2",
+ "order": 27,
+ "emoji": "🍻",
+ "level": "",
+ "title_en": "Don’t They Split the Bill?",
+ "title_ja": "割り勘しないの？",
+ "seo_en": "Warikan: why Japanese people split the bill evenly, and how taking turns treating works abroad – a culture comparison in easy Japanese with English.",
+ "seo_ja": "割り勘 とは 日本 文化 おごり合い 海外との違い 飲み会 支払い やさしい日本語 英語つき",
+ "excerpt_en": "In Japan friends usually \"split the bill\" (warikan). Abroad, people often take turns treating everyone.",
+ "excerpt_ja": "日本では、友だちと飲み会や食事に行く時、よく「割り勘」をします。でも、海外ではちがいます。",
+ "photo_query": "Japanese izakaya friends drinking",
+ "photo_label_en": "Friends at a Japanese izakaya",
+ "photo_label_ja": "居酒屋の飲み会",
+ "blocks": [
+  {
+   "t": "line",
+   "ja": "日本人が外国での生活でおどろいたことの一つは、「おごり合い」の文化です。",
+   "romaji": "",
+   "en": "One thing Japanese people are surprised about when living abroad is the culture of “taking turns treating” others."
+  },
+  {
+   "t": "image",
+   "desc_en": "Friends eating and drinking together",
+   "desc_ja": "いっしょに食事をする友だち",
+   "photo_query": "izakaya table food drinks Japan"
+  },
+  {
+   "t": "line",
+   "ja": "日本では、友だちと飲み会や食事に行く時、よく「割り勘（わりかん）」をします。",
+   "romaji": "",
+   "en": "In Japan, when going out for drinks or meals with friends, people often “split the bill” (warikan)."
+  },
+  {
+   "t": "image",
+   "desc_en": "Splitting the bill evenly (warikan)",
+   "desc_ja": "割り勘",
+   "photo_query": "Japanese restaurant bill"
+  },
+  {
+   "t": "line",
+   "ja": "みんなで同じお金を出して、一人ずつに分けてはらうのがふつうです。",
+   "romaji": "",
+   "en": "Everyone pays the same amount, dividing the total evenly among each person."
+  },
+  {
+   "t": "line",
+   "ja": "これは、その時にみんなが平等（びょうどう）になるようにするためです。",
+   "romaji": "",
+   "en": "This is to make sure everyone is equal at that moment."
+  },
+  {
+   "t": "line",
+   "ja": "でも、海外ではちがいます。",
+   "romaji": "",
+   "en": "However, in other countries, it’s different."
+  },
+  {
+   "t": "line",
+   "ja": "よくあるのは、一人がみんなの分をはらって、次は別の人がみんなの分をはらうというスタイルです。",
+   "romaji": "",
+   "en": "A common style is that one person pays for everyone, and next time, another person pays for everyone."
+  },
+  {
+   "t": "line",
+   "ja": "これは「おごり合い」と言って、長い時間で見て平等にしようという考え方です。",
+   "romaji": "",
+   "en": "This is called “taking turns treating,” and it’s based on the idea of being fair over a longer period of time."
+  },
+  {
+   "t": "image",
+   "desc_en": "Taking turns treating friends",
+   "desc_ja": "交代でおごる",
+   "photo_query": ""
+  },
+  {
+   "t": "line",
+   "ja": "たとえば、きょうはAさんがはらって、来週はBさんがはらうというふうにします。",
+   "romaji": "",
+   "en": "For example, today Mr. A pays, and next week Ms. B pays."
+  },
+  {
+   "t": "line",
+   "ja": "また、バースタイルのお店では、それぞれがカウンターで飲みものを買って、その場でお金をはらうことが多いです。",
+   "romaji": "",
+   "en": "Also, in bar-style places, each person often buys their own drink at the counter and pays on the spot."
+  },
+  {
+   "t": "line",
+   "ja": "お金の計算がかんたんで、すぐに終わるので、らくです。",
+   "romaji": "",
+   "en": "It’s easy to calculate and quick to finish, so it’s convenient."
+  },
+  {
+   "t": "line",
+   "ja": "ただ、時々だれかがいつもはらうようになったり、全くはらわない人が出たりすることもあります。",
+   "romaji": "",
+   "en": "However, sometimes one person ends up paying all the time, or someone never pays at all."
+  },
+  {
+   "t": "line",
+   "ja": "そんな時のために、アプリを使ってお金のやりとりをメモする人もいます。",
+   "romaji": "",
+   "en": "For such situations, some people use apps to record money exchanges."
+  },
+  {
+   "t": "line",
+   "ja": "このように、日本では「その時の平等」を大切にしていて、外国では「長い時間でのバランス」を大切にしているという文化のちがいがあります。",
+   "romaji": "",
+   "en": "In this way, in Japan, people value “fairness at the moment,” while abroad, people value “balance over time.”"
+  },
+  {
+   "t": "line",
+   "ja": "どちらもいいところがあり、場面や友だちとの関係によって使いわけるといいと思います。",
+   "romaji": "",
+   "en": "Both have good points, and it’s best to use them depending on the situation and relationship with friends."
+  },
+  {
+   "t": "h3",
+   "text": "🔸日本の文化（割り勘文化） / Japanese Culture (Splitting the Bill)"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "飲み会や食事の席では、合計金額を人数で割る「割り勘」が基本。\nAt drinking parties or meals, the basic style is to split the total amount equally.",
+    "誰かが多く払ったり少なく払ったりすると不公平感が出るため、公平性を重視する傾向が強い。\nIf someone pays more or less, it can feel unfair, so fairness is highly valued.",
+    "会計は一括でまとめて、その後に個々が細かく割って支払うスタイル。\nPayment is made together first, and then each person pays their share.",
+    "「割り勘しようか」は非常に一般的なフレーズ。\n“Shall we split the bill?” is a very common phrase."
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "🔸海外の文化（奢り合い・交代制） / Overseas Culture (Taking Turns Treating)"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "多くの国では、交代で奢る文化が根付いている。\nIn many countries, there is a rooted culture of taking turns treating.",
+    "誰かが代表して全員分を払い、次回は別の誰かが全員分を払うというスタイル。\nOne person pays for everyone, and next time, a different person pays for everyone.",
+    "これにより長期的な公平性が保たれる。\nThis keeps things fair over the long term.",
+    "特にバースタイルのお店では、個別に自分のドリンクを注文して支払う「都度払い」が多い。\nEspecially in bar-style places, it’s common to order and pay for your own drinks each time.",
+    "支払いをうまく避ける人が出てくることもあり、何度も支払う人が損をしないよう記録する文化があることも。\nSometimes people avoid paying, so there’s also a culture of keeping records so the frequent payer doesn’t lose out.",
+    "最近は、会計アプリや割り勘アプリを使って柔軟に対応する人も増えている。\nRecently, more people use payment apps or bill-splitting apps to handle this flexibly."
+   ]
+  }
+ ]
+}

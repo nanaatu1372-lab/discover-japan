@@ -1,0 +1,375 @@
+{
+ "slug": "school-uniforms",
+ "notion_id": "242bd3115e18819ab91ef310e5af00e3",
+ "order": 35,
+ "emoji": "👗",
+ "level": "",
+ "title_en": "Japanese School Uniforms",
+ "title_ja": "日本の制服",
+ "seo_en": "Japanese school uniforms explained in easy Japanese: history of gakuran and sailor uniform (sera-fuku), blazers, gender-free choices and anime uniforms.",
+ "seo_ja": "日本の制服の歴史とは？学ラン・セーラー服・ブレザーの由来、女子のスラックスや男子のスカート、アニメの制服をやさしい日本語で紹介。学校 日本文化",
+ "excerpt_en": "From the military-style gakuran to the sailor suit and cute blazers: how Japanese school uniforms changed over 140 years.",
+ "excerpt_ja": "日本には、中学校や高校など、ほとんどの学校で制服（せいふく）があります。",
+ "photo_query": "Japanese high school students school uniform",
+ "photo_label_en": "Japanese students in school uniforms",
+ "photo_label_ja": "制服を着た日本の学生",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "日本には、中学校や高校など、ほとんどの学校で制服（せいふく）があります。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: four styles of Japanese girls' school uniforms",
+   "desc_ja": "女子の制服4種類のイラスト",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "１．制服の歴史（れきし）"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "明治（めいじ）時代に、日本ではじめて学校の制服ができました。",
+    "1879年、学習院（がくしゅういん）で、男子の制服ができました。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "それは、詰めえり（学ラン）という、ぎゅっとしまったえりの服で、軍服（ぐんぷく）をもとにしています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "An early stand-collar boys' school uniform (gakuran)",
+   "desc_ja": "昔の男子の詰めえりの制服（学ラン）",
+   "photo_query": "Meiji era Japanese student gakuran uniform"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "女子はまだ着物（きもの）やはかまを着ていましたが、これは動きにくく、学校にあまりむいていませんでした。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Female students in kimono and hakama",
+   "desc_ja": "着物とはかまを着た女子学生",
+   "photo_query": "Meiji era Japanese schoolgirls hakama"
+  },
+  {
+   "t": "h3",
+   "text": "● 大正～戦前：セーラー服の登場"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "大正時代、1920年ごろ、京都の平安女学院（へいあんじょがくいん）で、日本ではじめてセーラー服が制服に導入されました。",
+    "セーラー服はイギリスの海軍（かいぐん）の制服がモデルです。",
+    "えりが大きくて、ボタンがすくなく、じぶんで着られる服です"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "An early Japanese sailor-style school uniform",
+   "desc_ja": "昔のセーラー服",
+   "photo_query": "Japanese sailor school uniform Taisho"
+  },
+  {
+   "t": "h3",
+   "text": "● 1960～70年代：ブレザーと自由な制服文化"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "1960年代後半には、ブレザー（スーツのような上着）を使う学校がふえました。",
+    "1970年代には、「変形（へんけい）学生服」文化がありました。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "1970s \"modified\" school uniforms: long jacket for boys",
+   "desc_ja": "1970年代の変形学生服（男子の長ラン）",
+   "photo_query": ""
+  },
+  {
+   "t": "image",
+   "desc_en": "1970s \"modified\" school uniforms: long skirt or mini skirt for girls",
+   "desc_ja": "1970年代の変形学生服（女子）",
+   "photo_query": ""
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "男子は長ラン短ラン・ボンタン",
+    "女子はミニスカート"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "が流行り（はやり）ました。",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "1980年代から、制服はおしゃれなものに変わってきました。",
+    "制服のメーカー（会社）は、BEAMS（ビームス）やコシノジュンコなどのブランドとコラボして、かわいい制服をつくりました。"
+   ]
+  },
+  {
+   "t": "link",
+   "url": "https://legacy.eduzukan.jp/jhs/484/article/1479",
+   "text": "eduzukan.jp"
+  },
+  {
+   "t": "image",
+   "desc_en": "Fashionable designer school uniforms",
+   "desc_ja": "おしゃれなブランドの制服",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "image",
+   "desc_en": "High school students in blazer uniforms in front of a school",
+   "desc_ja": "学校の前でブレザーの制服を着た高校生",
+   "photo_query": "Japanese high school students blazer uniform"
+  },
+  {
+   "t": "image",
+   "desc_en": "Modern Japanese school uniforms",
+   "desc_ja": "今の日本の制服",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "３．制服の種類（しゅるい）"
+  },
+  {
+   "t": "h3",
+   "text": "● 男子の制服"
+  },
+  {
+   "t": "p",
+   "text": "詰めえり（学ラン）：",
+   "style": "bold"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "主に中学校で使われていて、今でも76.6%の学校でつかわれています。",
+    "昔ながらのスタイルで、えりが高くてかっちりしています。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "A boy's stand-collar uniform (gakuran)",
+   "desc_ja": "男子の詰めえり（学ラン）",
+   "photo_query": "Japanese gakuran school uniform"
+  },
+  {
+   "t": "p",
+   "text": "ブレザー：",
+   "style": "bold"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "高校で人気です。23.1%の学校が使っています。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "A boy's blazer school uniform",
+   "desc_ja": "男子のブレザーの制服",
+   "photo_query": "Japanese boys blazer school uniform"
+  },
+  {
+   "t": "h3",
+   "text": "● 女子の制服"
+  },
+  {
+   "t": "p",
+   "text": "セーラー服：",
+   "style": "bold"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "１９１２年から伝わる制服で、今でも54.6%の学校が使っています。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "A girl's sailor uniform (sera-fuku)",
+   "desc_ja": "女子のセーラー服",
+   "photo_query": "Japanese sailor school uniform"
+  },
+  {
+   "t": "image",
+   "desc_en": "Sailor uniform variations",
+   "desc_ja": "いろいろなセーラー服",
+   "photo_query": ""
+  },
+  {
+   "t": "image",
+   "desc_en": "A girl's blazer uniform with a ribbon",
+   "desc_ja": "女子のブレザーとリボンの制服",
+   "photo_query": "Japanese girls blazer school uniform ribbon"
+  },
+  {
+   "t": "p",
+   "text": "ブレザー＋リボン：",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "今はもっとも多いスタイルで、35.8%の学校で使われています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Blazer-and-ribbon uniform styles",
+   "desc_ja": "ブレザー＋リボンの制服",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "● 女子のズボン選択"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "寒い地域（仙台・安曇野など）では、冬にスラックス（ズボン）を女子も選べるようになっています。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "A girl's school uniform with slacks",
+   "desc_ja": "スラックスをはいた女子の制服",
+   "photo_query": ""
+  },
+  {
+   "t": "h3",
+   "text": "● 男子のスカート選択"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "制服を男女別に区別せず、男子がスカートを着ることができる学校もあります。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Gender-free school uniform choices",
+   "desc_ja": "男女で選べる制服",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "● 人気アニメと制服の例"
+  },
+  {
+   "t": "p",
+   "text": "1. 『美少女戦士セーラームーン』：",
+   "style": "bold"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "主人公たちはセーラー服を着ています。",
+    "海外にもファンが多く、セーラー服が世界に知られるきっかけとなりました。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Characters from the anime Sailor Moon",
+   "desc_ja": "アニメ『美少女戦士セーラームーン』のキャラクター",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "2. 『涼宮ハルヒの憂鬱（すずみやハルヒのゆううつ）』：",
+   "style": "bold"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "ブレザーとミニスカートの制服が、とてもかわいくて人気になりました。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Characters from the anime The Melancholy of Haruhi Suzumiya",
+   "desc_ja": "アニメ『涼宮ハルヒの憂鬱』のキャラクター",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "3. 『ラブライブ！』や『けいおん！』：",
+   "style": "bold"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "アイドルやバンドの女の子たちが制服を着て、制服デザインがファンに注目されました。",
+    "コスプレとして制服を真似する人も大ぜいいます。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Characters from the anime Love Live! / K-On!",
+   "desc_ja": "アニメ『ラブライブ！』『けいおん！』のキャラクター",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "4. 映画『君の名は。』：",
+   "style": "bold"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "とてもリアルな制服が出てきて、日本の学校生活のようすが世界中に伝わる",
+    "きっかけになりました"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "A scene from the film Your Name.",
+   "desc_ja": "映画『君の名は。』の場面",
+   "photo_query": ""
+  }
+ ]
+}

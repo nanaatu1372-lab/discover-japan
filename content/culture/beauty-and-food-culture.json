@@ -1,0 +1,224 @@
+{
+ "slug": "beauty-and-food-culture",
+ "notion_id": "242bd3115e188171a9d3d13c4547bd01",
+ "order": 13,
+ "emoji": "🍳",
+ "level": "N3",
+ "title_en": "Japanese Sense of Beauty and Food Culture",
+ "title_ja": "日本の美意識と食文化",
+ "seo_en": "Japanese food culture and beauty in easy Japanese with English: kaiseki plating like a garden, ma (space), the old meat ban and how dashi umami began.",
+ "seo_ja": "日本の食文化と美意識とは？懐石料理の盛り付けと庭の「間」、肉食禁止の歴史、出汁（だし）とうま味を、やさしい日本語と英語で（N3）。",
+ "excerpt_en": "Why does a Japanese plate look like a garden? And why did dashi begin when eating meat was banned?",
+ "excerpt_ja": "日本の庭のように、自然の景色をお皿のうえであらわす考え方です。",
+ "photo_query": "kaiseki ryori dishes",
+ "photo_label_en": "A kaiseki meal of small seasonal dishes",
+ "photo_label_ja": "季節の小さな料理がならぶ懐石料理",
+ "blocks": [
+  {
+   "t": "line",
+   "ja": "江戸時代の終わりごろ、日本「懐石料理（かいせきりょうり）」には、「庭のうつくしさ」をイメージした見せ方が出てきました。",
+   "romaji": "",
+   "en": "Kaiseki ryōri, Japan’s high-class cuisine, began in the late Edo period to reflect the beauty of gardens in its presentation."
+  },
+  {
+   "t": "image",
+   "desc_en": "A Japanese garden with a pond and a teahouse",
+   "desc_ja": "池と茶室のある日本庭園",
+   "photo_query": "Japanese garden pond teahouse"
+  },
+  {
+   "t": "line",
+   "ja": "これは、日本の庭（にわ）のように、自然（しぜん）の景色（けしき）をお皿（さら）のうえであらわす考え方です。",
+   "romaji": "",
+   "en": "This is the idea of showing natural scenery like a Japanese garden on a plate."
+  },
+  {
+   "t": "image",
+   "desc_en": "A kaiseki dish arranged like a landscape",
+   "desc_ja": "景色のように盛り付けた懐石料理",
+   "photo_query": "kaiseki ryori dishes"
+  },
+  {
+   "t": "line",
+   "ja": "日本の庭では、石（いし）・水（みず）・木（き）などをつかい、きれいな景色（けしき）をつくります。",
+   "romaji": "",
+   "en": "Japanese gardens use stones, water, and trees to create beautiful scenery."
+  },
+  {
+   "t": "line",
+   "ja": "そのとき「間（ま）」とよばれる、すきまや余白（よはく）を大事にして、静かさ（しずかさ）や深さ（ふかさ）をあらわします。",
+   "romaji": "",
+   "en": "They use \"ma\" (space) and \"yohaku\" (blank space) to express calmness and depth."
+  },
+  {
+   "t": "line",
+   "ja": "この考え方は、食べ物（たべもの）の盛り付け（もりつけ）にも使われました。",
+   "romaji": "",
+   "en": "This idea was also used in food presentation."
+  },
+  {
+   "t": "image",
+   "desc_en": "A Japanese garden of stones, water and trees",
+   "desc_ja": "石・水・木の日本庭園",
+   "photo_query": "Japanese rock garden karesansui"
+  },
+  {
+   "t": "line",
+   "ja": "たとえば、お皿（さら）の手前（てまえ）に刺身（さしみ）を高くもりつけ、うしろに大根（だいこん）や木の枝（えだ）のかたちの飾り（かざり）を置きます。",
+   "romaji": "",
+   "en": "For example, sashimi is placed high in the front of the plate, and behind it, garnishes like shredded daikon or branch-shaped items are placed."
+  },
+  {
+   "t": "image",
+   "desc_en": "Sashimi plated with daikon and garnish",
+   "desc_ja": "大根やかざりを添えた刺身の盛り付け",
+   "photo_query": "sashimi plate daikon garnish"
+  },
+  {
+   "t": "line",
+   "ja": "こうすることで、お皿（さら）のうえに山（やま）や川（かわ）の景色（けしき）のような見た目（みため）をつくることができます。",
+   "romaji": "",
+   "en": "This makes the plate look like a scene with mountains and rivers."
+  },
+  {
+   "t": "image",
+   "desc_en": "A plate that looks like mountains and rivers",
+   "desc_ja": "山や川の景色のような一皿",
+   "photo_query": "hassun kaiseki seasonal plate"
+  },
+  {
+   "t": "line",
+   "ja": "また、日本では昔（むかし）、「肉（にく）を食べてはいけない」というきまりがありました。",
+   "romaji": "",
+   "en": "Also, in old Japan, there was a rule that people should not eat meat."
+  },
+  {
+   "t": "image",
+   "desc_en": "A rule against eating meat (illustration)",
+   "desc_ja": "肉を食べてはいけないきまり（イラスト）",
+   "photo_query": ""
+  },
+  {
+   "t": "line",
+   "ja": "675年に天武天皇（てんむてんのう）という人が、牛（うし）・馬（うま）・犬（いぬ）猿（さる）・鶏（にわとり）の肉（にく）を食べることを禁止（きんし）したのです。",
+   "romaji": "",
+   "en": "In 675, Emperor Tenmu banned eating beef, horse, dog, monkey, and chicken."
+  },
+  {
+   "t": "image",
+   "desc_en": "Animals whose meat was banned",
+   "desc_ja": "肉を食べることが禁止された動物",
+   "photo_query": ""
+  },
+  {
+   "t": "line",
+   "ja": "そのため、肉（にく）を使わずにおいしい味（あじ）を出すために、「出汁（だし）」という方法（ほうほう）が発展（はってん）しました。",
+   "romaji": "",
+   "en": "So, the method of making dashi (broth) was developed to bring out delicious flavor without meat."
+  },
+  {
+   "t": "image",
+   "desc_en": "Making dashi broth",
+   "desc_ja": "出汁をとる様子",
+   "photo_query": "dashi broth kombu katsuobushi pot"
+  },
+  {
+   "t": "line",
+   "ja": "昆布（こんぶ）・鰹節（かつおぶし）・椎茸（しいたけ）・煮干し（にぼし）などの自然（しぜん）な材料（ざいりょう）から、やさしい味（あじ）を取り出して、食べ物（たべもの）をおいしくする工夫（くふう）です。",
+   "romaji": "",
+   "en": "This technique draws gentle flavor from natural ingredients like kombu, dried bonito, shiitake mushrooms, and dried sardines."
+  },
+  {
+   "t": "image",
+   "desc_en": "Kombu, katsuobushi, dried shiitake and niboshi",
+   "desc_ja": "昆布・鰹節・干し椎茸・煮干し",
+   "photo_query": "kombu katsuobushi dried shiitake niboshi"
+  },
+  {
+   "t": "line",
+   "ja": "出汁（だし）の味（あじ）は、なにかをたくさん足すのではなく、自然（しぜん）のうまみをやさしく引き出すやり方です。",
+   "romaji": "",
+   "en": "Dashi flavor is not from adding many things, but from gently bringing out natural umami."
+  },
+  {
+   "t": "image",
+   "desc_en": "A clear dashi soup",
+   "desc_ja": "出汁のすまし汁",
+   "photo_query": "suimono clear soup dashi"
+  },
+  {
+   "t": "line",
+   "ja": "これは、自然（しぜん）と一緒（いっしょ）に生きるという、日本人の考え方（かんがえかた）にもつながっています。",
+   "romaji": "",
+   "en": "This is connected to the Japanese way of thinking: living in harmony with nature."
+  },
+  {
+   "t": "h3",
+   "text": "【もんだい１】（せんたくし）"
+  },
+  {
+   "t": "p",
+   "text": "「懐石料理（かいせきりょうり）」は、どんなことをお皿の上であらわしていますか。",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "A. にんげんの顔",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "B. にくのしゅるい",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "C. 庭の景色（にわのけしき）",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "D. えのかたち",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "正解：C. にわのけしき",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "【もんだい２】"
+  },
+  {
+   "t": "p",
+   "text": "「出汁（だし）」は、なにからつくりますか。",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "A. ぎゅうにくやぶたにく",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "B. くだものとさとう",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "C. こんぶやかつおぶし",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "D. パンやバター",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "正解：C. こんぶやかつおぶし",
+   "style": "plain"
+  }
+ ]
+}

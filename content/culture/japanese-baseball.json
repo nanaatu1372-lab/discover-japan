@@ -1,0 +1,329 @@
+{
+ "slug": "japanese-baseball",
+ "notion_id": "242bd3115e1881f18e64d51ef4a08747",
+ "order": 51,
+ "emoji": "⚾",
+ "level": "",
+ "title_en": "Baseball in Japan",
+ "title_ja": "日本の野球",
+ "seo_en": "Japanese baseball in easy Japanese: history of pro baseball, Shohei Ohtani, Japanese MLB players, baseball manga and cheering culture with fight songs.",
+ "seo_ja": "日本の野球 プロ野球の歴史、大谷翔平、メジャーリーグの日本人選手、野球マンガ（ドカベン・タッチ・MAJOR）、応援歌・ジェット風船の応援文化をやさしい日本語で。",
+ "excerpt_en": "From the first game in 1872 to Shohei Ohtani and stadium fight songs: discover why Japan loves baseball.",
+ "excerpt_ja": "日本で野球が始まったのは、1872年ごろです。応援歌やジェット風船など、日本の応援文化も紹介します。",
+ "photo_query": "Koshien Stadium baseball game crowd",
+ "photo_label_en": "A baseball game at Koshien Stadium",
+ "photo_label_ja": "甲子園球場の野球の試合",
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "野球の歴史"
+  },
+  {
+   "t": "p",
+   "text": "日本で野球が始まったのは、1872年ごろです。アメリカ人の先生が東京の学校で教（おし）えたのがきっかけです。その後、大学（だいがく）や会社（かいしゃ）にも広（ひろ）がりました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Early baseball in Japan",
+   "desc_ja": "昔の日本の野球 |",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "1936年にプロ野球リーグができ、最初のチームは読売（よみうり）ジャイアンツです。1950年にはセントラル・リーグとパシフィック・リーグができ、12チームで試合（しあい）を行うようになりました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Japanese professional baseball stadium",
+   "desc_ja": "日本のプロ野球の球場",
+   "photo_query": "Tokyo Dome baseball game"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "大谷翔平（おおたに しょうへい）"
+  },
+  {
+   "t": "p",
+   "text": "現在、ロサンゼルス.ドジャースで活躍（かつやく）している大谷翔平選手は、1994年に岩手県（いわてけん）で出身（しゅっしん）です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "身長（しんちょう）は193cmで、投手（とうしゅ）と打者（だしゃ）の「二刀流（にとうりゅう）」として世界でも有名です。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Shohei Ohtani playing",
+   "desc_ja": "プレーする大谷翔平選手 |",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "日本では北海道日本ハムファイターズに入り、2018年にメジャーリーグのロサンゼルス・エンゼルスへ。現在はロサンゼルス・ドジャースでプレーしています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Shohei Ohtani with his team",
+   "desc_ja": "チームの大谷翔平選手 |",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "野球の練習"
+  },
+  {
+   "t": "p",
+   "text": "日本の野球少年は、毎日朝早くから練習（れんしゅう）をします。",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "キャッチボール",
+    "素振り（すぶり）",
+    "バッティング練習",
+    "ランニング"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "といった基本（きほん）を何度（なんど）もくり返（かえ）します。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "p",
+   "text": "昔の野球では、上下関係（じょうげかんけい）や体罰（たいばつ）が強く、休みが少ない時代もありました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "また、「水を飲（の）むな」というルールもあったそうです。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Youth baseball practice",
+   "desc_ja": "少年野球の練習",
+   "photo_query": "youth baseball practice Japan"
+  },
+  {
+   "t": "p",
+   "text": "しかし今は、選手の健康（けんこう）と安全（あんぜん）を守（まも）るために、コーチや先生の考え方も変（か）わってきました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "練習方法（ほうほう）も科学的（かがくてき）になり、子どもたちが楽しんで続けられるようになっています。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "メジャーリーグと日本人選手"
+  },
+  {
+   "t": "p",
+   "text": "アメリカのメジャーリーグでは、多くの日本人選手が活躍してきました。",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "野茂英雄（のも ひでお）",
+    "イチロー（鈴木一朗）",
+    "ダルビッシュ有",
+    "大谷翔平"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Japanese players in Major League Baseball",
+   "desc_ja": "メジャーリーグの日本人選手 |",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "日本で実力（じつりょく）をつけて、アメリカでも通用（つうよう）する選手が増（ふ）えています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Japanese MLB player in action",
+   "desc_ja": "活躍する日本人メジャーリーガー |",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "メジャーではパワーやスピードが求（もと）められますが、日本人選手のテクニックと努力（どりょく）も高く評価（ひょうか）されています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Major League ballpark",
+   "desc_ja": "メジャーリーグの球場",
+   "photo_query": "Dodger Stadium"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "野球マンガの人気"
+  },
+  {
+   "t": "p",
+   "text": "野球はマンガのテーマとしても人気があります。たとえば：",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "ドカベン"
+  },
+  {
+   "t": "p",
+   "text": "高校野球の世界を楽しく、熱くえがいた名作（めいさく）です。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Dokaben manga cover",
+   "desc_ja": "『ドカベン』の表紙 |",
+   "photo_query": ""
+  },
+  {
+   "t": "h3",
+   "text": "タッチ"
+  },
+  {
+   "t": "p",
+   "text": "高校生の恋愛（れんあい）と野球をテーマにした感動的なストーリーです。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Touch manga cover",
+   "desc_ja": "『タッチ』の表紙 |",
+   "photo_query": ""
+  },
+  {
+   "t": "h3",
+   "text": "MAJOR"
+  },
+  {
+   "t": "p",
+   "text": "主人公（しゅじんこう）が野球選手になるまでの人生（じんせい）をえがいた人気マンガです。アニメにもなりました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "MAJOR manga cover",
+   "desc_ja": "『MAJOR』の表紙 |",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "これらのマンガは、野球を知らない人にもわかりやすく、ストーリーもおもしろいため、日本語の学習（がくしゅう）にもおすすめです。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "日本の野球ファンと応援（おうえん）文化"
+  },
+  {
+   "t": "p",
+   "text": "日本の野球ファンはとても熱心（ねっしん）で、応援（おうえん）文化が発達（はったつ）しています。試合のときは、スタジアムで応援団（おうえんだん）といっしょに歌をうたったり、楽器（がっき）を使って応援したりします。",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "応援スタイルの特徴"
+  },
+  {
+   "t": "p",
+   "text": "1. チームの応援歌：たとえば、阪神タイガースの「六甲おろし」や、\n広島カープの「それ行けカープ」など。",
+   "style": "plain"
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/JPQBqHdXB3k?si=DNYG3KtiQ8hosVqv"
+  },
+  {
+   "t": "p",
+   "text": "2. 選手の応援歌：バッターごとに特別（とくべつ）な応援歌があり、名前を呼（よ）びながら応援します。",
+   "style": "plain"
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtube.com/shorts/YlSulFyIRBU?si=lHLhnRxS0o4MlQWd"
+  },
+  {
+   "t": "p",
+   "text": "3. 楽器やメガホン：トランペット、太鼓（たいこ）、メガホンなどでリズムをつけて応援します。",
+   "style": "plain"
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtube.com/shorts/LBOp602qh2k?si=NVi6P6lnCYS9upt2"
+  },
+  {
+   "t": "p",
+   "text": "4. ジェット風船：7回の「ラッキーセブン」で風船を空に飛ばすイベントも人気です。",
+   "style": "plain"
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/AWRMBr-ls0E?si=LsAu7xwMX98nGtOH"
+  },
+  {
+   "t": "h3",
+   "text": "応援のことば"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "「かっとばせ～○○！」",
+    "「ナイスバッティング！」",
+    "「チャンス、チャンス、○○チャンス！」"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "応援のマナー"
+  },
+  {
+   "t": "p",
+   "text": "日本のファンは、マナーを大切にします。試合が終わったらゴミを持ち帰るのは当たり前の文化であり、相手チームのファンをリスペクトする文化があります。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "image",
+   "desc_en": "Fans cheering at a Japanese ballpark",
+   "desc_ja": "球場で応援するファン",
+   "photo_query": "Japanese baseball fans cheering stadium"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "slug": "ninja",
+ "notion_id": "242bd3115e188114adebd5b24c7c3372",
+ "order": 19,
+ "emoji": "🥷",
+ "level": "N3",
+ "title_en": "Ninja",
+ "title_ja": "忍者（にんじゃ）",
+ "seo_en": "What were real ninja in Japan? Iga and Koga ninja, spies and Edo-period guards, explained in easy Japanese with furigana for N3 learners.",
+ "seo_ja": "忍者 とは 本当の忍者 伊賀 甲賀 歴史 スパイ 江戸時代 日本文化 やさしい日本語 ふりがな N3",
+ "excerpt_en": "Black clothes and shuriken? Real ninja were different: they secretly entered enemy lands to gather information.",
+ "excerpt_ja": "でも、本当の忍者は、少しちがいます。むかしの忍者は、敵の国に入って、こっそり情報を集める仕事をしていました。",
+ "photo_query": "Iga-ryu Ninja Museum Iga Ueno",
+ "photo_label_en": "The Iga-ryu Ninja Museum in Iga, Mie",
+ "photo_label_ja": "三重県伊賀市の伊賀流忍者博物館",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "みなさんは「忍者（にんじゃ）」を知っていますか？\n黒い服を着て、手裏剣（しゅりけん）や刀（かたな）を使（つか）って戦（たたか）うイメージがあるかもしれません。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A ninja in black clothes with shuriken",
+   "desc_ja": "手裏剣を持った黒い服の忍者",
+   "photo_query": "shuriken ninja museum"
+  },
+  {
+   "t": "p",
+   "text": "でも、本当の忍者は、少しちがいます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "むかしの忍者は、敵（てき）の国に入って、こっそり情報（じょうほう）を",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "集（あつ）める仕事をしていました。\n「忍び」や「草（くさ）」とも呼（よ）ばれていました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Ninja secretly gathering information",
+   "desc_ja": "こっそり情報を集める忍者",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "特（とく）に有名（ゆうめい）なのは、「伊賀（いが）」と「甲賀（こうが）」の忍者（にんじゃ）です。\nこの２つの場所（ばしょ）は山が多（おお）くて、外（そと）から人が入りにくかったです。\n村（むら）の人たちは自分（じぶん）たちでルールを作（つく）って、忍術（にんじゅつ）をおしえ合（あ）っていました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Map of Iga City in Mie Prefecture over mountain scenery",
+   "desc_ja": "山の景色と三重県伊賀市の地図",
+   "photo_query": ""
+  },
+  {
+   "t": "image",
+   "desc_en": "Map of Koka (Koga) and Iga around Shiga and Mie",
+   "desc_ja": "滋賀県甲賀市と伊賀市の地図",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "忍者の仕事（しごと）は、敵（てき）の場所（ばしょ）を見（み）ることだけではありませんでした。\n手紙（てがみ）をかえたり、うその話を広（ひろ）めたりすることもありました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "また、マナーや文化（ぶんか）を勉強（べんきょう）して、上の人たちの中（なか）に入って情報（じょうほう）を集（あつ）めることもできました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Ninja working as a spy",
+   "desc_ja": "スパイとして働く忍者",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "江戸時代になると、日本は平和（へいわ）になりました。\n忍者は「伊賀同心（いがどうしん）」という名前で町の安全（あんぜん）をまもる仕事をしました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "火事（かじ）のときに人をたすけたり、町を見はったりしました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Edo-period town guarded by Iga doshin",
+   "desc_ja": "伊賀同心がまもった江戸の町",
+   "photo_query": "Edo period town street reconstruction"
+  },
+  {
+   "t": "p",
+   "text": "明治時代（めいじじだい）には、忍者（にんじゃ）は「古いもの」として見られましたが、逆（ぎゃく）に本（ほん）やお芝居（しばい）で人気（にんき）になりました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "昭和（しょうわ）の時代になると、映画（えいが）や漫画（まんが）で、スーパーヒーローのような忍者が出てきました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Ninja as heroes in movies and manga",
+   "desc_ja": "映画や漫画のヒーローとしての忍者",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "忍者はひそかに潜入（せんにゅう）し、場合（ばあい）によっては",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "家族（かぞく）にも任務（にんむ）を秘密（ひみつ）にしていました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "戦闘（せんとう）や破壊活動（はかいかつどう）も行（おこな）う\n「スパイ」や「特殊部隊（とくしゅぶたい）」や秘密工作員（ひみつこさくいん）・スパイに近（ちか）い存在（そんざい）だったのです。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Ninja on a secret mission",
+   "desc_ja": "秘密の任務をする忍者",
+   "photo_query": ""
+  },
+  {
+   "t": "image",
+   "desc_en": "Ninja tools and spy image",
+   "desc_ja": "忍者の道具とスパイのイメージ",
+   "photo_query": "ninja tools museum Iga"
+  }
+ ]
+}

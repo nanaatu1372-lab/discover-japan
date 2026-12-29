@@ -1899,5 +1899,918 @@
    "en": "Kenroku-en in winter, Ishikawa",
    "ja": "冬の兼六園（石川県）"
   }
+ },
+ "culture": {
+  "tea-ceremony": {
+   "q": "Japanese tea ceremony matcha chawan chasen",
+   "en": "Matcha tea in a chawan bowl with a bamboo whisk",
+   "ja": "茶わんに入った抹茶と茶せん"
+  },
+  "mothers-day": {
+   "q": "red carnations bouquet Mother's Day",
+   "en": "A bouquet of red carnations",
+   "ja": "赤いカーネーションの花束"
+  },
+  "enma-and-ojizo": {
+   "q": "Jizo statues red bibs Japan temple",
+   "en": "Stone Jizo statues wearing red bibs",
+   "ja": "赤いよだれかけをつけた石のお地蔵さん"
+  },
+  "your-name-in-kanji": {
+   "q": "Japanese calligraphy shodo kanji brush",
+   "en": "Kanji written with a calligraphy brush",
+   "ja": "筆で書いた漢字（書道）"
+  },
+  "animal-name-origins": {
+   "q": "Japanese raccoon dog tanuki",
+   "en": "A tanuki (Japanese raccoon dog)",
+   "ja": "たぬき（ホンドタヌキ）"
+  },
+  "traditional-japanese-houses": {
+   "q": "Japanese washitsu tatami room shoji",
+   "en": "A tatami room with shoji sliding doors",
+   "ja": "障子のある畳の部屋（和室）"
+  },
+  "japanese-money": {
+   "q": "Japanese yen coins and banknotes",
+   "en": "Japanese yen coins and bills",
+   "ja": "日本の硬貨とお札"
+  },
+  "recycling-in-japan": {
+   "q": "Japan garbage sorting recycling bins",
+   "en": "Sorted recycling bins in Japan",
+   "ja": "日本の分別ごみ箱"
+  },
+  "kimono": {
+   "q": "kimono silk pattern Japan",
+   "en": "A colorful silk kimono",
+   "ja": "色あざやかな絹の着物"
+  },
+  "japanese-wedding": {
+   "q": "Shinto wedding Japan shrine shiromuku",
+   "en": "A Shinto wedding procession at a shrine",
+   "ja": "神社での神前式の花嫁行列"
+  },
+  "itsukushima-shrine": {
+   "q": "Itsukushima Shrine floating torii Miyajima",
+   "en": "The floating torii gate of Itsukushima Shrine",
+   "ja": "海にうかぶ厳島神社の大鳥居"
+  },
+  "kintai-bridge": {
+   "q": "Kintaikyo bridge Iwakuni",
+   "en": "The wooden arches of Kintaikyo Bridge",
+   "ja": "錦帯橋の木のアーチ"
+  },
+  "beauty-and-food-culture": {
+   "q": "kaiseki ryori dishes",
+   "en": "A kaiseki meal of small seasonal dishes",
+   "ja": "季節の小さな料理がならぶ懐石料理"
+  },
+  "ainu-culture": {
+   "q": "Upopoy National Ainu Museum Shiraoi",
+   "en": "Upopoy, the National Ainu Museum in Shiraoi, Hokkaido",
+   "ja": "北海道白老町のウポポイ（国立アイヌ民族博物館）"
+  },
+  "maamaa-mazumazu-sokosoko": {
+   "q": "Japanese dictionary open pages",
+   "en": "An open Japanese dictionary",
+   "ja": "開いた国語辞典"
+  },
+  "nani-or-nan": {
+   "q": "Japanese kanji calligraphy brush ink",
+   "en": "Kanji written with a calligraphy brush",
+   "ja": "筆で書いた漢字"
+  },
+  "hotaru-no-hikari": {
+   "q": "Japanese supermarket interior evening",
+   "en": "A Japanese supermarket near closing time",
+   "ja": "閉店前の日本のスーパー"
+  },
+  "tanabata": {
+   "q": "Sendai Tanabata festival decorations",
+   "en": "Tanabata streamers at the Sendai Tanabata Festival",
+   "ja": "仙台七夕まつりの吹き流し"
+  },
+  "ninja": {
+   "q": "Iga-ryu Ninja Museum Iga Ueno",
+   "en": "The Iga-ryu Ninja Museum in Iga, Mie",
+   "ja": "三重県伊賀市の伊賀流忍者博物館"
+  },
+  "shrines-and-temples": {
+   "q": "Fushimi Inari shrine torii gates",
+   "en": "Red torii gates at a Shinto shrine",
+   "ja": "神社の赤い鳥居"
+  },
+  "kagura": {
+   "q": "Hiroshima kagura performance orochi",
+   "en": "A Hiroshima kagura performance",
+   "ja": "広島神楽の舞台"
+  },
+  "funny-japanese-commercials": {
+   "q": "Don Quijote store Japan exterior",
+   "en": "A Don Quijote discount store in Japan",
+   "ja": "ドン・キホーテの店"
+  },
+  "korakuen-garden-2": {
+   "q": "Okayama Korakuen garden Okayama Castle",
+   "en": "Korakuen Garden with Okayama Castle",
+   "ja": "後楽園と岡山城"
+  },
+  "kairakuen-garden": {
+   "q": "Kairakuen plum blossoms Mito",
+   "en": "Plum blossoms at Kairakuen in Mito",
+   "ja": "水戸・偕楽園の梅"
+  },
+  "kenrokuen-garden": {
+   "q": "Kenrokuen Kotoji-toro lantern Kasumigaike",
+   "en": "Kotoji-toro lantern by Kasumigaike Pond, Kenrokuen",
+   "ja": "兼六園の霞ヶ池とことじ灯籠"
+  },
+  "kangaroo-name-story": {
+   "q": "kangaroo Australia grassland",
+   "en": "A kangaroo in Australia",
+   "ja": "オーストラリアのカンガルー"
+  },
+  "warikan-split-the-bill": {
+   "q": "Japanese izakaya friends drinking",
+   "en": "Friends at a Japanese izakaya",
+   "ja": "居酒屋の飲み会"
+  },
+  "cherry-blossoms": {
+   "q": "hanami cherry blossoms Japan park",
+   "en": "Hanami under cherry blossoms in Japan",
+   "ja": "桜の下でのお花見"
+  },
+  "transportation-in-japan": {
+   "q": "Shinkansen train Tokyo station platform",
+   "en": "A Shinkansen at a station platform",
+   "ja": "駅のホームの新幹線"
+  },
+  "kami-hotoke-world-religions": {
+   "q": "Koyasan Danjo Garan pagoda",
+   "en": "The great pagoda at Mount Koya (Koyasan)",
+   "ja": "高野山の根本大塔"
+  },
+  "words-from-shinto-buddhism": {
+   "q": "Japanese shrine torii gate and Buddhist temple",
+   "en": "A shrine gate and a Buddhist temple in Japan",
+   "ja": "日本の神社の鳥居とお寺"
+  },
+  "japanese-funeral": {
+   "q": "Japanese Buddhist funeral altar incense",
+   "en": "A Buddhist altar with incense for a Japanese funeral",
+   "ja": "お葬式の祭壇とお線香"
+  },
+  "tatari-masakado": {
+   "q": "Masakado Kubizuka Otemachi Tokyo",
+   "en": "The Masakado Kubizuka mound in Otemachi, Tokyo",
+   "ja": "東京・大手町の将門塚"
+  },
+  "summer-vacation": {
+   "q": "Japanese summer festival yukata fireworks",
+   "en": "Children in yukata at a Japanese summer festival",
+   "ja": "夏祭りで浴衣を着た子どもたち"
+  },
+  "school-uniforms": {
+   "q": "Japanese high school students school uniform",
+   "en": "Japanese students in school uniforms",
+   "ja": "制服を着た日本の学生"
+  },
+  "gassho-onenju": {
+   "q": "Buddhist prayer beads juzu Japan",
+   "en": "Buddhist prayer beads (juzu)",
+   "ja": "お念珠（数珠）"
+  },
+  "japanese-animals-10-6": {
+   "q": "Japanese macaque snow monkey hot spring",
+   "en": "Japanese macaques (snow monkeys) in a hot spring",
+   "ja": "温泉に入るニホンザル"
+  },
+  "japanese-animals-5-1": {
+   "q": "Japanese dormouse Glirulus japonicus",
+   "en": "A Japanese dormouse (yamane)",
+   "ja": "ヤマネ"
+  },
+  "hiroshima-peace-park": {
+   "q": "Hiroshima Atomic Bomb Dome Peace Memorial",
+   "en": "The Atomic Bomb Dome in Hiroshima",
+   "ja": "広島の原爆ドーム"
+  },
+  "natto-origins": {
+   "q": "natto fermented soybeans straw wara",
+   "en": "Natto (fermented soybeans) wrapped in rice straw",
+   "ja": "ワラに包まれたわら納豆"
+  },
+  "fugu": {
+   "q": "fugu sashimi tessa plate",
+   "en": "Thinly sliced fugu sashimi (tessa)",
+   "ja": "ふぐのさしみ（てっさ）"
+  },
+  "nachi-fire-festival": {
+   "q": "Nachi Fire Festival torches Nachi Falls",
+   "en": "Giant torches at the Nachi Fire Festival",
+   "ja": "那智の火祭りの大松明"
+  },
+  "unusual-taxes": {
+   "q": "Japanese onsen hot spring outdoor bath",
+   "en": "An outdoor hot spring (onsen) in Japan",
+   "ja": "日本の露天風呂（温泉）"
+  },
+  "sushi": {
+   "q": "nigiri sushi plate",
+   "en": "A plate of nigiri sushi",
+   "ja": "にぎり寿司"
+  },
+  "umeboshi": {
+   "q": "umeboshi pickled plums",
+   "en": "Umeboshi (Japanese pickled plums)",
+   "ja": "梅干し"
+  },
+  "shukkeien-garden": {
+   "q": "Shukkeien garden Hiroshima pond bridge",
+   "en": "The pond and arched stone bridge of Shukkeien Garden",
+   "ja": "縮景園の池とアーチの石橋"
+  },
+  "korakuen-garden": {
+   "q": "Korakuen garden Okayama castle",
+   "en": "Korakuen Garden with Okayama Castle behind it",
+   "ja": "岡山城を背にした後楽園"
+  },
+  "tengu": {
+   "q": "tengu mask Japan",
+   "en": "A red long-nosed tengu mask",
+   "ja": "赤い鼻高天狗のお面"
+  },
+  "conversation-covid-times": {
+   "q": "Tokyo commuters wearing face masks train station 2020",
+   "en": "Masked commuters at a Tokyo station during the pandemic",
+   "ja": "コロナの時、マスクをして駅を歩く人たち"
+  },
+  "maiko": {
+   "q": "Gion Hanamikoji street Kyoto",
+   "en": "Hanamikoji Street in Gion, Kyoto's maiko district",
+   "ja": "舞子の町、京都・祇園の花見小路"
+  },
+  "japanese-baseball": {
+   "q": "Koshien Stadium baseball game crowd",
+   "en": "A baseball game at Koshien Stadium",
+   "ja": "甲子園球場の野球の試合"
+  },
+  "litter-pickup-culture": {
+   "q": "volunteers litter pick up park Japan",
+   "en": "Volunteers picking up litter in a Japanese town",
+   "ja": "町でゴミを拾うボランティア"
+  },
+  "sashiko": {
+   "q": "sashiko stitching indigo fabric",
+   "en": "White sashiko stitches on indigo cloth",
+   "ja": "藍色の布に白い糸の刺し子"
+  },
+  "tenugui": {
+   "q": "tenugui Japanese cotton towel patterns",
+   "en": "Tenugui cloths with traditional patterns",
+   "ja": "伝統的なもようの手ぬぐい"
+  },
+  "japanese-suit-culture": {
+   "q": "Tokyo salarymen business suits street",
+   "en": "Office workers in suits on a Tokyo street",
+   "ja": "東京の通りを歩くスーツ姿の会社員"
+  },
+  "crime-in-japan": {
+   "q": "bicycles parked locked Tokyo bicycle parking",
+   "en": "Locked bicycles parked in Tokyo",
+   "ja": "鍵をかけて止めた東京の自転車"
+  },
+  "hinkaku-dignity": {
+   "q": "Japanese tea ceremony matcha bowl tatami",
+   "en": "A quiet Japanese tea ceremony",
+   "ja": "静かな茶道のお点前"
+  },
+  "ama-divers": {
+   "q": "ama divers Toba Mie",
+   "en": "Ama divers at sea in Toba, Mie",
+   "ja": "三重県鳥羽の海女"
+  },
+  "reading-styles-japan-west": {
+   "q": "Japanese elementary school classroom students reading",
+   "en": "Children reading in a Japanese classroom",
+   "ja": "日本の教室で本を読む子どもたち"
+  }
+ },
+ "culture-tea-ceremony": {
+  "img1": {
+   "q": "matcha chawan chasen tea ceremony",
+   "en": "Matcha in a tea bowl with a bamboo whisk",
+   "ja": "茶わんの抹茶と茶せん"
+  },
+  "img2": {
+   "q": "Japanese tea ceremony tatami room kimono",
+   "en": "A tea ceremony in a tatami room",
+   "ja": "たたみの部屋での茶道"
+  }
+ },
+ "culture-mothers-day": {
+  "img1": {
+   "q": "old church building United States",
+   "en": "A church (illustration)",
+   "ja": "教会（イラスト）"
+  },
+  "img2": {
+   "q": "Mother's Day flowers United States",
+   "en": "Mother’s Day in the United States",
+   "ja": "アメリカの母の日"
+  }
+ },
+ "culture-enma-and-ojizo": {
+  "img1": {
+   "q": "Enma statue temple Japan",
+   "en": "Enma, the king of hell",
+   "ja": "えんま様"
+  },
+  "img2": {
+   "q": "Enma-o statue Ennoji Kamakura",
+   "en": "Enma-sama pulling out a liar’s tongue",
+   "ja": "うそをついた人のしたをぬくえんま様"
+  }
+ },
+ "culture-animal-name-origins": {
+  "img1": {
+   "q": "sleeping cat Japan",
+   "en": "A cat",
+   "ja": "ねこ"
+  },
+  "img2": {
+   "q": "Japanese raccoon dog tanuki Nyctereutes",
+   "en": "A tanuki (Japanese raccoon dog)",
+   "ja": "たぬき"
+  }
+ },
+ "culture-traditional-japanese-houses": {
+  "img1": {
+   "q": "Japanese washitsu tatami room shoji",
+   "en": "A tatami room with shoji sliding doors",
+   "ja": "障子のある畳の部屋"
+  },
+  "img2": {
+   "q": "Japanese kawara roof tiles",
+   "en": "Kawara roof tiles",
+   "ja": "屋根の瓦"
+  }
+ },
+ "culture-japanese-money": {
+  "img1": {
+   "q": "2000 yen banknote Japan",
+   "en": "The 2,000-yen bill",
+   "ja": "2,000円札"
+  },
+  "img2": {
+   "q": "Japanese yen coins",
+   "en": "Japanese yen coins",
+   "ja": "日本の硬貨"
+  }
+ },
+ "culture-recycling-in-japan": {
+  "img1": {
+   "q": "Japan garbage sorting recycling bins",
+   "en": "Garbage sorted into categories",
+   "ja": "種類ごとに分けたごみ"
+  },
+  "img2": {
+   "q": "garbage collection point Japan street",
+   "en": "Garbage collection point in Japan",
+   "ja": "日本のごみ集積所"
+  }
+ },
+ "culture-kimono": {
+  "img1": {
+   "q": "kosode Edo period museum",
+   "en": "An early kosode-style kimono",
+   "ja": "昔の小袖"
+  },
+  "img2": {
+   "q": "Edo period kosode kimono textile",
+   "en": "Edo-period kimono fashion",
+   "ja": "江戸時代の着物のおしゃれ"
+  }
+ },
+ "culture-japanese-wedding": {
+  "img1": {
+   "q": "Shinto wedding Japan shrine shiromuku",
+   "en": "A Shinto wedding ceremony at a shrine",
+   "ja": "神社での神前結婚式"
+  }
+ },
+ "culture-itsukushima-shrine": {
+  "img1": {
+   "q": "Miyajima island Hiroshima",
+   "en": "Miyajima island seen from the sea",
+   "ja": "海から見た宮島"
+  },
+  "img2": {
+   "q": "Itsukushima Miyajima Mount Misen",
+   "en": "The sacred island of Itsukushima",
+   "ja": "神の島・厳島"
+  }
+ },
+ "culture-kintai-bridge": {
+  "img1": {
+   "q": "Kintaikyo bridge Iwakuni",
+   "en": "Kintaikyo Bridge over the Nishiki River",
+   "ja": "錦川にかかる錦帯橋"
+  },
+  "img2": {
+   "q": "Japanese rice paddy field",
+   "en": "Rice fields",
+   "ja": "田んぼ"
+  }
+ },
+ "culture-beauty-and-food-culture": {
+  "img1": {
+   "q": "Japanese garden pond teahouse",
+   "en": "A Japanese garden with a pond and a teahouse",
+   "ja": "池と茶室のある日本庭園"
+  },
+  "img2": {
+   "q": "kaiseki ryori dishes",
+   "en": "A kaiseki dish arranged like a landscape",
+   "ja": "景色のように盛り付けた懐石料理"
+  }
+ },
+ "culture-ainu-culture": {
+  "img1": {
+   "q": "Ainu traditional clothing attus robe",
+   "en": "An Ainu ceremony in traditional dress",
+   "ja": "伝統的な服を着たアイヌの儀式"
+  },
+  "img2": {
+   "q": "Blakiston's fish owl Bubo blakistoni",
+   "en": "Blakiston's fish owl",
+   "ja": "シマフクロウ"
+  }
+ },
+ "culture-hotaru-no-hikari": {
+  "img1": {
+   "q": "Japanese school graduation ceremony cherry blossoms",
+   "en": "Illustration of students at a graduation ceremony with cherry blossoms",
+   "ja": "桜と卒業式の学生のイラスト"
+  }
+ },
+ "culture-tanabata": {
+  "img1": {
+   "q": "Tanabata bamboo decorations night shrine",
+   "en": "Tanabata bamboo decorations at a shrine at night",
+   "ja": "夜の神社の七夕飾り"
+  },
+  "img2": {
+   "q": "Milky Way night sky Japan",
+   "en": "Orihime and Hikoboshi meeting across the Milky Way",
+   "ja": "天の川で会う織姫と彦星"
+  }
+ },
+ "culture-ninja": {
+  "img1": {
+   "q": "shuriken ninja museum",
+   "en": "A ninja in black clothes with shuriken",
+   "ja": "手裏剣を持った黒い服の忍者"
+  },
+  "img2": {
+   "q": "Edo period town street reconstruction",
+   "en": "Edo-period town guarded by Iga doshin",
+   "ja": "伊賀同心がまもった江戸の町"
+  }
+ },
+ "culture-shrines-and-temples": {
+  "img1": {
+   "q": "shimenawa sacred tree shrine",
+   "en": "Shimenawa rope at a sacred place in nature",
+   "ja": "自然の神聖な場所にはったしめなわ"
+  },
+  "img2": {
+   "q": "red torii gate shrine Japan",
+   "en": "A red torii gate at a shrine",
+   "ja": "神社の赤い鳥居"
+  }
+ },
+ "culture-kagura": {
+  "img1": {
+   "q": "Amanoyasugawara Takachiho cave",
+   "en": "Amano-Yasugawara cave with a torii in Takachiho, Miyazaki",
+   "ja": "宮崎県高千穂の天安河原（洞窟と鳥居）"
+  },
+  "img2": {
+   "q": "Amanoyasugawara stones Takachiho",
+   "en": "Stacked stones at Amano-Yasugawara",
+   "ja": "天安河原の積み石"
+  }
+ },
+ "culture-funny-japanese-commercials": {
+  "img1": {
+   "q": "Don Quijote store Japan",
+   "en": "Don Quijote (Donki) discount store",
+   "ja": "ディスカウントストアのドン・キホーテ"
+  },
+  "img2": {
+   "q": "Morinaga Chocoball",
+   "en": "Morinaga Chocoball chocolate snack",
+   "ja": "森永チョコボール"
+  }
+ },
+ "culture-korakuen-garden-2": {
+  "img1": {
+   "q": "Okayama Korakuen garden pond",
+   "en": "Korakuen Garden in Okayama",
+   "ja": "岡山の後楽園"
+  },
+  "img2": {
+   "q": "Okayama Castle from Korakuen",
+   "en": "Okayama Castle seen from Korakuen",
+   "ja": "後楽園から見た岡山城"
+  }
+ },
+ "culture-kairakuen-garden": {
+  "img1": {
+   "q": "Kairakuen Mito garden",
+   "en": "Kairakuen Garden in Mito",
+   "ja": "水戸の偕楽園"
+  },
+  "img2": {
+   "q": "Kairakuen plum blossoms",
+   "en": "Plum blossoms at Kairakuen",
+   "ja": "偕楽園の梅の花"
+  }
+ },
+ "culture-kenrokuen-garden": {
+  "img1": {
+   "q": "Kenrokuen garden Kanazawa",
+   "en": "Kenrokuen Garden in Kanazawa",
+   "ja": "金沢の兼六園"
+  },
+  "img2": {
+   "q": "Kenrokuen stream bridge",
+   "en": "Bridges and streams in Kenrokuen",
+   "ja": "兼六園の橋と小川"
+  }
+ },
+ "culture-kangaroo-name-story": {
+  "img1": {
+   "q": "kangaroo Australia",
+   "en": "A kangaroo",
+   "ja": "カンガルー"
+  },
+  "img2": {
+   "q": "HMS Endeavour replica ship",
+   "en": "Captain Cook's voyage to Australia",
+   "ja": "キャプテン・クックのオーストラリアへの航海"
+  }
+ },
+ "culture-warikan-split-the-bill": {
+  "img1": {
+   "q": "izakaya table food drinks Japan",
+   "en": "Friends eating and drinking together",
+   "ja": "いっしょに食事をする友だち"
+  },
+  "img2": {
+   "q": "Japanese restaurant bill",
+   "en": "Splitting the bill evenly (warikan)",
+   "ja": "割り勘"
+  }
+ },
+ "culture-cherry-blossoms": {
+  "img1": {
+   "q": "peach blossoms Japan",
+   "en": "Peach blossoms for the Peach Festival (Momo no Sekku)",
+   "ja": "桃の節句の桃の花"
+  },
+  "img2": {
+   "q": "ume plum blossoms Japan",
+   "en": "Plum blossoms",
+   "ja": "梅の花"
+  }
+ },
+ "culture-transportation-in-japan": {
+  "img1": {
+   "q": "Japanese commuter train",
+   "en": "A Japanese train",
+   "ja": "日本の電車"
+  },
+  "img2": {
+   "q": "Japanese train station platform",
+   "en": "A train at a station in Japan",
+   "ja": "駅の電車"
+  }
+ },
+ "culture-words-from-shinto-buddhism": {
+  "img1": {
+   "q": "Japanese meal set washoku table",
+   "en": "Illustration: saying \"itadakimasu\" with hands together before a meal",
+   "ja": "食事の前に手を合わせて「いただきます」と言う絵"
+  },
+  "img2": {
+   "q": "Japanese mountain valley view hiking",
+   "en": "Illustration: shouting \"yahho\" from a mountain top",
+   "ja": "山の上で「やっほー」と叫ぶ絵"
+  }
+ },
+ "culture-japanese-funeral": {
+  "img1": {
+   "q": "Japanese Buddhist monk chanting sutra",
+   "en": "A Buddhist monk reading a sutra at a funeral",
+   "ja": "お葬式でお経を読むお坊さん"
+  }
+ },
+ "culture-tatari-masakado": {
+  "img1": {
+   "q": "Masakado Kubizuka Otemachi Tokyo",
+   "en": "The Masakado Kubizuka mound among office buildings in Otemachi",
+   "ja": "大手町のビルの間にある将門の首塚"
+  },
+  "img2": {
+   "q": "Kanda Myojin shrine Tokyo",
+   "en": "Kanda Myojin shrine in Tokyo",
+   "ja": "東京の神田明神"
+  }
+ },
+ "culture-summer-vacation": {
+  "img1": {
+   "q": "Japanese summer festival fireworks yukata",
+   "en": "Children in yukata at a summer festival with fireworks",
+   "ja": "浴衣を着て夏祭りや花火に行く子どもたち"
+  },
+  "img2": {
+   "q": "Japanese high school baseball practice",
+   "en": "Students practicing in a school sports club",
+   "ja": "部活動で練習する生徒たち"
+  }
+ },
+ "culture-school-uniforms": {
+  "img1": {
+   "q": "Meiji era Japanese student gakuran uniform",
+   "en": "An early stand-collar boys' school uniform (gakuran)",
+   "ja": "昔の男子の詰めえりの制服（学ラン）"
+  },
+  "img2": {
+   "q": "Meiji era Japanese schoolgirls hakama",
+   "en": "Female students in kimono and hakama",
+   "ja": "着物とはかまを着た女子学生"
+  }
+ },
+ "culture-gassho-onenju": {
+  "img1": {
+   "q": "Buddhist prayer beads juzu Japan",
+   "en": "Buddhist prayer beads (onenju / juzu)",
+   "ja": "お念珠（数珠）"
+  }
+ },
+ "culture-japanese-animals-10-6": {
+  "img1": {
+   "q": "Japanese badger Meles anakuma",
+   "en": "A Japanese badger (anaguma)",
+   "ja": "アナグマ"
+  },
+  "img2": {
+   "q": "Japanese badger burrow",
+   "en": "A badger at the entrance of its burrow",
+   "ja": "巣あなのアナグマ"
+  }
+ },
+ "culture-japanese-animals-5-1": {
+  "img1": {
+   "q": "Japanese raccoon dog tanuki",
+   "en": "A Japanese raccoon dog (tanuki)",
+   "ja": "タヌキ"
+  },
+  "img2": {
+   "q": "tanuki raccoon dog night",
+   "en": "A tanuki at night",
+   "ja": "夜のタヌキ"
+  }
+ },
+ "culture-hiroshima-peace-park": {
+  "img1": {
+   "q": "Hiroshima Prefectural Industrial Promotion Hall before 1945",
+   "en": "Hiroshima before the atomic bombing",
+   "ja": "原爆が落とされる前の広島"
+  },
+  "img2": {
+   "q": "Atomic cloud over Hiroshima 1945",
+   "en": "The mushroom cloud over Hiroshima",
+   "ja": "広島の上空のきのこ雲"
+  }
+ },
+ "culture-natto-origins": {
+  "img1": {
+   "q": "soybeans wrapped in rice straw",
+   "en": "Boiled soybeans wrapped in rice straw",
+   "ja": "ワラに包んだゆでた大豆"
+  },
+  "img2": {
+   "q": "natto sticky strings chopsticks",
+   "en": "Sticky natto beans",
+   "ja": "ねばねばの納豆"
+  }
+ },
+ "culture-fugu": {
+  "img1": {
+   "q": "Takifugu rubripes pufferfish",
+   "en": "A pufferfish (fugu)",
+   "ja": "フグ"
+  },
+  "img2": {
+   "q": "fugu sashimi tessa",
+   "en": "Tessa: thinly sliced fugu sashimi",
+   "ja": "てっさ（ふぐのさしみ）"
+  }
+ },
+ "culture-nachi-fire-festival": {
+  "img1": {
+   "q": "Nachi Fire Festival",
+   "en": "Giant torches at the Nachi Fire Festival",
+   "ja": "那智の火祭りの大松明"
+  },
+  "img2": {
+   "q": "Nachi no Hi Matsuri torches waterfall",
+   "en": "Torches in front of Nachi Falls",
+   "ja": "那智の滝の前の松明"
+  }
+ },
+ "culture-unusual-taxes": {
+  "img1": {
+   "q": "Japanese onsen hot spring",
+   "en": "A hot spring (onsen)",
+   "ja": "温泉"
+  },
+  "img2": {
+   "q": "Japanese cedar forest",
+   "en": "A forest in Japan",
+   "ja": "日本の森"
+  }
+ },
+ "culture-sushi": {
+  "img1": {
+   "q": "nigiri sushi assortment",
+   "en": "A platter of assorted sushi",
+   "ja": "いろいろな寿司"
+  },
+  "img2": {
+   "q": "funazushi narezushi",
+   "en": "Narezushi: fish fermented with salt and rice",
+   "ja": "なれずし"
+  }
+ },
+ "culture-umeboshi": {
+  "img1": {
+   "q": "umeboshi pickled plums",
+   "en": "Umeboshi (pickled plums)",
+   "ja": "梅干し"
+  },
+  "img2": {
+   "q": "umeboshi kombu",
+   "en": "Umeboshi with kombu kelp",
+   "ja": "梅干しと昆布"
+  }
+ },
+ "culture-shukkeien-garden": {
+  "img1": {
+   "q": "Shukkeien garden Hiroshima",
+   "en": "Shukkeien garden view",
+   "ja": "縮景園の庭のけしき"
+  },
+  "img2": {
+   "q": "West Lake Hangzhou",
+   "en": "West Lake in China",
+   "ja": "中国の西湖"
+  }
+ },
+ "culture-korakuen-garden": {
+  "img1": {
+   "q": "Kenrokuen garden Kanazawa",
+   "en": "Kenrokuen Garden (caption: 兼六園)",
+   "ja": "兼六園"
+  },
+  "img2": {
+   "q": "Kairakuen garden Mito plum",
+   "en": "Kairakuen Garden (caption: 偕楽園)",
+   "ja": "偕楽園"
+  }
+ },
+ "culture-tengu": {
+  "img1": {
+   "q": "tengu mask red long nose",
+   "en": "A red-faced, long-nosed tengu",
+   "ja": "赤い顔で鼻の高い天狗"
+  },
+  "img2": {
+   "q": "tengu statue yamabushi",
+   "en": "Tengu in yamabushi robes with a feather fan and tall geta",
+   "ja": "山伏の服、羽うちわ、高下駄の天狗"
+  }
+ },
+ "culture-maiko": {
+  "img1": {
+   "q": "maiko Kyoto Gion kimono",
+   "en": "A maiko in colorful kimono",
+   "ja": "カラフルな着物の舞子"
+  },
+  "img2": {
+   "q": "Kyoto ochaya teahouse Gion",
+   "en": "An old teahouse (chaya) in Kyoto",
+   "ja": "京都の古い茶屋"
+  }
+ },
+ "culture-japanese-baseball": {
+  "img1": {
+   "q": "Tokyo Dome baseball game",
+   "en": "Japanese professional baseball stadium",
+   "ja": "日本のプロ野球の球場"
+  },
+  "img2": {
+   "q": "youth baseball practice Japan",
+   "en": "Youth baseball practice",
+   "ja": "少年野球の練習"
+  }
+ },
+ "culture-litter-pickup-culture": {
+  "img1": {
+   "q": "community clean up Japan volunteers",
+   "en": "Neighborhood clean-up day",
+   "ja": "地域清掃デー"
+  },
+  "img2": {
+   "q": "Japanese schoolchildren walking to school",
+   "en": "Children picking up trash on the way to school",
+   "ja": "通学路でゴミを拾う子どもたち"
+  }
+ },
+ "culture-sashiko": {
+  "img1": {
+   "q": "sashiko indigo fabric",
+   "en": "Sashiko stitching on indigo fabric",
+   "ja": "藍色の布の刺し子"
+  },
+  "img2": {
+   "q": "sashiko jacket denim",
+   "en": "Jacket and jeans with sashiko",
+   "ja": "刺し子のジャケットとジーンズ"
+  }
+ },
+ "culture-tenugui": {
+  "img1": {
+   "q": "tenugui cloth",
+   "en": "Tenugui cloths",
+   "ja": "手ぬぐい"
+  },
+  "img2": {
+   "q": "tenugui",
+   "en": "A tenugui spread out",
+   "ja": "広げた手ぬぐい"
+  }
+ },
+ "culture-japanese-suit-culture": {
+  "img1": {
+   "q": "tailor made suit fabric",
+   "en": "A made-to-order suit from a Japanese tailor",
+   "ja": "日本の店のオーダースーツ"
+  },
+  "img2": {
+   "q": "Ginza Tokyo tailor shop",
+   "en": "A hand-tailored suit from a Ginza tailor",
+   "ja": "銀座のテーラーの手作りスーツ"
+  }
+ },
+ "culture-crime-in-japan": {
+  "img1": {
+   "q": "bicycle parking Japan",
+   "en": "Bicycle theft in Japan",
+   "ja": "日本の自転車の盗難"
+  },
+  "img2": {
+   "q": "bicycle lock Japan",
+   "en": "A bicycle with two locks",
+   "ja": "鍵を二重にかけた自転車"
+  }
+ },
+ "culture-hinkaku-dignity": {
+  "img1": {
+   "q": "Japanese tea ceremony",
+   "en": "Serving tea at a tea ceremony",
+   "ja": "茶道でお茶を出すようす"
+  },
+  "img2": {
+   "q": "samurai armor",
+   "en": "A samurai and the spirit of bushido",
+   "ja": "武士と武士道"
+  }
+ },
+ "culture-ama-divers": {
+  "img1": {
+   "q": "ama diver Japan",
+   "en": "Ama diver in the sea",
+   "ja": "海にもぐる海女"
+  },
+  "img2": {
+   "q": "ama diver float tub",
+   "en": "Ama with a float and basket",
+   "ja": "浮きとかごを使う海女"
+  }
  }
 }

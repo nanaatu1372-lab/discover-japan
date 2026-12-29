@@ -1,0 +1,230 @@
+{
+ "slug": "animal-name-origins",
+ "notion_id": "242bd3115e1881f490f6f00a13ab9350",
+ "order": 5,
+ "emoji": "🐕",
+ "level": "N4",
+ "title_en": "Origins of Animal Names",
+ "title_ja": "動物の名前の由来",
+ "seo_en": "Where Japanese animal words come from: neko, inu, tanuki, saru, inoshishi and usagi — fun word origins in easy Japanese with English (N4).",
+ "seo_ja": "動物の名前の由来・語源とは？ねこ・いぬ・たぬき・さる・いのしし・うさぎの名前の説を、やさしい日本語と英語で学ぶ（N4）。",
+ "excerpt_en": "Is “neko” from a cat’s “nee, nee” — or from “neru ko,” the child who sleeps? Discover where animal names come from.",
+ "excerpt_ja": "猫はよく寝る動物なので、「寝る子（ねるこ）」→「ねこ」になったという説もあります。",
+ "photo_query": "Japanese raccoon dog tanuki",
+ "photo_label_en": "A tanuki (Japanese raccoon dog)",
+ "photo_label_ja": "たぬき（ホンドタヌキ）",
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "🐱 ねこ　NEKO"
+  },
+  {
+   "t": "p",
+   "text": "猫（ねこ）は、「ねー、ねー」と鳴（な）くので「ねこ」とよばれるようになったという説があります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "また、猫はよく寝（ね）る動物（どうぶつ）なので、「寝る子（ねるこ）」→「ねこ」になったという説もあります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "There is a theory that the Japanese word for cat, \"neko\", comes from the sound they make, like \"nee, nee\".",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Another theory suggests that since cats sleep a lot, the name comes from \"neru ko\" (sleeping child), which eventually became \"neko\".",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A cat",
+   "desc_ja": "ねこ",
+   "photo_query": "sleeping cat Japan"
+  },
+  {
+   "t": "h2",
+   "text": "🦝 たぬき　 TANUKI"
+  },
+  {
+   "t": "p",
+   "text": "たぬきは、人をばける動物と昔（むかし）から言われてきました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "「たぬき」は「たましいをぬく（魂を抜く）」という言葉からきたと言われています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "「たまぬき」→「たぬき」になったという説です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Tanuki (Japanese raccoon dogs) have long been said to be animals that can transform and trick people.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "One theory says that the word \"tanuki\" comes from the phrase \"tamashii wo nuku\" (to steal someone's soul).",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "According to this idea, \"tamanuki\" eventually changed to \"tanuki\".",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A tanuki (Japanese raccoon dog)",
+   "desc_ja": "たぬき",
+   "photo_query": "Japanese raccoon dog tanuki Nyctereutes"
+  },
+  {
+   "t": "h2",
+   "text": "🐶 いぬ　INU"
+  },
+  {
+   "t": "p",
+   "text": "犬（いぬ）は、「いぬぬ（鳴き声）」という言葉が短くなって「いぬ」になったとも言われています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "It is said that the Japanese word for dog, \"inu\", may have come from the sound \"inunu\", which was shortened over time to \"inu\".",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A dog",
+   "desc_ja": "いぬ",
+   "photo_query": "Shiba Inu dog"
+  },
+  {
+   "t": "h2",
+   "text": "🐵 さる　SARU"
+  },
+  {
+   "t": "p",
+   "text": "猿（さる）は、「さる」は、「まさる（勝る）」という言葉から来たと言われています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "「まさる」は「他の動物より頭がいい」という意味です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "それが変化して「まさる」→「さる」になったと言われています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "The Japanese word for monkey, \"saru\", is believed to have come from the word \"masaru\", which means \"to excel\" or \"to be superior.\"",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "\"Masaru\" implies that monkeys are smarter than other animals.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Over time, the word \"masaru\" is thought to have changed to \"saru.\"",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A Japanese macaque (monkey)",
+   "desc_ja": "ニホンザル",
+   "photo_query": "Japanese macaque"
+  },
+  {
+   "t": "h2",
+   "text": "🐗 いのしし　INOSHISHI"
+  },
+  {
+   "t": "p",
+   "text": "「いのしし」の語源には、いくつかの説（せつ）がありますが、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "有力（ゆうりょく）な説",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "は、鳴き声「ウィー」が変化して、昔の言葉「ヰ（ゐ）」になったというものです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "それが「ゐのしし」→「いのしし」となったと言われています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "There are several theories about the origin of the Japanese word \"inoshishi\" (wild boar),",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "but one widely accepted theory is that it comes from the animal’s cry, \"wee,\" which changed into the old Japanese word \"wi (ゐ).\"",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Over time, this evolved into \"wi no shishi,\" and eventually became \"inoshishi.\"",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A wild boar",
+   "desc_ja": "いのしし",
+   "photo_query": "Japanese wild boar Sus scrofa"
+  },
+  {
+   "t": "h2",
+   "text": "🐇 うさぎ"
+  },
+  {
+   "t": "h3",
+   "text": "① 「ウ」に「サギ」がついたという説"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "「ウ」は、十二支（じゅうにし）の一つ、「卯（う）」のことです。昔から、「ウ」という名前でこの動物を呼んでいたと考えられています。",
+    "「サギ」は、白い鳥の「さぎ」から来たと言われています。→ ウサギの白い毛がサギににているからです。",
+    "また、ウサギの足の形（うちまた）が、サギの歩き方ににているため、「サギ」がつけ加えられたという説もあります。",
+    "古代インドの言葉で、ウサギを「サカ」と言いました。→ それが変化して「うさぎ」になった、という説もあります。"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "The Theory That “Usagi” Comes from “U” and “Sagi”"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "“U” refers to “Usagi” (rabbit) as one of the twelve zodiac signs, represented by the character “卯 (u).” It is believed that this animal has been called “U” since ancient times.",
+    "“Sagi” is said to come from the white bird called a heron (sagi in Japanese), because the white fur of rabbits resembles the heron’s feathers.",
+    "Another theory says the word “sagi” was added because the shape of a rabbit’s legs (inward-pointing or \"uchimata\") resembles the way a heron walks."
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "A white rabbit",
+   "desc_ja": "白いうさぎ",
+   "photo_query": "white rabbit"
+  }
+ ]
+}

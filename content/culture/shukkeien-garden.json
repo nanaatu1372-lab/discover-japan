@@ -1,0 +1,178 @@
+{
+ "slug": "shukkeien-garden",
+ "notion_id": "242bd3115e1881efa995c69983b36fce",
+ "order": 46,
+ "emoji": "🏡",
+ "level": "",
+ "title_en": "Shukkeien Garden, Hiroshima",
+ "title_ja": "広島縮景園（ひろしましゅっけえん）",
+ "seo_en": "Shukkeien Garden in Hiroshima explained in easy Japanese: a Japanese garden modeled on West Lake, with koi, stone bridge, tea house and atomic bomb history.",
+ "seo_ja": "縮景園 広島 日本庭園 とは やさしい日本語で紹介。西湖をモデルにした池泉回遊式庭園、鯉、跨虹橋、茶室、原爆の歴史。観光 Hiroshima garden",
+ "excerpt_en": "A garden that gathers small views: walk through Shukkeien and see one beautiful scene after another.",
+ "excerpt_ja": "「縮景園」という名前は、「ちいさいけしきをあつめた庭」という意味です。",
+ "photo_query": "Shukkeien garden Hiroshima pond bridge",
+ "photo_label_en": "The pond and arched stone bridge of Shukkeien Garden",
+ "photo_label_ja": "縮景園の池とアーチの石橋",
+ "blocks": [
+  {
+   "t": "image",
+   "desc_en": "Shukkeien garden view",
+   "desc_ja": "縮景園の庭のけしき",
+   "photo_query": "Shukkeien garden Hiroshima"
+  },
+  {
+   "t": "p",
+   "text": "「縮景園」という名前は、「ちいさいけしきをあつめた庭」という意味です。\n中国にある西湖（せいこ）という有名な湖（みずうみ）のけしきをモデルにして、そのうつくしい風景を、小さく、ひとつの庭にまとめたのです。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "West Lake in China",
+   "desc_ja": "中国の西湖",
+   "photo_query": "West Lake Hangzhou"
+  },
+  {
+   "t": "p",
+   "text": "そのため、庭の中を歩くと、いろいろなけしきがつぎつぎに見られるようになっています。これは、浅野長晟（あさのながあきら）が作りました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Garden path and scenery in Shukkeien",
+   "desc_ja": "縮景園の小道とけしき",
+   "photo_query": "Shukkeien garden path"
+  },
+  {
+   "t": "p",
+   "text": "庭は「池泉回遊式（ちせんかいゆうしき）」というつくりでデザインした人は、上田宗箇（うえだ そうこ）という茶人（ちゃじん）です。\n\n上田宗箇は、お茶の先生で、日本庭園（にほんていえん）の名人でもありました。庭の中には、小さな茶室（ちゃしつ）や、池、はし、山などがうまくつながっていて、お茶を飲みながらけしきを楽しめる場所になっています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Tea house beside the pond",
+   "desc_ja": "池のそばの茶室",
+   "photo_query": "Shukkeien tea house"
+  },
+  {
+   "t": "image",
+   "desc_en": "The large pond of Shukkeien",
+   "desc_ja": "縮景園の大きな池",
+   "photo_query": "Shukkeien Takuei pond"
+  },
+  {
+   "t": "p",
+   "text": "縮景園（しゅっけいえん）のまんなかには、とても大きな池（いけ）があります。この池は人工（じんこう）のものですが、自然（しぜん）のように見えます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "池の上には、アーチの形をした石の橋があります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "この橋をわたって、池の上を歩くことができます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "池には、14の小さな島があります。島は橋の右と左に7つずつあって、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "瀬戸内海（せとないかい）の島をあらわしています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Colorful koi carp in the pond",
+   "desc_ja": "池のカラフルな鯉",
+   "photo_query": "koi carp Japanese garden pond"
+  },
+  {
+   "t": "p",
+   "text": "池の中には、色（いろ）がカラフルな大きな鯉（こい）がたくさんいます。\nこの鯉たちは、人がえさをくれることを知っていて、橋のそばにあつまってきます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Turtle in the garden pond",
+   "desc_ja": "池のカメ",
+   "photo_query": "turtle Japanese garden pond"
+  },
+  {
+   "t": "p",
+   "text": "池には、カメもいます。カメは、ゆっくり泳いだり、ときどき陸（りく）にあがったりします。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "カニが歩いているのも見ることができます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "また、いろいろな鳥（とり）もいて、季節（きせつ）によって来る鳥もいます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "1945年、広島に原子爆弾（げんしばくだん）が落ちました。\nそのとき、縮景園も大きなひがいを受けました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "石の橋だけがのこって、ほかの建物は全部こわれてしまいました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Shukkeien after the 1945 atomic bombing",
+   "desc_ja": "1945年の原爆のあとの縮景園 |",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "3本の木は生きのこりました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A tree that survived the atomic bomb",
+   "desc_ja": "原爆を生きのこった木",
+   "photo_query": "Shukkeien hibaku tree"
+  },
+  {
+   "t": "p",
+   "text": "今ある茶室「明月亭（めいげつてい）」などの建物は、戦争のあとで新しく作られたものです。",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "濯纓池（たくえいち）：大きな池で、まわりの景色が水にうつります。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Takuei Pond reflecting the scenery",
+   "desc_ja": "景色がうつる濯纓池",
+   "photo_query": "Shukkeien Takuei pond reflection"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "跨虹橋（ここうきょう）：うつくしいアーチのはしです。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Kokokyo arched bridge",
+   "desc_ja": "跨虹橋のアーチの橋",
+   "photo_query": "Shukkeien Kokokyo bridge"
+  }
+ ]
+}

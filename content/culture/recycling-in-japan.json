@@ -1,0 +1,354 @@
+{
+ "slug": "recycling-in-japan",
+ "notion_id": "242bd3115e1881978012fde083a8d5ea",
+ "order": 8,
+ "emoji": "🚮",
+ "level": "N3",
+ "title_en": "Recycling in Japan",
+ "title_ja": "日本のリサイクル",
+ "seo_en": "Recycling and garbage sorting in Japan explained in easy Japanese with English: mottainai, six trash types, school cleaning and useful vocabulary.",
+ "seo_ja": "日本のリサイクルとごみの分別とは？もったいない精神・ごみの出し方6種類・学校のそうじ当番を、やさしい日本語と英語で。語彙表と作文例つき（N3）。",
+ "excerpt_en": "Since the Edo period, Japan has had “mottainai” — the wish to use things with care. It lives on in today’s recycling.",
+ "excerpt_ja": "日本では、江戸時代から「もったいない」という考え方があります。",
+ "photo_query": "Japan garbage sorting recycling bins",
+ "photo_label_en": "Sorted recycling bins in Japan",
+ "photo_label_ja": "日本の分別ごみ箱",
+ "blocks": [
+  {
+   "t": "line",
+   "ja": "日本では、江戸時代から「もったいない」という考え方があります。",
+   "romaji": "",
+   "en": "In Japan, the idea of “mottainai” has existed since the Edo period."
+  },
+  {
+   "t": "line",
+   "ja": "これは、物を大切に使おうという気持ちで、",
+   "romaji": "",
+   "en": "It reflects the mindset of using things with care and not wasting them,"
+  },
+  {
+   "t": "line",
+   "ja": "今のリサイクルの仕組みにもつながっています。",
+   "romaji": "",
+   "en": "and it is connected to today’s recycling systems as well."
+  },
+  {
+   "t": "image",
+   "desc_en": "A person in Edo-period kimono (illustration)",
+   "desc_ja": "江戸時代の着物の人（イラスト）",
+   "photo_query": ""
+  },
+  {
+   "t": "line",
+   "ja": "家庭のごみは、6つの種類に分けて出します。",
+   "romaji": "",
+   "en": "Household garbage is separated into six categories."
+  },
+  {
+   "t": "line",
+   "ja": "たとえば、①燃やせるごみ（紙や食べもの）、",
+   "romaji": "",
+   "en": "For example: ① burnable waste (paper and food),"
+  },
+  {
+   "t": "line",
+   "ja": "②燃やせないごみ（ガラスなど）、",
+   "romaji": "",
+   "en": "② non-burnable waste (such as glass),"
+  },
+  {
+   "t": "line",
+   "ja": "③資源ごみ（缶・びん・ペットボトル）、",
+   "romaji": "",
+   "en": "③ recyclable waste (cans, bottles, PET bottles),"
+  },
+  {
+   "t": "line",
+   "ja": "④プラスチック、⑤小さい金属、⑥大きなごみ（家具や家電）です。",
+   "romaji": "",
+   "en": "④ plastics, ⑤ small metals, and ⑥ large waste (like furniture or appliances)."
+  },
+  {
+   "t": "image",
+   "desc_en": "Garbage sorted into categories",
+   "desc_ja": "種類ごとに分けたごみ",
+   "photo_query": "Japan garbage sorting recycling bins"
+  },
+  {
+   "t": "line",
+   "ja": "ごみは、決められた曜日に、名前を書いて、透明の袋やコンテナに出します。",
+   "romaji": "",
+   "en": "Garbage must be put out on the assigned day, with your name written on it, in clear bags or containers."
+  },
+  {
+   "t": "line",
+   "ja": "こうすることで、ごみのリサイクルがうまくいきます。",
+   "romaji": "",
+   "en": "This helps the recycling system work effectively."
+  },
+  {
+   "t": "line",
+   "ja": "ペットボトルは新しいボトルや服に、",
+   "romaji": "",
+   "en": "PET bottles are recycled into new bottles or clothing,"
+  },
+  {
+   "t": "line",
+   "ja": "古い紙は新聞やトイレットペーパーに生まれ変わります。",
+   "romaji": "",
+   "en": "and old paper is turned into newspapers or toilet paper."
+  },
+  {
+   "t": "image",
+   "desc_en": "Garbage collection point in Japan",
+   "desc_ja": "日本のごみ集積所",
+   "photo_query": "garbage collection point Japan street"
+  },
+  {
+   "t": "line",
+   "ja": "リサイクルできないごみは、土と芝でおおわれた土地にうめられて、",
+   "romaji": "",
+   "en": "Non-recyclable waste is buried in land covered with soil and grass,"
+  },
+  {
+   "t": "line",
+   "ja": "そのあと公園や運動場、ショッピングセンターなどに使われることもあります。",
+   "romaji": "",
+   "en": "and the land is sometimes later used for parks, sports fields, or shopping centers."
+  },
+  {
+   "t": "link",
+   "url": "https://moerenumapark.jp/",
+   "text": "モエレ沼公園（北海道）"
+  },
+  {
+   "t": "image",
+   "desc_en": "Moerenuma Park in Sapporo, Hokkaido",
+   "desc_ja": "北海道のモエレ沼公園",
+   "photo_query": "Moerenuma Park Sapporo"
+  },
+  {
+   "t": "line",
+   "ja": "また、住民は町をそうじする日があります。",
+   "romaji": "",
+   "en": "In addition, residents have community cleaning days."
+  },
+  {
+   "t": "line",
+   "ja": "その日は、みんなで道のどろを取り、空きかんなどを拾います。",
+   "romaji": "",
+   "en": "On those days, everyone removes dirt from the streets and picks up things like empty cans."
+  },
+  {
+   "t": "image",
+   "desc_en": "A community cleaning day",
+   "desc_ja": "地域のそうじの日",
+   "photo_query": "community cleanup Japan street"
+  },
+  {
+   "t": "image",
+   "desc_en": "Picking up litter together",
+   "desc_ja": "みんなでごみを拾う",
+   "photo_query": "litter picking volunteers Japan"
+  },
+  {
+   "t": "line",
+   "ja": "学校では子どもたちが「とうばん」をきめて、自分たちで教室やトイレなどをそうじします。",
+   "romaji": "",
+   "en": "At school, children take turns as “cleaning monitors” and clean classrooms and toilets by themselves."
+  },
+  {
+   "t": "line",
+   "ja": "これは「公共心（こうきょうしん）」「みんなのために行動する心」を育てるためです。",
+   "romaji": "",
+   "en": "This is to cultivate a sense of public spirit — the mindset of acting for the good of everyone."
+  },
+  {
+   "t": "image",
+   "desc_en": "Students cleaning their classroom",
+   "desc_ja": "教室をそうじする子どもたち",
+   "photo_query": "Japanese school classroom cleaning"
+  },
+  {
+   "t": "image",
+   "desc_en": "Old TVs and refrigerators for recycling",
+   "desc_ja": "リサイクルに出すテレビや冷ぞうこ",
+   "photo_query": "home appliance recycling Japan"
+  },
+  {
+   "t": "line",
+   "ja": "また、テレビや冷ぞうこなどをすてるときは、お金（リサイクル料金）をはらうルールがあるので、最近は「修理して長く使う人」もふえてきました。",
+   "romaji": "",
+   "en": "In Japan, when disposing of items like TVs or refrigerators, people must pay a recycling fee, so more people now choose to repair and use them longer."
+  },
+  {
+   "t": "line",
+   "ja": "食べ物の残り（食品残さ）も、動物のえさや、たいひ、バイオガスなどに使われています。",
+   "romaji": "",
+   "en": "Food waste is also used for animal feed, compost, and biogas."
+  },
+  {
+   "t": "line",
+   "ja": "このように、日本では、国や会社、住民がいっしょになって、リサイクルや「循環型社会（じゅんかんがたしゃかい）」をつくろうとしています。",
+   "romaji": "",
+   "en": "In this way, the government, companies, and citizens are working together in Japan to promote recycling and build a “circular society.”"
+  },
+  {
+   "t": "image",
+   "desc_en": "A circular society (recycling loop)",
+   "desc_ja": "循環型社会（リサイクルの輪）",
+   "photo_query": ""
+  },
+  {
+   "t": "h2",
+   "text": "🔷 テーマ1：あなたの国のごみの出し方"
+  },
+  {
+   "t": "p",
+   "text": "Theme 1: How is garbage disposed of in your country?",
+   "style": "bold"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "❓質問例（Questions）"
+  },
+  {
+   "t": "line",
+   "ja": "1. あなたの国では、ごみをどうやって出しますか？",
+   "romaji": "",
+   "en": "How do people throw away garbage in your country?"
+  },
+  {
+   "t": "line",
+   "ja": "2. ごみを分けるルールはありますか？",
+   "romaji": "",
+   "en": "Are there any rules for separating garbage?"
+  },
+  {
+   "t": "line",
+   "ja": "3. 日本のリサイクルの方法と、ちがうところはありますか？",
+   "romaji": "",
+   "en": "Are there any differences between Japan’s recycling system and yours?"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "💬 使える語彙（Useful Vocabulary）"
+  },
+  {
+   "t": "table",
+   "rows": [
+    [
+     "日本語",
+     "英語訳"
+    ],
+    [
+     "ごみを出す",
+     "take out the trash"
+    ],
+    [
+     "分ける（わける）",
+     "separate / sort"
+    ],
+    [
+     "燃やせるごみ",
+     "burnable waste"
+    ],
+    [
+     "燃やせないごみ",
+     "non-burnable waste"
+    ],
+    [
+     "資源ごみ",
+     "recyclable waste"
+    ],
+    [
+     "リサイクル",
+     "recycling"
+    ],
+    [
+     "ごみ袋（ふくろ）",
+     "garbage bag"
+    ],
+    [
+     "曜日（ようび）",
+     "day of the week"
+    ],
+    [
+     "ごみのルール",
+     "garbage rules"
+    ],
+    [
+     "名前を書く",
+     "write your name"
+    ],
+    [
+     "とうめいな袋",
+     "transparent bag"
+    ],
+    [
+     "回収（かいしゅう）",
+     "collection / pickup"
+    ],
+    [
+     "大型ごみ",
+     "large waste items"
+    ],
+    [
+     "家電（かでん）",
+     "home appliances"
+    ],
+    [
+     "修理する",
+     "repair"
+    ],
+    [
+     "公共心（こうきょうしん）",
+     "public spirit"
+    ],
+    [
+     "住民（じゅうみん）",
+     "residents"
+    ]
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "✍️ 作文のヒント（Writing Tips）"
+  },
+  {
+   "t": "p",
+   "text": "文の構成例：",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": true,
+   "items": [
+    "自分の国の方法を説明",
+    "日本とのちがいを紹介",
+    "自分の意見を入れる（便利・大変・いいアイディアなど）"
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "📝 作文例（Example Writing）※N3レベル"
+  },
+  {
+   "t": "p",
+   "text": "私の国では、ごみを分けるルールはありますが、日本ほどきびしくありません。たとえば、プラスチックや紙は分けますが、ペットボトルは分けない人も多いです。日本では、ごみの種類がとても多くて、曜日も決まっていて、すごいと思いました。リサイクルもちゃんとしていて、びっくりしました。私の国でも、もっとリサイクルが進むといいと思います。",
+   "style": "plain"
+  }
+ ]
+}

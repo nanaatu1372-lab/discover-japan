@@ -1,0 +1,205 @@
+{
+ "slug": "reading-styles-japan-west",
+ "notion_id": "242bd3115e18818c9788e0f9c585284b",
+ "order": 59,
+ "emoji": "📕",
+ "level": "",
+ "title_en": "Reading Comprehension: Japanese vs. Western Styles",
+ "title_ja": "日本と欧米の読解スタイル比較教材",
+ "seo_en": "Japanese reading comprehension practice vs. Western style: a short story, multiple-choice question, English translation, and why the two styles differ.",
+ "seo_ja": "日本語 読解問題 練習と欧米の読解スタイルの違い。短い文章、選択式の問題と解説、英語訳、自由記述、行間を読む・空気を読む文化の背景を学ぶ。reading comprehension Japanese",
+ "excerpt_en": "One short story, two ways to read it: Japan asks what the character felt, the West asks what you think and why.",
+ "excerpt_ja": "タロウは毎日、学校の帰りに祖母の家に寄ります。日本と欧米の読解スタイルを比べてみましょう。",
+ "photo_query": "Japanese elementary school classroom students reading",
+ "photo_label_en": "Children reading in a Japanese classroom",
+ "photo_label_ja": "日本の教室で本を読む子どもたち",
+ "blocks": [
+  {
+   "t": "h3",
+   "text": "日本読解問題"
+  },
+  {
+   "t": "p",
+   "text": "タロウは毎日、学校の帰りに祖母の家に寄ります。祖母はいつも笑顔で「おかえり」と言ってくれます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "しかし、ある日、タロウは友だちとけんかをして、元気がありませんでした。それでも祖母は、いつもと同じように笑って「おかえり」と言いました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "タロウは祖母の顔を見て、少しだけ元気になりました。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "問題"
+  },
+  {
+   "t": "p",
+   "text": "Q1：祖母が「おかえり」と言ったとき、どんな気持ちだったと考えられますか。",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "A. タロウにもっと怒ってほしかった",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "B. 何も考えていなかった",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "C. タロウをいつも通り受け入れたかった",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "D. タロウの気持ちを知らなかった",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "✅ 解説"
+  },
+  {
+   "t": "p",
+   "text": "正解：C",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "祖母は、タロウが落ち込んでいると気づいていながら、いつもと同じように接しました。それは、タロウを責めずに受け入れるやさしさの表れです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "この行動によってタロウは安心し、元気を少し取り戻しました。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "📖 英語訳（English Translation）"
+  },
+  {
+   "t": "p",
+   "text": "Taro stops by his grandmother’s house every day after school. She always smiles and says, “Welcome home.”",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "One day, Taro had a fight with a friend and felt down. Even then, his grandmother smiled and said “Welcome home” just like always.",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "Seeing her face, Taro felt a little better.",
+   "style": "bold"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "🌍 欧米式読解問題（自由記述）"
+  },
+  {
+   "t": "p",
+   "text": "Q: Why do you think Taro felt better after seeing his grandmother? Write your opinion using information from the text.",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "Sample Answer:",
+   "style": "italic"
+  },
+  {
+   "t": "p",
+   "text": "I think Taro felt better because his grandmother treated him the same way even though he was sad. Her kindness made him feel accepted.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "太郎は、悲しい気持ちだったにもかかわらず、おばあちゃんが同じように接してくれたおかげで、気持ちが楽になったと思います。おばあちゃんの優しさに、受け入れられていると感じたのです。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "🧭 日本と欧米の読解スタイルの違い"
+  },
+  {
+   "t": "table",
+   "rows": [
+    [
+     "項目",
+     "🇯🇵 日本のスタイル",
+     "🌍 欧米のスタイル（例：アメリカ、イギリス）"
+    ],
+    [
+     "問題形式",
+     "選択式・筆者や登場人物の意図を正確に読み取る",
+     "自由記述・読者の考えと理由を問う"
+    ],
+    [
+     "学習の目的",
+     "共感力、空気を読む力、協調性",
+     "自己表現、論理的説明、多様な意見を受け入れる力"
+    ],
+    [
+     "授業方法",
+     "黙読・模範解答あり",
+     "ディスカッション中心、正解は一つでなくてもよい"
+    ]
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "📚 背景と理由：なぜ違うのか？"
+  },
+  {
+   "t": "h3",
+   "text": "🇯🇵 日本の読解文化の背景"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "神道や仏教の影響：感情を言葉にせず、行間を読む文化が育まれました。",
+    "和の精神：個より集団、意見より共感。他人の気持ちを考えることが美徳とされる。",
+    "教育の歴史：戦後の国語教育では、「登場人物の気持ちを正確に理解する」ことが重視され、共通の解釈＝模範解答が中心になりました。"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "🌍 欧米の読解文化の背景"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "キリスト教と個人主義の影響：個の意見を重視し、正しさは一つではないと考える。",
+    "古代ギリシャ哲学の伝統：論理的思考や対話による真理探究が教育の中心。",
+    "教育方針：「自分の考えを持ち、理由を説明すること」が求められる。"
+   ]
+  }
+ ]
+}

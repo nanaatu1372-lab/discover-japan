@@ -1,0 +1,286 @@
+{
+ "slug": "enma-and-ojizo",
+ "notion_id": "242bd3115e188175b76bff3352045c96",
+ "order": 3,
+ "emoji": "🎎",
+ "level": "N4",
+ "title_en": "Enma-sama and Ojizo-sama",
+ "title_ja": "えんま様とお地蔵さん",
+ "seo_en": "Enma, judge of hell, and Ojizo-san (Jizo statues), protector of children, in easy Japanese with English, vocabulary and N3 grammar like noyouni.",
+ "seo_ja": "えんま様とお地蔵さんとは？地獄の裁判官と子どもを守る地蔵、京都の地蔵盆をやさしい日本語と英語で。語彙表とN3文法「〜のように」の練習問題つき。",
+ "excerpt_en": "“If you lie, Enma-sama will pull out your tongue,” Japanese children are told — so they try to speak honestly.",
+ "excerpt_ja": "こどもは「うそをつくと、えんま様にしたをぬかれるよ」と言われて、正直に話すようになります。",
+ "photo_query": "Jizo statues red bibs Japan temple",
+ "photo_label_en": "Stone Jizo statues wearing red bibs",
+ "photo_label_ja": "赤いよだれかけをつけた石のお地蔵さん",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "日本では、死んだあとの世界（せかい）についての考えがあります。",
+   "style": "italic"
+  },
+  {
+   "t": "p",
+   "text": "えんま様（さま）は、じごくの裁判官（さいばんかん）です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "In Japan, there are beliefs about the world after death.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "For example, Enma-sama is the judge of hell.",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A judge at a bench (illustration)",
+   "desc_ja": "裁判官（イラスト）",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "人が生（い）きていたときにしたことを見て、良（よ）いことをした人は天国（てんごく）に行けますが、悪（わる）いことをした人はじごくに行くと言われています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "こどもは「うそをつくと、えんま様にしたをぬかれるよ」と言われて、正直（しょうじき）に話すようになります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "It is said that he looks at what people did while they were alive—those who did good go to heaven, while those who did bad go to hell.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "Children are told, “If you lie, Enma-sama will pull out your tongue,” so they try to speak honestly.",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Enma, the king of hell",
+   "desc_ja": "えんま様",
+   "photo_query": "Enma statue temple Japan"
+  },
+  {
+   "t": "image",
+   "desc_en": "Enma-sama pulling out a liar’s tongue",
+   "desc_ja": "うそをついた人のしたをぬくえんま様",
+   "photo_query": "Enma-o statue Ennoji Kamakura"
+  },
+  {
+   "t": "p",
+   "text": "一方（いっぽう）、お地蔵さん（おじぞうさん）は、子どもをまもる神様（かみさま）として日本中にまつられています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "かおはやさしくて、小さな子どものようです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "On the other hand, Ojizō-san is a god who protects children and is worshipped all over Japan.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "His face is gentle, and he looks like a small child.",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A Jizo statue with a gentle face",
+   "desc_ja": "やさしい顔のお地蔵さん",
+   "photo_query": "Jizo statue Japan"
+  },
+  {
+   "t": "p",
+   "text": "病気（びょうき）やくるしいことから子どもをまもってくれると言われています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "お地蔵（じぞう）さんは、子どもの成長（せいちょう）をねがったり、早くなくなった子どものれいをなぐさめるためにもおまいりされます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "It is said that he protects children from illness and suffering.",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "People also visit him to pray for the healthy growth of children or to comfort the spirits of children who passed away at a young age.",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Rows of Jizo statues with red bibs",
+   "desc_ja": "赤いよだれかけのお地蔵さんがならぶ様子",
+   "photo_query": "Jizo statues red bibs row"
+  },
+  {
+   "t": "p",
+   "text": "京都（きょうと）では、おぼんの時期（じき）にお地蔵さんのまえにおかしをそなえて、子どもたちがあつまっていのる「地蔵盆（じぞうぼん）」という行事（ぎょうじ）があります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "in Kyoto during the Obon season, there is an event called Jizō-bon, where children gather in front of Ojizō-san statues, offer sweets, and pray.",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Jizo-bon festival in Kyoto",
+   "desc_ja": "京都の地蔵盆",
+   "photo_query": "Jizo-bon Kyoto"
+  },
+  {
+   "t": "table",
+   "rows": [
+    [
+     "語彙",
+     "よみかた",
+     "意味（英語）"
+    ],
+    [
+     "死ぬ",
+     "しぬ",
+     "to die"
+    ],
+    [
+     "嘘をつく",
+     "うそをつく",
+     "to tell a lie"
+    ],
+    [
+     "正直",
+     "しょうじき",
+     "honesty; honest"
+    ],
+    [
+     "裁判官",
+     "さいばんかん",
+     "judge"
+    ],
+    [
+     "地獄",
+     "じごく",
+     "hell"
+    ],
+    [
+     "守る",
+     "まもる",
+     "to protect"
+    ],
+    [
+     "願う",
+     "ねがう",
+     "to wish; to pray"
+    ],
+    [
+     "成長",
+     "せいちょう",
+     "growth (especially of children)"
+    ],
+    [
+     "苦しい",
+     "くるしい",
+     "painful; difficult"
+    ],
+    [
+     "行事",
+     "ぎょうじ",
+     "event; traditional function"
+    ],
+    [
+     "供える",
+     "そなえる",
+     "to offer (food etc., to spirits)"
+    ]
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "N3 文法"
+  },
+  {
+   "t": "p",
+   "text": "（まるで）〜のように V・adj／〜みたいに V・adj",
+   "style": "bold"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "例文"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "彼女は 氷のように 冷たい人だ。",
+    "彼は マシンガンのように 話す。"
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "Ｎのように Adj / N no you ni Adj"
+  },
+  {
+   "t": "list",
+   "ordered": true,
+   "items": [
+    "あの人は（　　　　　）のように細い。",
+    "彼は（　　　　　）のように体が大きい。",
+    "彼女の手は（　　　　　）のように小さい。",
+    "この肉は（　　　　）のように硬い。",
+    "今日の雨は（　　　　　）のように強い。"
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "Ｎのように V / N no you ni Verb"
+  },
+  {
+   "t": "list",
+   "ordered": true,
+   "items": [
+    "彼は（　　　　）のように走る。",
+    "彼女は（　　　　）のように寝ている。",
+    "すみません、髪を（　　　　）のように切ってください。",
+    "あの人はいつも（　　　　）のように話す。",
+    "あの選手は（　　　　　）のように跳ぶ。"
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "応用問題"
+  },
+  {
+   "t": "list",
+   "ordered": true,
+   "items": [
+    "あのひとはいつも（　　　　　）のように笑う。",
+    "あの家は（　　　　　）のように大きい。",
+    "部長は（　　　　）のように計算が早い。",
+    "あの女の人は（　　　　　）のように歩く。"
+   ]
+  }
+ ]
+}

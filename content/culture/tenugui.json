@@ -1,0 +1,325 @@
+{
+ "slug": "tenugui",
+ "notion_id": "242bd3115e18816b8b8ceac19f975ea1",
+ "order": 54,
+ "emoji": "🤚",
+ "level": "",
+ "title_en": "Tenugui: The Japanese Hand Towel",
+ "title_ja": "手ぬぐい",
+ "seo_en": "What is tenugui? The traditional Japanese cotton cloth explained in easy Japanese: history, uses, lucky patterns like asanoha and ichimatsu, and souvenir ideas.",
+ "seo_ja": "手ぬぐい とは 日本の伝統的な布をやさしい日本語で。歴史、使い方、豆絞り・矢絣・麻の葉・市松模様の意味、ファッション、お土産、海外の人気。tenugui Japanese towel",
+ "excerpt_en": "About 90 cm long and made of cotton, the tenugui is a towel, a wrap, a headband and a lucky pattern all in one.",
+ "excerpt_ja": "手ぬぐいは、日本の伝統的な布です。いろいろな使い方ができる便利な布です。",
+ "photo_query": "tenugui Japanese cotton towel patterns",
+ "photo_label_en": "Tenugui cloths with traditional patterns",
+ "photo_label_ja": "伝統的なもようの手ぬぐい",
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "🧵 手ぬぐい"
+  },
+  {
+   "t": "image",
+   "desc_en": "Tenugui cloths",
+   "desc_ja": "手ぬぐい",
+   "photo_query": "tenugui cloth"
+  },
+  {
+   "t": "h3",
+   "text": "はじめに"
+  },
+  {
+   "t": "p",
+   "text": "手ぬぐいは、日本の伝統的な布（ぬの）です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "長さは約90cm、幅は約35cmほどで、木綿（もめん）でできています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "手や顔をふくために使われるだけでなく、さまざまな使い方ができる便利な布です。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A tenugui spread out",
+   "desc_ja": "広げた手ぬぐい",
+   "photo_query": "tenugui"
+  },
+  {
+   "t": "h3",
+   "text": "📜 歴史"
+  },
+  {
+   "t": "h3",
+   "text": "奈良時代〜平安時代"
+  },
+  {
+   "t": "p",
+   "text": "手ぬぐいのような布は、奈良時代（8世紀ごろ）から使われていたと言われています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "当時は「たのごい」や「手布（てぬの）」と呼ばれ、神社や仏像（ぶつぞう）をそうじするために使われていました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "布はとても高価だったため、身分の高い人しか使えませんでした。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Old picture of cloth use in ancient Japan",
+   "desc_ja": "昔の布の使い方の絵 |",
+   "photo_query": ""
+  },
+  {
+   "t": "h3",
+   "text": "鎌倉時代〜室町時代"
+  },
+  {
+   "t": "p",
+   "text": "この時代になると、麻（あさ）や絹（きぬ）の布が使われるようになり、庶民（しょみん）にも少しずつ広まりました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "入浴（にゅうよく）のあとに体をふくために使われたり、戦国武将（せんごくぶしょう）が頭に巻いて使ったりしました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Tenugui worn around the head",
+   "desc_ja": "頭に巻いた手ぬぐい |",
+   "photo_query": ""
+  },
+  {
+   "t": "h3",
+   "text": "🧺 手ぬぐいの機能と使い方"
+  },
+  {
+   "t": "p",
+   "text": "手ぬぐいは、ただの布ではありません。いろいろな機能があります。",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "1. 吸水性（きゅうすいせい）と速乾性（そっかんせい）"
+  },
+  {
+   "t": "p",
+   "text": "木綿でできている手ぬぐいは、水をよく吸い、すぐに乾きます。これは、タオルよりも早く乾くため、衛生的（えいせいてき）です。",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "2. 切りっぱなしの端（はし）"
+  },
+  {
+   "t": "p",
+   "text": "手ぬぐいの端は縫われていません。これは、乾きやすくするためです。また、必要なときに簡単に裂いて使うことができます。昔は、けがをしたときに包帯として使ったり、鼻緒（はなお）が切れたときに応急処置（おうきゅうしょち）として使ったりしました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "The cut, unhemmed edge of a tenugui",
+   "desc_ja": "手ぬぐいの切りっぱなしの端",
+   "photo_query": "tenugui"
+  },
+  {
+   "t": "h3",
+   "text": "3. 多用途（たようと）"
+  },
+  {
+   "t": "p",
+   "text": "手ぬぐいは、ハンカチ、タオル、マスク、包み布、ファッションアイテムなど、いろいろな使い方ができます。最近では、インテリアやラッピングにも使われています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Many ways to use a tenugui",
+   "desc_ja": "手ぬぐいのいろいろな使い方",
+   "photo_query": "tenugui wrapping"
+  },
+  {
+   "t": "h3",
+   "text": "🧵 手ぬぐいの背景と文化"
+  },
+  {
+   "t": "p",
+   "text": "手ぬぐいは、日本の文化や美意識（びいしき）を表すものでもあります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "模様には意味があり、縁起（えんぎ）のよい柄が多く使われています。",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "代表的な模様と意味"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "豆絞り（まめしぼり）：子孫繁栄（しそんはんえい）や魔除け（まよけ）"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Mameshibori polka-dot pattern",
+   "desc_ja": "豆絞りのもよう",
+   "photo_query": "mameshibori tenugui"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "矢絣（やがすり）：的を射る → 縁起がよい、結婚の象徴"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Yagasuri arrow-feather pattern",
+   "desc_ja": "矢絣のもよう",
+   "photo_query": "yagasuri pattern"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "麻の葉（あさのは）：成長が早い → 子どもの健やかな成長を願う"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Asanoha hemp-leaf pattern",
+   "desc_ja": "麻の葉のもよう",
+   "photo_query": "asanoha pattern"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "市松模様（いちまつもよう）：永遠に続く → 繁栄の象徴"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Ichimatsu checkered pattern",
+   "desc_ja": "市松模様",
+   "photo_query": "ichimatsu pattern"
+  },
+  {
+   "t": "p",
+   "text": "手ぬぐいは、季節や行事に合わせて使われることもあります。夏祭りでは鉢巻きとして使われ、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "正月にはお祝いの柄が人気です。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Tenugui as a hachimaki headband at a summer festival",
+   "desc_ja": "夏祭りの鉢巻き",
+   "photo_query": "hachimaki festival Japan"
+  },
+  {
+   "t": "h3",
+   "text": "👘 現在の手ぬぐい"
+  },
+  {
+   "t": "p",
+   "text": "現代では、手ぬぐいは生活必需品ではなくなりましたが、伝統工芸品（でんとうこうげいひん）やおしゃれな雑貨（ざっか）として人気があります。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Tenugui sold as stylish goods",
+   "desc_ja": "雑貨としての手ぬぐい",
+   "photo_query": "tenugui shop"
+  },
+  {
+   "t": "h3",
+   "text": "ファッションアイテムとして"
+  },
+  {
+   "t": "p",
+   "text": "手ぬぐいは、スカーフやヘアバンド、バッグのアクセントとして使われています。若者の間でも「和モダン」なスタイルとして注目されています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Tenugui as a fashion item",
+   "desc_ja": "ファッションアイテムの手ぬぐい |",
+   "photo_query": ""
+  },
+  {
+   "t": "h3",
+   "text": "インテリアとして"
+  },
+  {
+   "t": "p",
+   "text": "壁に飾ったり、テーブルクロスとして使ったり、季節の模様を楽しむアイテムとして使われています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Tenugui displayed as interior decor",
+   "desc_ja": "インテリアとして飾った手ぬぐい",
+   "photo_query": "tenugui wall decoration"
+  },
+  {
+   "t": "h3",
+   "text": "プレゼントやお土産として"
+  },
+  {
+   "t": "p",
+   "text": "手ぬぐいは、軽くてかさばらず、デザインも豊富なので、外国人へのお土産やちょっとしたプレゼントにぴったりです。",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "手ぬぐい専門店やブランド"
+  },
+  {
+   "t": "p",
+   "text": "最近では、手ぬぐい専門店が増えています。注染の技術を使った高品質な手ぬぐいや、アーティストとのコラボ商品なども人気です。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A tenugui specialty shop",
+   "desc_ja": "手ぬぐい専門店",
+   "photo_query": "tenugui shop Kyoto"
+  },
+  {
+   "t": "h3",
+   "text": "🌍 海外での人気"
+  },
+  {
+   "t": "p",
+   "text": "手ぬぐいは、海外でも注目されています。特にヨーロッパでは、サステナブル（持続可能）な暮らしに合ったアイテムとして評価されています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "UNIQLOヨーロッパでは、手ぬぐいを使ったリペアサービスも行われています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Clothes repaired with tenugui",
+   "desc_ja": "手ぬぐいでリペアした服 |",
+   "photo_query": ""
+  }
+ ]
+}

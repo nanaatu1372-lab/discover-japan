@@ -1,0 +1,373 @@
+{
+ "slug": "words-from-shinto-buddhism",
+ "notion_id": "242bd3115e1881bc8b16c286cf850c07",
+ "order": 31,
+ "emoji": "📕",
+ "level": "",
+ "title_en": "Japanese Words Born from Shinto and Buddhism",
+ "title_ja": "神道、仏教からできたことば",
+ "seo_en": "Japanese words from Shinto and Buddhism explained in easy Japanese: itadakimasu, okagesama, kotodama, gaman, aisatsu and their origins and meanings.",
+ "seo_ja": "いただきます・おかげさま・我慢・挨拶の語源とは？神道と仏教から生まれた日本語の言葉の意味と由来をやさしい日本語で解説。日本文化 語源",
+ "excerpt_en": "Why do Japanese people say \"itadakimasu\" and \"okagesama de\"? Many everyday words come from Shinto and Buddhism.",
+ "excerpt_ja": "「いただきます」「おかげさまで」「我慢」――毎日使う言葉の多くは、神道と仏教から生まれました。",
+ "photo_query": "Japanese shrine torii gate and Buddhist temple",
+ "photo_label_en": "A shrine gate and a Buddhist temple in Japan",
+ "photo_label_ja": "日本の神社の鳥居とお寺",
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "⛩ 神道から生まれた言葉"
+  },
+  {
+   "t": "h3",
+   "text": "1. おかげさまで"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "会話例：「おかげさまで元気です」「おかげさまで無事に終わりました」",
+    "意味・由来：神様や自然（しぜん）の見えない力（影＝かげ）の「おかげ」で、自分（じぶん）が元気（げんき）に生（い）きられるという感謝の言葉（ことば）。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: a child giving flowers to her mother to say thank you",
+   "desc_ja": "子どもがお母さんに花をわたして感謝する絵",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "2. いただきます"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "意味：食事（しょくじ）の前に言う感謝（かんしゃ）の言葉（ことば）。",
+    "神道との関係：食材（しょくざい）や自然の命（いのち）に神が宿（やど）るとされ、それらの命（いのち）を「いただく」ことで生きることへの感謝を表（あらわ）します。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: saying \"itadakimasu\" with hands together before a meal",
+   "desc_ja": "食事の前に手を合わせて「いただきます」と言う絵",
+   "photo_query": "Japanese meal set washoku table"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "3. ごちそうさま（ご馳走様）"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "意味：食後（しょくご）に言う感謝の言葉（ことば）。",
+    "由来：「馳走（ちそう）」＝走（はし）り回（まわ）って用意（ようい）されたごちそう。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "自然や人、神（かみ）に感謝の気持ち（きもち）を伝（つた）える神道（しんとう）の心（こころ）から。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: saying \"gochisousama\" after finishing a meal",
+   "desc_ja": "食後に「ごちそうさま」と言う絵",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "4. やっほー"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "意味：山や自然の中で叫（さけ）ぶ声（こえ）、または元気（げんき）なあいさつ。",
+    "神道との関係：山での「山彦（やまびこ）」＝神様（かみさま）が返事（へんじ）してくれていると信（しん）じられた現象（げんしょう）。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: shouting \"yahho\" from a mountain top",
+   "desc_ja": "山の上で「やっほー」と叫ぶ絵",
+   "photo_query": "Japanese mountain valley view hiking"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "5. 言霊（ことだま）"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "意味：言葉には魂（たましい）や力が宿るという考え。",
+    "神道との関係：良い言葉は良い結果を、悪い言葉は悪い結果を呼ぶとされ、日本人は言葉づかいにとても気をつけてきました。"
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "🛕 仏教から生まれた言葉"
+  },
+  {
+   "t": "h3",
+   "text": "1. 挨拶（あいさつ）"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "意味：人と会ったときに交わす言葉。",
+    "仏教の由来：「一挨一拶」＝禅宗の問答でおたがいの悟りの深さをはかる行為。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: people greeting each other",
+   "desc_ja": "人があいさつをする絵",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "2. 安心（あんしん）"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "意味：ほっとする、心が落ちつく。",
+    "仏教の由来：「あんじん」とも読み、仏を信じることで動じない深い心の安らぎを得る。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: a person feeling relieved",
+   "desc_ja": "ほっと安心する人の絵",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "3. 億劫（おっくう）"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "意味：めんどうで気が進まない。",
+    "仏教の由来：「劫」はとても長い時間。そこから「何かをするのが気が重い」意味に。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: a person who feels it is too much trouble to do something",
+   "desc_ja": "めんどうで気が進まない人の絵",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "4. 無事（ぶじ）"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "意味：問題なく、安全である。",
+    "仏教の由来：心に波がなく、平穏でこだわりのない理想的な状態。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: arriving safely",
+   "desc_ja": "無事に着いた様子の絵",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "5. うんたらかんたら"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "意味：はっきりしない、意味が分からない言葉を表す。",
+    "仏教の由来：真言（密教の祈りの言葉）の響きから。「ウンタラ・カンマン」など。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: unclear, mumbled words",
+   "desc_ja": "はっきりしない言葉を表す絵",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "6. 我慢（がまん）"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "意味：苦しいことをこらえる。",
+    "仏教の由来：「我」にとらわれる心。「うぬぼれ」から「強くこらえる」意味に変化。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: a person enduring something hard",
+   "desc_ja": "つらいことを我慢する人の絵",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "7. 不思議（ふしぎ）"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "意味：理解できない、おどろくようなこと。",
+    "仏教の由来：「不可思議」＝思うことも話すこともできない、仏の力のすごさを表す。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: a person wondering at something mysterious",
+   "desc_ja": "ふしぎに思う人の絵",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "8. 退屈（たいくつ）"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "意味：ひまでつまらない。",
+    "仏教の由来：修行がつらくて気力をなくすことから。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: a bored person",
+   "desc_ja": "退屈している人の絵",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "9. 諦める（あきらめる）"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "意味：望みをすてる。",
+    "仏教の由来：「諦（あきら）」＝真実を明らかに知ること（諦観）。もともとは前向きな意味。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: a person giving up",
+   "desc_ja": "あきらめる人の絵",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "10. 迷惑（めいわく）"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "意味：人に不快を与える。",
+    "仏教の由来：「迷い惑う」＝仏の教えを見失って混乱する心の状態。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: a person causing trouble for others",
+   "desc_ja": "人に迷惑をかける様子の絵",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "11. 覚悟（かくご）"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "意味：心の準備をする、決意する。",
+    "仏教の由来：悟りを開くための心の準備。「真理を知る覚え＝悟る心」。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Illustration: a person making a firm decision",
+   "desc_ja": "覚悟を決める人の絵",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "✅ まとめ"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "日本語には、神道の「自然や命への感謝」や「言霊」、仏教の「心の修行」や「真理を知る」という考えがたくさん含まれています。",
+    "これらの言葉は今でも日常の中で使われており、日本人の文化や考え方の土台になっています。"
+   ]
+  }
+ ]
+}

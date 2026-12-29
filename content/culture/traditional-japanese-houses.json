@@ -1,0 +1,255 @@
+{
+ "slug": "traditional-japanese-houses",
+ "notion_id": "242bd3115e1881508affcf7d439de8cd",
+ "order": 6,
+ "emoji": "🏡",
+ "level": "N3",
+ "title_en": "Traditional Japanese Houses",
+ "title_ja": "日本の伝統的な家",
+ "seo_en": "Traditional Japanese houses explained in easy Japanese with English: tatami, shoji, fusuma, engawa, tokonoma and living with the four seasons (N3).",
+ "seo_ja": "日本の伝統的な家（和室・日本家屋）とは？畳・障子・ふすま・縁側・床の間と四季のくらしを、やさしい日本語と英語で。N3文法つき。",
+ "excerpt_en": "The best thing about Japanese houses is that you can live together with the four seasons.",
+ "excerpt_ja": "日本の家のいちばんよいところは、四季といっしょにくらせることです。",
+ "photo_query": "Japanese washitsu tatami room shoji",
+ "photo_label_en": "A tatami room with shoji sliding doors",
+ "photo_label_ja": "障子のある畳の部屋（和室）",
+ "blocks": [
+  {
+   "t": "line",
+   "ja": "日本の家のいちばんよいところは、四季といっしょにくらせることです。",
+   "romaji": "",
+   "en": "The best thing about Japanese houses is that you can live together with the four seasons."
+  },
+  {
+   "t": "line",
+   "ja": "日本の夏はあつくて、冬はさむいです。",
+   "romaji": "",
+   "en": "Japan's summer is hot, and winter is cold."
+  },
+  {
+   "t": "line",
+   "ja": "だから、日本の家には木や畳（たたみ）、しっくいのかべなど、しぜんのものが使われています。",
+   "romaji": "",
+   "en": "So, Japanese houses use natural materials like wood, tatami, and plaster walls."
+  },
+  {
+   "t": "line",
+   "ja": "これらは、へやのしっけをちょうどよくしてくれます。",
+   "romaji": "",
+   "en": "These help keep the room's humidity just right."
+  },
+  {
+   "t": "line",
+   "ja": "しょうじやふすまは、ひかりやおとをやわらかくして、へやをしずかであかるくします。",
+   "romaji": "",
+   "en": "Shoji and fusuma soften light and sound, making the room quiet and bright."
+  },
+  {
+   "t": "line",
+   "ja": "ひきどを使うと、へやをひろくしたりせまくしたりできて、とてもべんりです。",
+   "romaji": "",
+   "en": "Sliding doors can make a room larger or smaller, so they are very convenient."
+  },
+  {
+   "t": "image",
+   "desc_en": "A tatami room with shoji sliding doors",
+   "desc_ja": "障子のある畳の部屋",
+   "photo_query": "Japanese washitsu tatami room shoji"
+  },
+  {
+   "t": "line",
+   "ja": "縁側（えんがわ）や雨戸（あまど）など、しぜんを近くにかんじられる工夫もあります。",
+   "romaji": "",
+   "en": "There are also features like engawa (veranda) and amado (storm shutters) that help you feel close to nature."
+  },
+  {
+   "t": "line",
+   "ja": "屋根（やね）の瓦（かわら）は、雨や日（ひ）ざしをふせぎます。",
+   "romaji": "",
+   "en": "The roof tiles (kawara) protect the house from rain and sunlight."
+  },
+  {
+   "t": "image",
+   "desc_en": "Kawara roof tiles",
+   "desc_ja": "屋根の瓦",
+   "photo_query": "Japanese kawara roof tiles"
+  },
+  {
+   "t": "line",
+   "ja": "そして、見た目（みため）にも重（おも）みがあって、きれいです。",
+   "romaji": "",
+   "en": "They also look beautiful and give the house a strong appearance."
+  },
+  {
+   "t": "line",
+   "ja": "このように、日本の家はしぜんといっしょに、こころがやすらぐ生活ができます。",
+   "romaji": "",
+   "en": "In this way, Japanese houses let you live peacefully with nature."
+  },
+  {
+   "t": "image",
+   "desc_en": "An engawa veranda facing a garden",
+   "desc_ja": "庭に面した縁側",
+   "photo_query": "engawa veranda Japanese house garden"
+  },
+  {
+   "t": "image",
+   "desc_en": "A traditional Japanese house",
+   "desc_ja": "日本の伝統的な家",
+   "photo_query": "minka traditional Japanese house"
+  },
+  {
+   "t": "line",
+   "ja": "日本の家には、「床の間（とこのま）」があることが多いです。",
+   "romaji": "",
+   "en": "Many Japanese houses have a \"tokonoma\" (alcove)."
+  },
+  {
+   "t": "line",
+   "ja": "「床（とこ）」は、すわる場所やねる場所という意味があります。",
+   "romaji": "",
+   "en": "\"Toko\" means a place to sit or sleep."
+  },
+  {
+   "t": "line",
+   "ja": "床の間のはじまりは、なら時代（710年～794年ごろ）です。",
+   "romaji": "",
+   "en": "The tokonoma started in the Nara period (around 710–794)."
+  },
+  {
+   "t": "line",
+   "ja": "そのとき、身分（みぶん）の高い人たちが、すごす場所でした。",
+   "romaji": "",
+   "en": "At that time, it was a place for high-ranking people to spend time."
+  },
+  {
+   "t": "image",
+   "desc_en": "A tokonoma alcove",
+   "desc_ja": "床の間",
+   "photo_query": "tokonoma alcove"
+  },
+  {
+   "t": "line",
+   "ja": "今の床の間は、たたみのへやにあります。たたみよりも、少し高い場所です。",
+   "romaji": "",
+   "en": "Today, the tokonoma is in a tatami room, raised a little above the floor."
+  },
+  {
+   "t": "line",
+   "ja": "来客（らいきゃく）をもてなすために使われます。",
+   "romaji": "",
+   "en": "It is used to welcome and show respect to guests."
+  },
+  {
+   "t": "line",
+   "ja": "床の間には、かけじくや、季節（きせつ）の花などがかざられます。",
+   "romaji": "",
+   "en": "In the tokonoma, a hanging scroll or seasonal flowers are displayed."
+  },
+  {
+   "t": "image",
+   "desc_en": "A hanging scroll in a tokonoma",
+   "desc_ja": "床の間のかけじく",
+   "photo_query": "kakejiku hanging scroll tokonoma"
+  },
+  {
+   "t": "image",
+   "desc_en": "Seasonal flowers displayed in a tokonoma",
+   "desc_ja": "床の間にかざった季節の花",
+   "photo_query": "ikebana tokonoma flowers"
+  },
+  {
+   "t": "h2",
+   "text": "文型説明"
+  },
+  {
+   "t": "h3",
+   "text": "① ～ことができます（Can do ～）"
+  },
+  {
+   "t": "p",
+   "text": "意味： 能力や可能をあらわします。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "例文：",
+   "style": "bold"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "日本の家では、四季といっしょにくらすことができます。 → You can live together with the four seasons in a Japanese house."
+   ]
+  },
+  {
+   "t": "link",
+   "url": "https://www.coelang.tufs.ac.jp/mt/ja/gmod/contents/card/074.html",
+   "text": "可能形の練習問題"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "② ～たり～たりします（Do things like ～ and ～）"
+  },
+  {
+   "t": "p",
+   "text": "意味： いくつかの行動や状態を例としてあげます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "例文：",
+   "style": "bold"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "ひきどを使うと、へやをひろくしたり、せまくしたりします。 → Using sliding doors, you can do things like make the room bigger or smaller."
+   ]
+  },
+  {
+   "t": "link",
+   "url": "https://www.coelang.tufs.ac.jp/mt/ja/gmod/contents/explanation/050.html",
+   "text": "～たり～たり練習問題"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "③ ～ように（So that / In order to）"
+  },
+  {
+   "t": "p",
+   "text": "意味： 目的や希望のために何かをすることをあらわします。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "例文：",
+   "style": "bold"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "来客をもてなすように、床の間に花をかざります。 → Flowers are displayed in the tokonoma so that guests can be welcomed."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "✏●How Do Nature and the Four Seasons Influence Japanese Homes?",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "Compare with Your Country and Describe the Differences in About 300 Characters",
+   "style": "bold"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "slug": "kangaroo-name-story",
+ "notion_id": "24abd3115e188002a1b5e22440c3501e",
+ "order": 26,
+ "emoji": "🦘",
+ "level": "",
+ "title_en": "Kangaroo",
+ "title_ja": "カンガルー（名前のおもしろい話）",
+ "seo_en": "The funny story behind the word kangaroo and Captain Cook, told in easy Japanese with English translation – a short reading for beginners.",
+ "seo_ja": "カンガルー 名前 由来 キャプテン・クック おもしろい話 やさしい日本語 英語訳つき 初級 読み物",
+ "excerpt_en": "Do you know where the name \"kangaroo\" comes from? There is an interesting story about it.",
+ "excerpt_ja": "この動物の名前を知っていますか。「カンガルー」です。この名前について、おもしろい話があります。",
+ "photo_query": "kangaroo Australia grassland",
+ "photo_label_en": "A kangaroo in Australia",
+ "photo_label_ja": "オーストラリアのカンガルー",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "（おもしろいはなし）",
+   "style": "plain"
+  },
+  {
+   "t": "line",
+   "ja": "この動物の名前を知っていますか。「カンガルー」です。",
+   "romaji": "",
+   "en": "Do you know the name of this animal? It’s “kangaroo.”"
+  },
+  {
+   "t": "image",
+   "desc_en": "A kangaroo",
+   "desc_ja": "カンガルー",
+   "photo_query": "kangaroo Australia"
+  },
+  {
+   "t": "line",
+   "ja": "この名前について、おもしろい話があります。",
+   "romaji": "",
+   "en": "There is an interesting story about this name."
+  },
+  {
+   "t": "line",
+   "ja": "1770年に、イギリスのキャプテン・クックは、はじめてオーストラリアへ行きました。",
+   "romaji": "",
+   "en": "In 1770, the British Captain Cook went to Australia for the first time."
+  },
+  {
+   "t": "image",
+   "desc_en": "Captain Cook's voyage to Australia",
+   "desc_ja": "キャプテン・クックのオーストラリアへの航海",
+   "photo_query": "HMS Endeavour replica ship"
+  },
+  {
+   "t": "image",
+   "desc_en": "Map of Australia",
+   "desc_ja": "オーストラリアの地図",
+   "photo_query": ""
+  },
+  {
+   "t": "line",
+   "ja": "そして、この動物を見ました。",
+   "romaji": "",
+   "en": "There, he saw this animal."
+  },
+  {
+   "t": "image",
+   "desc_en": "A kangaroo seen in Australia",
+   "desc_ja": "オーストラリアで見たカンガルー",
+   "photo_query": "kangaroo grassland"
+  },
+  {
+   "t": "line",
+   "ja": "クックは、オーストラリアの人に動物の名前を聞きました。",
+   "romaji": "",
+   "en": "Cook asked an Australian person the name of the animal."
+  },
+  {
+   "t": "line",
+   "ja": "しかし、オーストラリアの人は、クックの言葉がわかりませんでした。",
+   "romaji": "",
+   "en": "However, the Australian person did not understand Cook’s language."
+  },
+  {
+   "t": "line",
+   "ja": "そして、自分の言葉で「わかりません」と答えました。",
+   "romaji": "",
+   "en": "So he answered in his own language, meaning “I don’t know.”"
+  },
+  {
+   "t": "image",
+   "desc_en": "Cook and an Australian person who could not understand each other",
+   "desc_ja": "言葉が通じないクックとオーストラリアの人",
+   "photo_query": ""
+  },
+  {
+   "t": "line",
+   "ja": "クックは、それが名前だと思い、「カンガルー」と呼びました。",
+   "romaji": "",
+   "en": "Cook thought that was the name of the animal, and called it “kangaroo.”"
+  },
+  {
+   "t": "image",
+   "desc_en": "A kangaroo with a joey",
+   "desc_ja": "子どもをつれたカンガルー",
+   "photo_query": "kangaroo with joey pouch"
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "slug": "transportation-in-japan",
+ "notion_id": "242bd3115e1881878b2ac58f087a1b8b",
+ "order": 29,
+ "emoji": "🚅",
+ "level": "",
+ "title_en": "Transportation in Japan",
+ "title_ja": "日本の交通",
+ "seo_en": "Transportation in Japan: punctual trains, train and bus manners, IC cards like Suica, Seishun 18 ticket and Japan Rail Pass, in Japanese and English.",
+ "seo_ja": "日本の交通 電車 バス マナー 乗り方 Suica ICOCA 青春18きっぷ ジャパンレールパス 新幹線 日本語 英語つき",
+ "excerpt_en": "Japan's trains and buses are world-famous for their punctuality – even one minute late can mean a delay certificate.",
+ "excerpt_ja": "日本の電車とバスは、世界でも有名なほど時間に正確です。",
+ "photo_query": "Shinkansen train Tokyo station platform",
+ "photo_label_en": "A Shinkansen at a station platform",
+ "photo_label_ja": "駅のホームの新幹線",
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "時間に正確な日本の交通 / Punctual Japanese Transportation"
+  },
+  {
+   "t": "line",
+   "ja": "日本の電車とバスは、世界でも有名なほど時間に正確（せいかく）です。",
+   "romaji": "",
+   "en": "Japan’s trains and buses are world-famous for their punctuality."
+  },
+  {
+   "t": "image",
+   "desc_en": "A Japanese train",
+   "desc_ja": "日本の電車",
+   "photo_query": "Japanese commuter train"
+  },
+  {
+   "t": "line",
+   "ja": "電車は1分でも遅れると「遅延証明書（ちえんしょめいしょ）」が出されることもあります。",
+   "romaji": "",
+   "en": "If a train is even one minute late, a “delay certificate” may be issued."
+  },
+  {
+   "t": "line",
+   "ja": "時刻表どおりに動くことで、人々の生活や社会がスムーズに進んでいます。",
+   "romaji": "",
+   "en": "Running according to the timetable helps people’s daily lives and society function smoothly."
+  },
+  {
+   "t": "image",
+   "desc_en": "A train at a station in Japan",
+   "desc_ja": "駅の電車",
+   "photo_query": "Japanese train station platform"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "鉄道の歴史と発展を支えた人 /The History of Railways and the People Who Supported Their Growth"
+  },
+  {
+   "t": "line",
+   "ja": "日本で最初の鉄道は1872年（明治5年）にできました。",
+   "romaji": "",
+   "en": "Japan’s first railway opened in 1872 (the 5th year of the Meiji era)."
+  },
+  {
+   "t": "line",
+   "ja": "新橋（東京）から横浜まで、約29kmです。",
+   "romaji": "",
+   "en": "It ran about 29 kilometers from Shimbashi (Tokyo) to Yokohama."
+  },
+  {
+   "t": "line",
+   "ja": "そして、日本の交通の発展に大きく関わった政治家がいます。",
+   "romaji": "",
+   "en": "There was a politician who greatly contributed to the development of Japan’s transportation system."
+  },
+  {
+   "t": "image",
+   "desc_en": "Portrait of Kakuei Tanaka",
+   "desc_ja": "田中角栄の写真",
+   "photo_query": ""
+  },
+  {
+   "t": "line",
+   "ja": "田中角栄（たなか かくえい）",
+   "romaji": "",
+   "en": "Kakuei Tanaka"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "昭和の政治家で「列島改造論」を発表\nA Showa-era politician who announced the “Remodeling the Japanese Archipelago” plan.",
+    "地方と都市に、新幹線・高速道路などをつくりました。\nDeveloped Shinkansen lines and expressways to connect rural and urban areas."
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Shinkansen bullet train",
+   "desc_ja": "新幹線",
+   "photo_query": "Shinkansen E2 Tohoku"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "上越新幹線、東北新幹線の建設\nBuilt the Joetsu Shinkansen and Tohoku Shinkansen.",
+    "地方の発展と交通の平等化を目指しました\nAimed for regional development and equal access to transportation."
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "電車・バスの種類とマナー / Types of Trains and Buses, and Manners"
+  },
+  {
+   "t": "h3",
+   "text": "🚃 電車 / Trains"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "改札で切符やICカード（Suica・ICOCAなど）を使えます。\nYou can use tickets or IC cards (such as Suica or ICOCA) at the ticket gates."
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "IC card at a ticket gate",
+   "desc_ja": "改札のICカード",
+   "photo_query": "Suica ticket gate"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "ホームでは列に並び、先に降りる人を待つ\nOn the platform, line up and wait for people to get off first."
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "People lining up on a train platform",
+   "desc_ja": "ホームで列に並ぶ人々",
+   "photo_query": "queue line train platform Japan"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "車内では静かにし、通話はしてはいけません\nInside the train, stay quiet and do not talk on the phone."
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "🚌 バス / Buses"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "地域によって「前から乗る」「後ろから乗る」タイプがあります\nDepending on the region, you may board from the front or from the back.",
+    "降りたいときは「降車（こうしゃ）ボタン」を押します\nPress the “stop” button when you want to get off.",
+    "整理券やICカードで料金を払います\nPay the fare with a ticket or IC card."
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "4　観光列車と高速バス / Sightseeing Trains and Highway Buses"
+  },
+  {
+   "t": "h3",
+   "text": "🚞 観光列車 / Sightseeing Trains"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "トロッコ列車（嵯峨野、黒部峡谷）\nTrolley trains (Sagano, Kurobe Gorge)"
+   ]
+  },
+  {
+   "t": "link",
+   "url": "https://www.sagano-kanko.co.jp/",
+   "text": "嵯峨野トロッコ列車 / Sagano Romantic Train"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "SLやまぐち号（蒸気機関車）\nSL Yamaguchi (steam locomotive)"
+   ]
+  },
+  {
+   "t": "link",
+   "url": "https://www.c571.jp/",
+   "text": "SLやまぐち号 / SL Yamaguchi"
+  },
+  {
+   "t": "h3",
+   "text": "🚌 高速バス / Highway Buses"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "東京〜大阪などの長距離移動に人気\nPopular for long-distance travel such as Tokyo–Osaka."
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "A highway bus",
+   "desc_ja": "高速バス",
+   "photo_query": "highway bus Japan"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "夜行バスでホテル代も節約できます。\nOvernight buses can save hotel costs.",
+    "Wi-Fi・トイレ・女性専用席など快適な設備もあります。\nComfortable facilities such as Wi-Fi, toilets, and women-only seats."
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "5　地域による運営の違い / Differences in Operation by Region"
+  },
+  {
+   "t": "line",
+   "ja": "日本の鉄道は、地域によって会社が異なります。",
+   "romaji": "",
+   "en": "Japan’s railways are operated by different companies depending on the region."
+  },
+  {
+   "t": "table",
+   "rows": [
+    [
+     "地域",
+     "JR会社",
+     "主な都市",
+     "ICカード名"
+    ],
+    [
+     "東日本",
+     "JR東日本",
+     "東京、仙台",
+     "Suica"
+    ],
+    [
+     "西日本",
+     "JR西日本",
+     "大阪、広島",
+     "ICOCA"
+    ]
+   ]
+  },
+  {
+   "t": "line",
+   "ja": "さらに、京急・阪急などの私鉄、地方のバス会社もたくさんあります。",
+   "romaji": "",
+   "en": "In addition, there are many private railways such as Keikyu and Hankyu, and local bus companies."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "6　お得なきっぷで日本を旅する / Traveling Japan with Discount Tickets"
+  },
+  {
+   "t": "h3",
+   "text": "🚉 青春18きっぷ / Seishun 18 Ticket"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "JRの普通列車・快速列車が1日中乗り放題\nUnlimited rides on JR local and rapid trains for one day.",
+    "5日分セット（12,050円）で、1人で5回使っても、5人で1日ずつ使ってもOK\nSold as a 5-day set (12,050 yen); one person can use it for 5 days, or 5 people can use it for one day each.",
+    "春・夏・冬の長期休みシーズン限定\nAvailable only during the long holiday seasons in spring, summer, and winter."
+   ]
+  },
+  {
+   "t": "line",
+   "ja": "→ 安くゆっくり旅したい学生や家族旅行に人気",
+   "romaji": "",
+   "en": "→ Popular among students and families who want to travel slowly and cheaply."
+  },
+  {
+   "t": "image",
+   "desc_en": "Local train for the Seishun 18 ticket",
+   "desc_ja": "青春18きっぷで乗る普通列車",
+   "photo_query": "JR local train countryside"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "🌍 外国人旅行者向けパス（例：ジャパンレールパス） / Passes for Foreign Tourists (e.g., Japan Rail Pass)"
+  },
+  {
+   "t": "link",
+   "url": "https://japanrailpass.net/about_jrp/",
+   "text": "Japan Rail Pass"
+  },
+  {
+   "t": "image",
+   "desc_en": "Shinkansen for Japan Rail Pass travel",
+   "desc_ja": "ジャパンレールパスで乗る新幹線",
+   "photo_query": "Shinkansen N700"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "日本を観光する短期滞在者向けです。\nFor short-term visitors traveling in Japan.",
+    "JR全線の新幹線・特急が数日間乗り放題（7日・14日・21日）\nUnlimited rides for a set period (7, 14, or 21 days) on all JR lines including Shinkansen and limited express trains.",
+    "購入には日本国外でのパスポート＋観光ビザが必要です。\nPurchase requires a passport issued outside Japan and a tourist visa."
+   ]
+  },
+  {
+   "t": "line",
+   "ja": "→ 通常は高い新幹線の運賃が大幅に割引されます。",
+   "romaji": "",
+   "en": "→ Usually expensive Shinkansen fares are greatly discounted."
+  }
+ ]
+}

@@ -1,0 +1,412 @@
+{
+ "slug": "japanese-money",
+ "notion_id": "242bd3115e18818ab317e2422faabb2e",
+ "order": 7,
+ "emoji": "🪙",
+ "level": "N3",
+ "title_en": "About Japanese Money",
+ "title_ja": "日本のお金について",
+ "seo_en": "Japanese money (yen) explained in easy Japanese with English: coins, bills, who is on them, cash culture, otoshidama envelopes and N3 grammar.",
+ "seo_ja": "日本のお金（円）とは？硬貨・お札の種類、お札の人物、現金文化、お年玉やご祝儀袋のマナーをやさしい日本語と英語で。N3文法と練習問題つき。",
+ "excerpt_en": "Why do the 5- and 50-yen coins have holes? Japanese money is designed so that anyone can tell it apart.",
+ "excerpt_ja": "日本のお金は、目がよく見えない人でも分かりやすいように作られています。",
+ "photo_query": "Japanese yen coins and banknotes",
+ "photo_label_en": "Japanese yen coins and bills",
+ "photo_label_ja": "日本の硬貨とお札",
+ "blocks": [
+  {
+   "t": "line",
+   "ja": "日本のお金は「円」です。",
+   "romaji": "",
+   "en": "Japan's currency is the yen."
+  },
+  {
+   "t": "line",
+   "ja": "日本では、コインと紙のお金があります。",
+   "romaji": "",
+   "en": "In Japan, there are both coins and paper bills."
+  },
+  {
+   "t": "line",
+   "ja": "コインは1円、5円、10円、50円、100円、500円があります。",
+   "romaji": "",
+   "en": "The coins are: 1 yen, 5 yen, 10 yen, 50 yen, 100 yen, and 500 yen."
+  },
+  {
+   "t": "line",
+   "ja": "紙のお金は、1,000円、2,000円、5,000円、10,000円です。",
+   "romaji": "",
+   "en": "The paper bills are: 1,000 yen, 2,000 yen, 5,000 yen, and 10,000 yen."
+  },
+  {
+   "t": "line",
+   "ja": "2,000円札は、あまり使われていません。",
+   "romaji": "",
+   "en": "The 2,000 yen bill is not commonly used."
+  },
+  {
+   "t": "image",
+   "desc_en": "The 2,000-yen bill",
+   "desc_ja": "2,000円札",
+   "photo_query": "2000 yen banknote Japan"
+  },
+  {
+   "t": "line",
+   "ja": "1円はアルミでできていて、とても軽いです。",
+   "romaji": "",
+   "en": "The 1-yen coin is made of aluminum and is very light."
+  },
+  {
+   "t": "line",
+   "ja": "5円と50円には、まんなかに穴があります。",
+   "romaji": "",
+   "en": "The 5-yen and 50-yen coins have a hole in the center."
+  },
+  {
+   "t": "line",
+   "ja": "10円は茶色で、まわりがなめらかです。",
+   "romaji": "",
+   "en": "The 10-yen coin is brown and has a smooth edge."
+  },
+  {
+   "t": "line",
+   "ja": "100円と500円は銀色で、まわりにギザギザがあります。",
+   "romaji": "",
+   "en": "The 100-yen and 500-yen coins are silver-colored and have ridged edges."
+  },
+  {
+   "t": "image",
+   "desc_en": "Japanese yen coins",
+   "desc_ja": "日本の硬貨",
+   "photo_query": "Japanese yen coins"
+  },
+  {
+   "t": "line",
+   "ja": "日本のお金は、目がよく見えない人でも分かりやすいように作られています。",
+   "romaji": "",
+   "en": "Japanese money is designed to be easy to recognize even for people with poor eyesight."
+  },
+  {
+   "t": "line",
+   "ja": "たとえば、紙幣は大きい金額ほどサイズが大きくなります。",
+   "romaji": "",
+   "en": "For example, the higher the value of a bill, the larger its size."
+  },
+  {
+   "t": "line",
+   "ja": "また、さわると分かるマーク（点字のようなもの）もついています。",
+   "romaji": "",
+   "en": "There are also tactile marks (like braille) that can be felt by touch."
+  },
+  {
+   "t": "line",
+   "ja": "日本のお金には、いろいろな有名な人や文化がえがかれています。",
+   "romaji": "",
+   "en": "Japanese money features various famous people and cultural elements."
+  },
+  {
+   "t": "line",
+   "ja": "1,000円札には、びょうきの研究をした「野口英世（のぐちひでよ）」",
+   "romaji": "",
+   "en": "The 1,000-yen bill features Hideyo Noguchi, who studied infectious diseases."
+  },
+  {
+   "t": "line",
+   "ja": "5,000円札には女性作家の「樋口一葉（ひぐちいちよう）」",
+   "romaji": "",
+   "en": "The 5,000-yen bill features Ichiyo Higuchi, a female writer."
+  },
+  {
+   "t": "line",
+   "ja": "10,000円札には「福沢諭吉（ふくざわゆきち）」がいます。",
+   "romaji": "",
+   "en": "The 10,000-yen bill features Yukichi Fukuzawa, a prominent scholar and educator."
+  },
+  {
+   "t": "image",
+   "desc_en": "Japanese banknotes",
+   "desc_ja": "日本のお札",
+   "photo_query": "Japanese yen banknotes"
+  },
+  {
+   "t": "line",
+   "ja": "日本では、いまも現金（げんきん）を使う人が多いです。",
+   "romaji": "",
+   "en": "In Japan, many people still use cash."
+  },
+  {
+   "t": "line",
+   "ja": "クレジットカードやスマホも使えますが、",
+   "romaji": "",
+   "en": "Credit cards and smartphones are also accepted,"
+  },
+  {
+   "t": "line",
+   "ja": "「お金をてでわたす」ことを大切にしている人もいます。",
+   "romaji": "",
+   "en": "but some people value handing over money directly."
+  },
+  {
+   "t": "image",
+   "desc_en": "Paying with cash at a shop",
+   "desc_ja": "お店で現金で払う",
+   "photo_query": "cash payment tray Japanese shop"
+  },
+  {
+   "t": "line",
+   "ja": "お金を人にあげるとき、日本人はふくろに入れて、",
+   "romaji": "",
+   "en": "When giving money to someone, Japanese people put it in a special envelope"
+  },
+  {
+   "t": "line",
+   "ja": "ていねいにわたします。",
+   "romaji": "",
+   "en": "and hand it over politely."
+  },
+  {
+   "t": "line",
+   "ja": "たとえば、けっこんしきやおそうしき、正月（しょうがつ）の「お年玉（おとしだま）」などです。",
+   "romaji": "",
+   "en": "For example, at weddings, funerals, and during New Year’s when giving “otoshidama” (money gifts for children)."
+  },
+  {
+   "t": "image",
+   "desc_en": "A shugi-bukuro gift envelope for weddings",
+   "desc_ja": "結婚式のご祝儀袋",
+   "photo_query": "shugibukuro envelope mizuhiki"
+  },
+  {
+   "t": "image",
+   "desc_en": "Otoshidama New Year money envelopes",
+   "desc_ja": "お年玉ぶくろ",
+   "photo_query": "otoshidama pochibukuro envelope"
+  },
+  {
+   "t": "h2",
+   "text": "📘文型１：〜ように"
+  },
+  {
+   "t": "p",
+   "text": "（〜するために／〜できるように）",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "✅ 意味：目的や目標を表す。"
+  },
+  {
+   "t": "p",
+   "text": "「〜するために」「〜ができるように」と訳せる。",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "📚 例文："
+  },
+  {
+   "t": "line",
+   "ja": "1️⃣ 日本のお金は、目がよく見えない人でも分かるように作られています。",
+   "romaji": "",
+   "en": "Japanese money is designed so that even people with poor eyesight can understand it."
+  },
+  {
+   "t": "line",
+   "ja": "2️⃣ 毎日日本語を聞くようにしています。",
+   "romaji": "",
+   "en": "I try to listen to Japanese every day (so I can improve)."
+  },
+  {
+   "t": "line",
+   "ja": "3️⃣ 先生の言うことが分かるように、メモをとりました。",
+   "romaji": "",
+   "en": "I took notes so I could understand what the teacher said."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "📘文型２：〜とき"
+  },
+  {
+   "t": "p",
+   "text": "（〜する場合／時間）",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "✅ 意味：ある行動や状態が起こる「時間」や「場面」を表す。"
+  },
+  {
+   "t": "h3",
+   "text": "📚 例文："
+  },
+  {
+   "t": "line",
+   "ja": "1️⃣ お金を人にあげるとき、日本人はふくろに入れてわたします。",
+   "romaji": "",
+   "en": "When giving money to someone, Japanese people put it in an envelope."
+  },
+  {
+   "t": "line",
+   "ja": "2️⃣ ご飯を食べるとき、「いただきます」と言います。",
+   "romaji": "",
+   "en": "We say \"Itadakimasu\" when we eat."
+  },
+  {
+   "t": "line",
+   "ja": "3️⃣ 旅行に行くとき、パスポートを持って行きます。",
+   "romaji": "",
+   "en": "When going on a trip, I bring my passport."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "📘文型３：〜ても"
+  },
+  {
+   "t": "p",
+   "text": "（たとえ〜しても）",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "✅ 意味：「〜の場合でも…」という逆の条件・困難を乗り越えるニュアンス。"
+  },
+  {
+   "t": "h3",
+   "text": "📚 例文："
+  },
+  {
+   "t": "line",
+   "ja": "1️⃣ 目がよく見えなくても、お札の大きさで金額が分かります。",
+   "romaji": "",
+   "en": "Even if you have poor eyesight, you can tell the amount by the bill size."
+  },
+  {
+   "t": "line",
+   "ja": "2️⃣ 雨が降っても、学校に行きます。",
+   "romaji": "",
+   "en": "Even if it rains, I go to school."
+  },
+  {
+   "t": "line",
+   "ja": "3️⃣ 高くても、このカバンを買います。",
+   "romaji": "",
+   "en": "Even if it’s expensive, I’ll buy this bag."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "📘文型４：〜など（例の提示）"
+  },
+  {
+   "t": "h3",
+   "text": "✅ 意味：「たとえば〜のような」「〜や〜といったもの」"
+  },
+  {
+   "t": "h3",
+   "text": "📚 例文："
+  },
+  {
+   "t": "line",
+   "ja": "1️⃣ 結婚式やお正月などで、お金をふくろに入れてわたします。",
+   "romaji": "",
+   "en": "At events such as weddings and New Year's, money is given in an envelope."
+  },
+  {
+   "t": "line",
+   "ja": "2️⃣ 日本では寿司や天ぷらなどが人気です。",
+   "romaji": "",
+   "en": "In Japan, things like sushi and tempura are popular."
+  },
+  {
+   "t": "line",
+   "ja": "3️⃣ 毎朝、コーヒーやパンなどを食べます。",
+   "romaji": "",
+   "en": "I eat things like coffee and bread every morning."
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "📝 練習問題"
+  },
+  {
+   "t": "p",
+   "text": "（文型確認）",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "問題1（〜ように）"
+  },
+  {
+   "t": "p",
+   "text": "（　　　　）ために、毎日漢字を10個おぼえています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "A. 行く　B. 見える　C. 読める　D. 話せるように",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "問題2（〜とき）"
+  },
+  {
+   "t": "p",
+   "text": "お金を人にあげる（　　　）、ふくろに入れてわたします。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "A. のに　B. とき　C. から　D. まえに",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "問題3（〜ても）"
+  },
+  {
+   "t": "p",
+   "text": "この本は、漢字が多く（　　　）、やさしいです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "A. なくても　B. よくても　C. あっても　D. 見ても",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "問題4（〜など）"
+  },
+  {
+   "t": "p",
+   "text": "日本には、お年玉や結婚式（　　　）、お金をていねいにわたす文化があります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "A. など　B. しかし　C. のように　D. それから",
+   "style": "plain"
+  }
+ ]
+}

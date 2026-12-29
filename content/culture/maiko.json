@@ -1,0 +1,318 @@
+{
+ "slug": "maiko",
+ "notion_id": "242bd3115e1881d39148ff23ce4f90a9",
+ "order": 50,
+ "emoji": "👘",
+ "level": "",
+ "title_en": "Maiko",
+ "title_ja": "舞子",
+ "seo_en": "What is a maiko? Kyoto's apprentice geisha explained in easy Japanese: history, a day in their life, kimono, obi, kanzashi, makeup and omotenashi in Gion.",
+ "seo_ja": "舞子（舞妓）とは 京都 祇園 芸妓 をやさしい日本語で。歴史、1日の生活、着物・だらりの帯・かんざし・おこぼ、給料、おもてなしの心、岩崎峰子。日本文化 maiko geisha",
+ "excerpt_en": "Born in Kyoto over 400 years ago, maiko entertain guests with song and dance. Their kimono can cost over one million yen.",
+ "excerpt_ja": "舞子（まいこ）は、京都で生まれた伝統的な女性の芸です。衣装は1着で100万円以上することもあります。",
+ "photo_query": "Gion Hanamikoji street Kyoto",
+ "photo_label_en": "Hanamikoji Street in Gion, Kyoto's maiko district",
+ "photo_label_ja": "舞子の町、京都・祇園の花見小路",
+ "blocks": [
+  {
+   "t": "image",
+   "desc_en": "A maiko in colorful kimono",
+   "desc_ja": "カラフルな着物の舞子",
+   "photo_query": "maiko Kyoto Gion kimono"
+  },
+  {
+   "t": "h3",
+   "text": "1. 歴史（れきし）"
+  },
+  {
+   "t": "p",
+   "text": "舞子（まいこ）は、京都（きょうと）で生まれた伝統的（でんとうてき）な",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "女性の芸（げい）です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "今から400年以上前、安土桃山時代（あづちももやまじだい）から江戸時代（えどじだい）のはじめにかけて、神社（じんじゃ）やお寺（てら）に来る人のために、お茶（ちゃ）や食事（しょくじ）を出す「茶屋（ちゃや）」ができました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "An old teahouse (chaya) in Kyoto",
+   "desc_ja": "京都の古い茶屋",
+   "photo_query": "Kyoto ochaya teahouse Gion"
+  },
+  {
+   "t": "p",
+   "text": "その中で、うたやおどりでお客さまを楽しませる女の人があらわれ、これが舞子のはじまりだと言われています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "江戸時代になると、舞子と芸妓（げいこ）の世界ができ、マナーや言葉（ことば）づかい、芸（げい）を大切にする文化が発展しました。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "2. 舞子の1日の生活（せいかつ）"
+  },
+  {
+   "t": "p",
+   "text": "舞子の一日は、朝8時ごろに始まります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "起きてからは、おやど（舞子が住む家）の掃除（そうじ）をしたり、朝ごはんを食べたりします。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Morning at an okiya house",
+   "desc_ja": "おやどの朝",
+   "photo_query": "Kyoto okiya machiya house"
+  },
+  {
+   "t": "p",
+   "text": "午前中は、日本舞踊（にほんぶよう）や三味線（しゃみせん）、けいごやマナーのれんしゅうを先生といっしょに行います。昼は少し休んでから、またれんしゅうや準備をします。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Practicing dance and shamisen",
+   "desc_ja": "踊りと三味線のれんしゅう",
+   "photo_query": "shamisen instrument"
+  },
+  {
+   "t": "p",
+   "text": "夕方になると、髪（かみ）をまとめ、化粧（けしょう）をし、衣装（いしょう）をととのえます。夜は、お茶屋に行って、おどりを見せたり、お客さまとお話をしたりします。仕事がおわるのは、夜10時ごろです。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A maiko at an evening teahouse",
+   "desc_ja": "夜のお茶屋の舞子",
+   "photo_query": "Gion Kyoto evening lanterns"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "3. 舞子の衣装（いしょう）"
+  },
+  {
+   "t": "p",
+   "text": "舞子の衣装は、とてもカラフルで、うつくしく、目をひきます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "ふつうの人がきる着物とはちがい、特別な着物と帯（おび）をつけています。",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "着物（きもの）：長いそでの「振袖（ふりそで）」とよばれる着物をきます。きものには、四季（しき）や花のもようがあり、季節（きせつ）によってかわります。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Long-sleeved furisode kimono",
+   "desc_ja": "振袖の着物",
+   "photo_query": "furisode kimono"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "帯（おび）：「だらりの帯」とよばれ、とても長くて、うしろにたらして結（むす）びます。おびは重くて、きつくしめるので、まっすぐ立つのもたいへんです。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "The long hanging darari obi",
+   "desc_ja": "だらりの帯",
+   "photo_query": "maiko darari obi"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "かんざし：髪のけにかざる、うつくしいかみかざりです。年れいやイベントによって、いろいろなデザインをつかいます。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Kanzashi hair ornaments",
+   "desc_ja": "かんざし",
+   "photo_query": "kanzashi hair ornament"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "化粧（けしょう）：顔に白いおしろいをぬり、目や口に赤い色をつけます。くびのうしろを「三つぼんじ」とよばれる形にぬらないところがあり、うつくしさのポイントです。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Maiko white makeup",
+   "desc_ja": "舞子の白い化粧 |",
+   "photo_query": ""
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "はきもの：舞子は、「おこぼ」という高い下駄（げた）をはきます。これは、着物のすそが地面（じめん）につかないようにするためです。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Okobo tall wooden geta",
+   "desc_ja": "おこぼ（高い下駄）",
+   "photo_query": "okobo geta maiko"
+  },
+  {
+   "t": "p",
+   "text": "舞子の衣装は1着で100万円以上することもあります。とても高いですが、日本の伝統と美しさをあらわす大切なものです。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "4. 給料と生活"
+  },
+  {
+   "t": "p",
+   "text": "舞子は、最初（さいしょ）のうちはお金（給料）をたくさんもらうことはありません。生活に必要なもの、着物やかみのけ、化粧の道具（どうぐ）などは、おやどが用意（ようい）してくれます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "お客さまからいただいたお金は、まずおやどに入ります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "そこから、おこづかい（給料のようなもの）として、毎月（まいつき）少しずつわたされます。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "5. おもてなしの心"
+  },
+  {
+   "t": "p",
+   "text": "舞子の一番たいせつな心は「おもてなしの心」です。お客さまにたのしい時間（じかん）をすごしてもらうために、いろいろな気くばりをします。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "6. 現在（げんざい）の舞子"
+  },
+  {
+   "t": "p",
+   "text": "今でも、京都の祇園（ぎおん）、宮川町（みやがわちょう）、先斗町（ぽんとちょう）などに、50人ほどの舞子がいます。外国人の観光客（かんこうきゃく）もふえていて、英語ができる舞子や、SNSで情報（じょうほう）を発信する舞子もいます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Gion district, Kyoto today",
+   "desc_ja": "今の京都・祇園",
+   "photo_query": "Gion Shirakawa Kyoto"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "7. 岩崎峰子（いわさき・みねこ）"
+  },
+  {
+   "t": "p",
+   "text": "岩崎峰子（いわさき・みねこ）さんは、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "1953年に京都で生まれました。10才のとき、京都の祇園（ぎおん）にある「おやど（置屋）」に入って、舞妓（まいこ）になるための生活を始めました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "毎日（まいにち）、日本舞踊（にほんぶよう）や三味線（しゃみせん）、おしゃべりのマナー、けいごの練習をしました。12才で舞妓としてデビューし、15才のころには祇園の中でもとても人気のある舞妓になりました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Mineko Iwasaki as a young maiko",
+   "desc_ja": "舞妓時代の岩崎峰子さん |",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "しかし、20才ごろには舞妓を卒業（そつぎょう）して、「芸妓（げいこ）」になりました。芸妓は、舞妓よりもおとなの女性で、もっと多くの芸を持ちます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "そのころ同時（どうじ）に世界中の有名な人と出会い、日本文化をしょうかいする活動（かつどう）をしていました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "その活動をとおして、どんな人にもていねいで、やさしく、礼儀正しい（れいぎただしい）ふるまいをして、日本人のおもてなしの心を見せました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "のちに舞妓・芸妓を引退（いんたい）し自分の経験（けいけん）を本に書きました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Mineko Iwasaki as a geiko",
+   "desc_ja": "芸妓時代の岩崎峰子さん |",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "とくに有名なのは、『芸者（げいしゃ）峰子の花いちもんめ』という本です。これは英語にもなり、世界でベストセラーになりました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Cover of her book",
+   "desc_ja": "本の表紙 |",
+   "photo_query": ""
+  },
+  {
+   "t": "image",
+   "desc_en": "Cover of the English edition",
+   "desc_ja": "英語版の表紙 |",
+   "photo_query": ""
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/wxgXRi6rKj8?si=97Q9JvCoOHK6FDVH"
+  }
+ ]
+}

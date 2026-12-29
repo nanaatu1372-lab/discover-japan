@@ -1,0 +1,302 @@
+{
+ "slug": "tanabata",
+ "notion_id": "242bd3115e1881db98ebcc53fbfa2833",
+ "order": 18,
+ "emoji": "💑",
+ "level": "N3",
+ "title_en": "Star Festival",
+ "title_ja": "七夕（たなばた）",
+ "seo_en": "Tanabata, Japan's Star Festival on July 7: the Orihime and Hikoboshi legend, tanzaku wishes and famous festivals, in easy Japanese with English.",
+ "seo_ja": "七夕 とは 由来 織姫 彦星 短冊 願い事 仙台七夕まつり 日本文化 やさしい日本語 英語つき N3",
+ "excerpt_en": "Tanabata is a star festival held every year on July 7th, when Orihime and Hikoboshi may meet just once a year.",
+ "excerpt_ja": "七夕は、日本で毎年七月七日に行われる星祭りです。織姫と彦星が天の川で一年に一度会う日とされています。",
+ "photo_query": "Sendai Tanabata festival decorations",
+ "photo_label_en": "Tanabata streamers at the Sendai Tanabata Festival",
+ "photo_label_ja": "仙台七夕まつりの吹き流し",
+ "blocks": [
+  {
+   "t": "h3",
+   "text": "🌌 七夕（たなばた）とは？"
+  },
+  {
+   "t": "p",
+   "text": "Tanabata – The Star Festival",
+   "style": "plain"
+  },
+  {
+   "t": "line",
+   "ja": "七夕（たなばた）は、日本で毎年七月七日に行われる星祭りです。",
+   "romaji": "",
+   "en": "Tanabata is a star festival held every year on July 7th in Japan."
+  },
+  {
+   "t": "line",
+   "ja": "奈良時代（ならじだい）に中国から伝わった行事がもとになっています。",
+   "romaji": "",
+   "en": "It originated from a Chinese tradition and began as a seasonal event in the Nara period (8th century)."
+  },
+  {
+   "t": "line",
+   "ja": "この日は、織姫（おりひめ）と彦星（ひこぼし）が天の川（あまのがわ）で一年に一度会う日とされています。",
+   "romaji": "",
+   "en": "On this day, it is said that Orihime and Hikoboshi, two stars separated by the Milky Way, are allowed to meet just once a year."
+  },
+  {
+   "t": "image",
+   "desc_en": "Tanabata bamboo decorations at a shrine at night",
+   "desc_ja": "夜の神社の七夕飾り",
+   "photo_query": "Tanabata bamboo decorations night shrine"
+  },
+  {
+   "t": "h3",
+   "text": "🌠 たなばた物語（ものがたり）"
+  },
+  {
+   "t": "p",
+   "text": "織姫（おりひめ）は天帝（てんてい）の娘（むすめ）で、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "機織（はたお）りが上手（じょうず）な働（はたら）き者（もの）でした。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "彦星（ひこぼし）は牛を飼（か）うまじめな青年（せいねん）でした。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "二人（ふたり）は出会い、結婚（けっこん）しました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "しかし、ふたりは仕事（しごと）をしなくなってしまいました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "そこで神様は怒（おこ）り二人（ふたり）をわかれさせました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "しかし年（とし）に一度（いちど）、七月七日（しちがつなのか）だけ",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "会（あ）うことを許（ゆる）されました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Orihime and Hikoboshi meeting across the Milky Way",
+   "desc_ja": "天の川で会う織姫と彦星",
+   "photo_query": "Milky Way night sky Japan"
+  },
+  {
+   "t": "p",
+   "text": "夜空（よぞら）に輝（かがや）く織姫（おりひめ）と彦星（ひこぼし）が、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "一年（いちねん）に一度（いちど）だけ天（あま）の川（がわ）で",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "会（あ）えるという中国（ちゅうごく）由来（ゆらい）の伝説（でんせつ）",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "が日本（にほん）に伝（つた）わりました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "棚機女（たなばたつめ）は清（きよ）らかな女性（じょせい）が",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "機織（はたお）り機（き）で布（ぬの）を織（お）り、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "神（かみ）に捧（ささ）げて豊作（ほうさく）や厄除（やくよ）けを",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "祈（いの）る行事（ぎょうじ）でした。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "これが七月七日（しちがつなのか）の星（ほし）まつりと結（むす）び",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "付（つ）き、今（いま）の七夕（たなばた）と呼（よ）ばれるように",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "なったのです。",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "🎋 笹飾（ささかざ）"
+  },
+  {
+   "t": "p",
+   "text": "日本では七夕（たなばた）の代表的（だいひょうてき）な風習（ふうしゅう）は、青（あお）い笹（ささ）に五色（ごしき）の短冊（たんざく）",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "を掛（か）け、願（ねが）い事（ごと）を書くことです。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Bamboo branches with colorful tanzaku wish papers",
+   "desc_ja": "色とりどりの短冊をつけた笹",
+   "photo_query": "Tanabata tanzaku bamboo wishes"
+  },
+  {
+   "t": "h3",
+   "text": "🎆 有名（ゆうめい）な七夕祭（たなばたまつ）り"
+  },
+  {
+   "t": "p",
+   "text": "日本三大（にほんさんだい）七夕祭（たなばたまつ）りには、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "宮城県（みやぎけん）仙台（せんだい）の「仙台（せんだい）",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "七夕祭（まつ）り」",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Sendai Tanabata Festival streamers",
+   "desc_ja": "仙台七夕まつりの吹き流し",
+   "photo_query": "Sendai Tanabata festival streamers"
+  },
+  {
+   "t": "p",
+   "text": "神奈川県（かながわけん）平塚（ひらつか）の「湘南（しょうなん）",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "ひらつか七夕祭（まつ）り」",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Shonan Hiratsuka Tanabata Festival",
+   "desc_ja": "湘南ひらつか七夕まつり",
+   "photo_query": "Hiratsuka Tanabata festival"
+  },
+  {
+   "t": "p",
+   "text": "愛知県（あいちけん）安城（あんじょう）の「安城（あんじょう）",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "七夕祭（まつ）り」が挙（あ）げられます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Anjo Tanabata Festival",
+   "desc_ja": "安城七夕まつり",
+   "photo_query": "Anjo Tanabata festival"
+  },
+  {
+   "t": "p",
+   "text": "色鮮（いろあざ）やかな吹流（ふきなが）しが商店街（しょうてんがい）を埋（う）め尽（つ）くし、夜（よる）は提灯（ちょうちん）や灯（あか）りで",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "幻想的（げんそうてき）な景色（けしき）が広（ひろ）がります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "学校（がっこう）や保育園（ほいくえん）では、子供（こども）たちが",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "自分（じぶん）の夢（ゆめ）を短冊（たんざく）に書（か）きます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Children writing wishes on tanzaku",
+   "desc_ja": "短冊に願い事を書く子どもたち",
+   "photo_query": "Tanabata tanzaku wishes bamboo"
+  },
+  {
+   "t": "image",
+   "desc_en": "Tanabata decorations made by children",
+   "desc_ja": "子どもたちの七夕飾り",
+   "photo_query": "Tanabata decorations"
+  },
+  {
+   "t": "p",
+   "text": "安城七夕まつり",
+   "style": "plain"
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/0YeLywiqYXM?si=kFWY73wequ1-9kHF"
+  },
+  {
+   "t": "h3",
+   "text": "📝【問題】"
+  },
+  {
+   "t": "h3",
+   "text": "七夕（たなばた）の由来（ゆらい）について正（ただ）しいものを一つ選（えら）びなさい。"
+  },
+  {
+   "t": "p",
+   "text": "A. 七夕は日本で始（はじ）まった完全（かんぜん）に日本独自（どくじ）の行事（ぎょうじ）である。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "B. 七夕は中国（ちゅうごく）から伝（つた）わった伝説（でんせつ）に由来（ゆらい）している。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "C. 織姫（おりひめ）と彦星（ひこぼし）は1年（ねん）に二回（にかい）会（あ）うことができる。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "D. 短冊（たんざく）は赤（あか）い色（いろ）しか使（つか）われない。",
+   "style": "plain"
+  }
+ ]
+}

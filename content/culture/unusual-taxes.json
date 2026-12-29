@@ -1,0 +1,184 @@
+{
+ "slug": "unusual-taxes",
+ "notion_id": "242bd3115e1881cf9180c374688b1429",
+ "order": 43,
+ "emoji": "🌏",
+ "level": "",
+ "title_en": "Unusual Taxes in Japan and Around the World",
+ "title_ja": "日本と海外の「おもしろい税金」",
+ "seo_en": "Unusual taxes in Japan and the world in easy Japanese: Japan's onsen bathing tax and forest tax, France's tanning tax, Germany's dog tax and sugar tax.",
+ "seo_ja": "日本と世界のおもしろい税金とは？入湯税・森林環境税、フランスの日焼け税、デンマークの砂糖税、ドイツの犬税などをやさしい日本語で紹介。税金 日本文化",
+ "excerpt_en": "In Japan you pay a small tax to soak in a hot spring; in Germany you pay tax for owning a dog. Meet the world's unusual taxes.",
+ "excerpt_ja": "温泉に入ると税金？犬を飼うと税金？「こんなことにまで税金があるの？」というおもしろい税金を紹介します。",
+ "photo_query": "Japanese onsen hot spring outdoor bath",
+ "photo_label_en": "An outdoor hot spring (onsen) in Japan",
+ "photo_label_ja": "日本の露天風呂（温泉）",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "私たちの生活には、いろいろな税金があります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "買い物をするときの消費税（しょうひぜい）や、仕事でお金をもらうときの所得税（しょとくぜい）などです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "でも、世界には「こんなことにまで税金があるの？」という、おもしろい税金もあります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "ここでは、日本と海外のちょっとめずらしい税金について紹介（しょうかい）します。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "🇯🇵 日本のおもしろい税金"
+  },
+  {
+   "t": "h3",
+   "text": "① 入湯税（にゅうとうぜい）"
+  },
+  {
+   "t": "p",
+   "text": "温泉（おんせん）に入るとき、1人150円くらいの税金を払います。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "これは、温泉地の整備（せいび）や観光（かんこう）のために使われます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A hot spring (onsen)",
+   "desc_ja": "温泉",
+   "photo_query": "Japanese onsen hot spring"
+  },
+  {
+   "t": "h3",
+   "text": "② 森林環境税（しんりんかんきょうぜい）"
+  },
+  {
+   "t": "p",
+   "text": "2024年からはじまった新しい税金です。毎年、1人1000円を払います。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "森を守るための活動（たとえば木を植える、山の道をなおす）に使われます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A forest in Japan",
+   "desc_ja": "日本の森",
+   "photo_query": "Japanese cedar forest"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "🌍 海外のおもしろい税金"
+  },
+  {
+   "t": "h3",
+   "text": "🇫🇷 フランス：日焼け税（ひやけぜい）"
+  },
+  {
+   "t": "p",
+   "text": "フランスでは、日焼けサロンを使うと税金がかかります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "体に悪いことをへらすための税金です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "医療（いりょう）の支援にも使われます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A tanning bed at a tanning salon",
+   "desc_ja": "日焼けサロンの日焼けマシン",
+   "photo_query": "tanning bed"
+  },
+  {
+   "t": "h3",
+   "text": "🇩🇰 デンマーク：砂糖税（さとうぜい）"
+  },
+  {
+   "t": "p",
+   "text": "砂糖がたくさん入っている飲み物に税金がかかります。これは、太りすぎ（ひまん）をふせぎ、健康を守るための税金です。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Sugary soft drinks",
+   "desc_ja": "砂糖の多い飲み物",
+   "photo_query": "soft drink bottles"
+  },
+  {
+   "t": "h3",
+   "text": "🇩🇪 ドイツ：犬税（いぬぜい）"
+  },
+  {
+   "t": "p",
+   "text": "ドイツでは、犬を飼うと税金を払います。このお金は、公園の整備やペットマナーの教育に使われます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A dog walking in a park",
+   "desc_ja": "公園を散歩する犬",
+   "photo_query": "dog on leash park Germany"
+  },
+  {
+   "t": "h3",
+   "text": "🇰🇷 韓国：遊興税（ゆうこうぜい）"
+  },
+  {
+   "t": "p",
+   "text": "韓国では、カラオケやクラブなどの遊びの場所で税金がかかります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "このお金は、文化（ぶんか）を守ることや、風俗（ふうぞく）の管理に使われます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A karaoke room",
+   "desc_ja": "カラオケルーム",
+   "photo_query": "karaoke room"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h2",
+   "text": "✅ まとめ"
+  },
+  {
+   "t": "p",
+   "text": "日本の税金は、温泉や森、観光など自然や地域を守ることが目的です。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "いっぽう、海外の税金は、健康やマナーを守ることが多いです。たとえば、砂糖をへらす、ペットのマナーをよくするなどです。",
+   "style": "plain"
+  }
+ ]
+}

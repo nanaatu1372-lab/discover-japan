@@ -1,0 +1,280 @@
+{
+ "slug": "sushi",
+ "notion_id": "242bd3115e1881fbabecf39f7d39b070",
+ "order": 44,
+ "emoji": "🍣",
+ "level": "",
+ "title_en": "Sushi: History and Culture",
+ "title_ja": "寿司（すし）",
+ "seo_en": "History of sushi in Japanese for learners: narezushi, Edo-period nigiri sushi, regional oshizushi and California roll, with vocabulary and reading quiz.",
+ "seo_ja": "寿司の歴史とは？なれずしから江戸時代のにぎり寿司、押し寿司・ばら寿司など地域の寿司、カリフォルニアロールまで。単語と読解問題つき。和食 日本文化",
+ "excerpt_en": "Sushi began as a way to preserve fish. In the Edo period, nigiri sushi was street fast food for ordinary people.",
+ "excerpt_ja": "寿司の歴史は古く、もともとは保存食として発展してきました。",
+ "photo_query": "nigiri sushi plate",
+ "photo_label_en": "A plate of nigiri sushi",
+ "photo_label_ja": "にぎり寿司",
+ "blocks": [
+  {
+   "t": "image",
+   "desc_en": "A platter of assorted sushi",
+   "desc_ja": "いろいろな寿司",
+   "photo_query": "nigiri sushi assortment"
+  },
+  {
+   "t": "p",
+   "text": "寿司は、日本を代表する料理として、今では世界中で知られています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "現在のような「にぎり寿司」が登場したのは江戸時代ですが、寿司の歴史はそれよりも古く、もともとは保存食として発展してきました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Narezushi: fish fermented with salt and rice",
+   "desc_ja": "なれずし",
+   "photo_query": "funazushi narezushi"
+  },
+  {
+   "t": "p",
+   "text": "古代の寿司は、魚を塩と米で発酵させる「なれずし」と呼ばれるものでした。冷蔵庫のなかった時代に、魚を長持ちさせるために考えられた保存方法でした。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "しかし、発酵に時間がかかるため、やがて「早ずし」や「押し寿司」が登場し、さらに江戸時代には、酢飯の上に新鮮な魚をのせる「にぎり寿司」が生まれました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "An Edo-period sushi stall",
+   "desc_ja": "江戸時代の寿司の屋台",
+   "photo_query": "Edo period sushi stall ukiyo-e"
+  },
+  {
+   "t": "p",
+   "text": "江戸時代のにぎり寿司は、屋台で手軽に食べられるファストフードのような存在で、当時の庶民にとって親しみやすいものでした。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "現在では、職人がカウンターの向こうで一貫ずつにぎる高級なスタイルも多く見られます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "寿司の魅力は、見た目の美しさや味だけではなく、四季の食材を取り入れた繊細な感覚や、職人の技術にもあります。魚の切り方、酢飯の温度、わさびの量など、一つひとつの工程に細かなこだわりがあります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "また、寿司は日本国内だけでなく、海外でも人気があります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "ロサンゼルスで生まれた「カリフォルニアロール」など、現地の食材を使った創作寿司も多く、日本文化と外国文化の融合として注目されています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "California roll",
+   "desc_ja": "カリフォルニアロール",
+   "photo_query": "California roll sushi"
+  },
+  {
+   "t": "h3",
+   "text": "地域ごとの寿司"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "関西の押し寿司：大阪の「箱寿司」や富山の「ます寿司」など、木型で押して作る寿司。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Osaka-style pressed box sushi (hakozushi)",
+   "desc_ja": "大阪の箱寿司",
+   "photo_query": "hakozushi Osaka pressed sushi"
+  },
+  {
+   "t": "image",
+   "desc_en": "Toyama trout sushi (masuzushi)",
+   "desc_ja": "富山のます寿司",
+   "photo_query": "masu zushi Toyama"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "中国・四国地方　ばら寿司：ちらし寿司のように具材を混ぜ込んだり載せたりするスタイル。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Barazushi (scattered sushi)",
+   "desc_ja": "ばら寿司",
+   "photo_query": "barazushi Okayama"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "九州の甘めの酢飯：砂糖を多めに入れた甘い酢飯が特徴。"
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "2. 単語の練習"
+  },
+  {
+   "t": "table",
+   "rows": [
+    [
+     "言葉",
+     "意味"
+    ],
+    [
+     "発酵（はっこう）",
+     "食べ物を時間をかけて変化させ、保存しやすくすること。微生物の力で行われる。"
+    ],
+    [
+     "保存食（ほぞんしょく）",
+     "長期間保存できるように工夫された食べ物。"
+    ],
+    [
+     "庶民（しょみん）",
+     "一般のふつうの人々。特別なお金持ちや身分の高い人ではない人たち。"
+    ],
+    [
+     "職人技（しょくにんわざ）",
+     "長い経験によって身につけた、専門的で高度な技術。"
+    ],
+    [
+     "融合（ゆうごう）",
+     "二つ以上の異なるものが合わさって一つになること。"
+    ]
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "3. 内容確認（○か×か）"
+  },
+  {
+   "t": "list",
+   "ordered": true,
+   "items": [
+    "現在のにぎり寿司は、もともと冷蔵庫を使って作られていた。",
+    "寿司のルーツは、魚を発酵させて保存する「なれずし」にある。",
+    "江戸時代のにぎり寿司は、高級な食事として一部の人だけが食べていた。",
+    "寿司職人は、魚の切り方や酢飯の温度など細かいことに気をつかっている。",
+    "カリフォルニアロールは、日本の伝統的な具材だけで作られている。"
+   ]
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "4. 質問に答えましょう"
+  },
+  {
+   "t": "p",
+   "text": "1. 「にぎり寿司」が生まれたのはいつの時代ですか？",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "a. 平安時代",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "b. 江戸時代",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "c. 明治時代",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "d. 現代",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "2. 発酵させて作る古いタイプの寿司を何といいますか？",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "a. さばずし",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "b. まきずし",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "c. なれずし",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "d. ちらしずし",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "3. 寿司が日本文化の象徴といえる理由としてふさわしいのはどれですか？",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "a. 毎日食べる料理だから",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "b. 日本人の手でしか作れないから",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "c. 伝統と新しい文化が一つになっているから",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "d. 魚を食べる文化が世界で人気だから",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "5. 考えてまとめよう（作文）"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "あなたの国にも、日本の寿司のように、世界に広がっている料理がありますか？その料理はどのような特徴がありますか？"
+   ]
+  }
+ ]
+}

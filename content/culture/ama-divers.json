@@ -1,0 +1,512 @@
+{
+ "slug": "ama-divers",
+ "notion_id": "242bd3115e1881b296ccc2add8b48974",
+ "order": 58,
+ "emoji": "🌊",
+ "level": "",
+ "title_en": "Ama: Japan's Women Free Divers",
+ "title_ja": "海女（あま）",
+ "seo_en": "Who are the ama divers of Japan? Women free divers of Shima, Toba and Noto explained in easy Japanese: history, work, why women, and a vocabulary list.",
+ "seo_ja": "海女（あま）とは 三重県 志摩・鳥羽、能登半島、壱岐の海女の歴史と伝統、仕事、なぜ女性が多いのか、現代の課題、海女まつりをやさしい日本語と語彙リストで。ama divers Japan",
+ "excerpt_en": "With only their bodies and breath, ama dive 3 to 10 meters into the sea for shellfish: an ancient way of living with nature.",
+ "excerpt_ja": "海女は、海にもぐって、魚や貝、わかめなどをとるしごとをしている女性のことです。",
+ "photo_query": "ama divers Toba Mie",
+ "photo_label_en": "Ama divers at sea in Toba, Mie",
+ "photo_label_ja": "三重県鳥羽の海女",
+ "blocks": [
+  {
+   "t": "h3",
+   "text": "1. 海女とは？"
+  },
+  {
+   "t": "p",
+   "text": "海女は、海にもぐって、魚や貝、わかめなどをとるしごとをしている",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "女性（じょせい）のことです。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "自分（じぶん）の体と息だけで海にもぐり、海の貝などをとります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "これは、日本にふるくからある自然（しぜん）とともに生きる",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "生活（せいかつ）の一つです",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Ama diver in the sea",
+   "desc_ja": "海にもぐる海女",
+   "photo_query": "ama diver Japan"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "2. 海女の歴史と伝統"
+  },
+  {
+   "t": "p",
+   "text": "海女の仕事（しごと）は、とても古い歴史(れきし）を持っています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "日本の古い本「古事記（こじき）」や「日本書紀（にほんしょき）」にも、海にもぐる",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "女性（じょせい）たちの話（はなし）が出てきます。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Old picture of ama divers in white clothing",
+   "desc_ja": "白い服の海女の昔の絵 |",
+   "photo_query": ""
+  },
+  {
+   "t": "p",
+   "text": "奈良時代（ならじだい）や平安時代（へいあんじだい）の絵（え）にも、白い服（ふく）",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "を着た女性が海に入る様子（ようす）が描（えが）かれています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "海女の伝統（でんとう）は、特（とく）に三重県（みえけん）志摩（しま）や鳥羽（とば）で大切に守られています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "そこでは、母から娘（むすめ）へ、祖母（そぼ）から孫（まご）へと、家族（かぞく）で",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "仕事（しごと）が伝（つた）えられてきました。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "3. 海女の仕事"
+  },
+  {
+   "t": "p",
+   "text": "海女は、深（ふか）さ3〜10メートルの海にもぐって、1分〜2分息（いき）を止（と）めて",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "作業（さぎょう）をします。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "夏は白い布の服を着て、冬は黒いウェットスーツを着ます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "使う道具は、浮き・かご・ヘラのような石の道具などがあります。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Ama with a float and basket",
+   "desc_ja": "浮きとかごを使う海女",
+   "photo_query": "ama diver float tub"
+  },
+  {
+   "t": "p",
+   "text": "とったアワビ・サザエ・ウニは高く売（う）れるため、とりすぎをふせぐルールもあります。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "これは、自然（しぜん）を守（まも）りながら暮（く）らす知恵（ちえ）",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "です。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "Abalone and turban shells",
+   "desc_ja": "アワビとサザエ",
+   "photo_query": "abalone sazae seafood Japan"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "4. なぜ女性が多いのか？"
+  },
+  {
+   "t": "p",
+   "text": "海女の仕事は、昔から女性の仕事と考えられてきました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "理由（りゆう）はいくつかあります。",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "🌸 体のつくりと寒さに強いこと"
+  },
+  {
+   "t": "p",
+   "text": "女性は皮下脂肪（ひかしぼう）が多く、冷たい海でも体温（たいおん）を",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "保（たも）ちやすいとされました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "むかしは防寒着（ぼうかんぎ）がなかったため、これはとても大切でした。",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "🌸 神さまとの関係"
+  },
+  {
+   "t": "p",
+   "text": "昔の人たちは、「海の神さまはきよらかな女性が好き」と考えていました。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "そのため、海に入るのは女性がふさわしいとされました。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A seaside shrine where ama pray",
+   "desc_ja": "海女が祈る海辺の神社",
+   "photo_query": "Shinmei shrine Osatsu Toba"
+  },
+  {
+   "t": "h3",
+   "text": "🌸 家庭（かてい）との両立（りょうりつ）"
+  },
+  {
+   "t": "p",
+   "text": "海女の仕事は、午前中（ごぜんちゅう）など短（みじか）い時間で終わることが多く、",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "子育て（こそだて）や家事（かじ）と両立（りょうりつ）できました。",
+   "style": "plain"
+  },
+  {
+   "t": "h3",
+   "text": "🌸 伝統（でんとう）と地域（ちいき）の習慣（しゅうかん）"
+  },
+  {
+   "t": "p",
+   "text": "多くの海女の地域では、「海女＝女性の仕事」として母から娘へと受けつがれてきました。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "5. 男性ではいけないの？"
+  },
+  {
+   "t": "p",
+   "text": "いいえ、「男性が海女になってはいけない」という決まりや法律（ほうりつ）はありません。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "男海女（おあま）とよばれる男性の素潜り漁師（りょうし）もいます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "ただし、数はとても少なく、「海女＝女性」というイメージが今も強く残っています。",
+   "style": "plain"
+  },
+  {
+   "t": "image",
+   "desc_en": "A male free-diving fisherman",
+   "desc_ja": "男性の素潜り漁師 |",
+   "photo_query": ""
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "6. 海女のいる地域"
+  },
+  {
+   "t": "p",
+   "text": "日本で有名な海女の地域は次のとおりです：",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "三重県 志摩（しま）・鳥羽（とば）\n伝統（でんとう）が今も続き、観光客（かんこうきゃく）に\n海女（あま）の仕事を見せるイベントもあります。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Ama hut in Shima and Toba",
+   "desc_ja": "志摩・鳥羽の海女小屋",
+   "photo_query": "ama hut Shima Mie"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "石川県（いしかわけん） 能登半島（のとはんとう）\n古くからの海女文化が残る場所で、地域の誇りとされています。"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Noto Peninsula coast",
+   "desc_ja": "能登半島の海岸",
+   "photo_query": "Wajima Noto coast ama"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "長崎県 壱岐（いき）\n古い習慣（しゅうかん）をもぐりながら、今も海にもぐる女性がいます"
+   ]
+  },
+  {
+   "t": "image",
+   "desc_en": "Iki Island coast, Nagasaki",
+   "desc_ja": "長崎県壱岐の海",
+   "photo_query": "Iki island Nagasaki coast"
+  },
+  {
+   "t": "p",
+   "text": "これらの地域（ちいき）では、海女は仕事だけでなく、文化や",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "信仰（しんこう）、自然（しぜん）との共生（きょうせい）の象徴（しょうちょう）となっています。",
+   "style": "plain"
+  },
+  {
+   "t": "hr"
+  },
+  {
+   "t": "h3",
+   "text": "7. 現代の海女と課題"
+  },
+  {
+   "t": "p",
+   "text": "現代では、海女の数はどんどん少なくなっています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "2025年の調査によると、日本全国(ぜんこく）で約800人以下になったとも言われます。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "その理由は：",
+   "style": "plain"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "若い人が続けたくても、危険（きけん）でつらい仕事と感じる",
+    "収入が安定（あんてい）しない",
+    "地球温暖化（ちきゅうおんだんか）で、海の生き物が減ってきた",
+    "漁のスタイルが機械中心（きかいちゅうしん）になり、手でとる"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "仕事（しごと）が少なくなった",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "そのため、海女の伝統（でんとう）をまもる活動（かつどう）が全国（ぜんこく）でおこなわれています。",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "南房総白浜海女まつり",
+   "style": "bold"
+  },
+  {
+   "t": "p",
+   "text": "海女たちが海の安全（あんぜん）と豊穣（ほうじょう）の祈（いの）りを捧（ささ）げる",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "と共（とも）に、海で亡（な）くなったになった人々（ひとびと）の供養（くよう）",
+   "style": "plain"
+  },
+  {
+   "t": "p",
+   "text": "でもあります。",
+   "style": "plain"
+  },
+  {
+   "t": "youtube",
+   "url": "https://youtu.be/WTON3KTYGzc?si=6UmlI_vsTPtLQ2k5"
+  },
+  {
+   "t": "table",
+   "rows": [
+    [
+     "語彙（ごい）",
+     "意味（いみ）",
+     "英語訳"
+    ],
+    [
+     "海女（あま）",
+     "海にもぐって魚や貝をとる女性",
+     "female diver (ama)"
+    ],
+    [
+     "自然（しぜん）",
+     "人の手が入っていないもの",
+     "nature"
+    ],
+    [
+     "生活（せいかつ）",
+     "毎日のくらし",
+     "daily life"
+    ],
+    [
+     "伝統（でんとう）",
+     "古くからの習慣",
+     "tradition"
+    ],
+    [
+     "歴史（れきし）",
+     "昔からの出来事の記録",
+     "history"
+    ],
+    [
+     "女性（じょせい）",
+     "女の人",
+     "woman"
+    ],
+    [
+     "漁師（りょうし）",
+     "魚などをとる仕事の人",
+     "fisherman"
+    ],
+    [
+     "習慣（しゅうかん）",
+     "長く続いているやり方",
+     "custom, habit"
+    ],
+    [
+     "地域（ちいき）",
+     "ある決まった場所",
+     "area, region"
+    ],
+    [
+     "作業（さぎょう）",
+     "何かをすること（仕事）",
+     "work, task"
+    ],
+    [
+     "道具（どうぐ）",
+     "使うもの・器具",
+     "tool, instrument"
+    ],
+    [
+     "収入（しゅうにゅう）",
+     "お金をかせぐこと",
+     "income"
+    ],
+    [
+     "安定（あんてい）",
+     "落ち着いていること",
+     "stability"
+    ],
+    [
+     "両立（りょうりつ）",
+     "2つのことを同時にうまくすること",
+     "balance, compatibility"
+    ],
+    [
+     "続く（つづく）",
+     "そのままやめずに行われること",
+     "to continue"
+    ],
+    [
+     "減る（へる）",
+     "数が少なくなること",
+     "to decrease"
+    ],
+    [
+     "守る（まもる）",
+     "壊さずに大切にすること",
+     "to protect, to preserve"
+    ],
+    [
+     "観光客（かんこうきゃく）",
+     "観光に来る人",
+     "tourist"
+    ],
+    [
+     "行事（ぎょうじ）",
+     "特別なイベント",
+     "event, ceremony"
+    ],
+    [
+     "温暖化（おんだんか）",
+     "地球があたたかくなること",
+     "global warming"
+    ]
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "🗣️ ディスカッション問題"
+  },
+  {
+   "t": "h3",
+   "text": "1.　海女の仕事についてどう思いますか？"
+  }
+ ]
+}
