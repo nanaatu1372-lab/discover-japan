@@ -430,7 +430,7 @@ def page_html(p, cards, prev, nxt, h):
             cap = _rich(b.get("cap_r") or b.get("cap", ""))
             cen = f'<span class="tr" lang="en">{esc(b["cap_en"])}</span>' if b.get("cap_en") else ""
             out.append(f'<figure class="lx-fig"><img src="{esc(b["src"])}" alt="{esc(b.get("alt", ""))}" width="800" height="{int(b.get("h", 500))}" loading="lazy">'
-                       f'<figcaption lang="ja">{cap}{cen}</figcaption></figure>\n')
+                       f'<figcaption lang="ja">{cap}{cen}' + (f'<span class="fig-credit">{esc(b["credit"])}</span>' if b.get("credit") else "") + '</figcaption></figure>\n')
         elif t == "hr":
             out.append("<hr>\n")
         elif t == "youtube":

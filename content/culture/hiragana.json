@@ -46,7 +46,7 @@
   {
    "t": "fig",
    "src": "assets/writing/posture.svg",
-   "h": 530,
+   "h": 500,
    "cap": "背すじをのばします。おなかと机、背中といすの間はグー1つ。目と紙は30cmくらいはなします。",
    "cap_r": "⟦背|せ⟧すじをのばします。おなかと⟦机|つくえ⟧、⟦背中|せなか⟧といすの⟦間|あいだ⟧はグー1つ。⟦目|め⟧と⟦紙|かみ⟧は30cmくらいはなします。",
    "cap_en": "Sit up straight. Leave one fist between your stomach and the desk, and one between your back and the chair. Keep about 30 cm between your eyes and the paper.",
@@ -54,12 +54,38 @@
   },
   {
    "t": "fig",
-   "src": "assets/writing/pencil-grip.svg",
-   "h": 660,
+   "src": "assets/art/enpitsu_mochikata.png",
+   "h": 800,
    "cap": "人さし指・おや指・中指の3本で持ちます。薬指と小指は、かるくまるめます。",
    "cap_r": "⟦人|ひと⟧さし⟦指|ゆび⟧・おや⟦指|ゆび⟧・⟦中指|なかゆび⟧の3⟦本|ほん⟧で⟦持|も⟧ちます。⟦薬指|くすりゆび⟧と⟦小指|こゆび⟧は、かるくまるめます。",
    "cap_en": "Hold the pencil with your index finger, thumb and middle finger. Curl your ring and little fingers lightly.",
-   "alt": "How to hold a pencil with the thumb, index and middle fingers."
+   "alt": "A hand holding a pencil the correct way",
+   "credit": "イラスト：いらすとや"
+  },
+  {
+   "t": "list",
+   "ordered": false,
+   "items": [
+    "① 人さし指：上からかるくおさえる",
+    "② おや指：よこからささえる",
+    "③ 中指：下からささえる",
+    "薬指と小指は、かるくまるめる",
+    "先から3cmくらいを持つ"
+   ],
+   "items_r": [
+    "① ⟦人|ひと⟧さし⟦指|ゆび⟧：⟦上|うえ⟧からかるくおさえる",
+    "② おや⟦指|ゆび⟧：よこからささえる",
+    "③ ⟦中指|なかゆび⟧：⟦下|した⟧からささえる",
+    "⟦薬指|くすりゆび⟧と⟦小指|こゆび⟧は、かるくまるめる",
+    "⟦先|さき⟧から3cmくらいを⟦持|も⟧つ"
+   ],
+   "items_en": [
+    "1. Index finger: rests lightly on top",
+    "2. Thumb: holds it from the side",
+    "3. Middle finger: supports it from below",
+    "Curl your ring and little fingers lightly",
+    "Hold it about 3 cm from the tip"
+   ]
   },
   {
    "t": "fig",

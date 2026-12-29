@@ -10,6 +10,8 @@ on:
       - "scripts/culture.py"
       - "scripts/materials.py"
       - "data/page-photos.json"
+      - "data/external-art.json"
+      - "scripts/fetch_art.py"
       - "scripts/find_item_photos.py"
       - "scripts/make_japan_map.py"
       - "scripts/build_pages.py"
@@ -40,6 +42,8 @@ jobs:
       - run: python scripts/fetch_gumroad.py || true
       # Finds a free-licence Commons photo for each shop, dish and place in data/item-queries.json
       - run: python scripts/find_item_photos.py
+      # Illustrations from free-to-use sources listed in data/external-art.json
+      - run: python scripts/fetch_art.py || true
       - run: python scripts/build_pages.py --images
       - name: Save changes
         run: |
@@ -48,12 +52,14 @@ jobs:
           # Keep what was found (photos, covers), then rebuild on top of the newest commit
           mkdir -p /tmp/keep
           cp -r assets/photos /tmp/keep/ 2>/dev/null || true
+          cp -r assets/art /tmp/keep/ 2>/dev/null || true
           cp data/item-photos.json data/gumroad-found.json /tmp/keep/ 2>/dev/null || true
           for i in 1 2 3; do
             git reset -q --hard
             git clean -qfd
             git pull -q --rebase origin main
             cp -r /tmp/keep/photos/. assets/photos/ 2>/dev/null || true
+            mkdir -p assets/art && cp -r /tmp/keep/art/. assets/art/ 2>/dev/null || true
             cp /tmp/keep/item-photos.json /tmp/keep/gumroad-found.json data/ 2>/dev/null || true
             python scripts/build_pages.py
             git add -A .
