@@ -87,13 +87,18 @@
      "href": "japanese-0-class.html"
     },
     {
-     "en": "Japanese for beginners",
-     "ja": "初心者の日本語",
+     "en": "Beginner (N5–N4)",
+     "ja": "初級（N5〜N4）",
      "href": "japanese-beginner.html"
     },
     {
-     "en": "Advanced Japanese",
-     "ja": "上級の日本語",
+     "en": "Intermediate (N3)",
+     "ja": "中級（N3）",
+     "href": "japanese-intermediate.html"
+    },
+    {
+     "en": "Advanced (N2–N1)",
+     "ja": "上級（N2〜N1）",
      "href": "japanese-advanced.html"
     },
     {

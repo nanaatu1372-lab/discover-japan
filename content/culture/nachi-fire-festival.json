@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e18817b98d5ea95ab588f99",
  "order": 42,
  "emoji": "🪨",
- "level": "",
+ "level": "N3",
  "title_en": "The Nachi Fire Festival",
  "title_ja": "那智の火祭り",
  "seo_en": "Nachi Fire Festival (Ogi Matsuri) at Kumano Nachi Taisha and Nachi Falls, Wakayama, every July 14: history, giant torches and how to get there.",
@@ -274,5 +274,6 @@
    "desc_ja": "那智の滝と青岸渡寺の三重塔",
    "photo_query": "Nachi Falls Seiganto-ji pagoda"
   }
- ]
+ ],
+ "level_est": true
 }

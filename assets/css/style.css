@@ -955,3 +955,12 @@ article.culture .mcq .print-ans { display: none; }
 @media (min-width: 761px) and (max-width: 1000px) { .shop-grid.grid.three { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .detail .gallery { min-height: 0; display: block; }
 .detail .gallery img { display: block; height: auto; }
+
+/* ---------- Level pages (beginner / intermediate / advanced) ---------- */
+.level-body { padding-bottom: 64px; }
+.level-switch { display: flex; flex-wrap: wrap; gap: 8px; padding: 14px 0; margin-bottom: 28px; border-bottom: 1.5px solid #111; position: sticky; top: 52px; z-index: 20; background: rgba(255,255,255,.94); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.level-switch .pill { font-weight: 700; padding: 8px 16px; text-decoration: none; }
+.level-switch .pill.on { background: #111; color: #fff; border-color: #111; }
+.level-note { margin-top: 28px; font-size: 13px; color: #777; }
+.culture-card .ph-art { border-radius: inherit; }
+@media (max-width: 760px) { .level-switch { margin-left: -20px; margin-right: -20px; padding-left: 20px; padding-right: 20px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .level-switch::-webkit-scrollbar { display: none; } .level-switch .pill { flex: none; } }

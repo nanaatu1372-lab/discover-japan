@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e18818c9788e0f9c585284b",
  "order": 59,
  "emoji": "📕",
- "level": "",
+ "level": "N3",
  "title_en": "Reading Comprehension: Japanese vs. Western Styles",
  "title_ja": "日本と欧米の読解スタイル比較教材",
  "seo_en": "Japanese reading comprehension practice vs. Western style: a short story, multiple-choice question, English translation, and why the two styles differ.",
@@ -306,5 +306,6 @@
     "Educational policy: students are expected to \"have their own ideas and explain their reasons\"."
    ]
   }
- ]
+ ],
+ "level_est": true
 }

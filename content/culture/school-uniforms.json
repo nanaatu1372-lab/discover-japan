@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e18819ab91ef310e5af00e3",
  "order": 35,
  "emoji": "👗",
- "level": "",
+ "level": "N4",
  "title_en": "Japanese School Uniforms",
  "title_ja": "日本の制服",
  "seo_en": "Japanese school uniforms explained in easy Japanese: history of gakuran and sailor uniform (sera-fuku), blazers, gender-free choices and anime uniforms.",
@@ -520,5 +520,6 @@
    "desc_ja": "映画『君の名は。』の場面",
    "photo_query": ""
   }
- ]
+ ],
+ "level_est": true
 }

@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e188167892dfd5d644c3801",
  "order": 32,
  "emoji": "🪦",
- "level": "",
+ "level": "N3",
  "title_en": "Japanese Funerals (Sōgi)",
  "title_ja": "葬儀（そうぎ）",
  "seo_en": "Japanese funeral customs explained in easy Japanese: history, Buddhist rites, tsuya wake, what to wear (mofuku) and words of condolence like okuyami.",
@@ -569,5 +569,6 @@
    "text_r": "とても⟦悲|かな⟧しいことですね。⟦心|こころ⟧からよりそいわかちあいます。",
    "en": "This is very sad. I am with you from my heart and share your sorrow."
   }
- ]
+ ],
+ "level_est": true
 }

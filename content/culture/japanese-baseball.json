@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e1881f18e64d51ef4a08747",
  "order": 51,
  "emoji": "⚾",
- "level": "",
+ "level": "N4",
  "title_en": "Baseball in Japan",
  "title_ja": "日本の野球",
  "seo_en": "Japanese baseball in easy Japanese: history of pro baseball, Shohei Ohtani, Japanese MLB players, baseball manga and cheering culture with fight songs.",
@@ -424,5 +424,6 @@
    "desc_ja": "球場で応援するファン",
    "photo_query": "Japanese baseball fans cheering stadium"
   }
- ]
+ ],
+ "level_est": true
 }

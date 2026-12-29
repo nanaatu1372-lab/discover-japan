@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e1881b4a9eedaf5923d3d85",
  "order": 57,
  "emoji": "👘",
- "level": "",
+ "level": "N3",
  "title_en": "Hinkaku: Grace and Dignity in Japan",
  "title_ja": "品格",
  "seo_en": "What is hinkaku? Japanese dignity and grace in Japanese with English: wa, tea ceremony, bushido, reading the air, rugby manners, grammar さえ, こそ, ために.",
@@ -363,5 +363,6 @@
    "text_r": "⟦違|ちが⟧いますか？",
    "en": "Or is it different?"
   }
- ]
+ ],
+ "level_est": true
 }

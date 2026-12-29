@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e1881b296ccc2add8b48974",
  "order": 58,
  "emoji": "🌊",
- "level": "",
+ "level": "N3",
  "title_en": "Ama: Japan's Women Free Divers",
  "title_ja": "海女（あま）",
  "seo_en": "Who are the ama divers of Japan? Women free divers of Shima, Toba and Noto explained in easy Japanese: history, work, why women, and a vocabulary list.",
@@ -757,5 +757,6 @@
    "text_r": "1.　⟦海女|あま⟧の⟦仕事|しごと⟧についてどう⟦思|おも⟧いますか？",
    "en": "1. What do you think about the work of ama?"
   }
- ]
+ ],
+ "level_est": true
 }

@@ -766,6 +766,7 @@ def main():
     n_culture = culture.build(culture_cards, {"head": head, "FOOT": FOOT, "local_photo": local_photo,
                                               "item_photo": item_photo, "item_figure": item_figure, "yt": yt})
     print(f"Built {n_culture} culture pages")
+    culture.build_levels(culture_cards, {"head": head, "FOOT": FOOT, "local_photo": local_photo, "item_photo": item_photo})
     # The matcha (tip) button on every page, also the hand-made ones (home, seasons, journal ...).
     fl = _culture.float_html()
     for fn in glob.glob(os.path.join(ROOT, "*.html")):

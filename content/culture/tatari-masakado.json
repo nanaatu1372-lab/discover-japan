@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e1881d6860ce44d1135f933",
  "order": 33,
  "emoji": "👹",
- "level": "",
+ "level": "N3",
  "title_en": "What Is Tatari? Taira no Masakado and His Head Mound",
  "title_ja": "祟りとは？平将門と首塚",
  "seo_en": "What is tatari (curse) in Japan? The legend of Taira no Masakado and the Masakado Kubizuka in Otemachi, Tokyo, told in easy Japanese.",
@@ -157,5 +157,6 @@
    "desc_ja": "東京の神田明神",
    "photo_query": "Kanda Myojin shrine Tokyo"
   }
- ]
+ ],
+ "level_est": true
 }

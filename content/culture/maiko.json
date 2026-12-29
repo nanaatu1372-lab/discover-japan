@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e1881d39148ff23ce4f90a9",
  "order": 50,
  "emoji": "👘",
- "level": "",
+ "level": "N4",
  "title_en": "Maiko",
  "title_ja": "舞子",
  "seo_en": "What is a maiko? Kyoto's apprentice geisha explained in easy Japanese: history, a day in their life, kimono, obi, kanzashi, makeup and omotenashi in Gion.",
@@ -408,5 +408,6 @@
    "t": "youtube",
    "url": "https://youtu.be/wxgXRi6rKj8?si=97Q9JvCoOHK6FDVH"
   }
- ]
+ ],
+ "level_est": true
 }

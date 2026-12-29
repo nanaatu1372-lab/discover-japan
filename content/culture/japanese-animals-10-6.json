@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e1881d2ac45eec1601539e6",
  "order": 37,
  "emoji": "🐕",
- "level": "",
+ "level": "N4",
  "title_en": "Interesting Animals of Japan: No. 10 to No. 6",
  "title_ja": "日本のおもしろい動物：10位-6位",
  "seo_en": "Interesting wild animals of Japan ranked 10 to 6: badger, Japanese macaque snow monkey, wild boar, flying squirrel and brown bear, in easy Japanese.",
@@ -324,5 +324,6 @@
    "text_r": "においをかぎ⟦分|わ⟧ける⟦力|ちから⟧がとてもすぐれています。",
    "en": "Their sense of smell is excellent."
   }
- ]
+ ],
+ "level_est": true
 }

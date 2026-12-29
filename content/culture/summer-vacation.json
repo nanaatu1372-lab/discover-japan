@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e1881278a5bc8cef894f8f4",
  "order": 34,
  "emoji": "🎐",
- "level": "",
+ "level": "N3",
  "title_en": "Summer Vacation for Japanese Elementary and Junior High Students",
  "title_ja": "日本の小中学生の夏休み",
  "seo_en": "Summer vacation in Japan for school kids: festivals, fireworks, club activities and summer homework like jiyu kenkyu, explained in easy Japanese.",
@@ -241,5 +241,6 @@
    "text_r": "D. ⟦好|す⟧きな⟦時間|じかん⟧にねて⟦起|お⟧きること",
    "en": "D. To sleep and wake up whenever you like"
   }
- ]
+ ],
+ "level_est": true
 }

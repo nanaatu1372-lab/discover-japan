@@ -3,7 +3,7 @@
  "notion_id": "246bd3115e18807fbdfcf51fcfba264c",
  "order": 22,
  "emoji": "🎌",
- "level": "",
+ "level": "N4",
  "title_en": "Funny Japanese Commercials",
  "title_ja": "おもしろい日本のCM",
  "seo_en": "Funny and catchy Japanese TV commercial jingles: Don Quijote, Chocoball, Noboribetsu Bear Park, Hokuto Kinoko no Uta and Takemoto Piano.",
@@ -201,5 +201,6 @@
    "t": "youtube",
    "url": "https://youtu.be/dM0C4Bjzoac?si=U_sxhJtroYclTnk-"
   }
- ]
+ ],
+ "level_est": true
 }

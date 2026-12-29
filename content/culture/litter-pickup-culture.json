@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e18816f9bcae7f6ffb63697",
  "order": 52,
  "emoji": "🚯",
- "level": "",
+ "level": "N3",
  "title_en": "Japan's Culture of Picking Up Trash",
  "title_ja": "ゴミ拾いの文化",
  "seo_en": "Why do Japanese people pick up trash? Clean-up days, school cleaning, SpoGomi and World Cup fans in easy Japanese: leave it cleaner than you found it.",
@@ -278,5 +278,6 @@
   {
    "t": "hr"
   }
- ]
+ ],
+ "level_est": true
 }

@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e18814f820dca80bc0cd28c",
  "order": 30,
  "emoji": "🔔",
- "level": "",
+ "level": "N3",
  "title_en": "Japanese Gods, Buddhas and World Religions",
  "title_ja": "神仏と世界の宗教",
  "seo_en": "Kami and hotoke: the difference between Shinto gods and Buddha, Shotoku Taishi, Kukai and Nichiren, and how Japan differs from world religions.",
@@ -230,5 +230,6 @@
    "text_r": "つまり、⟦西洋|せいよう⟧の⟦宗教|しゅうきょう⟧では⟦神|かみ⟧は「人の上にいる⟦存在|そんざい⟧」であり、⟦日本|にほん⟧では⟦神|かみ⟧や⟦仏|ふつ⟧は「人とともにある⟦存在|そんざい⟧」と⟦考|かんが⟧えられてきました。",
    "en": "In other words, in Western religions God has been seen as \"a being above people\", while in Japan kami and buddhas have been seen as \"beings who are with people\"."
   }
- ]
+ ],
+ "level_est": true
 }

@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e1881df8309fd611f0c8e89",
  "order": 53,
  "emoji": "🪡",
- "level": "",
+ "level": "N4",
  "title_en": "Sashiko Stitching",
  "title_ja": "刺し子",
  "seo_en": "What is sashiko? Japanese traditional stitching and visible mending explained in easy Japanese: Tohoku origins, Sashiko Gals, sneakers and modern fashion.",
@@ -474,5 +474,6 @@
    "text_r": "💡ヒント：ボランティア、⟦地元|じもと⟧のクラフト、⟦社会貢献|しゃかいこうけん⟧⟦活動|かつどう⟧、⟦文化|ぶんか⟧の⟦力|ちから⟧",
    "en": "💡 Hint: volunteering, local crafts, social contribution, the power of culture"
   }
- ]
+ ],
+ "level_est": true
 }

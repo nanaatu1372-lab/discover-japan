@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e1881efa995c69983b36fce",
  "order": 46,
  "emoji": "🏡",
- "level": "",
+ "level": "N4",
  "title_en": "Shukkeien Garden, Hiroshima",
  "title_ja": "広島縮景園（ひろしましゅっけえん）",
  "seo_en": "Shukkeien Garden in Hiroshima explained in easy Japanese: a Japanese garden modeled on West Lake, with koi, stone bridge, tea house and atomic bomb history.",
@@ -218,5 +218,6 @@
    "desc_ja": "跨虹橋のアーチの橋",
    "photo_query": "Shukkeien Kokokyo bridge"
   }
- ]
+ ],
+ "level_est": true
 }

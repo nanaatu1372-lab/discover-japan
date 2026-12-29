@@ -3,7 +3,7 @@
  "notion_id": "246bd3115e1880958d90c36320150d15",
  "order": 25,
  "emoji": "🏯",
- "level": "",
+ "level": "N4",
  "title_en": "Kenrokuen",
  "title_ja": "兼六園（金沢）",
  "seo_en": "Kenrokuen Garden in Kanazawa, one of Japan's Three Great Gardens: the six qualities, Kotoji-toro lantern, yukitsuri and seasonal highlights.",
@@ -154,5 +154,6 @@
    "t": "youtube",
    "url": "https://youtu.be/ajvbZQeEvDE?si=llrQGfBLyHb4V5lJ"
   }
- ]
+ ],
+ "level_est": true
 }

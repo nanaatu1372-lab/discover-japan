@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e1881d68076f0c772a9a9cf",
  "order": 55,
  "emoji": "👖",
- "level": "",
+ "level": "N3",
  "title_en": "Japan's Suit Culture",
  "title_ja": "日本のスーツ文化",
  "seo_en": "Japanese suit culture explained in Japanese with English: recruit suits, job interviews, made-in-Japan tailoring, and N3 grammar によって, ばかりでなく, たびに, はずだ.",
@@ -772,5 +772,6 @@
    "text_r": "（ヒント：～とき、～によって、～ばかりでなく、～たびに、～はずだ、～ても、～たらを⟦使|つか⟧って⟦話|はな⟧してみましょう）",
    "en": "(Hint: try using ~toki, ~ni yotte, ~bakari de naku, ~tabi ni, ~hazu da, ~te mo and ~tara when you talk.)"
   }
- ]
+ ],
+ "level_est": true
 }

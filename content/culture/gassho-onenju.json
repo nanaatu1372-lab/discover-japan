@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e1881e88ebfc431b3799373",
  "order": 36,
  "emoji": "🧔",
- "level": "",
+ "level": "N3",
  "title_en": "The Origin of Gasshō (Joining Hands) and Buddhist Prayer Beads",
  "title_ja": "合掌の由来とお念珠",
  "seo_en": "What does gassho mean? The origin of joining hands in prayer, Buddhist prayer beads (juzu / onenju) and the 108 bonno, explained in easy Japanese.",
@@ -521,5 +521,6 @@
    "url": "https://www.juzuya.jp/jyuzu1.php",
    "text": "お念珠のおみせ"
   }
- ]
+ ],
+ "level_est": true
 }

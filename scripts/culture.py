@@ -170,6 +170,64 @@ def grid(cards, local_photo, item_photo):
     return "".join(out)
 
 
+LEVEL_PAGES = [
+    ("japanese-beginner", ("N5", "N4"), ("Japanese for beginners", "初級の日本語"), ("JLPT N5–N4", "JLPT N5〜N4"),
+     ("Read about Japanese culture in short, easy sentences. Every line has romaji and English.", "日本の文化を、短くやさしい文で読みます。どの文にもローマ字と英語がついています。")),
+    ("japanese-intermediate", ("N3",), ("Intermediate Japanese", "中級の日本語"), ("JLPT N3", "JLPT N3"),
+     ("Longer lessons on traditions, places and everyday life, with furigana, a kanji dictionary and English on tap.", "伝統・場所・暮らしの少し長いレッスン。ふりがな・漢字辞典・英語訳つきです。")),
+    ("japanese-advanced", ("N2", "N1"), ("Advanced Japanese", "上級の日本語"), ("JLPT N2–N1", "JLPT N2〜N1"),
+     ("N1 grammar with practice questions, and culture lessons with denser kanji.", "練習問題つきのN1文法と、漢字の多い日本文化のレッスン。")),
+]
+
+
+def lesson_card(p, cards, local_photo, item_photo, n):
+    ph = card_photo(p, cards, local_photo, item_photo)
+    thumb = (f'<img src="{esc(ph["src"])}" alt="{esc(ph["alt"])}" loading="lazy" referrerpolicy="no-referrer">' if ph
+             else f'<span class="ph-art"><b>{esc(p["title_ja"][:2])}</b><span>{esc(p["title_en"])}</span></span>')
+    lv = level(p, cards)
+    return (f'<div class="cwrap reveal" data-slug="{esc(p["slug"])}" style="--d:{(n % 3) * 70}ms">'
+            f'<a class="card culture-card" href="culture-{esc(p["slug"])}.html"><div class="thumb">{thumb}'
+            + (f'<span class="lv-pill">{esc(lv)}</span>' if lv else "") + '<span class="done-pill" hidden>✓</span></div>'
+            f'<div class="meta"><h3 class="name">{B(p["title_en"], p["title_ja"])}</h3>'
+            f'<p class="sub">{B(p.get("excerpt_en", ""), p.get("excerpt_ja", ""))}</p>'
+            f'<span class="more">{B("Read the lesson", "レッスンを読む")} →</span></div></a></div>')
+
+
+def build_levels(cards, h):
+    """Beginner / intermediate / advanced pages: the culture lessons sorted by level, laid out like the home page."""
+    allp = [p for p in pages()]
+    for slug, lvs, title, sub, lead in LEVEL_PAGES:
+        ps = [p for p in allp if level(p, cards) in lvs]
+        ps.sort(key=lambda p: (0 if p.get("home") else 1, lvs.index(level(p, cards)) if level(p, cards) in lvs else 9, p.get("order", 999)))
+        hero = next((card_photo(p, cards, h["local_photo"], h["item_photo"]) for p in ps if card_photo(p, cards, h["local_photo"], h["item_photo"])), None)
+        others = [(s2, t2) for s2, _, t2, _, _ in LEVEL_PAGES if s2 != slug]
+        out = [h["head"](f'{title[0]}: Japanese lessons by level ({sub[0]}) | {title[1]}',
+                         f'{lead[0]} {lead[1]} Japanese culture lessons for {sub[0]} learners. {sub[1]}の日本語学習。')]
+        out.append('<header class="lx-hero wrap level-hero"><div class="lx-head">'
+                   f'<p class="eyebrow">{B("Learn Japanese · " + sub[0], "日本語を学ぶ · " + sub[1])}</p>'
+                   f'<h1 class="lx-title"><span data-lang="en">{esc(title[0])}</span><span data-lang="ja">{esc(title[1])}</span></h1>'
+                   f'<p class="lx-sub" lang="ja"><span data-lang="en">{esc(title[1])}</span><span data-lang="ja">{esc(title[0])}</span></p>'
+                   f'<p class="lead">{B(lead[0], lead[1])}</p>'
+                   f'<ul class="lx-meta"><li><b>{len(ps)}</b> {B("lessons", "レッスン")}</li><li><b>{esc(" · ".join(lvs))}</b> {B("level", "レベル")}</li>'
+                   f'<li class="progress-stat" hidden><b><span class="learned-n">0</span>/{len(ps)}</b> {B("learned", "学習済み")}</li></ul>'
+                   '</div>'
+                   + (f'<figure class="lx-photo"><img src="{esc(hero["src"])}" alt="{esc(hero["alt"])}" fetchpriority="high" referrerpolicy="no-referrer">'
+                      + (f'<figcaption class="credit photo-credit">{B("Photo", "写真")}: <a href="{esc(hero["page"])}" target="_blank" rel="noopener noreferrer">{esc(hero["credit"])}</a>, via Wikimedia Commons</figcaption>' if not hero["own"] else "")
+                      + '</figure>' if hero else "")
+                   + '</header>\n<div class="wrap level-body">'
+                   f'<nav class="level-switch" aria-label="Levels">'
+                   + "".join(f'<a class="pill{" on" if s2 == slug else ""}" href="{s2}.html"{" aria-current=\"page\"" if s2 == slug else ""}>{B(t2[0], t2[1])}</a>' for s2, _, t2, _, _ in LEVEL_PAGES)
+                   + f'<a class="pill" href="japanese-culture.html">{B("All lessons", "すべてのレッスン")}</a></nav>'
+                   '<div class="bento culture-bento level-bento">'
+                   + "".join(lesson_card(p, cards, h["local_photo"], h["item_photo"], n) for n, p in enumerate(ps))
+                   + '</div>'
+                   + f'<p class="level-note">{B("Levels marked here are a guide. Some lessons were placed by how many kanji they use.", "レベルは目安です。一部のレッスンは、使っている漢字の多さで振り分けています。")}</p>'
+                   + support_box() + '</div>\n' + h["FOOT"])
+        with open(os.path.join(ROOT, f"{slug}.html"), "w", encoding="utf-8") as f:
+            f.write("".join(out))
+    return len(LEVEL_PAGES)
+
+
 def queries():
     """Free-photo searches for data/item-queries.json: a card photo for themes with no
     picture of the owner's, and up to two photos inside each theme page."""

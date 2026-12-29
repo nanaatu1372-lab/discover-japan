@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e18813f8fadebf7e9f4dbfe",
  "order": 41,
  "emoji": "🐟",
- "level": "",
+ "level": "N4",
  "title_en": "Fugu (Pufferfish): Scary but Delicious",
  "title_ja": "ふぐ ― こわいけど、おいしい魚",
  "seo_en": "Fugu pufferfish in Japan explained in easy Japanese: tetrodotoxin poison, licensed chefs, tessa sashimi, tecchiri hot pot, Shimonoseki and the kanji 河豚.",
@@ -314,5 +314,6 @@
    "text_r": "この「ふく」が「ふぐ」になったとも⟦言|い⟧われています。",
    "en": "It is said that this \"fuku\" became \"fugu\"."
   }
- ]
+ ],
+ "level_est": true
 }

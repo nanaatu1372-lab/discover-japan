@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e188129a318ec335fbab0ce",
  "order": 45,
  "emoji": "🍙",
- "level": "★☆☆☆☆",
+ "level": "N3",
  "title_en": "Umeboshi: History and Culture of Pickled Plums",
  "title_ja": "梅干しの歴史と文化",
  "seo_en": "Umeboshi, Japanese pickled plums, explained in easy Japanese: history as medicine and samurai preserved food, legends, old shops and vocabulary.",
@@ -279,5 +279,6 @@
     "Is there something, like umeboshi, that people eat less now but still treasure as culture? Why?"
    ]
   }
- ]
+ ],
+ "level_est": true
 }

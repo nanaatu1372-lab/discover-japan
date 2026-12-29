@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e1881bc8b16c286cf850c07",
  "order": 31,
  "emoji": "📕",
- "level": "",
+ "level": "N2",
  "title_en": "Japanese Words Born from Shinto and Buddhism",
  "title_ja": "神道、仏教からできたことば",
  "seo_en": "Japanese words from Shinto and Buddhism explained in easy Japanese: itadakimasu, okagesama, kotodama, gaman, aisatsu and their origins and meanings.",
@@ -540,5 +540,6 @@
     "These words are still used in daily life and form the base of Japanese culture and ways of thinking."
    ]
   }
- ]
+ ],
+ "level_est": true
 }

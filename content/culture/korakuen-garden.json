@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e1881aa8d21e65b5113f041",
  "order": 23,
  "emoji": "🏯",
- "level": "",
+ "level": "N2",
  "title_en": "Korakuen, One of Japan's Three Great Gardens",
  "title_ja": "日本三名園・後楽園",
  "seo_en": "Korakuen Garden in Okayama, one of Japan's three great gardens, explained in Japanese: Ikeda Tsunamasa, senyu koraku, stroll garden and four seasons.",
@@ -324,5 +324,6 @@
  ],
  "also_notion_ids": [
   "246bd3115e188036901ec0e461673f5e"
- ]
+ ],
+ "level_est": true
 }

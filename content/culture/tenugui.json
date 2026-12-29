@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e18816b8b8ceac19f975ea1",
  "order": 54,
  "emoji": "🤚",
- "level": "",
+ "level": "N4",
  "title_en": "Tenugui: The Japanese Hand Towel",
  "title_ja": "手ぬぐい",
  "seo_en": "What is tenugui? The traditional Japanese cotton cloth explained in easy Japanese: history, uses, lucky patterns like asanoha and ichimatsu, and souvenir ideas.",
@@ -422,5 +422,6 @@
    "desc_ja": "手ぬぐいでリペアした服 |",
    "photo_query": ""
   }
- ]
+ ],
+ "level_est": true
 }

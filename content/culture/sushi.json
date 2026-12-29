@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e1881fbabecf39f7d39b070",
  "order": 44,
  "emoji": "🍣",
- "level": "",
+ "level": "N3",
  "title_en": "Sushi: History and Culture",
  "title_ja": "寿司（すし）",
  "seo_en": "History of sushi in Japanese for learners: narezushi, Edo-period nigiri sushi, regional oshizushi and California roll, with vocabulary and reading quiz.",
@@ -420,5 +420,6 @@
     "Does your country have a dish that has spread around the world like Japanese sushi? What is special about it?"
    ]
   }
- ]
+ ],
+ "level_est": true
 }

@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e1881a78b8af13ac6d72d60",
  "order": 38,
  "emoji": "🐕",
- "level": "",
+ "level": "N4",
  "title_en": "Interesting Animals of Japan: No. 5 to No. 1",
  "title_ja": "日本のおもしろい動物：5位-1位",
  "seo_en": "Interesting wild animals of Japan ranked 5 to 1: tanuki raccoon dog, sika deer, Japanese serow, Japanese river otter and the Japanese dormouse.",
@@ -374,5 +374,6 @@
    "text_r": "⟦国|くに⟧の⟦天然記念物|てんねんきねんぶつ⟧にもなっています。",
    "en": "It is also a national natural monument."
   }
- ]
+ ],
+ "level_est": true
 }

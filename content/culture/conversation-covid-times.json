@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e18817886a1cb6408123e2d",
  "order": 49,
  "emoji": "💬",
- "level": "",
+ "level": "N4",
  "title_en": "Conversation: During COVID",
  "title_ja": "会話：コロナの時",
  "seo_en": "Japanese conversation practice about life during COVID: telework, masks and online drinking parties, with grammar 〜そうです, 〜ていただけませんか, 〜やすい/にくい.",
@@ -343,5 +343,6 @@
    "text_r": "あなたの⟦国|くに⟧の⟦対応|たいおう⟧でどうでしたか？",
    "en": "How did your country respond?"
   }
- ]
+ ],
+ "level_est": true
 }

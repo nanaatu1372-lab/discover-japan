@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e1881d885aec6380a370e26",
  "order": 39,
  "emoji": "🇯🇵",
- "level": "",
+ "level": "N3",
  "title_en": "Hiroshima Peace Memorial Park",
  "title_ja": "広島平和公園",
  "seo_en": "Hiroshima atomic bombing and the Peace Memorial Park explained in Japanese: the A-Bomb Dome, Sadako's paper cranes, recovery and the August 6 ceremony.",
@@ -392,5 +392,6 @@
    "desc_ja": "8月6日の平和記念式典",
    "photo_query": "Hiroshima Peace Memorial Ceremony lanterns"
   }
- ]
+ ],
+ "level_est": true
 }

@@ -3,7 +3,7 @@
  "notion_id": "242bd3115e18814aaf5ac8264c270c47",
  "order": 56,
  "emoji": "🔫",
- "level": "",
+ "level": "N3",
  "title_en": "What Is the Most Common Crime in Japan?",
  "title_ja": "日本で一番多い犯罪は？",
  "seo_en": "The most common crime in Japan is theft, especially bicycle theft. Learn about Japan's safety in easy Japanese with N2 grammar にかけては, したがって, わりに.",
@@ -324,5 +324,6 @@
    "text_r": "あなたの⟦国|くに⟧では、どんな⟦犯罪|はんざい⟧が⟦一番|いちばん⟧多いですか？",
    "en": "What crime is most common in your country?"
   }
- ]
+ ],
+ "level_est": true
 }
