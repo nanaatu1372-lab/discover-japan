@@ -1,0 +1,50 @@
+{
+ "tea-ceremony": {
+  "hash": "2dc943fa038d",
+  "bytes": 1039687,
+  "seconds": 130,
+  "made": "2026-12-29"
+ },
+ "mothers-day": {
+  "hash": "9cddcdbcaf94",
+  "bytes": 1607625,
+  "seconds": 201,
+  "made": "2026-12-29"
+ },
+ "enma-and-ojizo": {
+  "hash": "5baa60a411b4",
+  "bytes": 1172179,
+  "seconds": 146,
+  "made": "2026-12-29"
+ },
+ "your-name-in-kanji": {
+  "hash": "cd4bbaee1817",
+  "bytes": 3073763,
+  "seconds": 384,
+  "made": "2026-12-29"
+ },
+ "animal-name-origins": {
+  "hash": "f90b81c29737",
+  "bytes": 1448658,
+  "seconds": 181,
+  "made": "2026-12-29"
+ },
+ "tengu": {
+  "hash": "728a6fc447db",
+  "bytes": 2928384,
+  "seconds": 366,
+  "made": "2026-12-29"
+ },
+ "kangaroo-name-story": {
+  "hash": "1e72396605da",
+  "bytes": 730563,
+  "seconds": 91,
+  "made": "2026-12-29"
+ },
+ "warikan-split-the-bill": {
+  "hash": "13950bd30578",
+  "bytes": 2349335,
+  "seconds": 294,
+  "made": "2026-12-29"
+ }
+}
