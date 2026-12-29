@@ -3092,5 +3092,1486 @@
     "File:Mt. Zao snow monsters (51843220026).jpg"
    ]
   }
+ },
+ "culture": {
+  "enma-and-ojizo": {
+   "query": "Jizo statues red bibs Japan temple",
+   "file": "File:Stone Jizo statues with red caps and bibs, Kochi, June 2016.jpg",
+   "author": "NevinThompson",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AStone_Jizo_statues_with_red_caps_and_bibs%2C_Kochi%2C_June_2016.jpg",
+   "en": "Stone Jizo statues wearing red bibs",
+   "ja": "赤いよだれかけをつけた石のお地蔵さん",
+   "others": []
+  },
+  "your-name-in-kanji": {
+   "query": "Japanese calligraphy shodo kanji brush",
+   "file": "File:Aruku no kanji.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "local": "assets/photos/item-culture-4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AAruku_no_kanji.jpg",
+   "en": "Kanji written with a calligraphy brush",
+   "ja": "筆で書いた漢字（書道）",
+   "others": [
+    "File:Aki no kanji.jpg"
+   ]
+  },
+  "animal-name-origins": {
+   "query": "Japanese raccoon dog tanuki",
+   "file": "File:Tanuki the `Raccoon Dog`.jpg",
+   "author": "Prue Simmons",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-culture-5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATanuki_the_%60Raccoon_Dog%60.jpg",
+   "en": "A tanuki (Japanese raccoon dog)",
+   "ja": "たぬき（ホンドタヌキ）",
+   "others": [
+    "File:Japanese raccoon dog statue in Hiroshima - Sarah Stierch.jpg",
+    "File:Tanuki01 960.jpg",
+    "File:Tanuki-iwa, Sakurajima.jpg"
+   ]
+  },
+  "japanese-money": {
+   "query": "Japanese yen coins and banknotes",
+   "file": "File:10 Yen (Japan).jpg",
+   "author": "AKS.9955",
+   "license": "Public domain",
+   "local": "assets/photos/item-culture-7.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A10_Yen_%28Japan%29.jpg",
+   "en": "Japanese yen coins and bills",
+   "ja": "日本の硬貨とお札",
+   "others": [
+    "File:Yen%$-3.jpg",
+    "File:1-Yen Banknote with Empress Jingu 1881.jpg",
+    "File:1 Yen - Kure Naval Arsenal, Hiroshima (1905) Bisco5 01.jpg"
+   ]
+  },
+  "kimono": {
+   "query": "kimono silk pattern Japan",
+   "file": "File:Kimono 20260529 135705.jpg",
+   "author": "Ka23 13",
+   "license": "CC BY 4.0",
+   "local": "assets/photos/item-culture-9.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKimono_20260529_135705.jpg",
+   "en": "A colorful silk kimono",
+   "ja": "色あざやかな絹の着物",
+   "others": [
+    "File:Kimono voor een ongetrouwde vrouw (furisode) voor Nieuwjaar Furisode met Nieuwjaarsplanten, AK-RAK-2009-3-5.jpg",
+    "File:'Beauty Wearing Shunga-Patterned Kimono', Japan, c. 1930, Anonymous (details).jpg",
+    "File:WLA vanda Black Kimono with trees.jpg"
+   ]
+  },
+  "itsukushima-shrine": {
+   "query": "Itsukushima Shrine floating torii Miyajima",
+   "file": "File:Itsukushima-jinja torii at sunset, Miyajima, Japan, 20240816 1812 4144.jpg",
+   "author": "Jakub Hałun",
+   "license": "CC BY 4.0",
+   "local": "assets/photos/item-culture-11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AItsukushima-jinja_torii_at_sunset%2C_Miyajima%2C_Japan%2C_20240816_1812_4144.jpg",
+   "en": "The floating torii gate of Itsukushima Shrine",
+   "ja": "海にうかぶ厳島神社の大鳥居",
+   "others": [
+    "File:20100723 Miyajima 4904.jpg",
+    "File:Haraiden of Marōdo Shrine and Floating Torii Gate, Itsukushima Shinto Shrine, Miyajima, 20240816 1707 4004.jpg",
+    "File:Itsukushima-jinja torii, Miyajima, Japan, 20240816 1716 4048.jpg"
+   ]
+  },
+  "kintai-bridge": {
+   "query": "Kintaikyo bridge Iwakuni",
+   "file": "File:20100724 Iwakuni 5235.jpg",
+   "author": "Jakub Hałun",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-12.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A20100724_Iwakuni_5235.jpg",
+   "en": "The wooden arches of Kintaikyo Bridge",
+   "ja": "錦帯橋の木のアーチ",
+   "others": [
+    "File:Tenshu of Iwakuni Castle and Kintaikyo Bridge 2.jpg",
+    "File:Tenshu of Iwakuni Castle and Kintaikyo Bridge 1.jpg",
+    "File:Tenshu of Iwakuni Castle and Kintaikyo Bridge 5.jpg"
+   ]
+  },
+  "beauty-and-food-culture": {
+   "query": "kaiseki ryori dishes",
+   "file": "File:Jisaku Kaiseki Ryori 03.jpg",
+   "author": "Unknown",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-culture-13.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AJisaku_Kaiseki_Ryori_03.jpg",
+   "en": "A kaiseki meal of small seasonal dishes",
+   "ja": "季節の小さな料理がならぶ懐石料理",
+   "others": [
+    "File:Jisaku Kaiseki Ryori 10.jpg",
+    "File:Jisaku Kaiseki Ryori 07.jpg",
+    "File:Jisaku Kaiseki Ryori 09.jpg"
+   ]
+  },
+  "ainu-culture": {
+   "query": "Upopoy National Ainu Museum Shiraoi",
+   "file": "File:Shiraoi-upopoy 38.jpg",
+   "author": "Higa4",
+   "license": "CC0",
+   "local": "assets/photos/item-culture-14.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AShiraoi-upopoy_38.jpg",
+   "en": "Upopoy, the National Ainu Museum in Shiraoi, Hokkaido",
+   "ja": "北海道白老町のウポポイ（国立アイヌ民族博物館）",
+   "others": [
+    "File:Shiraoi-upopoy 37.jpg",
+    "File:Shiraoi-upopoy 39.jpg",
+    "File:Shiraoi-upopoy 25.jpg"
+   ]
+  },
+  "maamaa-mazumazu-sokosoko": {
+   "query": "Japanese dictionary open pages",
+   "file": "File:Gallica’s Nippo Jisho 107.jpg",
+   "author": "João Rodrigues",
+   "license": "Public domain",
+   "local": "assets/photos/item-culture-15.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AGallica%E2%80%99s_Nippo_Jisho_107.jpg",
+   "en": "An open Japanese dictionary",
+   "ja": "開いた国語辞典",
+   "others": [
+    "File:Gallica’s Nippo Jisho 258.jpg",
+    "File:Gallica’s Nippo Jisho 204.jpg",
+    "File:Gallica’s Nippo Jisho 324.jpg"
+   ]
+  },
+  "nani-or-nan": {
+   "query": "Japanese kanji calligraphy brush ink",
+   "file": "File:Japanese calligraphy in action 01.jpg",
+   "author": "Douglas Perkins",
+   "license": "CC BY 4.0",
+   "local": "assets/photos/item-culture-16.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AJapanese_calligraphy_in_action_01.jpg",
+   "en": "Kanji written with a calligraphy brush",
+   "ja": "筆で書いた漢字",
+   "others": [
+    "File:Japanese calligraphy in action 02.jpg"
+   ]
+  },
+  "hotaru-no-hikari": {
+   "query": "Japanese supermarket interior evening",
+   "file": "File:申し訳ございませんが ごめんなさい お魚本日の調理は終了いたしました。 どうぞよろしくお願いします (11331761984).jpg",
+   "author": "ChingHua Chung",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-culture-17.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A%E7%94%B3%E3%81%97%E8%A8%B3%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8C_%E3%81%94%E3%82%81%E3%82%93%E3%81%AA%E3%81%95%E3%81%84_%E3%81%8A%E9%AD%9A%E6%9C%AC%E6%97%A5%E3%81%AE%E8%AA%BF%E7%90%86%E3%81%AF%E7%B5%82%E4%BA%86%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82_%E3%81%A9%E3%81%86%E3%81%9E%E3%82%88%E3%82%8D%E3%81%97%E3%81%8F%E3%81%8A%E9%A1%98%E3%81%84%E3%81%97%E3%81%BE%E3%81%99_%2811331761984%29.jpg",
+   "en": "A Japanese supermarket near closing time",
+   "ja": "閉店前の日本のスーパー",
+   "others": []
+  },
+  "tanabata": {
+   "query": "Sendai Tanabata festival decorations",
+   "file": "File:Vegalta SENDAI Tanabata, the decorations of Sendai Star Festival.JPG",
+   "author": "neuropower",
+   "license": "Public domain",
+   "local": "assets/photos/item-culture-18.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AVegalta_SENDAI_Tanabata%2C_the_decorations_of_Sendai_Star_Festival.JPG",
+   "en": "Tanabata streamers at the Sendai Tanabata Festival",
+   "ja": "仙台七夕まつりの吹き流し",
+   "others": [
+    "File:Softbank in Sendai & the decorations of Sendai Star Festival.JPG",
+    "File:SendaiTanabata2.jpg",
+    "File:Toami.jpg"
+   ]
+  },
+  "shrines-and-temples": {
+   "query": "Fushimi Inari shrine torii gates",
+   "file": "File:Torii path with lantern at Fushimi Inari Taisha Shrine, Kyoto, Japan.jpg",
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-20.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATorii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg",
+   "en": "Red torii gates at a Shinto shrine",
+   "ja": "神社の赤い鳥居",
+   "others": [
+    "File:Torii gate, Fushimi Inari-taisha, Kyoto, 20240818 1342 4405.jpg",
+    "File:Torii gate, Fushimi Inari-taisha, Kyoto, 20240818 1342 4406.jpg",
+    "File:Double torii path at Fushimi Inari Taisha Shrine, Kyoto, Japan.jpg"
+   ]
+  },
+  "funny-japanese-commercials": {
+   "query": "Don Quijote store Japan exterior",
+   "file": "File:Ebisu Tower Ferris wheel and Don Quijote Dōtonbori store in Osaka, Japan.jpg",
+   "author": "Wiki.cullin",
+   "license": "CC0",
+   "local": "assets/photos/item-culture-22.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AEbisu_Tower_Ferris_wheel_and_Don_Quijote_D%C5%8Dtonbori_store_in_Osaka%2C_Japan.jpg",
+   "en": "A Don Quijote discount store in Japan",
+   "ja": "ドン・キホーテの店",
+   "others": []
+  },
+  "korakuen-garden": {
+   "query": "Korakuen garden Okayama castle",
+   "file": "File:Korakuen (japanese garden) and Okayama castle.jpg",
+   "author": "Motokoka",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-23.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKorakuen_%28japanese_garden%29_and_Okayama_castle.jpg",
+   "en": "Korakuen Garden with Okayama Castle behind it",
+   "ja": "岡山城を背にした後楽園",
+   "others": [
+    "File:Okayama Korakuen 27.jpg",
+    "File:Okayama Korakuen 39.jpg",
+    "File:Okayama Korakuen Garden01.jpg"
+   ]
+  },
+  "kairakuen-garden": {
+   "query": "Kairakuen plum blossoms Mito",
+   "file": "File:Plum Kairakuen (201573725).jpeg",
+   "author": "Etwas Neues",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-culture-24.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3APlum_Kairakuen_%28201573725%29.jpeg",
+   "en": "Plum blossoms at Kairakuen in Mito",
+   "ja": "水戸・偕楽園の梅",
+   "others": [
+    "File:Kairakuen lake senba 2021.jpg"
+   ]
+  },
+  "kangaroo-name-story": {
+   "query": "kangaroo Australia grassland",
+   "file": "File:Kangaroo Grass (Themeda triandra), Wyndham Vale Australia (4530831490).jpg",
+   "author": "Rexness from Melbourne, Australia",
+   "license": "CC BY-SA 2.0",
+   "local": "assets/photos/item-culture-26.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKangaroo_Grass_%28Themeda_triandra%29%2C_Wyndham_Vale_Australia_%284530831490%29.jpg",
+   "en": "A kangaroo in Australia",
+   "ja": "オーストラリアのカンガルー",
+   "others": [
+    "File:Kangaroo Grass (Themeda triandra), Wyndham Vale Australia (4530201149).jpg",
+    "File:Kangaroo grass (Themeda Triandra) at Bababi Djinanang native grassland Fawkner (6335934250).jpg",
+    "File:Kangaroo grass (Themeda Triandra) at Bababi Djinanang native grassland Fawkner (6335940810).jpg"
+   ]
+  },
+  "warikan-split-the-bill": {
+   "query": "Japanese izakaya friends drinking",
+   "file": "File:Unagi Don - J-Pub Shogun AUD13 (3427209239).jpg",
+   "author": "Alpha from Melbourne, Australia",
+   "license": "CC BY-SA 2.0",
+   "local": "assets/photos/item-culture-27.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AUnagi_Don_-_J-Pub_Shogun_AUD13_%283427209239%29.jpg",
+   "en": "Friends at a Japanese izakaya",
+   "ja": "居酒屋の飲み会",
+   "others": [
+    "File:Chicken Teriyaki Don - J-Pub Shogun AUD11 (3428018378).jpg",
+    "File:Curry Katsu Don - J-Pub Shogun AUD12 (3428017518).jpg"
+   ]
+  },
+  "cherry-blossoms": {
+   "query": "hanami cherry blossoms Japan park",
+   "file": "File:Cherry blossom viewing in Maruyama Park - panoramio.jpg",
+   "author": "ccfarmer",
+   "license": "CC BY 3.0",
+   "local": "assets/photos/item-culture-28.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ACherry_blossom_viewing_in_Maruyama_Park_-_panoramio.jpg",
+   "en": "Hanami under cherry blossoms in Japan",
+   "ja": "桜の下でのお花見",
+   "others": [
+    "File:Cherry blossoms in Mitsuzawa-park at Yokohama Japan.jpg",
+    "File:Cherry blossoms @ Asukayama Park @ Oji (13593195175).jpg",
+    "File:Hanami in Yoyogi Park (2019).jpg"
+   ]
+  },
+  "transportation-in-japan": {
+   "query": "Shinkansen train Tokyo station platform",
+   "file": "File:Tokyo-Station-2005-7-21 4.jpg",
+   "author": "User:Araisyohei",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-culture-29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATokyo-Station-2005-7-21_4.jpg",
+   "en": "A Shinkansen at a station platform",
+   "ja": "駅のホームの新幹線",
+   "others": [
+    "File:Shinkansen platform at Tokyo Station 5.jpg",
+    "File:Shinagawa station shinkansen platform.jpg",
+    "File:Tokyo Station Shinkansen platform 2014-09-07.jpg"
+   ]
+  },
+  "kami-hotoke-world-religions": {
+   "query": "Koyasan Danjo Garan pagoda",
+   "file": "File:Danjô-garan (Wakayama Kōyasan) Temple hdsr S5 st01.jpg",
+   "author": "Hyppolyte de Saint-Rambert",
+   "license": "CC BY 4.0",
+   "local": "assets/photos/item-culture-30.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ADanj%C3%B4-garan_%28Wakayama_K%C5%8Dyasan%29_Temple_hdsr_S5_st01.jpg",
+   "en": "The great pagoda at Mount Koya (Koyasan)",
+   "ja": "高野山の根本大塔",
+   "others": [
+    "File:Danjô-garan (Wakayama Kōyasan) Temple hdsr S5 to02.jpg",
+    "File:Danjô-garan (Wakayama Kōyasan) Temple hdsr S5 to04.jpg",
+    "File:Danjô-garan (Wakayama Kōyasan) Temple hdsr S5 to01.jpg"
+   ]
+  },
+  "words-from-shinto-buddhism": {
+   "query": "Japanese shrine torii gate and Buddhist temple",
+   "file": "File:Torii gate, Tokyo.jpg",
+   "author": "Paul VanDerWerf",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-culture-31.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATorii_gate%2C_Tokyo.jpg",
+   "en": "A shrine gate and a Buddhist temple in Japan",
+   "ja": "日本の神社の鳥居とお寺",
+   "others": [
+    "File:Yōgyoku-in Nyorai-ji temple, Shinagawa - Nov 26, 2011 (1).jpg",
+    "File:Nantaisan, Chinsenji village & lake from Gongin (?) Temple - DPLA - f4becf49e328f0be1a5b9a92d8eb6bda.jpg"
+   ]
+  },
+  "school-uniforms": {
+   "query": "Japanese high school students school uniform",
+   "file": "File:The 5th grade group-3 students of Abeno Girls' High School, Abeno, Osaka, Japan.jpg",
+   "author": "大阪府立阿部野高等女學校　Abeno Girls' High School, Osaka, Japan.",
+   "license": "CC0",
+   "local": "assets/photos/item-culture-35.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AThe_5th_grade_group-3_students_of_Abeno_Girls%27_High_School%2C_Abeno%2C_Osaka%2C_Japan.jpg",
+   "en": "Japanese students in school uniforms",
+   "ja": "制服を着た日本の学生",
+   "others": [
+    "File:The 1st grade group-3 students of Abeno Girls' High School, Abeno, Osaka, Japan.jpg",
+    "File:The 3rd grade group-1 students of Abeno Girls' High School, Abeno, Osaka, Japan.jpg",
+    "File:Japanese school uniform 0868.jpg"
+   ]
+  },
+  "gassho-onenju": {
+   "query": "Buddhist prayer beads juzu Japan",
+   "file": "File:Set of Nichiren Shoshu Juzu Prayer Beads.jpg",
+   "author": "BeccaTrans",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-36.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ASet_of_Nichiren_Shoshu_Juzu_Prayer_Beads.jpg",
+   "en": "Buddhist prayer beads (juzu)",
+   "ja": "お念珠（数珠）",
+   "others": [
+    "File:Making Prayer Beads (Juzu) in Japan (1914 by Elstner Hilton).jpg",
+    "File:Juzu rinzai.jpg",
+    "File:Japan - Nagano - Unidentified Shrine - A monk or clergy.jpg"
+   ]
+  },
+  "japanese-animals-10-6": {
+   "query": "Japanese macaque snow monkey hot spring",
+   "file": "File:Jigokudani hotspring in Nagano Japan 001.jpg",
+   "author": "Yosemite",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-culture-37.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AJigokudani_hotspring_in_Nagano_Japan_001.jpg",
+   "en": "Japanese macaques (snow monkeys) in a hot spring",
+   "ja": "温泉に入るニホンザル",
+   "others": [
+    "File:Japanese Macaque, Nagano, Japan..JPG",
+    "File:JapaneseMacaqueM2180.jpg",
+    "File:JapaneseMacaqueM2216.jpg"
+   ]
+  },
+  "japanese-animals-5-1": {
+   "query": "Japanese dormouse Glirulus japonicus",
+   "file": "File:尾の欠損したヤマネ.jpg",
+   "author": "Yamaneseisokubunpuiki",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-38.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A%E5%B0%BE%E3%81%AE%E6%AC%A0%E6%90%8D%E3%81%97%E3%81%9F%E3%83%A4%E3%83%9E%E3%83%8D.jpg",
+   "en": "A Japanese dormouse (yamane)",
+   "ja": "ヤマネ",
+   "others": [
+    "File:ヤマネのアップ.JPG",
+    "File:ヤマネ.jpg",
+    "File:巣箱を利用したヤマネの一例.jpg"
+   ]
+  },
+  "hiroshima-peace-park": {
+   "query": "Hiroshima Atomic Bomb Dome Peace Memorial",
+   "file": "File:A-Bomb Dome.jpg",
+   "author": "Dan Smith",
+   "license": "CC BY-SA 2.5",
+   "local": "assets/photos/item-culture-39.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AA-Bomb_Dome.jpg",
+   "en": "The Atomic Bomb Dome in Hiroshima",
+   "ja": "広島の原爆ドーム",
+   "others": [
+    "File:Genbaku Dome04-r.JPG",
+    "File:20181111 Atomic Bomb Dome-5.jpg",
+    "File:Atomic Bomb Dome, Hiroshima, South view 20190417 1.jpg"
+   ]
+  },
+  "unusual-taxes": {
+   "query": "Japanese onsen hot spring outdoor bath",
+   "file": "File:Outdoor hot spring bath in Nigorigo Onsen.jpg",
+   "author": "Alpsdake",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-43.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AOutdoor_hot_spring_bath_in_Nigorigo_Onsen.jpg",
+   "en": "An outdoor hot spring (onsen) in Japan",
+   "ja": "日本の露天風呂（温泉）",
+   "others": [
+    "File:Mizunashi Kaihin onsen (hot spring bath), Hakodate, Japan.jpg",
+    "File:Mizunashi Kaihin Onsen (hot spring bath) in Hakodate, Japan.jpg",
+    "File:Haga Onsen Romantic Bath.jpg"
+   ]
+  },
+  "sushi": {
+   "query": "nigiri sushi plate",
+   "file": "File:Nigiri Moriawase (Sushi Sei) (42217840971).jpg",
+   "author": "Asok5 from Budapest, Hungary",
+   "license": "CC BY-SA 2.0",
+   "local": "assets/photos/item-culture-44.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ANigiri_Moriawase_%28Sushi_Sei%29_%2842217840971%29.jpg",
+   "en": "A plate of nigiri sushi",
+   "ja": "にぎり寿司",
+   "others": [
+    "File:Unagi nigiri sushi - Sushiko (2648979137).jpg",
+    "File:Tuna nigiri sushi - Sushiko (2648979899).jpg",
+    "File:Awabi Nigiri DSC07593.jpg"
+   ]
+  },
+  "umeboshi": {
+   "query": "umeboshi pickled plums",
+   "file": "File:Yaki-onigiri and umeboshi by Ms President.jpg",
+   "author": "Ms. President",
+   "license": "CC BY-SA 2.0",
+   "local": "assets/photos/item-culture-45.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AYaki-onigiri_and_umeboshi_by_Ms_President.jpg",
+   "en": "Umeboshi (Japanese pickled plums)",
+   "ja": "梅干し",
+   "others": [
+    "File:Prunus mume 20100807 0602.jpg",
+    "File:Prunus mume 20100807 0607.jpg",
+    "File:Prunus mume 20100808 1320.jpg"
+   ]
+  },
+  "tengu": {
+   "query": "tengu mask Japan",
+   "file": "File:Exotic Helmet with Tengu Mask and Crows MET DP282689.jpg",
+   "author": "Unknown",
+   "license": "CC0",
+   "local": "assets/photos/item-culture-47.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AExotic_Helmet_with_Tengu_Mask_and_Crows_MET_DP282689.jpg",
+   "en": "A red long-nosed tengu mask",
+   "ja": "赤い鼻高天狗のお面",
+   "others": [
+    "File:Tengu Masks, Awashima jinja shrine 2.jpg",
+    "File:Tengu Masks, Awashima jinja shrine 1.jpg",
+    "File:Karasu Tengu Mask LACMA M.91.250.326.jpg"
+   ]
+  },
+  "maiko": {
+   "query": "Gion Hanamikoji street Kyoto",
+   "file": "File:JP 日本 Japan 京都 Kyoto Higashiyama-ku Gion 花見小路通 Hanamikoji Dori 10am morning June 2026 N13P 19.jpg",
+   "author": "HAGAT hOMSZE",
+   "license": "CC0",
+   "local": "assets/photos/item-culture-49.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AJP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_Higashiyama-ku_Gion_%E8%8A%B1%E8%A6%8B%E5%B0%8F%E8%B7%AF%E9%80%9A_Hanamikoji_Dori_10am_morning_June_2026_N13P_19.jpg",
+   "en": "Hanamikoji Street in Gion, Kyoto's maiko district",
+   "ja": "舞子の町、京都・祇園の花見小路",
+   "others": [
+    "File:JP 日本 Japan 京都 Kyoto Higashiyama-ku Gion 花見小路通 Hanamikoji Dori 10am morning June 2026 N13P 17.jpg",
+    "File:JP 日本 Japan 京都 Kyoto Higashiyama-ku Gion 花見小路通 Hanamikoji Dori 10am morning June 2026 N13P 16.jpg",
+    "File:JP 日本 Japan 京都 Kyoto Higashiyama-ku Gion 花見小路通 Hanamikoji Dori 10am morning June 2026 N13P 18.jpg"
+   ]
+  },
+  "ama-divers": {
+   "query": "ama divers Toba Mie",
+   "file": "File:Amas in Shima.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "local": "assets/photos/item-culture-57.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AAmas_in_Shima.jpg",
+   "en": "Ama divers at sea in Toba, Mie",
+   "ja": "三重県鳥羽の海女",
+   "others": []
+  }
+ },
+ "culture-tea-ceremony": {},
+ "culture-mothers-day": {
+  "img1": {
+   "query": "old church building United States",
+   "file": "File:LRWalls-Old Friendship UM Church Ext1.jpg",
+   "author": "Linda Roy Walls",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-mothers-day-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ALRWalls-Old_Friendship_UM_Church_Ext1.jpg",
+   "en": "A church (illustration)",
+   "ja": "教会（イラスト）",
+   "others": [
+    "File:LRWalls - Old Friendship UM Church Ext2.jpg",
+    "File:LRWalls - Old Friendship UM Church Ext3.jpg",
+    "File:Old North Church spire.jpg"
+   ]
+  },
+  "img2": {
+   "query": "Mother's Day flowers United States",
+   "file": "File:WR Mother's Day Flowerpot Workshop WRSP (14095136321).jpg",
+   "author": "Virginia State Parks",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-culture-mothers-day-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AWR_Mother%27s_Day_Flowerpot_Workshop_WRSP_%2814095136321%29.jpg",
+   "en": "Mother’s Day in the United States",
+   "ja": "アメリカの母の日",
+   "others": [
+    "File:Marine Mother's Day (8731730268).jpg",
+    "File:Mothers Day Leonor May 2025.jpg",
+    "File:Mother's Day flower sale (Unsplash).jpg"
+   ]
+  }
+ },
+ "culture-enma-and-ojizo": {
+  "img1": {
+   "query": "Enma statue temple Japan",
+   "file": "File:Statue in Ishite-Ji's treasure hall (6453738449).jpg",
+   "author": "Maarten Heerlien from Voorschoten, The Netherlands",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-culture-enma-and-ojizo-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AStatue_in_Ishite-Ji%27s_treasure_hall_%286453738449%29.jpg",
+   "en": "Enma, the king of hell",
+   "ja": "えんま様",
+   "others": [
+    "File:Hall of the Ten Kings.jpg"
+   ]
+  }
+ },
+ "culture-animal-name-origins": {
+  "img1": {
+   "query": "sleeping cat Japan",
+   "file": "File:Le chat qui dort du sanctuaire shinto Toshogu de Nikko (Japon) (42552390274).jpg",
+   "author": "Jean-Pierre Dalbéra from Paris, France",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-culture-animal-name-origins-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ALe_chat_qui_dort_du_sanctuaire_shinto_Toshogu_de_Nikko_%28Japon%29_%2842552390274%29.jpg",
+   "en": "A cat",
+   "ja": "ねこ",
+   "others": [
+    "File:Detail of Sleeping Cat Carving - Toshogu Shrine - Nikko - Japan (48042213661).jpg",
+    "File:Toshogu-Sleeping-Cat-Dsc33988.jpg",
+    "File:Toshogu-Sleeping-Cat-Dsc3972.jpg"
+   ]
+  },
+  "img2": {
+   "query": "Japanese raccoon dog tanuki Nyctereutes",
+   "file": "File:Tanuki the `Raccoon Dog`.jpg",
+   "author": "Prue Simmons",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-culture-animal-name-origins-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATanuki_the_%60Raccoon_Dog%60.jpg",
+   "en": "A tanuki (Japanese raccoon dog)",
+   "ja": "たぬき",
+   "others": [
+    "File:Nyctereutes procyonoides viverrinus - juvenile - Miyajima, Japan - 20071002-04.jpg",
+    "File:Nyctereutes procyonoides viverrinus - juvenile - Miyajima, Japan - 20071002-06.jpg",
+    "File:Nyctereutes procyonoides viverrinus - juvenile - Miyajima, Japan - 20071002-01.jpg"
+   ]
+  }
+ },
+ "culture-traditional-japanese-houses": {
+  "img2": {
+   "query": "Japanese kawara roof tiles",
+   "file": "File:Okinawan roof tile \"Kawara\".jpg",
+   "author": "Ken FUNAKOSHI from Yokohama, Japan",
+   "license": "CC BY-SA 2.0",
+   "local": "assets/photos/item-culture-traditional-japanese-houses-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AOkinawan_roof_tile_%22Kawara%22.jpg",
+   "en": "Kawara roof tiles",
+   "ja": "屋根の瓦",
+   "others": [
+    "File:Kawara Museum kazarigawara 2025-11 ac.jpg",
+    "File:Kawara museum01s2000.jpg",
+    "File:Nishio City Museum kawara ac (4).jpg"
+   ]
+  }
+ },
+ "culture-japanese-money": {
+  "img1": {
+   "query": "2000 yen banknote Japan",
+   "file": "File:Bloody fingers 2000 Yen-01ASD.jpg",
+   "author": "Asurnipal",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-japanese-money-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ABloody_fingers_2000_Yen-01ASD.jpg",
+   "en": "The 2,000-yen bill",
+   "ja": "2,000円札",
+   "others": [
+    "File:10 Yen (Japan).jpg",
+    "File:2000yen.jpg",
+    "File:2000jpy withdrawal from obihiro shinkin bank's atm 20100619a.jpg"
+   ]
+  },
+  "img2": {
+   "query": "Japanese yen coins",
+   "file": "File:5 Yen gold coin 1873.jpg",
+   "author": "JFS at Japanese Wikipedia",
+   "license": "CC BY 3.0",
+   "local": "assets/photos/item-culture-japanese-money-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A5_Yen_gold_coin_1873.jpg",
+   "en": "Japanese yen coins",
+   "ja": "日本の硬貨",
+   "others": [
+    "File:One-yen coin mass.jpg",
+    "File:Japan 1870 20 Yen (alt).jpg",
+    "File:A Japanese 5 Yen (¥5) reverse side.jpg"
+   ]
+  }
+ },
+ "culture-recycling-in-japan": {
+  "img2": {
+   "query": "garbage collection point Japan street",
+   "file": "File:Aisai City garbage collection point 20130814.JPG",
+   "author": "円周率３パーセント",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-culture-recycling-in-japan-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AAisai_City_garbage_collection_point_20130814.JPG",
+   "en": "Garbage collection point in Japan",
+   "ja": "日本のごみ集積所",
+   "others": []
+  }
+ },
+ "culture-kimono": {
+  "img1": {
+   "query": "kosode Edo period museum",
+   "file": "File:Kosode with yuzen dyeing inside fan and snowflake shapes, 2 of 2, Edo period, 1700s AD, chirimen crepe - Tokyo National Museum - Tokyo, Japan - DSC09589.jpg",
+   "author": "Daderot",
+   "license": "Public domain",
+   "local": "assets/photos/item-culture-kimono-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKosode_with_yuzen_dyeing_inside_fan_and_snowflake_shapes%2C_2_of_2%2C_Edo_period%2C_1700s_AD%2C_chirimen_crepe_-_Tokyo_National_Museum_-_Tokyo%2C_Japan_-_DSC09589.jpg",
+   "en": "An early kosode-style kimono",
+   "ja": "昔の小袖",
+   "others": [
+    "File:Kosode with yuzen dyeing inside fan and snowflake shapes, 1 of 2, Edo period, 1700s AD, chirimen crepe - Tokyo National Museum - Tokyo, Japan - DSC09592.jpg"
+   ]
+  }
+ },
+ "culture-japanese-wedding": {},
+ "culture-itsukushima-shrine": {
+  "img1": {
+   "query": "Miyajima island Hiroshima",
+   "file": "File:Miyajima island bay.jpg",
+   "author": "Ian G Shingler",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-itsukushima-shrine-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AMiyajima_island_bay.jpg",
+   "en": "Miyajima island seen from the sea",
+   "ja": "海から見た宮島",
+   "others": [
+    "File:Miyajima Island.jpg",
+    "File:Miyajima street.jpg",
+    "File:Back on the ferry from Miyajima island to Hiroshima (49494967528).jpg"
+   ]
+  },
+  "img2": {
+   "query": "Itsukushima Miyajima Mount Misen",
+   "file": "File:MY - Great torii of Itsukushima Shrine seen from Mount Misen, Miyajima, Japan, 2015.jpg",
+   "author": "Josep M. Gracia",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-itsukushima-shrine-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AMY_-_Great_torii_of_Itsukushima_Shrine_seen_from_Mount_Misen%2C_Miyajima%2C_Japan%2C_2015.jpg",
+   "en": "The sacred island of Itsukushima",
+   "ja": "神の島・厳島",
+   "others": [
+    "File:Mount Misen and Itsukushima Shrine from Miyajima Station 3.jpg",
+    "File:Mount Misen and Itsukushima Shrine from Miyajima Station 2.jpg",
+    "File:Mount Misen and Itsukushima Shrine from Miyajima Station 1.jpg"
+   ]
+  }
+ },
+ "culture-kintai-bridge": {
+  "img1": {
+   "query": "Kintaikyo bridge Iwakuni",
+   "file": "File:20100724 Iwakuni 5235.jpg",
+   "author": "Jakub Hałun",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-kintai-bridge-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A20100724_Iwakuni_5235.jpg",
+   "en": "Kintaikyo Bridge over the Nishiki River",
+   "ja": "錦川にかかる錦帯橋",
+   "others": [
+    "File:Tenshu of Iwakuni Castle and Kintaikyo Bridge 2.jpg",
+    "File:Tenshu of Iwakuni Castle and Kintaikyo Bridge 1.jpg",
+    "File:Tenshu of Iwakuni Castle and Kintaikyo Bridge 5.jpg"
+   ]
+  },
+  "img2": {
+   "query": "Japanese rice paddy field",
+   "file": "File:Red Rice Paddy field in Japan 013.jpg",
+   "author": "Flickr user gtknj",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-culture-kintai-bridge-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ARed_Rice_Paddy_field_in_Japan_013.jpg",
+   "en": "Rice fields",
+   "ja": "田んぼ",
+   "others": [
+    "File:Red Rice Paddy field in Japan 005.jpg",
+    "File:Red Rice Paddy field in Japan 002.jpg",
+    "File:Red Rice Paddy field in Japan 001.jpg"
+   ]
+  }
+ },
+ "culture-beauty-and-food-culture": {
+  "img1": {
+   "query": "Japanese garden pond teahouse",
+   "file": "File:Sonnenberg Gardens, Canandaigua, New York - 20210820 - 09 - Japanese Garden pond and teahouse.jpg",
+   "author": "Andre Carrotflower",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-beauty-and-food-culture-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ASonnenberg_Gardens%2C_Canandaigua%2C_New_York_-_20210820_-_09_-_Japanese_Garden_pond_and_teahouse.jpg",
+   "en": "A Japanese garden with a pond and a teahouse",
+   "ja": "池と茶室のある日本庭園",
+   "others": [
+    "File:Autumn Leaves, Pond and Old Teahouse (31058392181).jpg",
+    "File:Teahouse and garden (NYPL Hades-2360231-4044030).jpg",
+    "File:California-06248 - Japanese Tea Garden (20015354364).jpg"
+   ]
+  },
+  "img2": {
+   "query": "kaiseki ryori dishes",
+   "file": "File:Jisaku Kaiseki Ryori 03.jpg",
+   "author": "Unknown",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-culture-beauty-and-food-culture-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AJisaku_Kaiseki_Ryori_03.jpg",
+   "en": "A kaiseki dish arranged like a landscape",
+   "ja": "景色のように盛り付けた懐石料理",
+   "others": [
+    "File:Jisaku Kaiseki Ryori 10.jpg",
+    "File:Jisaku Kaiseki Ryori 07.jpg",
+    "File:Jisaku Kaiseki Ryori 09.jpg"
+   ]
+  }
+ },
+ "culture-ainu-culture": {
+  "img2": {
+   "query": "Blakiston's fish owl Bubo blakistoni",
+   "file": "File:Bubo blakistoni.jpg",
+   "author": "Tokumi",
+   "license": "Public domain",
+   "local": "assets/photos/item-culture-ainu-culture-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ABubo_blakistoni.jpg",
+   "en": "Blakiston's fish owl",
+   "ja": "シマフクロウ",
+   "others": [
+    "File:Blakiston's fish owl.jpg",
+    "File:Ketupa blakistoni 60370198.jpg",
+    "File:A couple of Blakiston's fish owls (1) (31558421096) (cropped).jpg"
+   ]
+  }
+ },
+ "culture-hotaru-no-hikari": {},
+ "culture-tanabata": {
+  "img2": {
+   "query": "Milky Way night sky Japan",
+   "file": "File:Laser Towards Milky Ways Centre.jpg",
+   "author": "ESO/Yuri Beletsky (ybialets at eso.org)",
+   "license": "CC BY 4.0",
+   "local": "assets/photos/item-culture-tanabata-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ALaser_Towards_Milky_Ways_Centre.jpg",
+   "en": "Orihime and Hikoboshi meeting across the Milky Way",
+   "ja": "天の川で会う織姫と彦星",
+   "others": [
+    "File:Milky Way Over Bali's Sky.jpg",
+    "File:The Milky Way Across the Zenith (ann22042s).jpg",
+    "File:The Southern Milky Way Above ALMA.jpg"
+   ]
+  }
+ },
+ "culture-ninja": {
+  "img1": {
+   "query": "shuriken ninja museum",
+   "file": "File:Ninja museum shuriken.jpg",
+   "author": "specialoperations",
+   "license": "CC BY-SA 2.0",
+   "local": "assets/photos/item-culture-ninja-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ANinja_museum_shuriken.jpg",
+   "en": "A ninja in black clothes with shuriken",
+   "ja": "手裏剣を持った黒い服の忍者",
+   "others": [
+    "File:Tetsumari, Makibishi, Kunai at Kusuri gakushukan(medichine museum) , Koka.jpg"
+   ]
+  }
+ },
+ "culture-shrines-and-temples": {
+  "img1": {
+   "query": "shimenawa sacred tree shrine",
+   "file": "File:Sacred tree bound with a shimenawa at Suwa Shrine in Nagasaki, 20240815 1403 3686.jpg",
+   "author": "Jakub Hałun",
+   "license": "CC BY 4.0",
+   "local": "assets/photos/item-culture-shrines-and-temples-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ASacred_tree_bound_with_a_shimenawa_at_Suwa_Shrine_in_Nagasaki%2C_20240815_1403_3686.jpg",
+   "en": "Shimenawa rope at a sacred place in nature",
+   "ja": "自然の神聖な場所にはったしめなわ",
+   "others": [
+    "File:Sacred tree bound with a shimenawa at Suwa Shrine in Nagasaki, 20240815 1403 3687.jpg",
+    "File:Shikaumi Shrine Sacred Tree.jpg",
+    "File:Torii on sando for sacred tree in Takeo Shrine.jpg"
+   ]
+  },
+  "img2": {
+   "query": "red torii gate shrine Japan",
+   "file": "File:Double torii path at Fushimi Inari Taisha Shrine, Kyoto, Japan.jpg",
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-shrines-and-temples-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ADouble_torii_path_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg",
+   "en": "A red torii gate at a shrine",
+   "ja": "神社の赤い鳥居",
+   "others": [
+    "File:Torii gate of Takekoma-jinja shrine.JPG",
+    "File:(Partial view of red torii gate to Ikuta Shrine, Japan) - DPLA - 5e4b0752aeef4057dc79f66025be5e6e.jpg",
+    "File:Sanoh Shrine in Fujisawa city at torii gate.jpg"
+   ]
+  }
+ },
+ "culture-kagura": {},
+ "culture-funny-japanese-commercials": {
+  "img1": {
+   "query": "Don Quijote store Japan",
+   "file": "File:Ebisu Tower Ferris wheel and Don Quijote Dōtonbori store in Osaka, Japan.jpg",
+   "author": "Wiki.cullin",
+   "license": "CC0",
+   "local": "assets/photos/item-culture-funny-japanese-commercials-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AEbisu_Tower_Ferris_wheel_and_Don_Quijote_D%C5%8Dtonbori_store_in_Osaka%2C_Japan.jpg",
+   "en": "Don Quijote (Donki) discount store",
+   "ja": "ディスカウントストアのドン・キホーテ",
+   "others": [
+    "File:Don Quijote Kokusaidori Store 20250503184136.jpg",
+    "File:Don Quichote Roppongi.jpg",
+    "File:Don Quijote Abeno Tennoji-ekimae store.jpg"
+   ]
+  },
+  "img2": {
+   "query": "Morinaga Chocoball",
+   "file": "File:Morinaga Chocoball.jpg",
+   "author": "毒島みるく",
+   "license": "CC0",
+   "local": "assets/photos/item-culture-funny-japanese-commercials-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AMorinaga_Chocoball.jpg",
+   "en": "Morinaga Chocoball chocolate snack",
+   "ja": "森永チョコボール",
+   "others": []
+  }
+ },
+ "culture-korakuen-garden": {
+  "img1": {
+   "query": "Kenrokuen garden Kanazawa",
+   "file": "File:Kenrokuen garden 4.jpg",
+   "author": "Motokoka",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-korakuen-garden-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKenrokuen_garden_4.jpg",
+   "en": "Kenrokuen Garden (caption: 兼六園)",
+   "ja": "兼六園",
+   "others": [
+    "File:Fountain Kenrokuen Garden Kanazawa Japan.JPG",
+    "File:Kenrokuen Garden, Kanazawa (53621201294).jpg",
+    "File:Kanazawa Kenrokuen Garden (135265179).jpeg"
+   ]
+  }
+ },
+ "culture-kairakuen-garden": {
+  "img1": {
+   "query": "Kairakuen Mito garden",
+   "file": "File:Kairakuen Mito 02.jpg",
+   "author": "Lukas from Munich, Germany",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-culture-kairakuen-garden-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKairakuen_Mito_02.jpg",
+   "en": "Kairakuen Garden in Mito",
+   "ja": "水戸の偕楽園",
+   "others": [
+    "File:Kairakuen Mito.jpg",
+    "File:Kairakuen (6979422938).jpg",
+    "File:Kairakuen (7125541485).jpg"
+   ]
+  },
+  "img2": {
+   "query": "Kairakuen plum blossoms",
+   "file": "File:Plum Kairakuen (201573725).jpeg",
+   "author": "Etwas Neues",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-culture-kairakuen-garden-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3APlum_Kairakuen_%28201573725%29.jpeg",
+   "en": "Plum blossoms at Kairakuen",
+   "ja": "偕楽園の梅の花",
+   "others": [
+    "File:Kairakuen lake senba 2021.jpg",
+    "File:Joban-Line Series-E531 Kairakuen.jpg"
+   ]
+  }
+ },
+ "culture-kenrokuen-garden": {
+  "img1": {
+   "query": "Kenrokuen garden Kanazawa",
+   "file": "File:Kenrokuen garden 4.jpg",
+   "author": "Motokoka",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-kenrokuen-garden-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKenrokuen_garden_4.jpg",
+   "en": "Kenrokuen Garden in Kanazawa",
+   "ja": "金沢の兼六園",
+   "others": [
+    "File:Fountain Kenrokuen Garden Kanazawa Japan.JPG",
+    "File:Kenrokuen Garden, Kanazawa (53621201294).jpg",
+    "File:Kanazawa Kenrokuen Garden (135265179).jpeg"
+   ]
+  },
+  "img2": {
+   "query": "Kenrokuen stream bridge",
+   "file": "File:The rainbow bridge and the Kotojitoro stone lantern in the Kenrokuen Garden in Kanazawa (53621075708).jpg",
+   "author": "Winniepix",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-culture-kenrokuen-garden-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AThe_rainbow_bridge_and_the_Kotojitoro_stone_lantern_in_the_Kenrokuen_Garden_in_Kanazawa_%2853621075708%29.jpg",
+   "en": "Bridges and streams in Kenrokuen",
+   "ja": "兼六園の橋と小川",
+   "others": []
+  }
+ },
+ "culture-kangaroo-name-story": {
+  "img1": {
+   "query": "kangaroo Australia",
+   "file": "File:Kangaroo Island Western grey kangaroo (Macropus fuliginosus fuliginosus) male.jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-kangaroo-name-story-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKangaroo_Island_Western_grey_kangaroo_%28Macropus_fuliginosus_fuliginosus%29_male.jpg",
+   "en": "A kangaroo",
+   "ja": "カンガルー",
+   "others": [
+    "File:Eastern Grey Kangaroo Feeding edited.jpg",
+    "File:Kangaroo Australia 01 11 2008 - retouch.JPG",
+    "File:Forester kangaroo (Macropus giganteus tasmaniensis) portrait Esk Valley.jpg"
+   ]
+  },
+  "img2": {
+   "query": "HMS Endeavour replica ship",
+   "file": "File:HMS Endeavour replica at Darling Harbour, Sydney.jpg",
+   "author": "Mark Greenhill",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-kangaroo-name-story-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AHMS_Endeavour_replica_at_Darling_Harbour%2C_Sydney.jpg",
+   "en": "Captain Cook's voyage to Australia",
+   "ja": "キャプテン・クックのオーストラリアへの航海",
+   "others": [
+    "File:\"HMS Endeavour\" replica , Whitby.jpg",
+    "File:Voyages of James Cook banner \"HMS Endeavour\" replica , Whitby.jpg",
+    "File:HMS Bark Endeavour - Replica01.jpg"
+   ]
+  }
+ },
+ "culture-warikan-split-the-bill": {
+  "img2": {
+   "query": "Japanese restaurant bill",
+   "file": "File:JP 日本 Japan 沖繩 OKINAWA Mihama Chatan shop Red Lobster Restaurant bill January 2025 R12S 01.jpg",
+   "author": "Naha Mama Pavilionz",
+   "license": "CC0",
+   "local": "assets/photos/item-culture-warikan-split-the-bill-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AJP_%E6%97%A5%E6%9C%AC_Japan_%E6%B2%96%E7%B9%A9_OKINAWA_Mihama_Chatan_shop_Red_Lobster_Restaurant_bill_January_2025_R12S_01.jpg",
+   "en": "Splitting the bill evenly (warikan)",
+   "ja": "割り勘",
+   "others": [
+    "File:JP Japan Kyoto Shijo Dori basement McDonald's Restaurant bill June 2026 N13P 02.jpg",
+    "File:JP Japan Kyoto Shijo Dori basement McDonald's Restaurant bill June 2026 N13P 01.jpg",
+    "File:JP 日本 Japan 京都 Kyoto 四條 Shijo side Sukiya Restaurant bill June 2026 N13P 01.jpg"
+   ]
+  }
+ },
+ "culture-cherry-blossoms": {
+  "img1": {
+   "query": "peach blossoms Japan",
+   "file": "File:Mix peach blossoms - panoramio.jpg",
+   "author": "Toshihiro Matsui",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-culture-cherry-blossoms-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AMix_peach_blossoms_-_panoramio.jpg",
+   "en": "Peach blossoms for the Peach Festival (Momo no Sekku)",
+   "ja": "桃の節句の桃の花",
+   "others": [
+    "File:'Three Heroes of the Peach Blossom Garden' by Hazama Seigai, Honolulu Museum of Art, 13184.1.jpg",
+    "File:Peach blossoms in full bloom - 2.jpg",
+    "File:Peach blossoms in full bloom - 1.jpg"
+   ]
+  },
+  "img2": {
+   "query": "ume plum blossoms Japan",
+   "file": "File:Plum Blossoms at Night (Yoru no ume).jpg",
+   "author": "Utagawa Kuniyoshi",
+   "license": "Public domain",
+   "local": "assets/photos/item-culture-cherry-blossoms-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3APlum_Blossoms_at_Night_%28Yoru_no_ume%29.jpg",
+   "en": "Plum blossoms",
+   "ja": "梅の花",
+   "others": [
+    "File:Ume (plum) Blossoms (110506857).jpg",
+    "File:A roof of Japanese house and ume blossoms (8563815402).jpg",
+    "File:Ume by Ikarashi Shunmei.jpg"
+   ]
+  }
+ },
+ "culture-transportation-in-japan": {
+  "img1": {
+   "query": "Japanese commuter train",
+   "file": "File:Commuter train KRL.JPG",
+   "author": "Midori",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-culture-transportation-in-japan-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ACommuter_train_KRL.JPG",
+   "en": "A Japanese train",
+   "ja": "日本の電車",
+   "others": [
+    "File:Scene on a commuter train near Minato.jpg",
+    "File:View of a commuter train on Keiyo Line.jpg",
+    "File:Inside Japan commuter train in Sapporo; 2009.jpg"
+   ]
+  },
+  "img2": {
+   "query": "Japanese train station platform",
+   "file": "File:Tokyo-Station-2005-7-21 4.jpg",
+   "author": "User:Araisyohei",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-culture-transportation-in-japan-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATokyo-Station-2005-7-21_4.jpg",
+   "en": "A train at a station in Japan",
+   "ja": "駅の電車",
+   "others": [
+    "File:Asakusabashi station platform and train - Oct 23 2020.jpg",
+    "File:Platform at Mishima Station, with arriving Tōkaidō Shinkansen train, Mishima, 2016.jpg",
+    "File:Boarding point for Ladies Only on a train station platform in Japan 2010-08-14.jpg"
+   ]
+  }
+ },
+ "culture-words-from-shinto-buddhism": {
+  "img2": {
+   "query": "Japanese mountain valley view hiking",
+   "file": "File:Sentinel Pass - Larch Valley (15809969418).jpg",
+   "author": "Wilson Hui from Calgary, Canada",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-culture-words-from-shinto-buddhism-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ASentinel_Pass_-_Larch_Valley_%2815809969418%29.jpg",
+   "en": "Illustration: shouting \"yahho\" from a mountain top",
+   "ja": "山の上で「やっほー」と叫ぶ絵",
+   "others": []
+  }
+ },
+ "culture-japanese-funeral": {
+  "img1": {
+   "query": "Japanese Buddhist monk chanting sutra",
+   "file": "File:Buddhist chanting in Japanese at the death anniversary of a parishioner in 2009.jpg",
+   "author": "Gpwitteveen",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-japanese-funeral-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ABuddhist_chanting_in_Japanese_at_the_death_anniversary_of_a_parishioner_in_2009.jpg",
+   "en": "A Buddhist monk reading a sutra at a funeral",
+   "ja": "お葬式でお経を読むお坊さん",
+   "others": []
+  }
+ },
+ "culture-tatari-masakado": {
+  "img2": {
+   "query": "Kanda Myojin shrine Tokyo",
+   "file": "File:Kanda-myojin, Chiyoda; May 2014 (19).jpg",
+   "author": "Unknown",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-culture-tatari-masakado-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKanda-myojin%2C_Chiyoda%3B_May_2014_%2819%29.jpg",
+   "en": "Kanda Myojin shrine in Tokyo",
+   "ja": "東京の神田明神",
+   "others": [
+    "File:Kanda-myojin, Chiyoda; May 2014 (18).jpg",
+    "File:Kanda-myojin, Chiyoda; May 2014 (16).jpg",
+    "File:Kanda-myojin, Chiyoda; May 2014 (14).jpg"
+   ]
+  }
+ },
+ "culture-summer-vacation": {
+  "img2": {
+   "query": "Japanese high school baseball practice",
+   "file": "File:10th Annual Far East All-Stars and Scouting Combine Held Onboard CFAY (9076352).jpg",
+   "author": "U.S. Navy photo by James Kimber",
+   "license": "Public domain",
+   "local": "assets/photos/item-culture-summer-vacation-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A10th_Annual_Far_East_All-Stars_and_Scouting_Combine_Held_Onboard_CFAY_%289076352%29.jpg",
+   "en": "Students practicing in a school sports club",
+   "ja": "部活動で練習する生徒たち",
+   "others": [
+    "File:10th Annual Far East All-Stars and Scouting Combine Held Onboard CFAY (9076353).jpg",
+    "File:10th Annual Far East All-Stars and Scouting Combine Held Onboard CFAY (9076342).jpg",
+    "File:10th Annual Far East All-Stars and Scouting Combine Held Onboard CFAY (9076344).jpg"
+   ]
+  }
+ },
+ "culture-school-uniforms": {},
+ "culture-gassho-onenju": {
+  "img1": {
+   "query": "Buddhist prayer beads juzu Japan",
+   "file": "File:Set of Nichiren Shoshu Juzu Prayer Beads.jpg",
+   "author": "BeccaTrans",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-gassho-onenju-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ASet_of_Nichiren_Shoshu_Juzu_Prayer_Beads.jpg",
+   "en": "Buddhist prayer beads (onenju / juzu)",
+   "ja": "お念珠（数珠）",
+   "others": [
+    "File:Making Prayer Beads (Juzu) in Japan (1914 by Elstner Hilton).jpg",
+    "File:Juzu rinzai.jpg",
+    "File:Japan - Nagano - Unidentified Shrine - A monk or clergy.jpg"
+   ]
+  }
+ },
+ "culture-japanese-animals-10-6": {
+  "img1": {
+   "query": "Japanese badger Meles anakuma",
+   "file": "File:Meles meles anakuma at Inokashira Park Zoo.jpg",
+   "author": "Nzrst1jx",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-culture-japanese-animals-10-6-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AMeles_meles_anakuma_at_Inokashira_Park_Zoo.jpg",
+   "en": "A Japanese badger (anaguma)",
+   "ja": "アナグマ",
+   "others": [
+    "File:Meles meles anakuma.jpg",
+    "File:Meles anakuma (head).JPG",
+    "File:Meles anakuma (Mount Ibuki).JPG"
+   ]
+  }
+ },
+ "culture-japanese-animals-5-1": {
+  "img1": {
+   "query": "Japanese raccoon dog tanuki",
+   "file": "File:Tanuki the `Raccoon Dog`.jpg",
+   "author": "Prue Simmons",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-culture-japanese-animals-5-1-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATanuki_the_%60Raccoon_Dog%60.jpg",
+   "en": "A Japanese raccoon dog (tanuki)",
+   "ja": "タヌキ",
+   "others": [
+    "File:Japanese raccoon dog statue in Hiroshima - Sarah Stierch.jpg",
+    "File:Tanuki01 960.jpg",
+    "File:Tanuki-iwa, Sakurajima.jpg"
+   ]
+  }
+ },
+ "culture-hiroshima-peace-park": {
+  "img1": {
+   "query": "Hiroshima Prefectural Industrial Promotion Hall before 1945",
+   "file": "File:22 （広島） 相生橋及産業奨励館 70666 003.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "local": "assets/photos/item-culture-hiroshima-peace-park-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A22_%EF%BC%88%E5%BA%83%E5%B3%B6%EF%BC%89_%E7%9B%B8%E7%94%9F%E6%A9%8B%E5%8F%8A%E7%94%A3%E6%A5%AD%E5%A5%A8%E5%8A%B1%E9%A4%A8_70666_003.jpg",
+   "en": "Hiroshima before the atomic bombing",
+   "ja": "原爆が落とされる前の広島",
+   "others": [
+    "File:Another view of the Genbaku Dome- the only structure in Hiroshima still left standing after the US atom bomb attack (49495740457).jpg"
+   ]
+  },
+  "img2": {
+   "query": "Atomic cloud over Hiroshima 1945",
+   "file": "File:Atomic cloud over Hiroshima.jpg",
+   "author": "George R. Caron",
+   "license": "Public domain",
+   "local": "assets/photos/item-culture-hiroshima-peace-park-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AAtomic_cloud_over_Hiroshima.jpg",
+   "en": "The mushroom cloud over Hiroshima",
+   "ja": "広島の上空のきのこ雲",
+   "others": [
+    "File:Firestorm cloud over Hiroshima (from Matsuyama).jpg",
+    "File:Atomic cloud over Hiroshima - NARA 542192 - Edit.jpg",
+    "File:Atomic cloud over Hiroshima from the Kure Naval Arsenal.jpg"
+   ]
+  }
+ },
+ "culture-natto-origins": {},
+ "culture-fugu": {
+  "img2": {
+   "query": "fugu sashimi tessa",
+   "file": "File:Fugu sashimi (tessa) at Torafugutei, Shinjuku, Tokyo, 2024.jpg",
+   "author": "Brianhliou",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-fugu-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AFugu_sashimi_%28tessa%29_at_Torafugutei%2C_Shinjuku%2C_Tokyo%2C_2024.jpg",
+   "en": "Tessa: thinly sliced fugu sashimi",
+   "ja": "てっさ（ふぐのさしみ）",
+   "others": []
+  }
+ },
+ "culture-nachi-fire-festival": {},
+ "culture-unusual-taxes": {
+  "img1": {
+   "query": "Japanese onsen hot spring",
+   "file": "File:Hot spring system in Yuzawa.jpg",
+   "author": "Syced",
+   "license": "CC0",
+   "local": "assets/photos/item-culture-unusual-taxes-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AHot_spring_system_in_Yuzawa.jpg",
+   "en": "A hot spring (onsen)",
+   "ja": "温泉",
+   "others": [
+    "File:Hot spring system in Yuzawa 2.jpg",
+    "File:Kusatsu Onsen, Gunma Prefecture; November 2018 (16).jpg",
+    "File:Kusatsu Onsen, Gunma Prefecture; November 2018 (05).jpg"
+   ]
+  }
+ },
+ "culture-sushi": {
+  "img1": {
+   "query": "nigiri sushi assortment",
+   "file": "File:Nigiri assortment.jpg",
+   "author": "RightCowLeftCoast",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-sushi-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ANigiri_assortment.jpg",
+   "en": "A platter of assorted sushi",
+   "ja": "いろいろな寿司",
+   "others": [
+    "File:Hand rolls and assorted nigiri sushi.jpg"
+   ]
+  },
+  "img2": {
+   "query": "funazushi narezushi",
+   "file": "File:Kyoto and Osaka ESA401951.jpg",
+   "author": "European Space Agency",
+   "license": "CC BY-SA 3.0 igo",
+   "local": "assets/photos/item-culture-sushi-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKyoto_and_Osaka_ESA401951.jpg",
+   "en": "Narezushi: fish fermented with salt and rice",
+   "ja": "なれずし",
+   "others": []
+  }
+ },
+ "culture-umeboshi": {
+  "img1": {
+   "query": "umeboshi pickled plums",
+   "file": "File:Yaki-onigiri and umeboshi by Ms President.jpg",
+   "author": "Ms. President",
+   "license": "CC BY-SA 2.0",
+   "local": "assets/photos/item-culture-umeboshi-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AYaki-onigiri_and_umeboshi_by_Ms_President.jpg",
+   "en": "Umeboshi (pickled plums)",
+   "ja": "梅干し",
+   "others": [
+    "File:Prunus mume 20100807 0602.jpg",
+    "File:Prunus mume 20100807 0607.jpg",
+    "File:Prunus mume 20100808 1320.jpg"
+   ]
+  }
+ },
+ "culture-shukkeien-garden": {
+  "img1": {
+   "query": "Shukkeien garden Hiroshima",
+   "file": "File:20100722 Hiroshima Shukkeien 4387.jpg",
+   "author": "Jakub Hałun",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-shukkeien-garden-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A20100722_Hiroshima_Shukkeien_4387.jpg",
+   "en": "Shukkeien garden view",
+   "ja": "縮景園の庭のけしき",
+   "others": [
+    "File:Hiroshima Shukkeien hdsr Garden S5 36.jpg",
+    "File:Hiroshima Shukkeien hdsr Garden S5 06.jpg",
+    "File:Hiroshima Shukkeien hdsr Garden S5 29.jpg"
+   ]
+  },
+  "img2": {
+   "query": "West Lake Hangzhou",
+   "file": "File:20260424 West Lake and Hangzhou Skyline.jpg",
+   "author": "Windmemories",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-shukkeien-garden-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A20260424_West_Lake_and_Hangzhou_Skyline.jpg",
+   "en": "West Lake in China",
+   "ja": "中国の西湖",
+   "others": [
+    "File:West Lake, Hangzhou (Wanzi Pavilion).jpg",
+    "File:West Lake, Hangzhou (Nine-turn bridge).jpg",
+    "File:20090524 Hangzhou West Lake 7531.jpg"
+   ]
+  }
+ },
+ "culture-tengu": {},
+ "culture-maiko": {
+  "img1": {
+   "query": "maiko Kyoto Gion kimono",
+   "file": "File:Kimono lady at Gion, Kyoto.jpg",
+   "author": "Greg",
+   "license": "CC BY-SA 2.0",
+   "local": "assets/photos/item-culture-maiko-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKimono_lady_at_Gion%2C_Kyoto.jpg",
+   "en": "A maiko in colorful kimono",
+   "ja": "カラフルな着物の舞子",
+   "others": [
+    "File:Maiko In Gion Kyoto Geisha District (135266873).jpeg",
+    "File:Kyoto, Gion area, performance geisha dancers 10.jpg",
+    "File:Kyoto, Gion area, performance geisha dancers 11.jpg"
+   ]
+  },
+  "img2": {
+   "query": "Kyoto ochaya teahouse Gion",
+   "file": "File:Ichiriki entrance.jpg",
+   "author": "jit bag",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-culture-maiko-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AIchiriki_entrance.jpg",
+   "en": "An old teahouse (chaya) in Kyoto",
+   "ja": "京都の古い茶屋",
+   "others": [
+    "File:Shirakara Canal, Gion, Kyoto.jpg",
+    "File:花見小路 2017 (33158291611).jpg",
+    "File:Act VII- Yuranosuke Dining with the Spy Kudayu at Ichiriki Brothel, Kyoto, on the Anniversary of Enya's Death LACMA M.66.35.52.jpg"
+   ]
+  }
+ },
+ "culture-japanese-baseball": {
+  "img1": {
+   "query": "Tokyo Dome baseball game",
+   "file": "File:Watching Baseball Game in Tokyo Dome (28777394734).jpg",
+   "author": "Chi-Hung Lin from Chiayi County, Taiwan",
+   "license": "CC BY-SA 2.0",
+   "local": "assets/photos/item-culture-japanese-baseball-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AWatching_Baseball_Game_in_Tokyo_Dome_%2828777394734%29.jpg",
+   "en": "Japanese professional baseball stadium",
+   "ja": "日本のプロ野球の球場",
+   "others": [
+    "File:Tokyo Dome, April 11, 2015.jpg",
+    "File:Panorama of the Tokyo Dome during a Hanshin Tigers-Yomiuri Giants game in July 2026.jpg",
+    "File:Sushi Race During Yomuiri Giants Game at the Tokyo Dome (53737837497).jpg"
+   ]
+  },
+  "img2": {
+   "query": "youth baseball practice Japan",
+   "file": "File:Ford B0435 NLGRF photo contact sheet (1976-06-30)(Gerald Ford Library).jpg",
+   "author": "White House Photographic Office (WHPO) - Thomas",
+   "license": "Public domain",
+   "local": "assets/photos/item-culture-japanese-baseball-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AFord_B0435_NLGRF_photo_contact_sheet_%281976-06-30%29%28Gerald_Ford_Library%29.jpg",
+   "en": "Youth baseball practice",
+   "ja": "少年野球の練習",
+   "others": []
+  }
+ },
+ "culture-litter-pickup-culture": {},
+ "culture-sashiko": {},
+ "culture-tenugui": {
+  "img1": {
+   "query": "tenugui cloth",
+   "file": "File:Toshimana dancing with a tenugui.jpg",
+   "author": "ZacharyOakes",
+   "license": "CC BY-SA 2.0",
+   "local": "assets/photos/item-culture-tenugui-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AToshimana_dancing_with_a_tenugui.jpg",
+   "en": "Tenugui cloths",
+   "ja": "手ぬぐい",
+   "others": [
+    "File:Dye House at Konya-cho, Kanda (IA mma dye house at konyacho kanda 56692).jpg"
+   ]
+  },
+  "img2": {
+   "query": "tenugui",
+   "file": "File:Ase o fuku onna2.jpg",
+   "author": "Kitagawa Utamaro",
+   "license": "Public domain",
+   "local": "assets/photos/item-culture-tenugui-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AAse_o_fuku_onna2.jpg",
+   "en": "A tenugui spread out",
+   "ja": "広げた手ぬぐい",
+   "others": [
+    "File:NDL-DC 1306850 Utagawa Kuniyoshi crd.jpg",
+    "File:Ase o fuku onna LCCN2008660689.jpg",
+    "File:Ase o fuku onna.jpg"
+   ]
+  }
+ },
+ "culture-japanese-suit-culture": {
+  "img1": {
+   "query": "tailor made suit fabric",
+   "file": "File:Cloths Tailoring.jpg",
+   "author": "Yemi festus",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-japanese-suit-culture-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ACloths_Tailoring.jpg",
+   "en": "A made-to-order suit from a Japanese tailor",
+   "ja": "日本の店のオーダースーツ",
+   "others": [
+    "File:Pressträ - M 25610.jpg",
+    "File:Tailored for Survival- aircrew flight equipment deliver mission-ready capabilities (9245331).jpg",
+    "File:Jacomo Hakim New.jpg"
+   ]
+  }
+ },
+ "culture-crime-in-japan": {
+  "img1": {
+   "query": "bicycle parking Japan",
+   "file": "File:Tenjin Underground Bicycle Parking the entrance and exit Chūō-ku Fukuoka 20231114 155001.jpg",
+   "author": "Hirho",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-crime-in-japan-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATenjin_Underground_Bicycle_Parking_the_entrance_and_exit_Ch%C5%AB%C5%8D-ku_Fukuoka_20231114_155001.jpg",
+   "en": "Bicycle theft in Japan",
+   "ja": "日本の自転車の盗難",
+   "others": [
+    "File:Tenjin Underground Bicycle Parking the entrance and exit Chūō-ku Fukuoka 20231114 160028.jpg",
+    "File:Tenjin Underground Bicycle Parking the information board Chūō-ku Fukuoka 20231114 155619.jpg",
+    "File:Tenjin Underground Bicycle Parking the entrance and exit Chūō-ku Fukuoka 20231114 160246.jpg"
+   ]
+  },
+  "img2": {
+   "query": "bicycle lock Japan",
+   "file": "File:Bike O Lock Japan.jpg",
+   "author": "Hustvedt",
+   "license": "CC BY-SA 3.0",
+   "local": "assets/photos/item-culture-crime-in-japan-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ABike_O_Lock_Japan.jpg",
+   "en": "A bicycle with two locks",
+   "ja": "鍵を二重にかけた自転車",
+   "others": [
+    "File:Common Tokyo bike lock (14271965075).jpg",
+    "File:Kyoto International Conference Center- ICASSP 2012 (6883250258).jpg"
+   ]
+  }
+ },
+ "culture-hinkaku-dignity": {
+  "img1": {
+   "query": "Japanese tea ceremony",
+   "file": "File:Japanese garden at Schönbrunn Palace in Vienna, Austria - teahouse Heterotopia tea ceremony-whisk PNr°1027.jpg",
+   "author": "D-Kuru",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-culture-hinkaku-dignity-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AJapanese_garden_at_Sch%C3%B6nbrunn_Palace_in_Vienna%2C_Austria_-_teahouse_Heterotopia_tea_ceremony-whisk_PNr%C2%B01027.jpg",
+   "en": "Serving tea at a tea ceremony",
+   "ja": "茶道でお茶を出すようす",
+   "others": [
+    "File:Japanese garden at Schönbrunn Palace in Vienna, Austria - teahouse Heterotopia tea ceremony-full PNr°1025.jpg",
+    "File:Japanese garden at Schönbrunn Palace in Vienna, Austria - teahouse Heterotopia tea ceremony-water PNr°1026.jpg",
+    "File:The Chanoyu, or Japanese tea ceremony - DPLA - e9f081159c1b2718cd00b211a41071c9.jpg"
+   ]
+  },
+  "img2": {
+   "query": "samurai armor",
+   "file": "File:Samurai on horseback0.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "local": "assets/photos/item-culture-hinkaku-dignity-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ASamurai_on_horseback0.jpg",
+   "en": "A samurai and the spirit of bushido",
+   "ja": "武士と武士道",
+   "others": [
+    "File:Samurai armor - Hancock Historical Museum.jpg",
+    "File:Samurai room - Snowshill Manor - PXL 20250316 134130712.jpg",
+    "File:Samurai room - Snowshill Manor - PXL 20250316 135638425.jpg"
+   ]
+  }
+ },
+ "culture-ama-divers": {
+  "img1": {
+   "query": "ama diver Japan",
+   "file": "File:Tako to ama retouched.jpg",
+   "author": "Katsushika Hokusai",
+   "license": "Public domain",
+   "local": "assets/photos/item-culture-ama-divers-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATako_to_ama_retouched.jpg",
+   "en": "Ama diver in the sea",
+   "ja": "海にもぐる海女",
+   "others": [
+    "File:A female Ama diver.jpg",
+    "File:Ama Diver's Show, Shima Marineland.jpg",
+    "File:The Dream of the Fisherman's Wife, British Museum, version 1 (cropped).jpg"
+   ]
+  }
  }
 }
