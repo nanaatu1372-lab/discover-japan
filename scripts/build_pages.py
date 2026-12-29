@@ -757,6 +757,8 @@ def main():
     n_culture = culture.build(culture_cards, {"head": head, "FOOT": FOOT, "local_photo": local_photo,
                                               "item_photo": item_photo, "item_figure": item_figure, "yt": yt})
     print(f"Built {n_culture} culture pages")
+    import materials
+    materials.page(head, FOOT)
     import stamp_assets
     stamp_assets.stamp()
     print(f"Built {len(pages)} pages + japan-travel-guide.html")

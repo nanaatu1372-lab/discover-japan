@@ -552,3 +552,37 @@ html.intro-done::before, html.intro-done::after { content: none; display: none; 
 .article.culture tr:first-child td { font-weight: 700; background: #fafafa; }
 .culture-nav { display: flex; flex-wrap: wrap; gap: 10px 20px; justify-content: space-between; margin: 48px 0 16px; padding-top: 18px; border-top: 1px solid #e5e5e5; font-size: 14px; }
 .culture-nav .all { font-weight: 700; }
+
+/* Japanese learning PDFs (Gumroad) */
+.materials { padding-bottom: 40px; }
+.mat-intro { margin: 32px 0 20px; max-width: 760px; }
+.mat-intro h1 { font-size: 34px; line-height: 1.2; letter-spacing: -0.015em; margin: 6px 0 12px; }
+.mat-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.mat-jump a { font-size: 13px; padding: 5px 12px; border: 1.5px solid #bc002d; border-radius: 999px; color: #bc002d; background: #fff; transition: background .2s, color .2s; }
+.mat-jump a:hover { background: #bc002d; color: #fff; }
+.mat-group { margin: 44px 0 8px; scroll-margin-top: 80px; }
+.mat-group h2 { font-size: 22px; letter-spacing: -0.01em; margin-bottom: 16px; }
+.products { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 22px; }
+.product { display: flex; flex-direction: column; background: #fff; }
+.product .cover { display: block; aspect-ratio: 4 / 3; background: #f4f4f4; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+.product .cover img { width: 100%; height: 100%; object-fit: contain; transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+.product:hover .cover img { transform: scale(1.04); }
+.product .cover .placeholder { font-size: 13px; color: #777; padding: 16px; }
+.product .pbody { display: flex; flex-direction: column; flex: 1; padding-top: 12px; }
+.product .ptag { font-size: 12px; color: #777; margin: 0; }
+.product h3 { font-size: 16px; line-height: 1.4; margin: 4px 0 6px; font-weight: 700; }
+.product .pblurb { font-size: 14px; line-height: 1.6; color: #333; margin: 0 0 8px; }
+.product .inside { font-size: 13px; color: #555; margin-bottom: 10px; }
+.product .inside summary { cursor: pointer; font-weight: 700; color: #111; }
+.product .inside p { margin: 6px 0 0; line-height: 1.6; }
+.product .pbuy { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 6px; }
+.product .price { font-weight: 700; font-size: 16px; }
+.btn-buy { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 999px; background: #bc002d; color: #fff; font-size: 14px; font-weight: 700; transition: background .2s; }
+.btn-buy span { transition: transform .25s; }
+.btn-buy:hover { background: #8f0022; color: #fff; }
+.btn-buy:hover span { transform: translateX(3px); }
+.mat-note { font-size: 13px; color: #777; margin-top: 40px; }
+.reveal-on .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease var(--d, 0ms), transform .7s cubic-bezier(.2,.7,.2,1) var(--d, 0ms); }
+.reveal-on .reveal.in { opacity: 1; transform: none; }
+@media (max-width: 900px) { .products { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .products { grid-template-columns: 1fr; } .mat-intro h1 { font-size: 28px; } }

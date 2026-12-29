@@ -5,6 +5,10 @@ on:
     paths:
       - "content/**"
       - "data/item-queries.json"
+      - "data/gumroad.json"
+      - "scripts/fetch_gumroad.py"
+      - "scripts/culture.py"
+      - "scripts/materials.py"
       - "data/page-photos.json"
       - "scripts/find_item_photos.py"
       - "scripts/make_japan_map.py"
@@ -29,6 +33,8 @@ jobs:
       - run: python scripts/make_japan_map.py
       # Finds a free-licence Commons photo for each shop, dish and place in data/item-queries.json
       - run: python scripts/find_item_photos.py
+      # Cover, price and description of each Gumroad product in data/gumroad.json
+      - run: python scripts/fetch_gumroad.py || true
       - run: python scripts/build_pages.py --images
       - name: Save changes
         run: |

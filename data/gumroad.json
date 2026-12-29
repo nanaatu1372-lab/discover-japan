@@ -1,0 +1,40 @@
+{
+ "_help_ja": "Gumroadの商品一覧です。shop の住所とパーマリンク（/l/ のあと）で商品ページにつながります。表紙と説明・値段はGitHubで自動で取ってきます（data/gumroad-found.json）。",
+ "shop": "https://japaneseculture.gumroad.com",
+ "groups": [
+  {"key": "free", "en": "Start free", "ja": "まずは無料で", "items": [
+   {"p": "jmxscj", "title": "Japanese You'll Really Use in Japan: Free Sample (Unit 1, Magic Words)", "tag": "Free PDF · Travel & daily life", "blurb": "The first unit of the everyday-Japanese course: the polite little words that open every conversation in Japan."},
+   {"p": "wfqhlo", "title": "Free Japanese Workbook Sample for Kids (Ages 9–15): Coco & Pipi Lesson 14", "tag": "Free PDF · Kids 9–15", "blurb": "One full lesson with games, conversation practice and self-check exercises, ready to print at home or use in class."}
+  ]},
+  {"key": "kappa-tengu", "en": "JLPT textbooks: Japanese with Kappa & Tengu", "ja": "JLPT教科書：カッパとテングの日本語", "items": [
+   {"p": "uejvu", "title": "Learn Japanese JLPT N5: Kappa & Tengu Textbook + Notebook Set", "tag": "JLPT N5 · Textbook + notebook", "blurb": "A beginner textbook with a matching notebook, so you read, write and review every lesson in one set."},
+   {"p": "uhhxnu", "title": "Learn Japanese JLPT N4: Kappa & Tengu Textbook + Notebook Set", "tag": "JLPT N4 · Textbook + notebook", "blurb": "The next step after N5: more grammar, kanji and real conversations, with a notebook for review."},
+   {"p": "idlyhh", "title": "Learn Japanese JLPT N3: Kappa & Tengu Textbook + Notebook Set", "tag": "JLPT N3 · Textbook + notebook", "blurb": "Intermediate Japanese for daily life and work, with a notebook to practise each lesson."},
+   {"p": "ixgvyz", "title": "Learn Japanese JLPT N2: Kappa & Tengu Textbook + Notebook Set", "tag": "JLPT N2 · Textbook + notebook", "blurb": "Upper-intermediate reading, grammar and vocabulary for the JLPT N2, with a review notebook."},
+   {"p": "meiycr", "title": "Learn Japanese JLPT N1: Kappa & Tengu Textbook + Notebook Set", "tag": "JLPT N1 · Textbook + notebook", "blurb": "Advanced Japanese for the JLPT N1, with a notebook to keep track of what you learn."}
+  ]},
+  {"key": "kids", "en": "Japanese for kids", "ja": "子どもの日本語", "items": [
+   {"p": "flxfcl", "title": "Japanese Workbook for Kids Ages 9–15: Coco & Pipi Vol. 1 (Lesson 17)", "tag": "PDF · Kids 9–15", "blurb": "One more lesson with a sugoroku board game and cut-out cards for playing in Japanese."},
+   {"p": "tcoxee", "title": "Learn Japanese Workbook for Kids: Coco & Pipi Complete Edition (16 Lessons)", "tag": "PDF · Kids 9–15 · 16 units", "blurb": "All 16 units (Lessons 14–29) with answer keys and a challenge chart."},
+   {"p": "xktkbm", "title": "Japanese Study Plan + Workbook Bundle for Kids: Coco & Pipi Complete + Personal Plan", "tag": "Bundle · Kids 9–15", "blurb": "The complete workbook plus a study plan made for your child."},
+   {"p": "hajimete-nurie-1sai", "title": "My First Coloring Book for 1-Year-Olds (Japanese, PDF)", "tag": "PDF · Ages 1+", "blurb": "Simple shapes to color, made for toddlers and the people who color with them."}
+  ]},
+  {"key": "life", "en": "Japanese for travel, manga and daily life", "ja": "旅行・マンガ・暮らしの日本語", "items": [
+   {"p": "abuje", "title": "Japanese for Travel Phrasebook PDF: Essential Phrases for Your Japan Trip", "tag": "PDF · Travel", "blurb": "The phrases you need at the station, the hotel, restaurants and shops in Japan."},
+   {"p": "dzpatp", "title": "Learn Japanese with Manga PDF: Casual & Anime Japanese (JLPT N4–N3)", "tag": "PDF · JLPT N4–N3 · Manga", "blurb": "Learn the casual Japanese you hear in manga and anime, and how to use it."},
+   {"p": "ntdwbe", "title": "Japanese Phrases at the Hospital (PDF)", "tag": "PDF · Daily life", "blurb": "Words and phrases for the reception desk, the doctor and the pharmacy in Japan."},
+   {"p": "tvaqqy", "title": "Japanese PDF Bundle: Travel + Manga + Kaigo (3 PDFs)", "tag": "Bundle · 3 PDFs", "blurb": "The travel phrasebook, the manga Japanese PDF and the care-work practice tests in one set."}
+  ]},
+  {"key": "care", "en": "Japanese for care workers (kaigo)", "ja": "介護の日本語", "items": [
+   {"p": "asedlq", "title": "Japanese for Care Workers (Kaigo) Practice Tests: Care Work Japanese Exam PDF", "tag": "PDF · Kaigo", "blurb": "Practice tests in the Japanese used at work in care homes."},
+   {"p": "qenmv", "title": "Care Worker National Exam Prep for Foreign Learners (Kaigo Fukushishi)", "tag": "Exam prep · Kaigo", "blurb": "Study materials for the national certified care worker exam, made for learners from abroad."}
+  ]},
+  {"key": "more", "en": "Study plans and more", "ja": "学習プランほか", "items": [
+   {"p": "pphcye", "title": "Personal Japanese Study Plan: Level Test, Workbook & 50 Words (Standard)", "tag": "Personal plan", "blurb": "Take a level test and get a workbook and 50 words chosen for you."},
+   {"p": "zyckve", "title": "Personal Japanese Study Plan with Teacher Feedback (Premium)", "tag": "Personal plan · Feedback", "blurb": "Your own study plan, with feedback from a Japanese teacher."},
+   {"p": "snwgr", "title": "Japanese Culture Lesson: Baseball in Japan (JLPT N4 reading, vocabulary and grammar)", "tag": "PDF · JLPT N4 · Culture", "blurb": "Read about baseball in Japan and learn the N4 vocabulary and grammar in the text."},
+   {"p": "dajdueq", "title": "Japanese Study Notebook Template: Vocabulary & Kanji Review (Notion)", "tag": "Template · Notion", "blurb": "A ready-made notebook for reviewing your vocabulary and kanji."},
+   {"p": "xeahtj", "title": "Support Nihongo Michi: Tip Jar for Free Japanese Learning", "tag": "Pay what you want", "blurb": "Help keep the free lessons on this site growing."}
+  ]}
+ ]
+}
