@@ -30,7 +30,7 @@
    "t": "p",
    "text": "アナグマは、日本の山や草原（くさはら）にすんでいる動物（どうぶつ）で、土をほるのがとくいです。",
    "style": "plain",
-   "text_r": "アナグマは、⟦日本|にっぽん⟧の⟦山|やま⟧や⟦草原|くさはら⟧にすんでいる⟦動物|どうぶつ⟧で、⟦土|つち⟧をほるのがとくいです。",
+   "text_r": "アナグマは、⟦日本|にほん⟧の⟦山|やま⟧や⟦草原|くさはら⟧にすんでいる⟦動物|どうぶつ⟧で、⟦土|つち⟧をほるのがとくいです。",
    "en": "The badger lives in Japan's mountains and grasslands and is very good at digging."
   },
   {
@@ -101,7 +101,7 @@
    "t": "p",
    "text": "ニホンザルは、日本にすんでいるサルで、山や森にくらしています。",
    "style": "plain",
-   "text_r": "ニホンザルは、⟦日本|にっぽん⟧にすんでいるサルで、⟦山|やま⟧や⟦森|もり⟧にくらしています。",
+   "text_r": "ニホンザルは、⟦日本|にほん⟧にすんでいるサルで、⟦山|やま⟧や⟦森|もり⟧にくらしています。",
    "en": "The Japanese macaque is a monkey that lives in Japan's mountains and forests."
   },
   {
@@ -141,7 +141,7 @@
    "t": "p",
    "text": "また、雪がふるところにすむことができ、おんせんに入ってあたたまる行動も見られます。名まえの「ニホンザル」は、なまえのとおり「日本にすんでいるサル」といういみです。",
    "style": "plain",
-   "text_r": "また、⟦雪|ゆき⟧がふるところにすむことができ、おんせんに⟦入|はい⟧ってあたたまる⟦行動|こうどう⟧も⟦見|み⟧られます。⟦名|な⟧まえの「ニホンザル」は、なまえのとおり「⟦日本|にっぽん⟧にすんでいるサル」といういみです。",
+   "text_r": "また、⟦雪|ゆき⟧がふるところにすむことができ、おんせんに⟦入|はい⟧ってあたたまる⟦行動|こうどう⟧も⟦見|み⟧られます。⟦名|な⟧まえの「ニホンザル」は、なまえのとおり「⟦日本|にほん⟧にすんでいるサル」といういみです。",
    "en": "They can also live where it snows, and they have been seen warming themselves in hot springs. \"Nihonzaru\" simply means \"the monkey that lives in Japan\"."
   },
   {
@@ -160,7 +160,7 @@
    "t": "p",
    "text": "ニホンイノシシは、日本の山や森にすんでいて、においをかぎわけるのがつよい動物です。",
    "style": "plain",
-   "text_r": "ニホンイノシシは、⟦日本|にっぽん⟧の⟦山|やま⟧や⟦森|もり⟧にすんでいて、においをかぎわけるのがつよい⟦動物|どうぶつ⟧です。",
+   "text_r": "ニホンイノシシは、⟦日本|にほん⟧の⟦山|やま⟧や⟦森|もり⟧にすんでいて、においをかぎわけるのがつよい⟦動物|どうぶつ⟧です。",
    "en": "The Japanese wild boar lives in Japan's mountains and forests and has a very strong sense of smell."
   },
   {
@@ -213,7 +213,7 @@
    "t": "p",
    "text": "ムササビは、日本の山や森にすんでいて、木の上から木の上へとすべるようにとびます。",
    "style": "plain",
-   "text_r": "ムササビは、⟦日本|にっぽん⟧の⟦山|やま⟧や⟦森|もり⟧にすんでいて、⟦木|き⟧の上から⟦木|き⟧の上へとすべるようにとびます。",
+   "text_r": "ムササビは、⟦日本|にほん⟧の⟦山|やま⟧や⟦森|もり⟧にすんでいて、⟦木|き⟧の上から⟦木|き⟧の上へとすべるようにとびます。",
    "en": "The musasabi lives in Japan's mountains and forests and glides from treetop to treetop."
   },
   {
@@ -273,7 +273,7 @@
    "t": "p",
    "text": "ヒグマは、北海道にすんでいる日本でいちばん大きなクマです。",
    "style": "plain",
-   "text_r": "ヒグマは、⟦北海道|ほっかいどう⟧にすんでいる⟦日本|にっぽん⟧でいちばん⟦大|おお⟧きなクマです。",
+   "text_r": "ヒグマは、⟦北海道|ほっかいどう⟧にすんでいる⟦日本|にほん⟧でいちばん⟦大|おお⟧きなクマです。",
    "en": "The brown bear lives in Hokkaido and is the largest bear in Japan."
   },
   {

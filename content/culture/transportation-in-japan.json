@@ -17,14 +17,14 @@
   {
    "t": "h2",
    "text": "時間に正確な日本の交通 / Punctual Japanese Transportation",
-   "text_r": "⟦時間|じかん⟧に⟦正確|せいかく⟧な⟦日本|にっぽん⟧の⟦交通|こうつう⟧ / Punctual Japanese Transportation"
+   "text_r": "⟦時間|じかん⟧に⟦正確|せいかく⟧な⟦日本|にほん⟧の⟦交通|こうつう⟧ / Punctual Japanese Transportation"
   },
   {
    "t": "line",
    "ja": "日本の電車とバスは、世界でも有名なほど時間に正確（せいかく）です。",
    "romaji": "",
    "en": "Japan’s trains and buses are world-famous for their punctuality.",
-   "ja_r": "⟦日本|にっぽん⟧の⟦電車|でんしゃ⟧とバスは、⟦世界|せかい⟧でも⟦有名|ゆうめい⟧なほど⟦時間|じかん⟧に⟦正確|せいかく⟧です。"
+   "ja_r": "⟦日本|にほん⟧の⟦電車|でんしゃ⟧とバスは、⟦世界|せかい⟧でも⟦有名|ゆうめい⟧なほど⟦時間|じかん⟧に⟦正確|せいかく⟧です。"
   },
   {
    "t": "image",
@@ -65,7 +65,7 @@
    "ja": "日本で最初の鉄道は1872年（明治5年）にできました。",
    "romaji": "",
    "en": "Japan’s first railway opened in 1872 (the 5th year of the Meiji era).",
-   "ja_r": "⟦日本|にっぽん⟧で⟦最初|さいしょ⟧の⟦鉄道|てつどう⟧は1872年（⟦明治|めいじ⟧5年）にできました。"
+   "ja_r": "⟦日本|にほん⟧で⟦最初|さいしょ⟧の⟦鉄道|てつどう⟧は1872年（⟦明治|めいじ⟧5年）にできました。"
   },
   {
    "t": "line",
@@ -79,7 +79,7 @@
    "ja": "そして、日本の交通の発展に大きく関わった政治家がいます。",
    "romaji": "",
    "en": "There was a politician who greatly contributed to the development of Japan’s transportation system.",
-   "ja_r": "そして、⟦日本|にっぽん⟧の⟦交通|こうつう⟧の⟦発展|はってん⟧に⟦大|おお⟧きく⟦関|かか⟧わった⟦政治家|せいじか⟧がいます。"
+   "ja_r": "そして、⟦日本|にほん⟧の⟦交通|こうつう⟧の⟦発展|はってん⟧に⟦大|おお⟧きく⟦関|かか⟧わった⟦政治家|せいじか⟧がいます。"
   },
   {
    "t": "image",
@@ -289,7 +289,7 @@
    "ja": "日本の鉄道は、地域によって会社が異なります。",
    "romaji": "",
    "en": "Japan’s railways are operated by different companies depending on the region.",
-   "ja_r": "⟦日本|にっぽん⟧の⟦鉄道|てつどう⟧は、⟦地域|ちいき⟧によって⟦会社|かいしゃ⟧が⟦異|こと⟧なります。"
+   "ja_r": "⟦日本|にほん⟧の⟦鉄道|てつどう⟧は、⟦地域|ちいき⟧によって⟦会社|かいしゃ⟧が⟦異|こと⟧なります。"
   },
   {
    "t": "table",
@@ -327,7 +327,7 @@
      "Suica"
     ],
     [
-     "⟦西日本|にしにっぽん⟧",
+     "⟦西日本|にしにほん⟧",
      "JR西日本",
      "⟦大阪|おおさか⟧、⟦広島|ひろしま⟧",
      "ICOCA"
@@ -367,7 +367,7 @@
   {
    "t": "h2",
    "text": "6　お得なきっぷで日本を旅する / Traveling Japan with Discount Tickets",
-   "text_r": "6　お⟦得|とく⟧なきっぷで⟦日本|にっぽん⟧を⟦旅|たび⟧する / Traveling Japan with Discount Tickets"
+   "text_r": "6　お⟦得|とく⟧なきっぷで⟦日本|にほん⟧を⟦旅|たび⟧する / Traveling Japan with Discount Tickets"
   },
   {
    "t": "h3",
@@ -429,9 +429,9 @@
     "購入には日本国外でのパスポート＋観光ビザが必要です。\nPurchase requires a passport issued outside Japan and a tourist visa."
    ],
    "items_r": [
-    "⟦日本|にっぽん⟧を⟦観光|かんこう⟧する短期滞在者向けです。\nFor short-term visitors traveling in Japan.",
+    "⟦日本|にほん⟧を⟦観光|かんこう⟧する短期滞在者向けです。\nFor short-term visitors traveling in Japan.",
     "JR⟦全線|ぜんせん⟧の⟦新幹線|しんかんせん⟧・⟦特急|とっきゅう⟧が⟦数日間|すうじつかん⟧乗り⟦放題|ほうだい⟧（7日・14日・21日）\nUnlimited rides for a set period (7, 14, or 21 days) on all JR lines including Shinkansen and limited express trains.",
-    "⟦購入|こうにゅう⟧には⟦日本|にっぽん⟧⟦国外|こくがい⟧でのパスポート＋⟦観光|かんこう⟧ビザが⟦必要|ひつよう⟧です。\nPurchase requires a passport issued outside Japan and a tourist visa."
+    "⟦購入|こうにゅう⟧には⟦日本|にほん⟧⟦国外|こくがい⟧でのパスポート＋⟦観光|かんこう⟧ビザが⟦必要|ひつよう⟧です。\nPurchase requires a passport issued outside Japan and a tourist visa."
    ]
   },
   {
