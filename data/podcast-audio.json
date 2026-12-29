@@ -46,5 +46,53 @@
   "bytes": 2349335,
   "seconds": 294,
   "made": "2026-12-29"
+ },
+ "transportation-in-japan": {
+  "hash": "48038e4e5e8d",
+  "bytes": 3219666,
+  "seconds": 402,
+  "made": "2026-12-29"
+ },
+ "cherry-blossoms": {
+  "hash": "2b979c213d32",
+  "bytes": 1686922,
+  "seconds": 211,
+  "made": "2026-12-29"
+ },
+ "natto-origins": {
+  "hash": "73ae6a8e84d4",
+  "bytes": 1173711,
+  "seconds": 147,
+  "made": "2026-12-29"
+ },
+ "traditional-japanese-houses": {
+  "hash": "87b8b96fde40",
+  "bytes": 1629718,
+  "seconds": 204,
+  "made": "2026-12-29"
+ },
+ "japanese-money": {
+  "hash": "ff3c0670fd6e",
+  "bytes": 2628111,
+  "seconds": 328,
+  "made": "2026-12-29"
+ },
+ "recycling-in-japan": {
+  "hash": "beeb49c7645a",
+  "bytes": 1930381,
+  "seconds": 241,
+  "made": "2026-12-29"
+ },
+ "kimono": {
+  "hash": "b3ce2a1f3247",
+  "bytes": 1501057,
+  "seconds": 188,
+  "made": "2026-12-29"
+ },
+ "japanese-wedding": {
+  "hash": "c7df72ae4e6b",
+  "bytes": 2213195,
+  "seconds": 277,
+  "made": "2026-12-29"
  }
 }
