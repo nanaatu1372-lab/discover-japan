@@ -1,0 +1,6 @@
+{
+ "_help_ja": "いいねの数を保存するFirebase（Cloud Firestore）の設定です。Firebaseのウェブアプリ設定にある projectId と apiKey を入れてください。空のあいだは、押した人の端末にだけ記録されます。apiKey は公開されても大丈夫な値です（守るのは下のルールです）。",
+ "projectId": "",
+ "apiKey": "",
+ "rules_to_paste": "rules_version = '2';\nservice cloud.firestore {\n  match /databases/{database}/documents {\n    match /likes/{slug} {\n      allow read: if true;\n      allow create: if slug.matches('^[a-z0-9-]{1,80}$') && request.resource.data.keys().hasOnly(['n']) && request.resource.data.n == 1;\n      allow update: if request.resource.data.keys().hasOnly(['n']) && request.resource.data.n == resource.data.n + 1;\n      allow delete: if false;\n    }\n    match /{document=**} { allow read, write: if false; }\n  }\n}\n"
+}

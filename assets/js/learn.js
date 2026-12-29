@@ -459,8 +459,66 @@
   }
   function jaMode() { return document.documentElement.getAttribute("lang") === "ja" || document.documentElement.classList.contains("lang-ja"); }
 
+  /* ---------- Likes: one per person per lesson, the same count for everyone (Firebase Firestore) ---------- */
+  function initLikes() {
+    var btns = document.querySelectorAll("[data-like]"), pills = document.querySelectorAll("[data-like-count]");
+    if (!btns.length && !pills.length) return;
+    var KEY = "dn-liked";
+    var liked = {}; try { liked = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+    function mark() {
+      Array.prototype.forEach.call(btns, function (b) {
+        var on = !!liked[b.getAttribute("data-like")];
+        b.setAttribute("aria-pressed", String(on)); b.classList.toggle("on", on);
+      });
+    }
+    function show(counts) {
+      Array.prototype.forEach.call(btns, function (b) {
+        var n = counts[b.getAttribute("data-like")], el = b.querySelector(".like-n");
+        if (el && n) { el.textContent = n; el.hidden = false; }
+      });
+      Array.prototype.forEach.call(pills, function (p) {
+        var n = counts[p.getAttribute("data-like-count")];
+        if (n) { p.querySelector("b").textContent = n; p.hidden = false; }
+      });
+    }
+    mark();
+    fetch("data/likes.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (cfg) {
+      var on = cfg.projectId && cfg.apiKey;
+      var base = on ? "https://firestore.googleapis.com/v1/projects/" + encodeURIComponent(cfg.projectId) + "/databases/(default)/documents" : "";
+      var docName = function (s) { return "projects/" + cfg.projectId + "/databases/(default)/documents/likes/" + s; };
+      var slugs = {};
+      Array.prototype.forEach.call(btns, function (b) { slugs[b.getAttribute("data-like")] = 1; });
+      Array.prototype.forEach.call(pills, function (p) { slugs[p.getAttribute("data-like-count")] = 1; });
+      var counts = {};
+      if (on) {
+        fetch(base + ":batchGet?key=" + encodeURIComponent(cfg.apiKey), { method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ documents: Object.keys(slugs).map(docName) }) })
+          .then(function (r) { return r.json(); })
+          .then(function (rows) {
+            (rows || []).forEach(function (row) {
+              if (row.found) counts[row.found.name.split("/").pop()] = +((row.found.fields || {}).n || {}).integerValue || 0;
+            });
+            show(counts);
+          }).catch(function () {});
+      }
+      Array.prototype.forEach.call(btns, function (b) {
+        b.addEventListener("click", function () {
+          var s = b.getAttribute("data-like");
+          if (liked[s]) return;                      // one like per person on this device
+          liked[s] = Date.now();
+          try { localStorage.setItem(KEY, JSON.stringify(liked)); } catch (e) {}
+          mark();
+          counts[s] = (counts[s] || 0) + 1; show(counts);
+          b.classList.add("pop"); setTimeout(function () { b.classList.remove("pop"); }, 600);
+          if (on) fetch(base + ":commit?key=" + encodeURIComponent(cfg.apiKey), { method: "POST", headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ writes: [{ transform: { document: docName(s), fieldTransforms: [{ fieldPath: "n", increment: { integerValue: "1" } }] } }] }) }).catch(function () {});
+        });
+      });
+    }).catch(function () {});
+  }
+
   var started = false;
-  function start() { if (started) return; started = true; initLesson(); initIndex(); initPack(); initMatcha(); initThanks(); initKanji(); initProgress(); initMcq(); }
+  function start() { if (started) return; started = true; initLesson(); initIndex(); initPack(); initMatcha(); initThanks(); initKanji(); initProgress(); initMcq(); initLikes(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
   if (canSpeak) speechSynthesis.onvoiceschanged = function () {};
 })();

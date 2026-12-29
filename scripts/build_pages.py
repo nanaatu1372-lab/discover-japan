@@ -60,7 +60,7 @@ OLD_MAP = {
 
 CSP = ("default-src 'self'; img-src 'self' https://*.a8.net https://upload.wikimedia.org https://assets.st-note.com "
        "https://sites.google.com https://*.googleusercontent.com https://commons.wikimedia.org https://thumb.wikimedia.org data:; script-src 'self'; style-src 'self'; "
-       "connect-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action 'none'; object-src 'none'")
+       "connect-src 'self' https://firestore.googleapis.com; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action 'none'; object-src 'none'")
 
 esc = html.escape
 
@@ -776,6 +776,7 @@ def main():
             doc = fh.read()
         old = re.search(r'<div class="m-float.*?</div></div>\n', doc, re.S)
         new = doc.replace(old.group(0), fl) if old else doc.replace('<footer class="site-footer"', fl + '<footer class="site-footer"', 1)
+        new = new.replace("connect-src 'self';", "connect-src 'self' https://firestore.googleapis.com;")
         if "m-float" in new and "assets/js/learn.js" not in new:     # the button needs learn.js
             new = re.sub(r'(<script src="assets/js/app\.js[^"]*" defer></script>)', r'\1\n<script src="assets/js/learn.js" defer></script>', new, count=1)
         if new != doc:

@@ -157,7 +157,7 @@ def grid(cards, local_photo, item_photo):
         search = f'{p["title_en"]} {p["title_ja"]} {p.get("excerpt_en", "")} {p.get("excerpt_ja", "")}'.lower()
         out.append(f'<div class="cwrap reveal{" big" if big else ""}" data-tags="{esc(lv.lower())}" data-search="{esc(search)}" data-slug="{esc(p["slug"])}" style="--d:{(n % 3) * 70}ms">'
                    f'<a class="card culture-card{" big" if big else ""}" href="culture-{esc(p["slug"])}.html"><div class="thumb">{thumb}'
-                   + (f'<span class="lv-pill">{esc(lv)}</span>' if lv else "") + '<span class="done-pill" hidden>✓</span></div>'
+                   + (f'<span class="lv-pill">{esc(lv)}</span>' if lv else "") + f'<span class="like-pill" data-like-count="{esc(p["slug"])}" hidden>♥ <b></b></span><span class="done-pill" hidden>✓</span></div>'
                    f'<div class="meta"><h3 class="name">{B(p["title_en"], p["title_ja"])}</h3>'
                    f'<p class="sub">{B(p.get("excerpt_en", ""), p.get("excerpt_ja", ""))}</p>'
                    f'<span class="more">{B("Read the lesson", "レッスンを読む")} →</span></div></a>'
@@ -187,7 +187,7 @@ def lesson_card(p, cards, local_photo, item_photo, n):
     lv = level(p, cards)
     return (f'<div class="cwrap reveal" data-slug="{esc(p["slug"])}" style="--d:{(n % 3) * 70}ms">'
             f'<a class="card culture-card" href="culture-{esc(p["slug"])}.html"><div class="thumb">{thumb}'
-            + (f'<span class="lv-pill">{esc(lv)}</span>' if lv else "") + '<span class="done-pill" hidden>✓</span></div>'
+            + (f'<span class="lv-pill">{esc(lv)}</span>' if lv else "") + f'<span class="like-pill" data-like-count="{esc(p["slug"])}" hidden>♥ <b></b></span><span class="done-pill" hidden>✓</span></div>'
             f'<div class="meta"><h3 class="name">{B(p["title_en"], p["title_ja"])}</h3>'
             f'<p class="sub">{B(p.get("excerpt_en", ""), p.get("excerpt_ja", ""))}</p>'
             f'<span class="more">{B("Read the lesson", "レッスンを読む")} →</span></div></a></div>')
@@ -304,6 +304,7 @@ def page_html(p, cards, prev, nxt, h):
                + '</aside>\n<article class="prose article culture">\n')
     lines = [b for b in p["blocks"] if b["t"] == "line" and b.get("ja") and b.get("en")]
     tools = (f'<div class="lesson-tools no-print" data-slug="{esc(p["slug"])}">'
+             f'<button type="button" class="tool like" data-like="{esc(p["slug"])}" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> {B("Like", "いいね")} <span class="like-n" hidden></span></button>'
                f'<button type="button" class="tool" data-act="print">{B("Print / PDF", "印刷・PDF")}</button>'
                + (f'<button type="button" class="tool" data-act="cards">{B("Flashcards", "フラッシュカード")}</button>'
                   f'<button type="button" class="tool" data-act="quiz">{B("Quick quiz", "小テスト")}</button>' if len(lines) >= 4 else "")

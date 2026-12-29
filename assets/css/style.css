@@ -973,3 +973,15 @@ article.culture .mcq .print-ans { display: none; }
 .btn-spotify { display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; border-radius: 999px; background: #111; color: #fff; font-weight: 700; text-decoration: none; }
 .btn-spotify:hover { background: #bc002d; }
 .listen-note { margin: 0; flex: 1 1 100%; font-size: 12px; color: #777; }
+
+/* ---------- Likes ---------- */
+.tool.like .heart { color: #bbb; transition: color .2s, transform .2s; display: inline-block; }
+.tool.like.on .heart { color: #bc002d; }
+.tool.like.on { border-color: #bc002d; }
+.tool.like.pop .heart { animation: like-pop .6s cubic-bezier(.2,.7,.2,1); }
+.tool.like .like-n { font-weight: 800; }
+@keyframes like-pop { 0% { transform: scale(1); } 35% { transform: scale(1.6); } 100% { transform: scale(1); } }
+.culture-card .like-pill { position: absolute; left: 10px; bottom: 10px; padding: 3px 10px; border-radius: 999px; background: rgba(255,255,255,.94); font-size: 12px; font-weight: 700; color: #bc002d; }
+.culture-card .like-pill b { color: #111; }
+@media (prefers-reduced-motion: reduce) { .tool.like.pop .heart { animation: none; } }
+.culture-card .like-pill[hidden] { display: none; }
