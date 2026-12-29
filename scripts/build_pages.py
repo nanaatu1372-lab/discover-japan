@@ -58,7 +58,7 @@ OLD_MAP = {
     "sightseeing/gunma-draft-old": "sightseeing-gunma.html",
 }
 
-CSP = ("default-src 'self'; img-src 'self' https://upload.wikimedia.org https://assets.st-note.com "
+CSP = ("default-src 'self'; img-src 'self' https://*.a8.net https://upload.wikimedia.org https://assets.st-note.com "
        "https://sites.google.com https://*.googleusercontent.com https://commons.wikimedia.org https://thumb.wikimedia.org data:; script-src 'self'; style-src 'self'; "
        "connect-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action 'none'; object-src 'none'")
 
@@ -572,6 +572,8 @@ def render(page, slugs):
         out.append(pref_shape(px, "pref-shape page-shape") + "\n")
     if page["slug"].startswith("sightseeing-"):
         out.append(pref_intro(page["slug"][12:]))
+        import a8_box
+        out.append(a8_box.box())
     used_hero = False
     extra = inline_photos(page["slug"])
     links = []
