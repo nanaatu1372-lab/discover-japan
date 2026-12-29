@@ -429,5 +429,5 @@ def support_float(cfg):
             f'<p>{B("3 bowls = 1 new culture page.", "抹茶3杯で、新しいページが1つ。")}</p>'
             + _amounts() +
             f'<a class="btn-buy" href="{esc(cfg["url"])}" target="_blank" rel="noopener">{B("Buy me a matcha", "抹茶で応援する")} <span aria-hidden="true">→</span></a>'
-            f'<p class="m-note">{B("Once, any amount. You choose it on the secure " + cfg.get("provider", "") + " page.", "1回だけ、金額は自由です。" + cfg.get("provider", "") + "の安全な画面で選べます。")}</p>'
+            f'<p class="m-note">{B("Once, any amount from $3. You choose it on the secure " + cfg.get("provider", "") + " page.", "1回だけ、金額は3ドルから自由です。" + cfg.get("provider", "") + "の安全な画面で選べます。")}</p>'
             '</div></div>\n')

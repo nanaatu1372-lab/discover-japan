@@ -1,5 +1,5 @@
 {
- "_help_ja": "応援（チップ）の枠のリンク。Stripeの支払いリンクができたら url を差し替えます。",
- "url": "https://japaneseculture.gumroad.com/l/xeahtj",
- "provider": "Gumroad"
+ "_help_ja": "応援（チップ）の枠のリンク。Stripeの寄付ページ（ドル、$3〜$100）。",
+ "url": "https://donate.stripe.com/dRm9AT1AW6c81v6gLBaMU07",
+ "provider": "Stripe"
 }
