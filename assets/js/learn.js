@@ -165,7 +165,9 @@
     addSpeakers(document);
     var lines = lessonLines();
     var panel = el("section", "practice no-print"); panel.id = "practice"; panel.hidden = true;
-    tools.parentNode.insertBefore(panel, tools.nextSibling);
+    var art = document.querySelector("article.culture");
+    var hint = art && art.querySelector(".kanji-hint");
+    if (art) art.insertBefore(panel, hint ? hint.nextSibling : art.firstChild); else tools.parentNode.insertBefore(panel, tools.nextSibling);
     function open(kind) {
       panel.hidden = false;
       tools.querySelectorAll(".tool").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-act") === kind); });
@@ -415,8 +417,29 @@
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") closePop(); });
   }
 
+  /* ---------- Reading progress + table of contents ---------- */
+  function initProgress() {
+    var bar = document.querySelector(".lx-progress span"), art = document.querySelector("article.culture");
+    if (!bar || !art) return;
+    var links = Array.prototype.slice.call(document.querySelectorAll(".lx-toc a"));
+    var heads = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); });
+    var ticking = false;
+    function update() {
+      ticking = false;
+      var r = art.getBoundingClientRect(), total = r.height - innerHeight * 0.5;
+      var done = Math.min(1, Math.max(0, -r.top / (total > 0 ? total : 1)));
+      bar.style.width = (done * 100).toFixed(1) + "%";
+      var cur = -1;
+      heads.forEach(function (h, i) { if (h && h.getBoundingClientRect().top < 140) cur = i; });
+      links.forEach(function (a, i) { a.classList.toggle("on", i === cur); });
+    }
+    addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    addEventListener("resize", update);
+    update();
+  }
+
   var started = false;
-  function start() { if (started) return; started = true; initLesson(); initIndex(); initPack(); initMatcha(); initThanks(); initKanji(); }
+  function start() { if (started) return; started = true; initLesson(); initIndex(); initPack(); initMatcha(); initThanks(); initKanji(); initProgress(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
   if (canSpeak) speechSynthesis.onvoiceschanged = function () {};
 })();

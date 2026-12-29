@@ -218,19 +218,32 @@ def page_html(p, cards, prev, nxt, h):
     desc = f'{p.get("seo_en", "")} {p.get("seo_ja", "")}'.strip()
     out = [h["head"](title, desc)]
     ph = card_photo(p, cards, h["local_photo"], h["item_photo"])
-    if ph:
-        out.append(f'<section class="hero hero-page"><figure><img src="{esc(ph["src"])}" alt="{esc(ph["alt"])}" fetchpriority="high" referrerpolicy="no-referrer"></figure>'
-                   f'<div class="caption"><h1>{B(p["title_en"], p["title_ja"])}</h1></div></section>\n')
-    out.append('<div class="wrap"><article class="prose article culture">\n')
-    if ph and not ph["own"]:
-        out.append(f'<p class="credit photo-credit">{B("Photo", "写真")}: <a href="{esc(ph["page"])}" target="_blank" rel="noopener noreferrer">{esc(ph["credit"])}</a>, via Wikimedia Commons</p>\n')
+    jchars = sum(len(plain(b.get("ja") or b.get("text") or "")) for b in p["blocks"] if b["t"] in ("line", "p", "list"))
+    mins = max(3, round(jchars / 280))
+    nlines = sum(1 for b in p["blocks"] if b["t"] == "line")
     eb = "Japanese culture" + (f" · JLPT {lv}" if lv else "")
-    out.append(f'<p class="eyebrow">{B(eb, "日本の文化" + (f" · {lv}" if lv else ""))}</p>\n')
-    if not ph:
-        out.append(f'<h1 class="page-title">{B(p["title_en"], p["title_ja"])}</h1>\n')
-    out.append(f'<p class="lead">{B(p.get("excerpt_en", ""), p.get("excerpt_ja", ""))}</p>\n')
+    out.append('<header class="lx-hero wrap"><div class="lx-head">'
+               f'<p class="eyebrow">{B(eb, "日本の文化" + (f" · {lv}" if lv else ""))}</p>'
+               f'<h1 class="lx-title"><span data-lang="en">{esc(p["title_en"])}</span><span data-lang="ja">{esc(p["title_ja"])}</span></h1>'
+               f'<p class="lx-sub" lang="ja"><span data-lang="en">{esc(p["title_ja"])}</span><span data-lang="ja">{esc(p["title_en"])}</span></p>'
+               f'<p class="lead">{B(p.get("excerpt_en", ""), p.get("excerpt_ja", ""))}</p>'
+               '<ul class="lx-meta">'
+               f'<li><b>{mins}</b> {B("min read", "分で読めます")}</li>'
+               + (f'<li><b>{nlines}</b> {B("example lines", "例文")}</li>' if nlines else "")
+               + (f'<li><b>{esc(lv)}</b> {B("level", "レベル")}</li>' if lv else "")
+               + '</ul></div>')
+    if ph:
+        out.append(f'<figure class="lx-photo"><img src="{esc(ph["src"])}" alt="{esc(ph["alt"])}" fetchpriority="high" referrerpolicy="no-referrer">'
+                   + (f'<figcaption class="credit photo-credit">{B("Photo", "写真")}: <a href="{esc(ph["page"])}" target="_blank" rel="noopener noreferrer">{esc(ph["credit"])}</a>, via Wikimedia Commons</figcaption>' if not ph["own"] else "")
+                   + '</figure>')
+    out.append('</header>\n<div class="lx-progress no-print" aria-hidden="true"><span></span></div>\n')
+    heads = [plain(b.get("text_r") or b.get("text", "")) for b in p["blocks"] if b["t"] == "h2"]
+    toc = "".join(f'<li><a href="#s{i + 1}">{esc(re.sub(r"^[^\w\u3040-\u30ff\u4e00-\u9fff]+", "", t).strip())}</a></li>' for i, t in enumerate(heads))
+    out.append('<div class="wrap lx-body"><aside class="lx-side no-print" aria-label="Lesson tools">TOOLS_HERE'
+               + (f'<nav class="lx-toc"><p class="lx-toc-h">{B("On this page", "このページ")}</p><ol>{toc}</ol></nav>' if len(heads) >= 2 else "")
+               + '</aside>\n<article class="prose article culture">\n')
     lines = [b for b in p["blocks"] if b["t"] == "line" and b.get("ja") and b.get("en")]
-    out.append(f'<div class="lesson-tools no-print" data-slug="{esc(p["slug"])}">'
+    tools = (f'<div class="lesson-tools no-print" data-slug="{esc(p["slug"])}">'
                f'<button type="button" class="tool" data-act="print">{B("Print / PDF", "印刷・PDF")}</button>'
                + (f'<button type="button" class="tool" data-act="cards">{B("Flashcards", "フラッシュカード")}</button>'
                   f'<button type="button" class="tool" data-act="quiz">{B("Quick quiz", "小テスト")}</button>' if len(lines) >= 4 else "")
@@ -238,15 +251,21 @@ def page_html(p, cards, prev, nxt, h):
                   if any(b.get("en") or b.get("items_en") or b.get("rows_en") for b in p["blocks"]) else "")
                + f'<button type="button" class="tool" data-act="furi" aria-pressed="true">{B("Furigana", "ふりがな")} <span class="sw" aria-hidden="true"></span></button>'
                + f'<button type="button" class="tool learned" data-act="learned" aria-pressed="false">{B("Mark as learned", "学習済みにする")}</button>'
-               '</div>\n')
+               '</div>')
+    out = [o.replace("TOOLS_HERE", tools) for o in out]
     out.append(f'<p class="kanji-hint no-print">{B("Tip: tap any kanji to see its reading, meaning and stroke count.", "ヒント：漢字をタップすると、読み方・意味・画数が見られます。")}</p>\n')
     ids = by_id()
+    n_h2 = 0
     n_img = 0
     for b in p["blocks"]:
         t = b["t"]
         if t in ("h2", "h3"):
             tr = f'<span class="tr" lang="en">{esc(b["en"])}</span>' if b.get("en") else ""
-            out.append(f'<{t}>{_rich(b.get("text_r") or b["text"])}{tr}</{t}>\n')
+            hid = ""
+            if t == "h2":
+                n_h2 += 1
+                hid = f' id="s{n_h2}"'
+            out.append(f'<{t}{hid}>{_rich(b.get("text_r") or b["text"])}{tr}</{t}>\n')
         elif t == "line":
             parts = []
             if b.get("ja"):
