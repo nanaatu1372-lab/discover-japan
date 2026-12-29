@@ -334,5 +334,53 @@
   "bytes": 2411545,
   "seconds": 301,
   "made": "2026-12-29"
+ },
+ "reading-styles-japan-west": {
+  "hash": "40d3ae911bb0",
+  "bytes": 1446765,
+  "seconds": 181,
+  "made": "2026-12-29"
+ },
+ "grammar-koso": {
+  "hash": "a92fe2725122",
+  "bytes": 2273292,
+  "seconds": 284,
+  "made": "2026-12-29"
+ },
+ "grammar-kurai-nara": {
+  "hash": "efa5f11c30b6",
+  "bytes": 2028690,
+  "seconds": 253,
+  "made": "2026-12-29"
+ },
+ "swallow-nest-law": {
+  "hash": "bef403fba5f4",
+  "bytes": 1767405,
+  "seconds": 221,
+  "made": "2026-12-29"
+ },
+ "japanese-naming-rules": {
+  "hash": "2c3101de7a6a",
+  "bytes": 3050536,
+  "seconds": 381,
+  "made": "2026-12-29"
+ },
+ "honne-tatemae": {
+  "hash": "afa90bbae1a3",
+  "bytes": 1656816,
+  "seconds": 207,
+  "made": "2026-12-29"
+ },
+ "unusual-taxes": {
+  "hash": "0cd345fc0e8f",
+  "bytes": 2072294,
+  "seconds": 259,
+  "made": "2026-12-29"
+ },
+ "place-names-disaster": {
+  "hash": "b627af2a5262",
+  "bytes": 1783716,
+  "seconds": 223,
+  "made": "2026-12-29"
  }
 }
