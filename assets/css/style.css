@@ -1038,3 +1038,61 @@ article.culture .mcq .print-ans { display: none; }
 .wl-chain b { font-size: 19px; }
 .wl-chain .wl-en, .wl-note { font-size: 13px; color: #666; }
 .wl-chain li.wl-end { background: none; font-weight: 700; color: #bc002d; padding-left: 0; }
+
+/* ---------- Japanese from zero: covers, pictures, games ---------- */
+.culture-card .thumb img.cover-art { object-fit: cover; background: #f3f0eb; }
+.jline.has-pic { display: grid; grid-template-columns: auto 1fr; column-gap: 16px; align-items: center; }
+.jline.has-pic > :not(.jl-pic) { grid-column: 2; }
+.jl-pic { grid-row: 1 / span 3; font-size: 34px; line-height: 1; min-width: 44px; text-align: center; }
+.game { margin: 26px 0 34px; padding: 20px; border-radius: 20px; background: #faf8f5; border: 1.5px solid #111; }
+.g-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.g-head h3 { margin: 0; flex: 1 1 auto; }
+.g-stars b { font-variant-numeric: tabular-nums; }
+.g-score { font-size: 13px; color: #666; }
+.g-stage { min-height: 120px; padding: 14px 0; }
+.g-prompt { color: #555; margin: 6px 0; }
+.g-emoji { font-size: 64px; line-height: 1.1; margin: 4px 0; }
+.g-emoji.g-count { font-size: 40px; letter-spacing: 4px; }
+.g-kanji { font-size: 72px; font-weight: 800; line-height: 1; margin: 0; }
+.g-kanji small { font-size: 28px; margin-left: 4px; }
+.g-sentence { font-size: 26px; font-weight: 700; margin: 6px 0; }
+.g-blank { color: #bc002d; border-bottom: 3px solid #bc002d; padding: 0 8px; }
+.g-clock { width: 150px; height: 150px; }
+.g-scene { width: 260px; max-width: 100%; }
+.g-replay { font: inherit; width: 56px; height: 56px; border-radius: 50%; border: 2px solid #111; background: #fff; font-size: 20px; cursor: pointer; }
+.g-opts { display: flex; flex-wrap: wrap; gap: 10px; }
+.g-opt { font: inherit; font-size: 20px; font-weight: 700; padding: 12px 20px; border-radius: 999px; border: 1.5px solid #111; background: #fff; cursor: pointer; transition: transform .15s, background .15s; }
+.g-opt.big { font-size: 30px; min-width: 70px; }
+.g-opt:hover { transform: translateY(-2px); }
+.g-opt.ok { background: #bc002d; border-color: #bc002d; color: #fff; animation: g-pop .4s ease; }
+.g-opt.ng { opacity: .35; animation: g-shake .3s ease; }
+.g-sw { width: 64px; height: 64px; padding: 0; border-radius: 50%; background: var(--c); border: 3px solid #111; }
+.g-sw.ok { background: var(--c); outline: 4px solid #bc002d; outline-offset: 3px; }
+.g-fb { min-height: 1.6em; margin: 12px 0 0; font-weight: 700; }
+.g-ok { color: #bc002d; }
+.g-ng { color: #555; }
+.g-done { font-size: 24px; font-weight: 800; }
+@keyframes g-pop { 50% { transform: scale(1.12); } }
+@keyframes g-shake { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+.burst { position: fixed; width: 0; height: 0; pointer-events: none; z-index: 50; }
+.burst i { position: absolute; width: 10px; height: 10px; border-radius: 50%; background: #bc002d; transform: rotate(var(--a)) translateY(0); animation: burst .8s ease-out forwards; }
+.burst i:nth-child(even) { background: #f2c200; }
+@keyframes burst { to { transform: rotate(var(--a)) translateY(-70px); opacity: 0; } }
+.beat-set { display: grid; gap: 8px; margin: 16px 0 26px; }
+.beat-row { font: inherit; display: grid; grid-template-columns: 44px 130px 1fr; grid-template-rows: auto auto; align-items: center; column-gap: 12px; text-align: left; padding: 10px 14px; border: 1px solid #e6e2dc; border-radius: 14px; background: #fff; cursor: pointer; }
+.beat-pic { grid-row: 1 / 3; font-size: 30px; text-align: center; }
+.beat-w { font-size: 20px; font-weight: 700; }
+.beat-en { grid-column: 2; font-size: 13px; color: #666; }
+.beats { grid-row: 1 / 3; grid-column: 3; display: flex; gap: 5px; flex-wrap: wrap; }
+.beats i { font-style: normal; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 9px; background: #f3f0eb; font-weight: 700; transition: background .15s, color .15s, transform .15s; }
+.beats i.on { background: #bc002d; color: #fff; transform: translateY(-4px); }
+.beat-tip { font-size: 14px; color: #666; margin: 4px 0 0; }
+@media (max-width: 560px) { .beat-row { grid-template-columns: 40px 1fr; } .beats { grid-column: 1 / 3; grid-row: 3; margin-top: 8px; } }
+.trace-pad { margin: 10px 0 30px; }
+.tr-head { color: #555; margin: 0 0 10px; }
+.tr-box { position: relative; width: min(320px, 100%); aspect-ratio: 1; border-radius: 20px; background: #fff; border: 1.5px solid #111;
+  background-image: linear-gradient(#eee 1px, transparent 1px), linear-gradient(90deg, #eee 1px, transparent 1px); background-size: 50% 50%; background-position: center; }
+.tr-letter { position: absolute; inset: 0; display: grid; place-items: center; font-size: min(240px, 68vw); font-weight: 400; color: #e8e3dc; user-select: none; line-height: 1; }
+.tr-box canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: crosshair; }
+.tr-actions { display: flex; gap: 8px; margin-top: 10px; }
+@media (prefers-reduced-motion: reduce) { .g-opt.ok, .g-opt.ng, .burst i { animation: none; } }

@@ -150,7 +150,8 @@ def grid(cards, local_photo, item_photo):
            '</div></div>\n<div class="bento culture-bento" data-filter-list>']
     for n, p in enumerate(ps):
         ph = card_photo(p, cards, local_photo, item_photo)
-        thumb = (f'<img src="{esc(ph["src"])}" alt="{esc(ph["alt"])}" loading="lazy" referrerpolicy="no-referrer">' if ph
+        thumb = (f'<img class="cover-art" src="{esc(p["cover"])}" alt="" loading="lazy">' if p.get("cover")
+             else f'<img src="{esc(ph["src"])}" alt="{esc(ph["alt"])}" loading="lazy" referrerpolicy="no-referrer">' if ph
                  else f'<span class="placeholder">{esc(p["title_en"])}</span>')
         lv = level(p, cards)
         big = n % 7 == 0
@@ -182,7 +183,8 @@ LEVEL_PAGES = [
 
 def lesson_card(p, cards, local_photo, item_photo, n):
     ph = card_photo(p, cards, local_photo, item_photo)
-    thumb = (f'<img src="{esc(ph["src"])}" alt="{esc(ph["alt"])}" loading="lazy" referrerpolicy="no-referrer">' if ph
+    thumb = (f'<img class="cover-art" src="{esc(p["cover"])}" alt="" loading="lazy">' if p.get("cover")
+             else f'<img src="{esc(ph["src"])}" alt="{esc(ph["alt"])}" loading="lazy" referrerpolicy="no-referrer">' if ph
              else f'<span class="ph-art"><b>{esc(p.get("art") or p["title_ja"][:2])}</b><span>{esc(p["title_en"])}</span></span>')
     lv = level(p, cards)
     return (f'<div class="cwrap reveal" data-slug="{esc(p["slug"])}" style="--d:{(n % 3) * 70}ms">'
@@ -234,14 +236,14 @@ def build_levels(cards, h):
                f'<h1 class="lx-title">{B("Japanese from zero", "0からの日本語")}</h1>'
                f'<p class="lx-sub" lang="ja"><span data-lang="en">0からの日本語</span><span data-lang="ja">Japanese from zero</span></p>'
                f'<p class="lead">{B("Start with the letters, then the words you need every day. Every page has audio, furigana, English, flashcards and a quick quiz.", "まず文字、それから毎日使うことば。どのページにも音声・ふりがな・英語訳・フラッシュカード・小テストがあります。")}</p>'
-               f'<ul class="lx-meta"><li><b>{len(ps)}</b> {B("lessons", "レッスン")}</li><li><b>N5</b> {B("level", "レベル")}</li><li><b>0</b> {B("experience needed", "経験なしでOK")}</li></ul>'
+               f'<ul class="lx-meta"><li><b>{len(ps)}</b> {B("lessons", "レッスン")}</li><li><b>N5</b> {B("level", "レベル")}</li><li><b>0</b> {B("experience needed", "経験なしでOK")}</li><li><b>⭐ <span data-stars>0</span></b> {B("your stars", "あなたの星")}</li></ul>'
                f'<div class="lesson-tools"><button type="button" class="tool like" data-like="japanese-0-class" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> {B("Like", "いいね")} <span class="like-n" hidden></span></button></div>'
                '</div><div class="zero-art" aria-hidden="true"><span>あ</span><span>ア</span><span>日</span></div></header>\n<div class="wrap level-body">'
                f'<nav class="level-switch" aria-label="Levels"><a class="pill on" href="japanese-0-class.html" aria-current="page">{B("From zero", "0から")}</a>'
                + "".join(f'<a class="pill" href="{s2}.html">{B(t2[0], t2[1])}</a>' for s2, _, t2, _, _ in LEVEL_PAGES) + '</nav>'
                '<div class="bento culture-bento level-bento">'
                + "".join(lesson_card(p, cards, h["local_photo"], h["item_photo"], n) for n, p in enumerate(ps))
-               + '</div>' + support_box() + '</div>\n' + h["FOOT"])
+               + '</div>' + support_box() + '</div><script src="assets/js/play.js" defer></script>\n' + h["FOOT"])
     with open(os.path.join(ROOT, "japanese-0-class.html"), "w", encoding="utf-8") as f:
         f.write("".join(out))
     return len(LEVEL_PAGES)
@@ -349,6 +351,8 @@ def page_html(p, cards, prev, nxt, h):
             out.append(f'<{t}{hid}>{_rich(b.get("text_r") or b["text"])}{tr}</{t}>\n')
         elif t == "line":
             parts = []
+            if b.get("pic"):
+                parts.append(f'<span class="jl-pic" aria-hidden="true">{esc(b["pic"])}</span>')
             if b.get("ja"):
                 parts.append(f'<p class="ja" lang="ja" data-say="{esc(plain(b.get("ja_r") or b["ja"]))}">{_rich(b.get("ja_r") or b["ja"])}</p>')
             if b.get("romaji"):
@@ -356,7 +360,7 @@ def page_html(p, cards, prev, nxt, h):
             if b.get("en"):
                 parts.append(f'<p class="en">{_rich(b["en"])}</p>')
             if parts:
-                out.append('<div class="jline">' + "".join(parts) + "</div>\n")
+                out.append(f'<div class="jline{" has-pic" if b.get("pic") else ""}">' + "".join(parts) + "</div>\n")
         elif t == "p":
             s = _rich(b.get("text_r") or b.get("text"))
             if not s:
@@ -389,6 +393,21 @@ def page_html(p, cards, prev, nxt, h):
             out.append(f'<div class="mcq" data-ans="{int(b["ans"])}"><p class="q" lang="ja">{_rich(b.get("q_r") or b["q"])}{tr}</p><ol>'
                        + "".join(f'<li><button type="button" class="mcq-opt">{_rich(o)}</button></li>' for o in opts)
                        + f'</ol><p class="mcq-fb" aria-live="polite"></p><details class="print-ans"><summary>{B("Answer", "答え")}</summary><p>{int(b["ans"])}</p></details></div>\n')
+        elif t == "game":
+            out.append(f'<section class="game no-print" data-game="{esc(p["slug"])}"><div class="g-head"><h3>{B(b.get("title_en", "Mini game"), b.get("title_ja", "ミニゲーム"))}</h3>'
+                       f'<span class="g-stars" title="Stars">⭐ <b data-stars>0</b></span><span class="g-score"></span></div>'
+                       f'<div class="g-stage"><p>{B(b.get("intro_en", ""), b.get("intro_ja", ""))}</p><button type="button" class="btn g-start">{B("Start", "スタート")}</button></div>'
+                       '<div class="g-opts"></div><p class="g-fb" aria-live="polite"></p></section><script src="assets/js/play.js" defer></script>\n')
+        elif t == "beats":
+            out.append('<div class="beat-set no-print">' + "".join(
+                f'<button type="button" class="beat-row" data-w="{esc(w)}"><span class="beat-pic" aria-hidden="true">{esc(pic)}</span><span class="beat-w" lang="ja">{esc(w)}</span><span class="beats" lang="ja"></span><span class="beat-en">{esc(en)}</span></button>'
+                for w, pic, en in b["rows"]) + f'<p class="beat-tip">{B("Tap a word: each box is one beat. Long sounds take one more box.", "ことばを押してね。四角1つが1拍です。のばす音は1拍ふえます。")}</p></div>'
+                + '<script src="assets/js/play.js" defer></script>\n')
+        elif t == "trace":
+            out.append(f'<div class="trace-pad no-print"><p class="tr-head">{B("Trace it with your finger. Tap a letter in the chart to change it.", "指でなぞってみよう。表の字を押すと、字がかわります。")}</p>'
+                       f'<div class="tr-box"><span class="tr-letter" lang="ja" aria-hidden="true">{esc(b.get("letter", "あ"))}</span><canvas aria-label="Tracing pad"></canvas></div>'
+                       f'<div class="tr-actions"><button type="button" class="btn tr-done">{B("Done ⭐", "できた ⭐")}</button><button type="button" class="btn ghost tr-clear">{B("Clear", "けす")}</button></div></div>'
+                       '<script src="assets/js/play.js" defer></script>\n')
         elif t == "wordpanel":
             out.append('<div class="kana-words" aria-live="polite" hidden></div>\n')
         elif t == "wordlab":

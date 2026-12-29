@@ -26,14 +26,16 @@
    "ja": "わたしは学生です。",
    "en": "I am a student.",
    "romaji": "Watashi wa gakusei desu.",
-   "ja_r": "わたしは⟦学生|がくせい⟧です。"
+   "ja_r": "わたしは⟦学生|がくせい⟧です。",
+   "pic": "🧑‍🎓"
   },
   {
    "t": "line",
    "ja": "これはほんです。",
    "en": "This is a book.",
    "romaji": "Kore wa hon desu.",
-   "ja_r": "これはほんです。"
+   "ja_r": "これはほんです。",
+   "pic": "📖"
   },
   {
    "t": "h2",
@@ -45,7 +47,8 @@
    "ja": "わたしは先生じゃありません。",
    "en": "I am not a teacher.",
    "romaji": "Watashi wa sensei ja arimasen.",
-   "ja_r": "わたしは⟦先生|せんせい⟧じゃありません。"
+   "ja_r": "わたしは⟦先生|せんせい⟧じゃありません。",
+   "pic": "🙅"
   },
   {
    "t": "h2",
@@ -63,14 +66,16 @@
    "ja": "学生ですか。",
    "en": "Are you a student?",
    "romaji": "Gakusei desu ka.",
-   "ja_r": "⟦学生|がくせい⟧ですか。"
+   "ja_r": "⟦学生|がくせい⟧ですか。",
+   "pic": "❓"
   },
   {
    "t": "line",
    "ja": "はい、そうです。",
    "en": "Yes, I am.",
    "romaji": "Hai, sō desu.",
-   "ja_r": "はい、そうです。"
+   "ja_r": "はい、そうです。",
+   "pic": "🙆"
   },
   {
    "t": "h2",
@@ -82,14 +87,16 @@
    "ja": "わたしのかばんです。",
    "en": "It is my bag.",
    "romaji": "Watashi no kaban desu.",
-   "ja_r": "わたしのかばんです。"
+   "ja_r": "わたしのかばんです。",
+   "pic": "👜"
   },
   {
    "t": "line",
    "ja": "日本の車です。",
    "en": "It is a Japanese car.",
    "romaji": "Nihon no kuruma desu.",
-   "ja_r": "⟦日本|にほん⟧の⟦車|くるま⟧です。"
+   "ja_r": "⟦日本|にほん⟧の⟦車|くるま⟧です。",
+   "pic": "🚗"
   },
   {
    "t": "h2",
@@ -101,21 +108,32 @@
    "ja": "コーヒーをのみます。",
    "en": "I drink coffee.",
    "romaji": "Kōhī o nomimasu.",
-   "ja_r": "コーヒーをのみます。"
+   "ja_r": "コーヒーをのみます。",
+   "pic": "☕"
   },
   {
    "t": "line",
    "ja": "あした、学校へいきます。",
    "en": "I will go to school tomorrow.",
    "romaji": "Ashita, gakkō e ikimasu.",
-   "ja_r": "あした、⟦学校|がっこう⟧へいきます。"
+   "ja_r": "あした、⟦学校|がっこう⟧へいきます。",
+   "pic": "🏫"
   },
   {
    "t": "line",
    "ja": "テレビをみません。",
    "en": "I don't watch TV.",
    "romaji": "Terebi o mimasen.",
-   "ja_r": "テレビをみません。"
+   "ja_r": "テレビをみません。",
+   "pic": "📺"
+  },
+  {
+   "t": "game",
+   "title_en": "Pick the particle",
+   "title_ja": "ことばをえらぼう",
+   "intro_en": "Fill the gap with the right word.",
+   "intro_ja": "あてはまることばをえらぼう。"
   }
- ]
+ ],
+ "cover": "assets/zero/basic-grammar.svg"
 }

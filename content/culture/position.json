@@ -26,55 +26,64 @@
    "t": "line",
    "ja": "上（うえ）",
    "en": "on, above",
-   "ja_r": "⟦上|うえ⟧"
+   "ja_r": "⟦上|うえ⟧",
+   "pic": "⬆️"
   },
   {
    "t": "line",
    "ja": "下（した）",
    "en": "under",
-   "ja_r": "⟦下|した⟧"
+   "ja_r": "⟦下|した⟧",
+   "pic": "⬇️"
   },
   {
    "t": "line",
    "ja": "中（なか）",
    "en": "inside",
-   "ja_r": "⟦中|なか⟧"
+   "ja_r": "⟦中|なか⟧",
+   "pic": "📦"
   },
   {
    "t": "line",
    "ja": "外（そと）",
    "en": "outside",
-   "ja_r": "⟦外|そと⟧"
+   "ja_r": "⟦外|そと⟧",
+   "pic": "🚪"
   },
   {
    "t": "line",
    "ja": "前（まえ）",
    "en": "in front",
-   "ja_r": "⟦前|まえ⟧"
+   "ja_r": "⟦前|まえ⟧",
+   "pic": "👉"
   },
   {
    "t": "line",
    "ja": "後ろ（うしろ）",
    "en": "behind",
-   "ja_r": "⟦後ろ|うしろ⟧"
+   "ja_r": "⟦後ろ|うしろ⟧",
+   "pic": "🔙"
   },
   {
    "t": "line",
    "ja": "右（みぎ）",
    "en": "right",
-   "ja_r": "⟦右|みぎ⟧"
+   "ja_r": "⟦右|みぎ⟧",
+   "pic": "➡️"
   },
   {
    "t": "line",
    "ja": "左（ひだり）",
    "en": "left",
-   "ja_r": "⟦左|ひだり⟧"
+   "ja_r": "⟦左|ひだり⟧",
+   "pic": "⬅️"
   },
   {
    "t": "line",
    "ja": "となり",
    "en": "next to",
-   "ja_r": "となり"
+   "ja_r": "となり",
+   "pic": "↔️"
   },
   {
    "t": "h2",
@@ -92,21 +101,32 @@
    "ja": "本はつくえの上にあります。",
    "en": "The book is on the desk.",
    "romaji": "Hon wa tsukue no ue ni arimasu.",
-   "ja_r": "本はつくえの上にあります。"
+   "ja_r": "本はつくえの上にあります。",
+   "pic": "📕"
   },
   {
    "t": "line",
    "ja": "ねこはいすの下にいます。",
    "en": "The cat is under the chair.",
    "romaji": "Neko wa isu no shita ni imasu.",
-   "ja_r": "ねこはいすの下にいます。"
+   "ja_r": "ねこはいすの下にいます。",
+   "pic": "🐈"
   },
   {
    "t": "line",
    "ja": "駅はスーパーのとなりにあります。",
    "en": "The station is next to the supermarket.",
    "romaji": "Eki wa sūpā no tonari ni arimasu.",
-   "ja_r": "⟦駅|えき⟧はスーパーのとなりにあります。"
+   "ja_r": "⟦駅|えき⟧はスーパーのとなりにあります。",
+   "pic": "🚉"
+  },
+  {
+   "t": "game",
+   "title_en": "Where is the cat?",
+   "title_ja": "ねこはどこ？",
+   "intro_en": "Look at the cat and pick the word.",
+   "intro_ja": "ねこの場所をえらぼう。"
   }
- ]
+ ],
+ "cover": "assets/zero/position.svg"
 }

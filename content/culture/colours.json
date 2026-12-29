@@ -26,49 +26,57 @@
    "t": "line",
    "ja": "赤（あか）",
    "en": "red",
-   "ja_r": "⟦赤|あか⟧"
+   "ja_r": "⟦赤|あか⟧",
+   "pic": "🔴"
   },
   {
    "t": "line",
    "ja": "青（あお）",
    "en": "blue",
-   "ja_r": "⟦青|あお⟧"
+   "ja_r": "⟦青|あお⟧",
+   "pic": "🔵"
   },
   {
    "t": "line",
    "ja": "白（しろ）",
    "en": "white",
-   "ja_r": "⟦白|しろ⟧"
+   "ja_r": "⟦白|しろ⟧",
+   "pic": "⚪"
   },
   {
    "t": "line",
    "ja": "黒（くろ）",
    "en": "black",
-   "ja_r": "⟦黒|くろ⟧"
+   "ja_r": "⟦黒|くろ⟧",
+   "pic": "⚫"
   },
   {
    "t": "line",
    "ja": "黄色（きいろ）",
    "en": "yellow",
-   "ja_r": "⟦黄色|きいろ⟧"
+   "ja_r": "⟦黄色|きいろ⟧",
+   "pic": "🟡"
   },
   {
    "t": "line",
    "ja": "緑（みどり）",
    "en": "green",
-   "ja_r": "⟦緑|みどり⟧"
+   "ja_r": "⟦緑|みどり⟧",
+   "pic": "🟢"
   },
   {
    "t": "line",
    "ja": "ピンク",
    "en": "pink",
-   "ja_r": "ピンク"
+   "ja_r": "ピンク",
+   "pic": "🩷"
   },
   {
    "t": "line",
    "ja": "むらさき",
    "en": "purple",
-   "ja_r": "むらさき"
+   "ja_r": "むらさき",
+   "pic": "🟣"
   },
   {
    "t": "h2",
@@ -87,21 +95,24 @@
    "ja": "赤いりんご",
    "en": "a red apple",
    "romaji": "akai ringo",
-   "ja_r": "⟦赤|あか⟧いりんご"
+   "ja_r": "⟦赤|あか⟧いりんご",
+   "pic": "🍎"
   },
   {
    "t": "line",
    "ja": "白いねこ",
    "en": "a white cat",
    "romaji": "shiroi neko",
-   "ja_r": "⟦白|しろ⟧いねこ"
+   "ja_r": "⟦白|しろ⟧いねこ",
+   "pic": "🐈"
   },
   {
    "t": "line",
    "ja": "車は青いです。",
    "en": "The car is blue.",
    "romaji": "Kuruma wa aoi desu.",
-   "ja_r": "⟦車|くるま⟧は⟦青|あお⟧いです。"
+   "ja_r": "⟦車|くるま⟧は⟦青|あお⟧いです。",
+   "pic": "🚙"
   },
   {
    "t": "p",
@@ -114,7 +125,16 @@
    "ja": "緑のシャツ",
    "en": "a green shirt",
    "romaji": "midori no shatsu",
-   "ja_r": "⟦緑|みどり⟧のシャツ"
+   "ja_r": "⟦緑|みどり⟧のシャツ",
+   "pic": "👕"
+  },
+  {
+   "t": "game",
+   "title_en": "Tap the colour",
+   "title_ja": "色をタップ",
+   "intro_en": "Read the colour word and tap the colour.",
+   "intro_ja": "色のことばを読んで、その色を押そう。"
   }
- ]
+ ],
+ "cover": "assets/zero/colours.svg"
 }

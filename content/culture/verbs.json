@@ -33,21 +33,24 @@
    "ja": "のむ → のみます",
    "en": "drink",
    "romaji": "nomu → nomimasu",
-   "ja_r": "のむ → のみます"
+   "ja_r": "のむ → のみます",
+   "pic": "🥤"
   },
   {
    "t": "line",
    "ja": "いく → いきます",
    "en": "go",
    "romaji": "iku → ikimasu",
-   "ja_r": "いく → いきます"
+   "ja_r": "いく → いきます",
+   "pic": "🚶"
   },
   {
    "t": "line",
    "ja": "かう → かいます",
    "en": "buy",
    "romaji": "kau → kaimasu",
-   "ja_r": "かう → かいます"
+   "ja_r": "かう → かいます",
+   "pic": "🛍"
   },
   {
    "t": "h2",
@@ -60,21 +63,24 @@
    "ja": "たべる → たべます",
    "en": "eat",
    "romaji": "taberu → tabemasu",
-   "ja_r": "たべる → たべます"
+   "ja_r": "たべる → たべます",
+   "pic": "🍽"
   },
   {
    "t": "line",
    "ja": "みる → みます",
    "en": "see, watch",
    "romaji": "miru → mimasu",
-   "ja_r": "みる → みます"
+   "ja_r": "みる → みます",
+   "pic": "👀"
   },
   {
    "t": "line",
    "ja": "おきる → おきます",
    "en": "get up",
    "romaji": "okiru → okimasu",
-   "ja_r": "おきる → おきます"
+   "ja_r": "おきる → おきます",
+   "pic": "⏰"
   },
   {
    "t": "h2",
@@ -86,14 +92,16 @@
    "ja": "する → します",
    "en": "do",
    "romaji": "suru → shimasu",
-   "ja_r": "する → します"
+   "ja_r": "する → します",
+   "pic": "💪"
   },
   {
    "t": "line",
    "ja": "くる → きます",
    "en": "come",
    "romaji": "kuru → kimasu",
-   "ja_r": "くる → きます"
+   "ja_r": "くる → きます",
+   "pic": "👋"
   },
   {
    "t": "h2",
@@ -106,21 +114,32 @@
    "ja": "毎朝、パンをたべます。",
    "en": "I eat bread every morning.",
    "romaji": "Maiasa, pan o tabemasu.",
-   "ja_r": "⟦毎朝|まいあさ⟧、パンをたべます。"
+   "ja_r": "⟦毎朝|まいあさ⟧、パンをたべます。",
+   "pic": "🍞"
   },
   {
    "t": "line",
    "ja": "土曜日に買い物をします。",
    "en": "I go shopping on Saturday.",
    "romaji": "Doyōbi ni kaimono o shimasu.",
-   "ja_r": "⟦土曜日|どようび⟧に⟦買|か⟧い⟦物|もの⟧をします。"
+   "ja_r": "⟦土曜日|どようび⟧に⟦買|か⟧い⟦物|もの⟧をします。",
+   "pic": "🛍"
   },
   {
    "t": "line",
    "ja": "きのう、映画をみました。",
    "en": "I watched a film yesterday.",
    "romaji": "Kinō, eiga o mimashita.",
-   "ja_r": "きのう、⟦映画|えいが⟧をみました。"
+   "ja_r": "きのう、⟦映画|えいが⟧をみました。",
+   "pic": "🎬"
+  },
+  {
+   "t": "game",
+   "title_en": "Which verb?",
+   "title_ja": "どの動詞？",
+   "intro_en": "Match the picture with the verb.",
+   "intro_ja": "絵に合う動詞をえらぼう。"
   }
- ]
+ ],
+ "cover": "assets/zero/verbs.svg"
 }

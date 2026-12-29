@@ -29,25 +29,83 @@
    "text_r": "のばす⟦音|おと⟧（⟦長音|ちょうおん⟧）"
   },
   {
+   "t": "beats",
+   "rows": [
+    [
+     "おばさん",
+     "👩",
+     "aunt"
+    ],
+    [
+     "おばあさん",
+     "👵",
+     "grandmother"
+    ],
+    [
+     "ゆき",
+     "❄️",
+     "snow"
+    ],
+    [
+     "ゆうき",
+     "💪",
+     "courage"
+    ],
+    [
+     "きて",
+     "👋",
+     "come"
+    ],
+    [
+     "きって",
+     "📮",
+     "stamp"
+    ],
+    [
+     "おと",
+     "🔔",
+     "sound"
+    ],
+    [
+     "おっと",
+     "🤵",
+     "husband"
+    ],
+    [
+     "びょういん",
+     "🏥",
+     "hospital"
+    ],
+    [
+     "びよういん",
+     "💇",
+     "hair salon"
+    ]
+   ]
+  },
+  {
    "t": "line",
    "ja": "おばさん / おばあさん",
    "en": "aunt / grandmother",
    "romaji": "obasan / obāsan",
-   "ja_r": "おばさん / おばあさん"
+   "ja_r": "おばさん / おばあさん",
+   "pic": "👩 👵"
   },
   {
    "t": "line",
    "ja": "おじさん / おじいさん",
    "en": "uncle / grandfather",
    "romaji": "ojisan / ojīsan",
-   "ja_r": "おじさん / おじいさん"
+   "ja_r": "おじさん / おじいさん",
+   "pic": "👨 👴"
   },
   {
    "t": "line",
    "ja": "ゆき / ゆうき",
    "en": "snow / courage",
    "romaji": "yuki / yūki",
-   "ja_r": "ゆき / ゆうき"
+   "ja_r": "ゆき / ゆうき",
+   "pic": "❄️ 💪"
   },
   {
    "t": "h2",
@@ -66,21 +124,24 @@
    "ja": "きて / きって",
    "en": "come / stamp",
    "romaji": "kite / kitte",
-   "ja_r": "きて / きって"
+   "ja_r": "きて / きって",
+   "pic": "👋 📮"
   },
   {
    "t": "line",
    "ja": "おと / おっと",
    "en": "sound / husband",
    "romaji": "oto / otto",
-   "ja_r": "おと / おっと"
+   "ja_r": "おと / おっと",
+   "pic": "🔔 🤵"
   },
   {
    "t": "line",
    "ja": "かた / かった",
    "en": "shoulder / bought",
    "romaji": "kata / katta",
-   "ja_r": "かた / かった"
+   "ja_r": "かた / かった",
+   "pic": "🙆 🛍"
   },
   {
    "t": "h2",
@@ -93,21 +154,24 @@
    "ja": "ほん",
    "en": "book",
    "romaji": "hon",
-   "ja_r": "ほん"
+   "ja_r": "ほん",
+   "pic": "📕"
   },
   {
    "t": "line",
    "ja": "にほん",
    "en": "Japan",
    "romaji": "nihon",
-   "ja_r": "にほん"
+   "ja_r": "にほん",
+   "pic": "🗾"
   },
   {
    "t": "line",
    "ja": "せんせい",
    "en": "teacher",
    "romaji": "sensei",
-   "ja_r": "せんせい"
+   "ja_r": "せんせい",
+   "pic": "🧑‍🏫"
   },
   {
    "t": "h2",
@@ -138,7 +202,16 @@
    "ja": "びょういん / びよういん",
    "en": "hospital / hair salon",
    "romaji": "byōin / biyōin",
-   "ja_r": "びょういん / びよういん"
+   "ja_r": "びょういん / びよういん",
+   "pic": "🏥 💇"
+  },
+  {
+   "t": "game",
+   "title_en": "Which did you hear?",
+   "title_ja": "どっちがきこえた？",
+   "intro_en": "Listen carefully. Long or short?",
+   "intro_ja": "よくきいてね。長い？みじかい？"
   }
- ]
+ ],
+ "cover": "assets/zero/pronunciation.svg"
 }
