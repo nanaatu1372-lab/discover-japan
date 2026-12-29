@@ -190,5 +190,53 @@
   "bytes": 2003749,
   "seconds": 250,
   "made": "2026-12-29"
+ },
+ "words-from-shinto-buddhism": {
+  "hash": "1b17092d5961",
+  "bytes": 2246823,
+  "seconds": 281,
+  "made": "2026-12-29"
+ },
+ "japanese-funeral": {
+  "hash": "02b1a871617d",
+  "bytes": 2537876,
+  "seconds": 317,
+  "made": "2026-12-29"
+ },
+ "tatari-masakado": {
+  "hash": "52d766b1b3fa",
+  "bytes": 1270511,
+  "seconds": 159,
+  "made": "2026-12-29"
+ },
+ "summer-vacation": {
+  "hash": "da03788da415",
+  "bytes": 1877051,
+  "seconds": 235,
+  "made": "2026-12-29"
+ },
+ "school-uniforms": {
+  "hash": "a533d97cce88",
+  "bytes": 1907347,
+  "seconds": 238,
+  "made": "2026-12-29"
+ },
+ "gassho-onenju": {
+  "hash": "00277a4cdc05",
+  "bytes": 2135290,
+  "seconds": 267,
+  "made": "2026-12-29"
+ },
+ "japanese-animals-10-6": {
+  "hash": "a1431fc86219",
+  "bytes": 1721320,
+  "seconds": 215,
+  "made": "2026-12-29"
+ },
+ "japanese-animals-5-1": {
+  "hash": "0f06324d586f",
+  "bytes": 1881063,
+  "seconds": 235,
+  "made": "2026-12-29"
  }
 }
