@@ -138,6 +138,7 @@
       var re = el("button", "pr-btn", T("Try again", "もう一度")); re.type = "button";
       re.addEventListener("click", function () { quiz(panel, lines); });
       panel.appendChild(re);
+      if (score * 2 >= qs.length) setTimeout(function () { openMatcha(true, true); }, 900);
     });
     show();
   }
@@ -251,6 +252,7 @@
   }
 
   /* ---------- Matcha box: pick an amount, the bowl fills ---------- */
+  var openMatcha = function () {};
   function initMatcha() {
     document.querySelectorAll(".matcha").forEach(function (m) {
       m.addEventListener("click", function (e) {
@@ -260,6 +262,40 @@
         m.classList.add("in"); m.classList.remove("whisking"); void m.offsetWidth; m.classList.add("whisking");
       });
     });
+    var wrap = document.querySelector(".m-float");
+    if (!wrap) return;
+    var fab = wrap.querySelector(".m-fab"), pop = wrap.querySelector(".m-pop"), key = "dn-matcha-closed:" + location.pathname;
+    var closed = false;
+    try { closed = sessionStorage.getItem(key) === "1"; } catch (e) {}
+    function showFab() { if (!closed) wrap.hidden = false; }
+    function setOpen(on, cheer) {
+      if (closed && !cheer) return;
+      wrap.hidden = false;
+      pop.hidden = !on; fab.setAttribute("aria-expanded", String(on));
+      pop.querySelector(".m-cheer").hidden = !cheer;
+      if (on) { pop.classList.remove("in"); void pop.offsetWidth; pop.classList.add("in"); }
+    }
+    openMatcha = setOpen;
+    fab.addEventListener("click", function () { setOpen(pop.hidden, false); });
+    pop.querySelector(".m-close").addEventListener("click", function () {
+      closed = true; wrap.hidden = true;
+      try { sessionStorage.setItem(key, "1"); } catch (e) {}
+    });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !pop.hidden) setOpen(false); });
+    /* Not at first: only after the reader has scrolled a good part of the page, or stayed a while. */
+    var shown = false;
+    function check() {
+      if (shown) return;
+      var h = document.documentElement, depth = (h.scrollTop + innerHeight) / h.scrollHeight;
+      if (depth > 0.4) { shown = true; showFab(); }
+    }
+    addEventListener("scroll", check, { passive: true });
+    setTimeout(function () { if (!shown) { shown = true; showFab(); } }, 45000);
+    /* Hide the floating button while the box at the end of the page is on screen. */
+    var box = document.querySelector(".matcha.mini");
+    if (box && "IntersectionObserver" in window) new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (pop.hidden) fab.style.visibility = en.isIntersecting ? "hidden" : ""; });
+    }).observe(box);
   }
 
   /* ---------- Thank-you after a tip: steam turns into ありがとう ---------- */
@@ -277,8 +313,8 @@
     t.addEventListener("click", function () { t.remove(); });
     t.addEventListener("animationend", function (e) { if (e.target === t) t.remove(); });
     document.body.appendChild(t);
-    var m = document.querySelector(".matcha");
-    if (m) { m.setAttribute("data-level", "3"); m.classList.add("in"); }
+    var m = document.querySelector(".matcha.mini");
+    if (m) { m.classList.add("in"); }
     try { var u = new URL(location.href); u.searchParams.delete("thanks"); history.replaceState(null, "", u.toString()); } catch (e) {}
   }
 
