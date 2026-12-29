@@ -63,7 +63,7 @@ def card(cfg, it, f, n, key, big=False):
     btn = "Get it free" if pr == "Free" else "Buy on Gumroad"
     more = inside(f.get("desc", ""))
     more_html = f'<details class="inside"><summary>What’s inside</summary><p>{esc(more)}</p></details>' if more else ""
-    tags = key + (" free" if pr == "Free" else "")
+    tags = " ".join([key] + it.get("lv", []) + (["free"] if pr == "Free" else []))
     search = f'{it["title"]} {it.get("tag", "")} {it.get("blurb", "")}'.lower()
     return (f'<article class="product reveal{" big" if big else ""}" data-tags="{esc(tags)}" data-search="{esc(search)}" style="--d:{(n % 3) * 80}ms">'
             f'<a class="cover" href="{esc(url)}" target="_blank" rel="noopener">{thumb}'
@@ -96,8 +96,14 @@ def page(head, FOOT):
                       f'<img src="{esc(c)}" alt="" loading="lazy"></a>' for it, c in covers)
         out.append(f'<div class="marquee" aria-hidden="true"><div class="marquee-track">{row}{row}</div></div>')
     out.append('</section>\n')
+    levels = [("n5", "N5", "Beginner"), ("n4", "N4", "Upper beginner"), ("n3", "N3", "Intermediate"),
+              ("n2", "N2", "Upper intermediate"), ("n1", "N1", "Advanced"), ("kids", "Kids", "Ages 1–15")]
+    out.append('<section class="wrap level-pick"><h2>Choose your level</h2><div class="level-grid">'
+               + "".join(f'<button type="button" class="chip level" data-filter="{k}"><b>{esc(a)}</b><span>{esc(b)}</span></button>'
+                         for k, a, b in levels)
+               + '<button type="button" class="chip level on" data-filter="all"><b>All</b><span>Every title</span></button>'
+               '</div></section>\n')
     out.append('<div class="filterbar" role="group" aria-label="Show"><div class="wrap filterbar-in">'
-               '<button type="button" class="chip on" data-filter="all">All</button>'
                + "".join(f'<button type="button" class="chip" data-filter="{esc(g["key"])}">{esc(g["en"].split(":")[0])}</button>'
                          for g in cfg["groups"] if g["key"] != "free")
                + '<button type="button" class="chip" data-filter="free">Free</button>'

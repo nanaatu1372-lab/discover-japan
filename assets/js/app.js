@@ -590,7 +590,7 @@
     var list = document.querySelector("[data-filter-list]");
     if (!list) return;
     var items = Array.prototype.slice.call(list.children);
-    var chips = document.querySelectorAll(".filterbar .chip");
+    var chips = document.querySelectorAll(".filterbar .chip, .level-pick .chip");
     var box = document.querySelector("[data-search-input]");
     var empty = document.querySelector(".empty-note");
     var current = "all";
@@ -612,6 +612,10 @@
         c.classList.add("on"); c.setAttribute("aria-pressed", "true");
         current = c.getAttribute("data-filter");
         apply();
+        if (c.classList.contains("level")) {
+          var top = list.getBoundingClientRect().top + window.pageYOffset - 90;
+          window.scrollTo({ top: top, behavior: "smooth" });
+        }
       });
     });
     if (box) box.addEventListener("input", apply);

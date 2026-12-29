@@ -127,6 +127,10 @@ def card_photo(p, cards, local_photo, item_photo):
     return None
 
 
+LV_NAME = {"N5": ("Beginner", "初級"), "N4": ("Upper beginner", "初級後半"), "N3": ("Intermediate", "中級"),
+           "N2": ("Upper intermediate", "中上級"), "N1": ("Advanced", "上級")}
+
+
 def grid(cards, local_photo, item_photo):
     ps = ordered(cards)
     levels = sorted({level(p, cards) for p in ps if level(p, cards)}, reverse=True)
@@ -135,9 +139,12 @@ def grid(cards, local_photo, item_photo):
            f'<p class="lead">{B("Short lessons on traditions, food, places and everyday life in Japan, with romaji and English under every line. For beginner to intermediate learners (JLPT N5–N3).", "日本の伝統・食べもの・場所・暮らしを、一文ずつローマ字と英語つきで読む短いレッスン。初級から中級（JLPT N5〜N3）向けです。")}</p>'
            f'<ul class="mx-stats"><li><b>{len(ps)}</b> {B("lessons", "レッスン")}</li><li><b>N5–N3</b> {B("levels", "レベル")}</li>'
            f'<li><b>3</b> {B("languages on every line", "つの表記（日本語・ローマ字・英語）")}</li></ul></section>\n'
-           '<div class="filterbar" role="group" aria-label="Show"><div class="filterbar-in">'
-           f'<button type="button" class="chip on" data-filter="all">{B("All", "すべて")}</button>'
-           + "".join(f'<button type="button" class="chip" data-filter="{esc(lv.lower())}">{esc(lv)}</button>' for lv in levels) +
+           f'<section class="level-pick"><h2>{B("Choose your level", "レベルを選ぶ")}</h2><div class="level-grid">'
+           + "".join(f'<button type="button" class="chip level" data-filter="{esc(lv.lower())}"><b>{esc(lv)}</b>'
+                     f'<span>{B(LV_NAME.get(lv, ("", ""))[0], LV_NAME.get(lv, ("", ""))[1])}</span></button>' for lv in levels)
+           + f'<button type="button" class="chip level on" data-filter="all"><b>{B("All", "すべて")}</b><span>{B("Every lesson", "全レッスン")}</span></button>'
+           '</div></section>\n'
+           '<div class="filterbar" role="group" aria-label="Show"><div class="filterbar-in">' +
            f'<label class="search"><span class="sr-only">Search</span><input type="search" placeholder="Search: tea, ninja, sushi…" data-search-input></label>'
            '</div></div>\n<div class="bento culture-bento" data-filter-list>']
     for n, p in enumerate(ps):
@@ -154,6 +161,7 @@ def grid(cards, local_photo, item_photo):
                    f'<p class="sub">{B(p.get("excerpt_en", ""), p.get("excerpt_ja", ""))}</p>'
                    f'<span class="more">{B("Read the lesson", "レッスンを読む")} →</span></div></a>')
     out.append('</div><p class="empty-note" hidden>Nothing matches. Try another word.</p>\n')
+    out.append(support_box())
     return "".join(out)
 
 
@@ -247,6 +255,7 @@ def page_html(p, cards, prev, nxt, h):
             x = h["item_photo"]("culture-" + p["slug"], f"img{n_img}")
             if x:
                 out.append(h["item_figure"](x))
+    out.append(support_box())
     nav = ['<nav class="culture-nav">']
     if prev:
         nav.append(f'<a href="culture-{esc(prev["slug"])}.html">← {B(prev["title_en"], prev["title_ja"])}</a>')
@@ -267,3 +276,35 @@ def build(cards, h):
         with open(os.path.join(ROOT, f'culture-{p["slug"]}.html'), "w", encoding="utf-8") as f:
             f.write(doc)
     return len(ps)
+
+
+def _cup(i):
+    return (f'<svg class="cup c{i}" viewBox="0 0 64 64" aria-hidden="true">'
+            f'<defs><clipPath id="cupclip{i}"><path d="M12 18h34l-4 34a6 6 0 0 1-6 5H22a6 6 0 0 1-6-5z"/></clipPath></defs>'
+            f'<g clip-path="url(#cupclip{i})"><rect class="fill" x="8" y="18" width="44" height="40"/></g>'
+            f'<path d="M12 18h34l-4 34a6 6 0 0 1-6 5H22a6 6 0 0 1-6-5z" fill="none" stroke="#111" stroke-width="2.5"/>'
+            f'<path d="M45 26h4a6 6 0 0 1 0 12h-5" fill="none" stroke="#111" stroke-width="2.5"/>'
+            f'<path class="steam" d="M24 12c-2-3 2-5 0-8M32 12c-2-3 2-5 0-8" fill="none" stroke="#bbb" stroke-width="2" stroke-linecap="round"/></svg>')
+
+
+def support_box():
+    """A small, light-hearted tip box. The link is in data/support.json."""
+    try:
+        cfg = json.load(open(os.path.join(ROOT, "data", "support.json"), encoding="utf-8"))
+    except Exception:
+        return ""
+    url = cfg.get("url", "")
+    if not url.startswith("https://"):
+        return ""
+    page = ('<svg class="newpage" viewBox="0 0 64 64" aria-hidden="true"><path d="M16 6h22l12 12v40H16z" fill="#fff" stroke="#111" stroke-width="2.5"/>'
+            '<path d="M38 6v12h12" fill="none" stroke="#111" stroke-width="2.5"/><circle cx="33" cy="36" r="7" fill="#bc002d"/></svg>')
+    return ('<aside class="support reveal" aria-label="Support this site">'
+            f'<div class="support-art">{_cup(1)}{_cup(2)}{_cup(3)}<span class="eq">=</span>{page}<span class="plus">+1</span></div>'
+            '<div class="support-text">'
+            f'<p class="eyebrow">{B("Enjoyed this page?", "このページが役に立ったら")}</p>'
+            f'<h2>{B("3 coffees = 1 new culture page.", "コーヒー3杯で、新しいページが1つ。")}</h2>'
+            f'<p>{B("This site is free for everyone. If it helped you, a coffee helps us write the next lesson.", "このサイトはだれでも無料で使えます。応援していただくと、次のレッスンを書く力になります。")}</p>'
+            f'<p class="joke">{B("The kappa on our team promises not to spend it on cucumbers. 🥒", "チームのカッパは、きゅうりに使わないと約束しています。🥒")}</p>'
+            f'<a class="btn-buy" href="{esc(url)}" target="_blank" rel="noopener">{B("Buy us a coffee", "コーヒーで応援する")} <span aria-hidden="true">→</span></a>'
+            f'<p class="support-note">{B("Pay what you like, once. Secure checkout on " + cfg.get("provider", "") + ".", "金額は自由、1回だけです。お支払いは" + cfg.get("provider", "") + "の安全な画面で行います。")}</p>'
+            '</div></aside>\n')
