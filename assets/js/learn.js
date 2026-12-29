@@ -1,0 +1,275 @@
+/* Discover Nippon: lesson tools (print, flashcards, quiz, read aloud, learned marks).
+   No server, no login: progress stays in this browser (localStorage). */
+(function () {
+  "use strict";
+  var JA = function () { return document.documentElement.lang === "ja"; };
+  var T = function (en, ja) { return JA() ? ja : en; };
+  var KEY_DONE = "dn-learned", KEY_PRINT = "dn-print";
+  function load(k) { try { return JSON.parse(localStorage.getItem(k) || "[]"); } catch (e) { return []; } }
+  function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+
+  /* ---------- Read aloud (Japanese voice) ---------- */
+  var canSpeak = "speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
+  function jaVoice() {
+    var vs = canSpeak ? speechSynthesis.getVoices() : [];
+    for (var i = 0; i < vs.length; i++) if (/^ja/i.test(vs[i].lang)) return vs[i];
+    return null;
+  }
+  function speak(text, rate) {
+    if (!canSpeak) return;
+    speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(text);
+    u.lang = "ja-JP"; u.rate = rate || 0.9;
+    var v = jaVoice(); if (v) u.voice = v;
+    speechSynthesis.speak(u);
+  }
+  function speakBtn(text) {
+    var b = el("button", "say no-print");
+    b.type = "button";
+    b.setAttribute("aria-label", T("Listen", "読み上げ"));
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+    b.addEventListener("click", function (e) { e.preventDefault(); e.stopPropagation(); speak(text); });
+    return b;
+  }
+  function addSpeakers(root) {
+    if (!canSpeak) return;
+    root.querySelectorAll(".jline .ja").forEach(function (p) {
+      if (p.querySelector(".say")) return;
+      p.appendChild(speakBtn(p.textContent));
+    });
+  }
+
+  /* ---------- Lines of the lesson ---------- */
+  function lessonLines() {
+    var out = [];
+    document.querySelectorAll("article .jline").forEach(function (d) {
+      var ja = d.querySelector(".ja"), en = d.querySelector(".en"), ro = d.querySelector(".romaji");
+      if (ja && en && ja.textContent.trim() && en.textContent.trim())
+        out.push({ ja: ja.textContent.trim(), en: en.textContent.trim(), ro: ro ? ro.textContent.trim() : "" });
+    });
+    return out;
+  }
+
+  /* ---------- Flashcards ---------- */
+  function flashcards(panel, lines) {
+    var deck = shuffle(lines), total = lines.length, known = 0;
+    panel.innerHTML = "";
+    var head = el("div", "pr-head");
+    var count = el("p", "pr-count");
+    var bar = el("div", "pr-bar"); var fill = el("span"); bar.appendChild(fill);
+    head.appendChild(count); head.appendChild(bar);
+    var card = el("button", "flash"); card.type = "button";
+    var front = el("div", "flash-front"), back = el("div", "flash-back");
+    card.appendChild(front); card.appendChild(back);
+    var hint = el("p", "pr-hint", T("Tap the card to see the meaning.", "カードを押すと意味が出ます。"));
+    var row = el("div", "pr-row");
+    var again = el("button", "pr-btn", T("Again", "もう一度")); again.type = "button";
+    var got = el("button", "pr-btn primary", T("Got it", "覚えた")); got.type = "button";
+    var listen = el("button", "pr-btn", T("Listen", "聞く")); listen.type = "button";
+    row.appendChild(again); if (canSpeak) row.appendChild(listen); row.appendChild(got);
+    panel.appendChild(head); panel.appendChild(card); panel.appendChild(hint); panel.appendChild(row);
+    function show() {
+      count.textContent = T(known + " of " + total + " learned", total + "枚中 " + known + "枚 覚えた");
+      fill.style.width = Math.round(known / total * 100) + "%";
+      if (!deck.length) {
+        card.hidden = true; hint.hidden = true; row.innerHTML = "";
+        var done = el("p", "pr-done", T("All done! おつかれさまでした。", "全部できました！おつかれさまでした。"));
+        var re = el("button", "pr-btn primary", T("Start again", "もう一度はじめる")); re.type = "button";
+        re.addEventListener("click", function () { flashcards(panel, lines); });
+        row.appendChild(done); row.appendChild(re);
+        return;
+      }
+      var c = deck[0];
+      card.classList.remove("flipped");
+      front.innerHTML = ""; back.innerHTML = "";
+      front.appendChild(el("p", "fj", c.ja)); front.lang = "ja";
+      if (c.ro) back.appendChild(el("p", "fr", c.ro));
+      back.appendChild(el("p", "fe", c.en));
+    }
+    card.addEventListener("click", function () { card.classList.toggle("flipped"); });
+    again.addEventListener("click", function () { deck.push(deck.shift()); show(); });
+    got.addEventListener("click", function () { deck.shift(); known++; show(); });
+    listen.addEventListener("click", function () { if (deck[0]) speak(deck[0].ja); });
+    show();
+  }
+
+  /* ---------- Quick quiz (instant feedback) ---------- */
+  function quiz(panel, lines) {
+    var qs = shuffle(lines).slice(0, Math.min(8, lines.length)), i = 0, score = 0;
+    panel.innerHTML = "";
+    var head = el("div", "pr-head"); var count = el("p", "pr-count");
+    var bar = el("div", "pr-bar"); var fill = el("span"); bar.appendChild(fill);
+    head.appendChild(count); head.appendChild(bar);
+    var q = el("p", "quiz-q"); q.lang = "ja";
+    var opts = el("div", "quiz-opts");
+    var fb = el("p", "quiz-fb"); fb.setAttribute("aria-live", "polite");
+    var next = el("button", "pr-btn primary", T("Next", "次へ")); next.type = "button"; next.hidden = true;
+    panel.appendChild(head); panel.appendChild(el("p", "pr-hint", T("What does this mean?", "どういう意味ですか？")));
+    panel.appendChild(q); panel.appendChild(opts); panel.appendChild(fb); panel.appendChild(next);
+    function show() {
+      count.textContent = T("Question " + (i + 1) + " of " + qs.length, qs.length + "問中 " + (i + 1) + "問目");
+      fill.style.width = Math.round(i / qs.length * 100) + "%";
+      var c = qs[i];
+      q.textContent = c.ja; if (canSpeak) q.appendChild(speakBtn(c.ja));
+      fb.textContent = ""; fb.className = "quiz-fb"; next.hidden = true;
+      var wrong = shuffle(lines.filter(function (x) { return x.en !== c.en; })).slice(0, 3);
+      opts.innerHTML = "";
+      shuffle(wrong.concat([c])).forEach(function (o) {
+        var b = el("button", "quiz-opt", o.en); b.type = "button";
+        b.addEventListener("click", function () {
+          opts.querySelectorAll("button").forEach(function (x) { x.disabled = true; if (x.textContent === c.en) x.classList.add("right"); });
+          if (o === c) { score++; fb.textContent = T("Correct! せいかい！", "せいかい！"); fb.classList.add("ok"); }
+          else { b.classList.add("wrong"); fb.textContent = T("Not quite. The answer is marked.", "ざんねん。正しい答えに色がついています。"); fb.classList.add("ng"); }
+          next.hidden = false; next.focus();
+        });
+        opts.appendChild(b);
+      });
+    }
+    next.addEventListener("click", function () {
+      i++;
+      if (i < qs.length) { show(); return; }
+      fill.style.width = "100%";
+      q.textContent = ""; opts.innerHTML = ""; next.hidden = true;
+      count.textContent = T("Your score", "結果");
+      fb.className = "quiz-fb big";
+      fb.textContent = score + " / " + qs.length + "  " + (score === qs.length ? T("Perfect! すごい！", "満点！すごい！") : T("Nice work. Try again to beat it.", "よくできました。もう一度やってみましょう。"));
+      var re = el("button", "pr-btn", T("Try again", "もう一度")); re.type = "button";
+      re.addEventListener("click", function () { quiz(panel, lines); });
+      panel.appendChild(re);
+    });
+    show();
+  }
+
+  /* ---------- Lesson page ---------- */
+  function initLesson() {
+    var tools = document.querySelector(".lesson-tools[data-slug]");
+    if (!tools) return;
+    var slug = tools.getAttribute("data-slug");
+    addSpeakers(document);
+    var lines = lessonLines();
+    var panel = el("section", "practice no-print"); panel.id = "practice"; panel.hidden = true;
+    tools.parentNode.insertBefore(panel, tools.nextSibling);
+    function open(kind) {
+      panel.hidden = false;
+      tools.querySelectorAll(".tool").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-act") === kind); });
+      (kind === "quiz" ? quiz : flashcards)(panel, lines);
+      panel.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+    var learned = tools.querySelector('[data-act="learned"]');
+    function paintLearned() {
+      var on = load(KEY_DONE).indexOf(slug) > -1;
+      if (!learned) return;
+      learned.setAttribute("aria-pressed", String(on));
+      learned.classList.toggle("on", on);
+      learned.innerHTML = on ? T("✓ Learned", "✓ 学習済み") : T("Mark as learned", "学習済みにする");
+    }
+    tools.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-act]"); if (!b) return;
+      var act = b.getAttribute("data-act");
+      if (act === "print") window.print();
+      else if (act === "cards" || act === "quiz") open(act);
+      else if (act === "learned") {
+        var d = load(KEY_DONE), k = d.indexOf(slug);
+        if (k > -1) d.splice(k, 1); else d.push(slug);
+        save(KEY_DONE, d); paintLearned();
+      }
+    });
+    paintLearned();
+    if (location.hash === "#practice" && lines.length >= 4) open("quiz");
+  }
+
+  /* ---------- Lesson list: learned marks + choose for print ---------- */
+  function initIndex() {
+    var items = document.querySelectorAll(".cwrap[data-slug]");
+    if (!items.length) return;
+    var done = load(KEY_DONE), pick = load(KEY_PRINT);
+    var n = 0;
+    items.forEach(function (w) {
+      var s = w.getAttribute("data-slug");
+      if (done.indexOf(s) > -1) { n++; var p = w.querySelector(".done-pill"); if (p) p.hidden = false; w.classList.add("is-done"); }
+      var cb = w.querySelector(".pick input");
+      if (cb) cb.checked = pick.indexOf(s) > -1;
+    });
+    var stat = document.querySelector(".progress-stat");
+    if (stat && n) { stat.hidden = false; stat.querySelector(".learned-n").textContent = n; }
+    var bar = document.querySelector(".print-bar");
+    function paint() {
+      var p = load(KEY_PRINT);
+      if (!bar) return;
+      bar.hidden = !p.length;
+      bar.querySelector(".n").textContent = p.length;
+    }
+    document.addEventListener("change", function (e) {
+      if (!e.target.matches(".pick input")) return;
+      var p = load(KEY_PRINT), s = e.target.value, k = p.indexOf(s);
+      if (e.target.checked && k < 0) p.push(s);
+      if (!e.target.checked && k > -1) p.splice(k, 1);
+      save(KEY_PRINT, p); paint();
+    });
+    if (bar) bar.querySelector(".clear").addEventListener("click", function () {
+      save(KEY_PRINT, []);
+      document.querySelectorAll(".pick input").forEach(function (c) { c.checked = false; });
+      paint();
+    });
+    paint();
+  }
+
+  /* ---------- Print pack ---------- */
+  function initPack() {
+    var art = document.querySelector(".print-pack");
+    if (!art) return;
+    var box = art.querySelector("[data-pack]");
+    var list = load(KEY_PRINT).filter(function (s) { return /^[a-z0-9-]+$/.test(s); });
+    var ws = art.querySelector("[data-ws]");
+    if (ws) ws.addEventListener("change", function () { art.classList.toggle("no-ws", !ws.checked); });
+    art.querySelector('[data-act="print"]').addEventListener("click", function () { window.print(); });
+    if (!list.length) return;
+    box.innerHTML = "";
+    var parser = new DOMParser();
+    Promise.all(list.map(function (s) {
+      return fetch("culture-" + s + ".html").then(function (r) { return r.ok ? r.text() : ""; }).catch(function () { return ""; });
+    })).then(function (docs) {
+      docs.forEach(function (html, i) {
+        if (!html) return;
+        var d = parser.parseFromString(html, "text/html");
+        var a = d.querySelector("main article") || d.querySelector("main");
+        if (!a) return;
+        a.querySelectorAll(".no-print, .support, .culture-nav, iframe, .yt, script").forEach(function (x) { x.remove(); });
+        var sec = el("section", "pack-lesson");
+        if (i) sec.classList.add("page-break");
+        var hero = d.querySelector(".culture-hero h1, main h1");
+        if (hero && !a.querySelector("h1")) sec.appendChild(hero.cloneNode(true));
+        Array.prototype.slice.call(a.childNodes).forEach(function (n) { sec.appendChild(document.importNode(n, true)); });
+        box.appendChild(sec);
+      });
+      var c = art.querySelector(".pack-count");
+      if (!c) { c = el("p", "pack-count no-print"); art.insertBefore(c, box); }
+      c.textContent = T(box.children.length + " lessons ready to print.", box.children.length + "件のレッスンを印刷できます。");
+    });
+  }
+
+  /* ---------- Thank-you after a tip ---------- */
+  function initThanks() {
+    if (new URLSearchParams(location.search).get("thanks") !== "1") return;
+    var box = document.querySelector(".support");
+    var t = el("div", "thanks");
+    t.setAttribute("role", "status");
+    t.innerHTML = '<p class="thanks-big"></p><p></p>';
+    t.firstChild.textContent = T("Thank you! ありがとうございます！", "ありがとうございます！");
+    t.lastChild.textContent = T("Your coffee is brewing. The next culture page is on its way. ☕", "コーヒー、ありがたくいただきます。次の文化のページづくりにいかします。☕");
+    var close = el("button", "thanks-x", "×"); close.type = "button"; close.setAttribute("aria-label", T("Close", "閉じる"));
+    close.addEventListener("click", function () { t.remove(); });
+    t.appendChild(close);
+    var main = document.querySelector("main") || document.body;
+    main.insertBefore(t, main.firstChild);
+    if (box) box.classList.add("in", "thanked");
+    try { var u = new URL(location.href); u.searchParams.delete("thanks"); history.replaceState(null, "", u.toString()); } catch (e) {}
+  }
+
+  var started = false;
+  function start() { if (started) return; started = true; initLesson(); initIndex(); initPack(); initThanks(); }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
+  if (canSpeak) speechSynthesis.onvoiceschanged = function () {};
+})();

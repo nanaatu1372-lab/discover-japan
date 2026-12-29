@@ -168,6 +168,7 @@ def head(title, desc):
 <meta property="og:description" content="{esc(desc)}">
 <link rel="stylesheet" href="assets/css/style.css">
 <script src="assets/js/app.js" defer></script>
+<script src="assets/js/learn.js" defer></script>
 </head>
 <body data-page="article">
 <a class="skip" href="#main" data-t="skip">Skip to content</a>

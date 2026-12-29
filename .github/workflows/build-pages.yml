@@ -31,6 +31,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      # QR codes on the printed worksheets
+      - run: python -m pip install --quiet segno
       # Copies pictures from the old Google Site into assets/photos, then builds the pages
       # Prefecture shapes for the map (Natural Earth, public domain); runs once
       - run: python scripts/make_japan_map.py

@@ -138,7 +138,8 @@ def grid(cards, local_photo, item_photo):
            f'<h1 class="cx-title">{B("Japanese culture,", "日本の文化を、")}<br>{B("in easy Japanese.", "やさしい日本語で。")}</h1>'
            f'<p class="lead">{B("Short lessons on traditions, food, places and everyday life in Japan, with romaji and English under every line. For beginner to intermediate learners (JLPT N5–N3).", "日本の伝統・食べもの・場所・暮らしを、一文ずつローマ字と英語つきで読む短いレッスン。初級から中級（JLPT N5〜N3）向けです。")}</p>'
            f'<ul class="mx-stats"><li><b>{len(ps)}</b> {B("lessons", "レッスン")}</li><li><b>N5–N3</b> {B("levels", "レベル")}</li>'
-           f'<li><b>3</b> {B("languages on every line", "つの表記（日本語・ローマ字・英語）")}</li></ul></section>\n'
+           f'<li><b>3</b> {B("languages on every line", "つの表記（日本語・ローマ字・英語）")}</li>'
+           f'<li class="progress-stat" hidden><b><span class="learned-n">0</span>/{len(ps)}</b> {B("learned on this device", "この端末で学習済み")}</li></ul></section>\n'
            f'<section class="level-pick"><h2>{B("Choose your level", "レベルを選ぶ")}</h2><div class="level-grid">'
            + "".join(f'<button type="button" class="chip level" data-filter="{esc(lv.lower())}"><b>{esc(lv)}</b>'
                      f'<span>{B(LV_NAME.get(lv, ("", ""))[0], LV_NAME.get(lv, ("", ""))[1])}</span></button>' for lv in levels)
@@ -154,13 +155,17 @@ def grid(cards, local_photo, item_photo):
         lv = level(p, cards)
         big = n % 7 == 0
         search = f'{p["title_en"]} {p["title_ja"]} {p.get("excerpt_en", "")} {p.get("excerpt_ja", "")}'.lower()
-        out.append(f'<a class="card culture-card reveal{" big" if big else ""}" data-tags="{esc(lv.lower())}" data-search="{esc(search)}" '
-                   f'style="--d:{(n % 3) * 70}ms" href="culture-{esc(p["slug"])}.html"><div class="thumb">{thumb}'
-                   + (f'<span class="lv-pill">{esc(lv)}</span>' if lv else "") + '</div>'
+        out.append(f'<div class="cwrap reveal{" big" if big else ""}" data-tags="{esc(lv.lower())}" data-search="{esc(search)}" data-slug="{esc(p["slug"])}" style="--d:{(n % 3) * 70}ms">'
+                   f'<a class="card culture-card{" big" if big else ""}" href="culture-{esc(p["slug"])}.html"><div class="thumb">{thumb}'
+                   + (f'<span class="lv-pill">{esc(lv)}</span>' if lv else "") + '<span class="done-pill" hidden>✓</span></div>'
                    f'<div class="meta"><h3 class="name">{B(p["title_en"], p["title_ja"])}</h3>'
                    f'<p class="sub">{B(p.get("excerpt_en", ""), p.get("excerpt_ja", ""))}</p>'
-                   f'<span class="more">{B("Read the lesson", "レッスンを読む")} →</span></div></a>')
+                   f'<span class="more">{B("Read the lesson", "レッスンを読む")} →</span></div></a>'
+                   f'<label class="pick"><input type="checkbox" value="{esc(p["slug"])}"> {B("Add to print", "印刷に追加")}</label></div>')
     out.append('</div><p class="empty-note" hidden>Nothing matches. Try another word.</p>\n')
+    out.append(f'<div class="print-bar" hidden><span class="n">0</span> {B("selected", "件えらび中")}'
+               f'<a class="btn-buy" href="culture-print.html">{B("Print / PDF", "まとめて印刷・PDF")} →</a>'
+               f'<button type="button" class="clear">{B("Clear", "解除")}</button></div>\n')
     out.append(support_box())
     return "".join(out)
 
@@ -205,6 +210,13 @@ def page_html(p, cards, prev, nxt, h):
     if not ph:
         out.append(f'<h1 class="page-title">{B(p["title_en"], p["title_ja"])}</h1>\n')
     out.append(f'<p class="lead">{B(p.get("excerpt_en", ""), p.get("excerpt_ja", ""))}</p>\n')
+    lines = [b for b in p["blocks"] if b["t"] == "line" and b.get("ja") and b.get("en")]
+    out.append(f'<div class="lesson-tools no-print" data-slug="{esc(p["slug"])}">'
+               f'<button type="button" class="tool" data-act="print">{B("Print / PDF", "印刷・PDF")}</button>'
+               + (f'<button type="button" class="tool" data-act="cards">{B("Flashcards", "フラッシュカード")}</button>'
+                  f'<button type="button" class="tool" data-act="quiz">{B("Quick quiz", "小テスト")}</button>' if len(lines) >= 4 else "")
+               + f'<button type="button" class="tool learned" data-act="learned" aria-pressed="false">{B("Mark as learned", "学習済みにする")}</button>'
+               '</div>\n')
     ids = by_id()
     n_img = 0
     for b in p["blocks"]:
@@ -255,6 +267,7 @@ def page_html(p, cards, prev, nxt, h):
             x = h["item_photo"]("culture-" + p["slug"], f"img{n_img}")
             if x:
                 out.append(h["item_figure"](x))
+    out.append(worksheet(p, lines))
     out.append(support_box())
     nav = ['<nav class="culture-nav">']
     if prev:
@@ -269,12 +282,57 @@ def page_html(p, cards, prev, nxt, h):
     return "".join(out)
 
 
+SITE = "https://nanaatu1372-lab.github.io/discover-japan/"
+
+
+def qr_svg(url):
+    try:
+        import segno
+    except Exception:
+        return ""
+    import io
+    buf = io.BytesIO()
+    segno.make(url, error="m").save(buf, kind="svg", scale=3, border=1, xmldecl=False, svgns=True, nl=False)
+    return buf.getvalue().decode("utf-8")
+
+
+def worksheet(p, lines):
+    """Printed only: a worksheet for class, with a QR code to the page's quiz."""
+    if not lines:
+        return ""
+    pick = lines[:10]
+    rows = "".join(f'<li><p class="ja" lang="ja">{_rich(b["ja"])}</p><p class="write">______________________________________________</p></li>' for b in pick)
+    keys = "".join(f'<li>{_rich(b["en"])}</li>' for b in pick)
+    qr = qr_svg(f'{SITE}culture-{p["slug"]}.html#practice')
+    return ('<section class="worksheet print-only">'
+            f'<h2>Worksheet · {esc(p["title_en"])} / {esc(p["title_ja"])}</h2>'
+            '<p class="ws-meta">Name: ____________________ &nbsp; Date: ____________</p>'
+            '<p><strong>Write the meaning in English (or your language).</strong></p>'
+            f'<ol class="ws-lines">{rows}</ol>'
+            + (f'<div class="ws-qr">{qr}<p>Scan for flashcards and the quiz on your phone.</p></div>' if qr else "")
+            + f'<div class="ws-key"><p><strong>Answers</strong></p><ol>{keys}</ol></div>'
+            '<p class="ws-foot">Discover Nippon · Japanese culture in easy Japanese</p></section>\n')
+
+
 def build(cards, h):
     ps = ordered(cards)
     for i, p in enumerate(ps):
         doc = page_html(p, cards, ps[i - 1] if i else None, ps[i + 1] if i + 1 < len(ps) else None, h)
         with open(os.path.join(ROOT, f'culture-{p["slug"]}.html'), "w", encoding="utf-8") as f:
             f.write(doc)
+    titles = {p["slug"]: [p["title_en"], p["title_ja"]] for p in ps}
+    doc = (h["head"]("Print Japanese culture lessons (PDF) | 日本文化レッスンを印刷", "Print several Japanese culture lessons together as one PDF. 日本文化のレッスンをまとめて印刷・PDF保存。")
+           + '<main id="main" class="wrap"><article class="prose article print-pack" data-titles=\'' + esc(json.dumps(titles, ensure_ascii=False)) + '\'>'
+           f'<p class="eyebrow no-print">{B("Japanese culture · Print", "日本文化・印刷")}</p>'
+           f'<h1 class="no-print">{B("Your print pack", "印刷セット")}</h1>'
+           f'<p class="lead no-print">{B("Your chosen lessons are below. Press Print, then choose “Save as PDF” to keep a file.", "選んだレッスンが下に並びます。「印刷」を押し、保存先で「PDFに保存」を選ぶとファイルになります。")}</p>'
+           f'<div class="lesson-tools no-print"><button type="button" class="tool" data-act="print">{B("Print / PDF", "印刷・PDF")}</button>'
+           f'<label class="tool"><input type="checkbox" data-ws checked> {B("Add worksheets", "ワークシートも入れる")}</label>'
+           f'<a class="tool" href="japanese-culture.html">{B("Back to all lessons", "一覧にもどる")}</a></div>'
+           f'<div data-pack><p class="empty-note">{B("No lessons chosen yet. Tick “Add to print” on the lesson list.", "まだ選ばれていません。一覧で「印刷に追加」にチェックを入れてください。")}</p></div>'
+           '</article></main>' + h["FOOT"])
+    with open(os.path.join(ROOT, "culture-print.html"), "w", encoding="utf-8") as f:
+        f.write(doc)
     return len(ps)
 
 
@@ -298,11 +356,11 @@ def support_box():
         return ""
     page = ('<svg class="newpage" viewBox="0 0 64 64" aria-hidden="true"><path d="M16 6h22l12 12v40H16z" fill="#fff" stroke="#111" stroke-width="2.5"/>'
             '<path d="M38 6v12h12" fill="none" stroke="#111" stroke-width="2.5"/><circle cx="33" cy="36" r="7" fill="#bc002d"/></svg>')
-    return ('<aside class="support reveal" aria-label="Support this site">'
+    return ('<aside class="support reveal" id="support" aria-label="Support this site">'
             f'<div class="support-art">{_cup(1)}{_cup(2)}{_cup(3)}<span class="eq">=</span>{page}<span class="plus">+1</span></div>'
             '<div class="support-text">'
             f'<p class="eyebrow">{B("Enjoyed this page?", "このページが役に立ったら")}</p>'
-            f'<h2>{B("3 coffees = 1 new culture page.", "コーヒー3杯で、新しいページが1つ。")}</h2>'
+            f'<h2>{B("3 coffees (about $15) = 1 new culture page.", "コーヒー3杯（約15ドル）で、新しいページが1つ。")}</h2>'
             f'<p>{B("This site is free for everyone. If it helped you, a coffee helps us write the next lesson.", "このサイトはだれでも無料で使えます。応援していただくと、次のレッスンを書く力になります。")}</p>'
             f'<p class="joke">{B("The kappa on our team promises not to spend it on cucumbers. 🥒", "チームのカッパは、きゅうりに使わないと約束しています。🥒")}</p>'
             f'<a class="btn-buy" href="{esc(url)}" target="_blank" rel="noopener">{B("Buy us a coffee", "コーヒーで応援する")} <span aria-hidden="true">→</span></a>'
