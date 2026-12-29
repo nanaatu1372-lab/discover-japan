@@ -40,6 +40,12 @@ def price_label(p, f):
     v = v or PRICE.get(p, "")
     if v in ("0", "0+", "0.0"):
         return "Free"
+    plus = "+" if v.endswith("+") else ""
+    try:
+        n = float(v.rstrip("+"))
+        v = (f"{n:.0f}" if n == int(n) else f"{n:.2f}") + plus
+    except ValueError:
+        pass
     return f"${v}" if v else ""
 
 
