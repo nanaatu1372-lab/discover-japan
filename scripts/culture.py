@@ -6,6 +6,7 @@ Used by build_pages.py:
   culture.grid(cards)           -> the theme cards (photo + level + title + short excerpt)
   culture.build(helpers, cards) -> writes culture-<slug>.html for every theme
 """
+import kid_icons as _ki
 import glob, html, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -181,11 +182,20 @@ LEVEL_PAGES = [
 ]
 
 
+def pic_html(pic):
+    """Word pictures: our own hand-drawn icons where we have one, otherwise the emoji."""
+    out = []
+    for t in pic.split():
+        name = _ki.EMOJI.get(t)
+        out.append(f'<img class="kid-ico" src="assets/kids/i/{name}.svg" alt="" width="80" height="80" loading="lazy">' if name else esc(t))
+    return "".join(out)
+
+
 def lesson_card(p, cards, local_photo, item_photo, n):
     ph = card_photo(p, cards, local_photo, item_photo)
     thumb = (f'<img class="cover-art" src="{esc(p["cover"])}" alt="" loading="lazy">' if p.get("cover")
              else f'<img src="{esc(ph["src"])}" alt="{esc(ph["alt"])}" loading="lazy" referrerpolicy="no-referrer">' if ph
-             else f'<span class="ph-art"><b>{esc(p.get("art") or p["title_ja"][:2])}</b><span>{esc(p["title_en"])}</span></span>')
+             else f'<img class="cover-art" src="assets/kids/card-{esc(p["slug"])}.svg" alt="" loading="lazy">')
     lv = level(p, cards)
     return (f'<div class="cwrap reveal" data-slug="{esc(p["slug"])}" style="--d:{(n % 3) * 70}ms">'
             f'<a class="card culture-card" href="culture-{esc(p["slug"])}.html"><div class="thumb">{thumb}'
@@ -238,7 +248,7 @@ def build_levels(cards, h):
                f'<p class="lead">{B("Start with the letters, then the words you need every day. Every page has audio, furigana, English, flashcards and a quick quiz.", "まず文字、それから毎日使うことば。どのページにも音声・ふりがな・英語訳・フラッシュカード・小テストがあります。")}</p>'
                f'<ul class="lx-meta"><li><b>{len(ps)}</b> {B("lessons", "レッスン")}</li><li><b>N5</b> {B("level", "レベル")}</li><li><b>0</b> {B("experience needed", "経験なしでOK")}</li><li><b>⭐ <span data-stars>0</span></b> {B("your stars", "あなたの星")}</li></ul>'
                f'<div class="lesson-tools"><button type="button" class="tool like" data-like="japanese-0-class" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> {B("Like", "いいね")} <span class="like-n" hidden></span></button></div>'
-               '</div><div class="zero-art" aria-hidden="true"><span>あ</span><span>ア</span><span>日</span></div></header>\n<div class="wrap level-body">'
+               '</div><figure class="lx-photo kid-art"><img src="assets/kids/hub.svg" alt="" fetchpriority="high"></figure></header>\n<div class="wrap level-body">'
                f'<nav class="level-switch" aria-label="Levels"><a class="pill on" href="japanese-0-class.html" aria-current="page">{B("From zero", "0から")}</a>'
                + "".join(f'<a class="pill" href="{s2}.html">{B(t2[0], t2[1])}</a>' for s2, _, t2, _, _ in LEVEL_PAGES) + '</nav>'
                '<div class="bento culture-bento level-bento">'
@@ -313,6 +323,8 @@ def page_html(p, cards, prev, nxt, h):
                + (f'<li><b>{nlines}</b> {B("example lines", "例文")}</li>' if nlines else "")
                + (f'<li><b>{esc(lv)}</b> {B("level", "レベル")}</li>' if lv else "")
                + '</ul></div>')
+    if not ph:
+        out.append(f'<figure class="lx-photo kid-art"><img src="{esc(p.get("cover") or "assets/kids/card-" + p["slug"] + ".svg")}" alt="" fetchpriority="high"></figure>')
     if ph:
         out.append(f'<figure class="lx-photo"><img src="{esc(ph["src"])}" alt="{esc(ph["alt"])}" fetchpriority="high" referrerpolicy="no-referrer">'
                    + (f'<figcaption class="credit photo-credit">{B("Photo", "写真")}: <a href="{esc(ph["page"])}" target="_blank" rel="noopener noreferrer">{esc(ph["credit"])}</a>, via Wikimedia Commons</figcaption>' if not ph["own"] else "")
@@ -352,7 +364,7 @@ def page_html(p, cards, prev, nxt, h):
         elif t == "line":
             parts = []
             if b.get("pic"):
-                parts.append(f'<span class="jl-pic" aria-hidden="true">{esc(b["pic"])}</span>')
+                parts.append(f'<span class="jl-pic" aria-hidden="true">{pic_html(b["pic"])}</span>')
             if b.get("ja"):
                 parts.append(f'<p class="ja" lang="ja" data-say="{esc(plain(b.get("ja_r") or b["ja"]))}">{_rich(b.get("ja_r") or b["ja"])}</p>')
             if b.get("romaji"):
@@ -400,7 +412,7 @@ def page_html(p, cards, prev, nxt, h):
                        '<div class="g-opts"></div><p class="g-fb" aria-live="polite"></p></section><script src="assets/js/play.js" defer></script>\n')
         elif t == "beats":
             out.append('<div class="beat-set no-print">' + "".join(
-                f'<button type="button" class="beat-row" data-w="{esc(w)}"><span class="beat-pic" aria-hidden="true">{esc(pic)}</span><span class="beat-w" lang="ja">{esc(w)}</span><span class="beats" lang="ja"></span><span class="beat-en">{esc(en)}</span></button>'
+                f'<button type="button" class="beat-row" data-w="{esc(w)}"><span class="beat-pic" aria-hidden="true">{pic_html(pic)}</span><span class="beat-w" lang="ja">{esc(w)}</span><span class="beats" lang="ja"></span><span class="beat-en">{esc(en)}</span></button>'
                 for w, pic, en in b["rows"]) + f'<p class="beat-tip">{B("Tap a word: each box is one beat. Long sounds take one more box.", "ことばを押してね。四角1つが1拍です。のばす音は1拍ふえます。")}</p></div>'
                 + '<script src="assets/js/play.js" defer></script>\n')
         elif t == "trace":
@@ -503,6 +515,8 @@ def worksheet(p, lines):
 
 
 def build(cards, h):
+    import kid_art
+    kid_art.write_all([(p["slug"], p["title_ja"]) for p in pages()])
     ps = ordered(cards)
     for i, p in enumerate(ps):
         doc = page_html(p, cards, ps[i - 1] if i else None, ps[i + 1] if i + 1 < len(ps) else None, h)

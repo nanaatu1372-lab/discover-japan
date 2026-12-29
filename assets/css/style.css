@@ -1098,3 +1098,9 @@ article.culture .mcq .print-ans { display: none; }
 @media (prefers-reduced-motion: reduce) { .g-opt.ok, .g-opt.ng, .burst i { animation: none; } }
 .fig-credit { display: block; font-size: 12px; color: #888; margin-top: 4px; }
 .lx-fig img[src$=".png"] { max-width: 420px; }
+
+/* ---------- Hand-drawn kids art on the learning pages ---------- */
+.kid-art img { background: #fbf3e4; }
+.jl-pic .kid-ico, .beat-pic .kid-ico { width: 52px; height: 52px; display: inline-block; vertical-align: middle; }
+.jl-pic { display: flex; gap: 2px; align-items: center; justify-content: center; }
+.zero-hero .lx-photo img, .kid-art img { border-radius: 24px; }
