@@ -601,7 +601,7 @@ html.intro-done::before, html.intro-done::after { content: none; display: none; 
 @keyframes marquee { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } }
 .filterbar { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.94); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border-bottom: 1px solid #eee; margin: 20px 0 28px; }
-.filterbar-in { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 12px 0; }
+.filterbar-in { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-top: 12px; padding-bottom: 12px; }
 .chip { font: inherit; font-size: 13px; padding: 6px 14px; border: 1.5px solid #bc002d; border-radius: 999px; color: #bc002d; background: #fff; cursor: pointer; transition: background .2s, color .2s; }
 .chip:hover, .chip.on { background: #bc002d; color: #fff; }
 .filterbar .search { margin-left: auto; }
