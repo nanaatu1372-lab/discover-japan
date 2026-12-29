@@ -1000,3 +1000,7 @@ article.culture .mcq .print-ans { display: none; }
 .zero-art span:nth-child(2) { color: #bc002d; }
 .zero-hero .lesson-tools { margin-top: 18px; }
 @media print { .kana { background: none; border: 1px solid #ccc; } }
+.lx-fig { margin: 22px 0 28px; }
+.lx-fig img { width: 100%; height: auto; display: block; border-radius: 16px; background: #fff; border: 1px solid #eee; }
+.lx-fig figcaption { margin-top: 10px; font-size: 15px; line-height: 1.7; }
+.lx-fig figcaption .tr { display: block; color: #666; }

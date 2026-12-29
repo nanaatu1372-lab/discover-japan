@@ -24,6 +24,87 @@
   },
   {
    "t": "h2",
+   "text": "書く前に",
+   "text_r": "⟦書|か⟧く⟦前|まえ⟧に",
+   "en": "Before you write"
+  },
+  {
+   "t": "p",
+   "text": "日本の学校では、字を書く前に、すわり方と紙の置き方を習います。紙は体の正面に、まっすぐ置きます。",
+   "text_r": "⟦日本|にほん⟧の⟦学校|がっこう⟧では、⟦字|じ⟧を⟦書|か⟧く⟦前|まえ⟧に、すわり⟦方|かた⟧と⟦紙|かみ⟧の⟦置|お⟧き⟦方|かた⟧を⟦習|なら⟧います。⟦紙|かみ⟧は⟦体|からだ⟧の⟦正面|しょうめん⟧に、まっすぐ⟦置|お⟧きます。",
+   "en": "In Japanese schools, children learn how to sit and where to put the paper before they write. The paper goes straight, right in front of your body."
+  },
+  {
+   "t": "fig",
+   "src": "assets/writing/paper-position.svg",
+   "h": 520,
+   "cap": "紙はまっすぐ、体の正面に置きます。",
+   "cap_r": "⟦紙|かみ⟧はまっすぐ、⟦体|からだ⟧の⟦正面|しょうめん⟧に⟦置|お⟧きます。",
+   "cap_en": "Japan: the paper sits straight in front of you. In English-speaking countries, children are often taught to tilt the paper for cursive.",
+   "alt": "Top view of a desk: in Japan the paper is straight in front of the body; in English-speaking countries it is tilted."
+  },
+  {
+   "t": "p",
+   "text": "英語の国では、筆記体を書きやすくするために、紙をななめに置くように習うことが多いです。日本語は、たてにもよこにも書くので、紙をまっすぐ置くのが「当たり前」です。",
+   "text_r": "⟦英語|えいご⟧の⟦国|くに⟧では、⟦筆記体|ひっきたい⟧を⟦書|か⟧きやすくするために、⟦紙|かみ⟧をななめに⟦置|お⟧くように⟦習|なら⟧うことが⟦多|おお⟧いです。⟦日本語|にほんご⟧は、たてにもよこにも⟦書|か⟧くので、⟦紙|かみ⟧をまっすぐ⟦置|お⟧くのが「⟦当|あ⟧たり⟦前|まえ⟧」です。",
+   "en": "In English-speaking countries, many people learn to tilt the paper so cursive is easier to write. Japanese is written both down and across, so keeping the paper straight is the norm."
+  },
+  {
+   "t": "fig",
+   "src": "assets/writing/posture.svg",
+   "h": 530,
+   "cap": "背すじをのばして、目と紙は30cmくらいはなします。",
+   "cap_r": "⟦背|せ⟧すじをのばして、⟦目|め⟧と⟦紙|かみ⟧は30cmくらいはなします。",
+   "cap_en": "Sit up straight, feet flat on the floor, about 30 cm between your eyes and the paper.",
+   "alt": "Side view of a student sitting up straight at a desk, about 30 cm from the paper."
+  },
+  {
+   "t": "fig",
+   "src": "assets/writing/pencil-grip.svg",
+   "h": 530,
+   "cap": "えんぴつは3本の指で軽く持ちます。反対の手で紙をおさえます。",
+   "cap_r": "えんぴつは3⟦本|ほん⟧の⟦指|ゆび⟧で⟦軽|かる⟧く⟦持|も⟧ちます。⟦反対|はんたい⟧の⟦手|て⟧で⟦紙|かみ⟧をおさえます。",
+   "cap_en": "Hold the pencil lightly with three fingers, about 3 cm from the tip. Hold the paper down with your other hand.",
+   "alt": "How to hold a pencil with the thumb, index and middle fingers."
+  },
+  {
+   "t": "fig",
+   "src": "assets/writing/tome-hane-harai.svg",
+   "h": 430,
+   "cap": "線の終わりは「とめ」「はね」「はらい」の3つです。",
+   "cap_r": "⟦線|せん⟧の⟦終|お⟧わりは「とめ」「はね」「はらい」の3つです。",
+   "cap_en": "Each stroke ends in one of three ways: tome (stop), hane (flick) or harai (sweep).",
+   "alt": "Three stroke endings: stop, flick and sweep."
+  },
+  {
+   "t": "list",
+   "items": [
+    "紙はまっすぐ、体の正面に",
+    "背すじをのばす",
+    "えんぴつは3本の指で軽く持つ",
+    "反対の手で紙をおさえる",
+    "とめ・はね・はらいに気をつける",
+    "書き順は、上から下、左から右"
+   ],
+   "items_en": [
+    "Paper straight, in front of you",
+    "Sit up straight",
+    "Hold the pencil lightly with three fingers",
+    "Hold the paper down with your other hand",
+    "Mind the stop, flick and sweep",
+    "Stroke order: top to bottom, left to right"
+   ],
+   "items_r": [
+    "⟦紙|かみ⟧はまっすぐ、⟦体|からだ⟧の⟦正面|しょうめん⟧に",
+    "⟦背|せ⟧すじをのばす",
+    "えんぴつは3⟦本|ほん⟧の⟦指|ゆび⟧で⟦軽|かる⟧く⟦持|も⟧つ",
+    "⟦反対|はんたい⟧の⟦手|て⟧で⟦紙|かみ⟧をおさえる",
+    "とめ・はね・はらいに⟦気|き⟧をつける",
+    "⟦書|か⟧き⟦順|じゅん⟧は、⟦上|うえ⟧から⟦下|した⟧、⟦左|ひだり⟧から⟦右|みぎ⟧"
+   ]
+  },
+  {
+   "t": "h2",
    "text": "カタカナ表",
    "en": "The katakana chart",
    "text_r": "カタカナ⟦表|ひょう⟧"

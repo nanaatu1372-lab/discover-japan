@@ -389,6 +389,11 @@ def page_html(p, cards, prev, nxt, h):
             out.append(f'<div class="mcq" data-ans="{int(b["ans"])}"><p class="q" lang="ja">{_rich(b.get("q_r") or b["q"])}{tr}</p><ol>'
                        + "".join(f'<li><button type="button" class="mcq-opt">{_rich(o)}</button></li>' for o in opts)
                        + f'</ol><p class="mcq-fb" aria-live="polite"></p><details class="print-ans"><summary>{B("Answer", "答え")}</summary><p>{int(b["ans"])}</p></details></div>\n')
+        elif t == "fig":
+            cap = _rich(b.get("cap_r") or b.get("cap", ""))
+            cen = f'<span class="tr" lang="en">{esc(b["cap_en"])}</span>' if b.get("cap_en") else ""
+            out.append(f'<figure class="lx-fig"><img src="{esc(b["src"])}" alt="{esc(b.get("alt", ""))}" width="800" height="{int(b.get("h", 500))}" loading="lazy">'
+                       f'<figcaption lang="ja">{cap}{cen}</figcaption></figure>\n')
         elif t == "hr":
             out.append("<hr>\n")
         elif t == "youtube":
