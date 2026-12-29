@@ -641,30 +641,6 @@ html.intro-done::before, html.intro-done::after { content: none; display: none; 
 @media (max-width: 900px) { .level-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .level-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .chip.level b { font-size: 20px; } }
 
-/* Support (tip) box */
-.support { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 28px; align-items: center; margin: 48px 0 32px; padding: 28px; border: 1.5px solid #111; border-radius: 18px; background: #fff; max-width: none; }
-.support h2 { font-size: clamp(22px, 3vw, 30px); letter-spacing: -0.02em; line-height: 1.15; margin: 4px 0 10px; }
-.support p { margin: 0 0 8px; }
-.support .joke { font-size: 13px; color: #777; }
-.support .support-note { font-size: 12px; color: #777; margin-top: 10px; }
-.support-art { display: flex; align-items: flex-end; gap: 6px; }
-.support-art svg.cup { width: 56px; height: 56px; }
-.support-art .fill { fill: #6b3e26; transform: translateY(40px); transition: transform .9s cubic-bezier(.3,.7,.2,1); }
-.support-art .steam { opacity: 0; transition: opacity .6s; }
-.support.in .fill { transform: translateY(6px); }
-.support.in .steam { opacity: 1; animation: steam 2.4s ease-in-out infinite; }
-.support.in .c2 .fill { transition-delay: .5s; } .support.in .c3 .fill { transition-delay: 1s; }
-.support.in .c2 .steam { transition-delay: .9s; } .support.in .c3 .steam { transition-delay: 1.4s; }
-.support-art .eq { font-size: 28px; font-weight: 800; margin: 0 6px 12px; }
-.support-art svg.newpage { width: 60px; height: 60px; transform: scale(.6) rotate(-8deg); opacity: 0; transition: transform .6s cubic-bezier(.3,1.6,.5,1) 1.6s, opacity .3s 1.6s; }
-.support.in svg.newpage { transform: none; opacity: 1; }
-.support-art .plus { align-self: flex-start; font-weight: 800; color: #bc002d; opacity: 0; transition: opacity .3s 2s; }
-.support.in .plus { opacity: 1; }
-.support:hover .newpage { transform: rotate(4deg) scale(1.06); }
-@keyframes steam { 0%, 100% { transform: translateY(0); opacity: .9; } 50% { transform: translateY(-3px); opacity: .4; } }
-@media (prefers-reduced-motion: reduce) { .support .fill { transform: translateY(6px); transition: none; } .support svg.newpage, .support .plus { opacity: 1; transform: none; transition: none; } }
-@media (max-width: 700px) { .support { grid-template-columns: 1fr; padding: 22px; } .support-art svg.cup { width: 44px; height: 44px; } }
-
 /* Lesson tools */
 .lesson-tools { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 26px; }
 .lesson-tools .tool { appearance: none; border: 1.5px solid #111; background: #fff; color: #111; border-radius: 999px; padding: 9px 16px; font: inherit; font-size: 14px; font-weight: 700; letter-spacing: -0.005em; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; transition: background .15s, color .15s; }
@@ -730,7 +706,7 @@ html.intro-done::before, html.intro-done::after { content: none; display: none; 
   @page { size: A4; margin: 16mm 15mm 18mm; }
   html, body { background: #fff !important; color: #000; }
   body { font-size: 10.5pt; }
-  header, footer, nav, .site-header, .site-footer, .menu, .lang-switch, .filterbar, .level-pick, .no-print, .support, .culture-nav, .print-bar, .say, .practice, iframe, .yt, .marquee, .a8, .ad, .pr-box { display: none !important; }
+  header, footer, nav, .site-header, .site-footer, .menu, .lang-switch, .filterbar, .level-pick, .no-print, .matcha, .culture-nav, .print-bar, .say, .practice, iframe, .yt, .marquee, .a8, .ad, .pr-box { display: none !important; }
   .wrap, main, article, .prose, .prose.wide { max-width: none !important; width: auto !important; margin: 0 !important; padding: 0 !important; }
   .reveal, .reveal-on .reveal { opacity: 1 !important; transform: none !important; }
   .prose p, .prose li, .jline p { line-height: 1.7; letter-spacing: 0.05em; text-align: left; }
@@ -767,16 +743,57 @@ html.intro-done::before, html.intro-done::after { content: none; display: none; 
   .pack-lesson + .pack-lesson { border: 0; margin: 0; padding: 0; }
 }
 
-/* Thank-you note after a tip */
-.thanks { position: relative; max-width: 1200px; margin: 16px auto 0; padding: 18px 52px 18px 22px; border: 1.5px solid #bc002d; border-radius: 16px; background: #fff; animation: thanks-in .5s cubic-bezier(.3,1.4,.5,1); }
-.thanks p { margin: 0; }
-.thanks .thanks-big { font-size: 22px; font-weight: 800; letter-spacing: -0.01em; color: #bc002d; margin-bottom: 4px; }
-.thanks-x { position: absolute; top: 10px; right: 12px; appearance: none; border: 0; background: none; font-size: 22px; cursor: pointer; color: #111; }
-.support.thanked { border-color: #bc002d; }
-@keyframes thanks-in { from { opacity: 0; transform: translateY(-8px) scale(.98); } to { opacity: 1; transform: none; } }
-@media (max-width: 1240px) { .thanks { margin: 16px 20px 0; } }
+
+/* Matcha support box */
+.matcha { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: center; margin: 56px 0 36px; padding: 32px; border-radius: 24px; background: #f4f6ec; }
+.prose:not(.wide) .matcha { grid-template-columns: 1fr; gap: 12px; padding: 26px; }
+.matcha h2 { font-size: clamp(30px, 4.4vw, 46px); letter-spacing: -0.03em; line-height: 1.02; margin: 0 0 10px; }
+.matcha p { margin: 0 0 14px; }
+.m-art { position: relative; display: flex; align-items: flex-end; justify-content: center; gap: 0; min-height: 200px; }
+.m-art .bowl { width: min(320px, 78%); height: auto; overflow: visible; }
+.m-art .whisk { width: 46px; height: auto; margin-right: -14px; transform-origin: 50% 0; transform: rotate(-18deg); }
+.matcha.in .whisk { animation: whisk 0.35s ease-in-out 5 alternate; }
+.matcha.whisking .whisk { animation: whisk 0.3s ease-in-out 4 alternate; }
+@keyframes whisk { from { transform: rotate(-24deg) translateX(-4px); } to { transform: rotate(-8deg) translateX(6px); } }
+.bowl .liquid { transform: translateY(90px); transition: transform 1.3s cubic-bezier(.3,.7,.2,1); }
+.matcha.in[data-level="1"] .liquid { transform: translateY(56px); }
+.matcha.in[data-level="2"] .liquid { transform: translateY(30px); }
+.matcha.in[data-level="3"] .liquid { transform: translateY(4px); }
+.bowl .wave { animation: wave 3s linear infinite; }
+@keyframes wave { to { transform: translateX(-56px); } }
+.bowl .foam circle { animation: foam 2.4s ease-in-out infinite; }
+.bowl .foam circle:nth-child(2n) { animation-delay: -1.1s; }
+@keyframes foam { 50% { transform: translateY(-2px); opacity: .6; } }
+.bowl .steam path { fill: none; stroke: #9aa38a; stroke-width: 3; stroke-linecap: round; opacity: 0; }
+.matcha.in .bowl .steam path { animation: steam-up 3s ease-in-out infinite; }
+.matcha.in .bowl .steam path:nth-child(2) { animation-delay: .8s; } .matcha.in .bowl .steam path:nth-child(3) { animation-delay: 1.6s; }
+@keyframes steam-up { 0% { opacity: 0; transform: translateY(8px); } 40% { opacity: .8; } 100% { opacity: 0; transform: translateY(-14px); } }
+.m-plus { position: absolute; right: 4%; top: 6px; display: flex; align-items: center; gap: 4px; font-size: 22px; color: #bc002d; opacity: 0; transform: scale(.4) rotate(-14deg); transition: transform .5s cubic-bezier(.3,1.7,.5,1), opacity .3s; }
+.m-plus svg { width: 52px; height: 52px; }
+.matcha.in[data-level="3"] .m-plus { opacity: 1; transform: none; transition-delay: .9s; }
+.m-amts { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 16px; }
+.m-amt { appearance: none; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; border: 1.5px solid #111; background: #fff; color: #111; border-radius: 14px; padding: 10px 14px; font: inherit; cursor: pointer; text-align: left; transition: background .15s, color .15s; }
+.m-amt b { font-size: 20px; letter-spacing: -0.02em; line-height: 1; }
+.m-amt span { font-size: 12px; }
+.m-amt.on { background: #111; color: #fff; }
+.matcha .btn-buy { font-size: 17px; padding: 13px 24px; }
+.m-note { font-size: 12px; color: #6b6f63; margin-top: 12px !important; }
+@media (max-width: 760px) { .matcha { grid-template-columns: 1fr; padding: 22px; } .m-art { min-height: 150px; } }
+
+/* Thank-you: steam turns into ありがとう */
+.thanks { position: fixed; inset: 0; z-index: 90; display: grid; place-items: center; background: rgba(255,255,255,.86); cursor: pointer; animation: thanks-bg 4.6s ease forwards; }
+.thanks svg { width: min(520px, 88vw); height: auto; overflow: visible; }
+.thanks .t-steam path { fill: none; stroke: #9aa38a; stroke-width: 4; stroke-linecap: round; stroke-dasharray: 160; stroke-dashoffset: 160; animation: t-draw 1.4s ease forwards, t-fade 1s ease 1.4s forwards; }
+.thanks .t-steam path:nth-child(2) { animation-delay: .2s, 1.6s; } .thanks .t-steam path:nth-child(3) { animation-delay: .4s, 1.8s; }
+.thanks .t-word { font-family: "Klee One", "Yuji Syuku", "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", serif; font-size: 64px; font-weight: 700; fill: #111; letter-spacing: 0.08em; opacity: 0; filter: blur(8px); transform-origin: 50% 50%; animation: t-word 4.2s ease .9s forwards; }
+.thanks .t-en { font-size: 18px; fill: #bc002d; font-weight: 700; opacity: 0; animation: t-word 4.2s ease 1.3s forwards; }
+@keyframes t-draw { to { stroke-dashoffset: 0; } }
+@keyframes t-fade { to { opacity: 0; transform: translateY(-20px); } }
+@keyframes t-word { 0% { opacity: 0; filter: blur(8px); transform: translateY(18px) scale(.94); } 30% { opacity: 1; filter: blur(0); transform: none; } 75% { opacity: 1; filter: blur(0); } 100% { opacity: 0; filter: blur(6px); transform: translateY(-16px); } }
+@keyframes thanks-bg { 0%, 85% { opacity: 1; } 100% { opacity: 0; visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) {
+  .bowl .liquid, .m-plus { transition: none; } .bowl .wave, .bowl .foam circle, .whisk, .matcha.in .whisk, .matcha .steam path { animation: none !important; }
+  .thanks, .thanks .t-steam path, .thanks .t-word, .thanks .t-en { animation: none; opacity: 1; filter: none; stroke-dashoffset: 0; }
+  .thanks { background: rgba(255,255,255,.94); }
+}
 @media print { .thanks { display: none !important; } }
-.support-art .plus { white-space: nowrap; }
-.prose:not(.wide) .support { grid-template-columns: 1fr; gap: 18px; }
-.prose:not(.wide) .support-art svg.cup { width: 64px; height: 64px; }
-.prose:not(.wide) .support-art svg.newpage { width: 70px; height: 70px; }

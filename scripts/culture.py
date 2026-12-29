@@ -336,17 +336,29 @@ def build(cards, h):
     return len(ps)
 
 
-def _cup(i):
-    return (f'<svg class="cup c{i}" viewBox="0 0 64 64" aria-hidden="true">'
-            f'<defs><clipPath id="cupclip{i}"><path d="M12 18h34l-4 34a6 6 0 0 1-6 5H22a6 6 0 0 1-6-5z"/></clipPath></defs>'
-            f'<g clip-path="url(#cupclip{i})"><rect class="fill" x="8" y="18" width="44" height="40"/></g>'
-            f'<path d="M12 18h34l-4 34a6 6 0 0 1-6 5H22a6 6 0 0 1-6-5z" fill="none" stroke="#111" stroke-width="2.5"/>'
-            f'<path d="M45 26h4a6 6 0 0 1 0 12h-5" fill="none" stroke="#111" stroke-width="2.5"/>'
-            f'<path class="steam" d="M24 12c-2-3 2-5 0-8M32 12c-2-3 2-5 0-8" fill="none" stroke="#bbb" stroke-width="2" stroke-linecap="round"/></svg>')
+MATCHA_BOWL = (
+    '<svg class="bowl" viewBox="0 0 220 170" aria-hidden="true">'
+    '<defs><clipPath id="bowlin"><path d="M28 62h164c0 52-34 82-82 82s-82-30-82-82z"/></clipPath></defs>'
+    '<g class="steam"><path d="M80 48c-8-10 8-16 0-28"/><path d="M110 44c-8-10 8-16 0-28"/><path d="M140 48c-8-10 8-16 0-28"/></g>'
+    '<g clip-path="url(#bowlin)"><g class="liquid">'
+    '<rect x="20" y="60" width="180" height="100" fill="#8aa83c"/>'
+    '<path class="wave" d="M0 62q14-6 28 0t28 0 28 0 28 0 28 0 28 0 28 0 28 0 28 0v10H0z" fill="#b7cc6a"/>'
+    '<g class="foam" fill="#e4edc0"><circle cx="70" cy="64" r="3"/><circle cx="96" cy="61" r="2.2"/><circle cx="122" cy="65" r="2.6"/><circle cx="150" cy="62" r="2"/><circle cx="84" cy="68" r="1.6"/><circle cx="136" cy="69" r="1.8"/></g>'
+    '</g></g>'
+    '<path d="M28 62h164c0 52-34 82-82 82s-82-30-82-82z" fill="none" stroke="#111" stroke-width="3"/>'
+    '<path d="M82 144l6 16h44l6-16" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round"/>'
+    '<circle class="dot" cx="172" cy="100" r="5" fill="#bc002d"/>'
+    '</svg>')
+WHISK = ('<svg class="whisk" viewBox="0 0 60 150" aria-hidden="true">'
+         '<rect x="25" y="4" width="10" height="70" rx="4" fill="none" stroke="#111" stroke-width="3"/>'
+         '<path d="M30 74c-22 10-24 50-12 70M30 74c-10 14-10 50-4 70M30 74c0 20 0 50 0 70M30 74c10 14 10 50 4 70M30 74c22 10 24 50 12 70" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round"/>'
+         '</svg>')
+NEWPAGE = ('<svg class="newpage" viewBox="0 0 64 64" aria-hidden="true"><path d="M16 6h22l12 12v40H16z" fill="#fff" stroke="#111" stroke-width="2.5"/>'
+           '<path d="M38 6v12h12" fill="none" stroke="#111" stroke-width="2.5"/><circle cx="33" cy="36" r="7" fill="#bc002d"/></svg>')
 
 
 def support_box():
-    """A small, light-hearted tip box. The link is in data/support.json."""
+    """Matcha tip box. The checkout link is in data/support.json."""
     try:
         cfg = json.load(open(os.path.join(ROOT, "data", "support.json"), encoding="utf-8"))
     except Exception:
@@ -354,15 +366,16 @@ def support_box():
     url = cfg.get("url", "")
     if not url.startswith("https://"):
         return ""
-    page = ('<svg class="newpage" viewBox="0 0 64 64" aria-hidden="true"><path d="M16 6h22l12 12v40H16z" fill="#fff" stroke="#111" stroke-width="2.5"/>'
-            '<path d="M38 6v12h12" fill="none" stroke="#111" stroke-width="2.5"/><circle cx="33" cy="36" r="7" fill="#bc002d"/></svg>')
-    return ('<aside class="support reveal" id="support" aria-label="Support this site">'
-            f'<div class="support-art">{_cup(1)}{_cup(2)}{_cup(3)}<span class="eq">=</span>{page}<span class="plus">+1</span></div>'
-            '<div class="support-text">'
-            f'<p class="eyebrow">{B("Enjoyed this page?", "このページが役に立ったら")}</p>'
-            f'<h2>{B("3 coffees (about $15) = 1 new culture page.", "コーヒー3杯（約15ドル）で、新しいページが1つ。")}</h2>'
-            f'<p>{B("This site is free for everyone. If it helped you, a coffee helps us write the next lesson.", "このサイトはだれでも無料で使えます。応援していただくと、次のレッスンを書く力になります。")}</p>'
-            f'<p class="joke">{B("The kappa on our team promises not to spend it on cucumbers. 🥒", "チームのカッパは、きゅうりに使わないと約束しています。🥒")}</p>'
-            f'<a class="btn-buy" href="{esc(url)}" target="_blank" rel="noopener">{B("Buy us a coffee", "コーヒーで応援する")} <span aria-hidden="true">→</span></a>'
-            f'<p class="support-note">{B("Pay what you like, once. Secure checkout on " + cfg.get("provider", "") + ".", "金額は自由、1回だけです。お支払いは" + cfg.get("provider", "") + "の安全な画面で行います。")}</p>'
+    amounts = [("1", "$3", "A sip", "ひとくち"), ("2", "$5", "A nice bowl", "いい一杯"),
+               ("3", "$15", "3 bowls = 1 new page!", "3杯で新ページ1つ！")]
+    chips = "".join(f'<button type="button" class="m-amt{" on" if k == "2" else ""}" data-level="{k}" aria-pressed="{"true" if k == "2" else "false"}">'
+                    f'<b>{a}</b><span>{B(en, ja)}</span></button>' for k, a, en, ja in amounts)
+    return ('<aside class="matcha reveal" id="support" data-level="2" aria-label="Support this site">'
+            f'<div class="m-art">{WHISK}{MATCHA_BOWL}<span class="m-plus">{NEWPAGE}<b>+1</b></span></div>'
+            '<div class="m-text">'
+            f'<h2>{B("Buy me a matcha", "抹茶で応援")} <span aria-hidden="true">🍵</span></h2>'
+            f'<p>{B("This site is free. 3 bowls of matcha = 1 new culture page.", "このサイトは無料です。抹茶3杯で、新しい文化のページが1つ増えます。")}</p>'
+            f'<div class="m-amts" role="group" aria-label="Amount">{chips}</div>'
+            f'<a class="btn-buy" href="{esc(url)}" target="_blank" rel="noopener">{B("Buy me a matcha", "抹茶で応援する")} <span aria-hidden="true">→</span></a>'
+            f'<p class="m-note">{B("Once, any amount. You choose it on the secure " + cfg.get("provider", "") + " page.", "1回だけ、金額は自由です。" + cfg.get("provider", "") + "の安全な画面で選べます。")}</p>'
             '</div></aside>\n')

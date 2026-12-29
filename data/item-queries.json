@@ -2294,9 +2294,15 @@
    ]
   },
   "ama-divers": {
-   "q": "ama divers Toba Mie",
-   "en": "Ama divers at sea in Toba, Mie",
-   "ja": "三重県鳥羽の海女"
+   "q": "Ago Bay Shima",
+   "en": "Ago Bay in Shima, Mie, home of ama divers",
+   "ja": "海女のふるさと、三重県志摩の英虞湾",
+   "not": [
+    "File:Amas in Shima.jpg",
+    "File:Tako to ama retouched.jpg",
+    "File:The Dream of the Fisherman's Wife, British Museum, version 1 (cropped).jpg",
+    "File:A female Ama diver.jpg"
+   ]
   },
   "reading-styles-japan-west": {
    "q": "Japanese elementary school classroom students reading",
@@ -2903,14 +2909,26 @@
  },
  "culture-ama-divers": {
   "img1": {
-   "q": "ama diver Japan",
-   "en": "Ama diver in the sea",
-   "ja": "海にもぐる海女"
+   "q": "Toba Bay Mie",
+   "en": "The sea at Toba, Mie, where ama divers work",
+   "ja": "海女がもぐる三重県鳥羽の海",
+   "not": [
+    "File:Amas in Shima.jpg",
+    "File:Tako to ama retouched.jpg",
+    "File:The Dream of the Fisherman's Wife, British Museum, version 1 (cropped).jpg",
+    "File:A female Ama diver.jpg"
+   ]
   },
   "img2": {
-   "q": "ama diver float tub",
-   "en": "Ama with a float and basket",
-   "ja": "浮きとかごを使う海女"
+   "q": "Mikimoto Pearl Island",
+   "en": "Mikimoto Pearl Island in Toba",
+   "ja": "鳥羽のミキモト真珠島",
+   "not": [
+    "File:Amas in Shima.jpg",
+    "File:Tako to ama retouched.jpg",
+    "File:The Dream of the Fisherman's Wife, British Museum, version 1 (cropped).jpg",
+    "File:A female Ama diver.jpg"
+   ]
   }
  }
 }

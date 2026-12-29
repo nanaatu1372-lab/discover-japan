@@ -21,7 +21,7 @@ PHOTO_DIR = os.path.join(ROOT, "assets", "photos")
 API = "https://commons.wikimedia.org/w/api.php"
 UA = "DiscoverJapanSite/1.0 (https://github.com/nanaatu1372-lab/discover-japan)"
 OK_LICENSE = re.compile(r"^(cc0|cc-zero|public domain|pd\b|pd-|cc[- ]by([- ]sa)?[- ]\d(\.\d)?)", re.I)
-BAD_TITLE = re.compile(r"logo|map|diagram|flag|emblem|icon|chart|sign\b|menu", re.I)
+BAD_TITLE = re.compile(r"logo|map|diagram|flag|emblem|icon|chart|sign\b|menu|nude|naked|topless|shunga|erotic|tako to ama|fisherman.s wife|amas in shima", re.I)
 
 
 def get(params):

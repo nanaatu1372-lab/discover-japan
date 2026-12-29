@@ -3569,17 +3569,6 @@
     "File:JP 日本 Japan 京都 Kyoto Higashiyama-ku Gion 花見小路通 Hanamikoji Dori 10am morning June 2026 N13P 18.jpg"
    ]
   },
-  "ama-divers": {
-   "query": "ama divers Toba Mie",
-   "file": "File:Amas in Shima.jpg",
-   "author": "Unknown authorUnknown author",
-   "license": "Public domain",
-   "local": "assets/photos/item-culture-57.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AAmas_in_Shima.jpg",
-   "en": "Ama divers at sea in Toba, Mie",
-   "ja": "三重県鳥羽の海女",
-   "others": []
-  },
   "tea-ceremony": {
    "query": "Japanese tea ceremony matcha chawan chasen",
    "file": "File:Matcha tea in bowl.jpg",
@@ -4870,23 +4859,6 @@
     "File:Samurai armor - Hancock Historical Museum.jpg",
     "File:Samurai room - Snowshill Manor - PXL 20250316 134130712.jpg",
     "File:Samurai room - Snowshill Manor - PXL 20250316 135638425.jpg"
-   ]
-  }
- },
- "culture-ama-divers": {
-  "img1": {
-   "query": "ama diver Japan",
-   "file": "File:Tako to ama retouched.jpg",
-   "author": "Katsushika Hokusai",
-   "license": "Public domain",
-   "local": "assets/photos/item-culture-ama-divers-1.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ATako_to_ama_retouched.jpg",
-   "en": "Ama diver in the sea",
-   "ja": "海にもぐる海女",
-   "others": [
-    "File:A female Ama diver.jpg",
-    "File:Ama Diver's Show, Shima Marineland.jpg",
-    "File:The Dream of the Fisherman's Wife, British Museum, version 1 (cropped).jpg"
    ]
   }
  }

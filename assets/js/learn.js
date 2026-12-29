@@ -250,26 +250,36 @@
     });
   }
 
-  /* ---------- Thank-you after a tip ---------- */
+  /* ---------- Matcha box: pick an amount, the bowl fills ---------- */
+  function initMatcha() {
+    document.querySelectorAll(".matcha").forEach(function (m) {
+      m.addEventListener("click", function (e) {
+        var b = e.target.closest(".m-amt"); if (!b) return;
+        m.setAttribute("data-level", b.getAttribute("data-level"));
+        m.querySelectorAll(".m-amt").forEach(function (x) { var on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-pressed", String(on)); });
+        m.classList.add("in"); m.classList.remove("whisking"); void m.offsetWidth; m.classList.add("whisking");
+      });
+    });
+  }
+
+  /* ---------- Thank-you after a tip: steam turns into ありがとう ---------- */
   function initThanks() {
     if (new URLSearchParams(location.search).get("thanks") !== "1") return;
-    var box = document.querySelector(".support");
     var t = el("div", "thanks");
     t.setAttribute("role", "status");
-    t.innerHTML = '<p class="thanks-big"></p><p></p>';
-    t.firstChild.textContent = T("Thank you! ありがとうございます！", "ありがとうございます！");
-    t.lastChild.textContent = T("Your coffee is brewing. The next culture page is on its way. ☕", "コーヒー、ありがたくいただきます。次の文化のページづくりにいかします。☕");
-    var close = el("button", "thanks-x", "×"); close.type = "button"; close.setAttribute("aria-label", T("Close", "閉じる"));
-    close.addEventListener("click", function () { t.remove(); });
-    t.appendChild(close);
-    var main = document.querySelector("main") || document.body;
-    main.insertBefore(t, main.firstChild);
-    if (box) box.classList.add("in", "thanked");
+    t.innerHTML = '<svg viewBox="0 0 520 260" aria-hidden="true"><g class="t-steam"><path d="M200 230c-20-26 20-40 0-70s20-44 0-70"/><path d="M260 236c-20-26 20-40 0-70s20-44 0-70"/><path d="M320 230c-20-26 20-40 0-70s20-44 0-70"/></g>' +
+      '<text class="t-word" x="260" y="140" text-anchor="middle">ありがとう</text><text class="t-en" x="260" y="185" text-anchor="middle">Thank you for the matcha 🍵</text></svg>';
+    var sr = el("span", "sr-only", T("Thank you for your support!", "応援ありがとうございます！")); t.appendChild(sr);
+    t.addEventListener("click", function () { t.remove(); });
+    t.addEventListener("animationend", function (e) { if (e.target === t) t.remove(); });
+    document.body.appendChild(t);
+    var m = document.querySelector(".matcha");
+    if (m) { m.setAttribute("data-level", "3"); m.classList.add("in"); }
     try { var u = new URL(location.href); u.searchParams.delete("thanks"); history.replaceState(null, "", u.toString()); } catch (e) {}
   }
 
   var started = false;
-  function start() { if (started) return; started = true; initLesson(); initIndex(); initPack(); initThanks(); }
+  function start() { if (started) return; started = true; initLesson(); initIndex(); initPack(); initMatcha(); initThanks(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
   if (canSpeak) speechSynthesis.onvoiceschanged = function () {};
 })();
