@@ -17,25 +17,29 @@
   {
    "t": "h3",
    "text": "日本読解問題",
-   "text_r": "⟦日本|にっぽん⟧⟦読解|どっかい⟧⟦問題|もんだい⟧"
+   "text_r": "⟦日本|にっぽん⟧⟦読解|どっかい⟧⟦問題|もんだい⟧",
+   "en": "Japanese-style reading question"
   },
   {
    "t": "p",
    "text": "タロウは毎日、学校の帰りに祖母の家に寄ります。祖母はいつも笑顔で「おかえり」と言ってくれます。",
    "style": "plain",
-   "text_r": "タロウは⟦毎日|まいにち⟧、⟦学校|がっこう⟧の⟦帰|かえ⟧りに⟦祖母|そぼ⟧の家に⟦寄|よ⟧ります。⟦祖母|そぼ⟧はいつも⟦笑顔|えがお⟧で「おかえり」と⟦言|い⟧ってくれます。"
+   "text_r": "タロウは⟦毎日|まいにち⟧、⟦学校|がっこう⟧の⟦帰|かえ⟧りに⟦祖母|そぼ⟧の家に⟦寄|よ⟧ります。⟦祖母|そぼ⟧はいつも⟦笑顔|えがお⟧で「おかえり」と⟦言|い⟧ってくれます。",
+   "en": "Every day on his way home from school, Taro stops by his grandmother's house. She always smiles and says \"okaeri\" (welcome home)."
   },
   {
    "t": "p",
    "text": "しかし、ある日、タロウは友だちとけんかをして、元気がありませんでした。それでも祖母は、いつもと同じように笑って「おかえり」と言いました。",
    "style": "plain",
-   "text_r": "しかし、ある日、タロウは⟦友|とも⟧だちとけんかをして、⟦元気|げんき⟧がありませんでした。それでも⟦祖母|そぼ⟧は、いつもと⟦同|おな⟧じように⟦笑|わら⟧って「おかえり」と⟦言|い⟧いました。"
+   "text_r": "しかし、ある日、タロウは⟦友|とも⟧だちとけんかをして、⟦元気|げんき⟧がありませんでした。それでも⟦祖母|そぼ⟧は、いつもと⟦同|おな⟧じように⟦笑|わら⟧って「おかえり」と⟦言|い⟧いました。",
+   "en": "But one day Taro had a fight with a friend and was feeling down. Even so, his grandmother smiled as usual and said \"okaeri\"."
   },
   {
    "t": "p",
    "text": "タロウは祖母の顔を見て、少しだけ元気になりました。",
    "style": "plain",
-   "text_r": "タロウは⟦祖母|そぼ⟧の⟦顔|かお⟧を⟦見|み⟧て、⟦少|すこ⟧しだけ⟦元気|げんき⟧になりました。"
+   "text_r": "タロウは⟦祖母|そぼ⟧の⟦顔|かお⟧を⟦見|み⟧て、⟦少|すこ⟧しだけ⟦元気|げんき⟧になりました。",
+   "en": "When Taro saw her face, he felt a little better."
   },
   {
    "t": "hr"
@@ -43,37 +47,43 @@
   {
    "t": "h2",
    "text": "問題",
-   "text_r": "⟦問題|もんだい⟧"
+   "text_r": "⟦問題|もんだい⟧",
+   "en": "Question"
   },
   {
    "t": "p",
    "text": "Q1：祖母が「おかえり」と言ったとき、どんな気持ちだったと考えられますか。",
    "style": "bold",
-   "text_r": "Q1：⟦祖母|そぼ⟧が「おかえり」と⟦言|い⟧ったとき、どんな⟦気持|きも⟧ちだったと⟦考|かんが⟧えられますか。"
+   "text_r": "Q1：⟦祖母|そぼ⟧が「おかえり」と⟦言|い⟧ったとき、どんな⟦気持|きも⟧ちだったと⟦考|かんが⟧えられますか。",
+   "en": "Q1: What do you think his grandmother was feeling when she said \"okaeri\"?"
   },
   {
    "t": "p",
    "text": "A. タロウにもっと怒ってほしかった",
    "style": "plain",
-   "text_r": "A. タロウにもっと⟦怒|おこ⟧ってほしかった"
+   "text_r": "A. タロウにもっと⟦怒|おこ⟧ってほしかった",
+   "en": "A. She wanted Taro to be angrier"
   },
   {
    "t": "p",
    "text": "B. 何も考えていなかった",
    "style": "plain",
-   "text_r": "B. 何も⟦考|かんが⟧えていなかった"
+   "text_r": "B. 何も⟦考|かんが⟧えていなかった",
+   "en": "B. She was not thinking about anything"
   },
   {
    "t": "p",
    "text": "C. タロウをいつも通り受け入れたかった",
    "style": "plain",
-   "text_r": "C. タロウをいつも⟦通|とお⟧り⟦受|う⟧け⟦入|い⟧れたかった"
+   "text_r": "C. タロウをいつも⟦通|とお⟧り⟦受|う⟧け⟦入|い⟧れたかった",
+   "en": "C. She wanted to accept Taro just as always"
   },
   {
    "t": "p",
    "text": "D. タロウの気持ちを知らなかった",
    "style": "plain",
-   "text_r": "D. タロウの⟦気持|きも⟧ちを⟦知|し⟧らなかった"
+   "text_r": "D. タロウの⟦気持|きも⟧ちを⟦知|し⟧らなかった",
+   "en": "D. She did not know how Taro felt"
   },
   {
    "t": "hr"
@@ -81,25 +91,29 @@
   {
    "t": "h2",
    "text": "✅ 解説",
-   "text_r": "✅ ⟦解説|かいせつ⟧"
+   "text_r": "✅ ⟦解説|かいせつ⟧",
+   "en": "✅ Explanation"
   },
   {
    "t": "p",
    "text": "正解：C",
    "style": "bold",
-   "text_r": "⟦正解|せいかい⟧：C"
+   "text_r": "⟦正解|せいかい⟧：C",
+   "en": "Answer: C"
   },
   {
    "t": "p",
    "text": "祖母は、タロウが落ち込んでいると気づいていながら、いつもと同じように接しました。それは、タロウを責めずに受け入れるやさしさの表れです。",
    "style": "plain",
-   "text_r": "⟦祖母|そぼ⟧は、タロウが⟦落|お⟧ち⟦込|こ⟧んでいると⟦気|き⟧づいていながら、いつもと⟦同|おな⟧じように⟦接|せっ⟧しました。それは、タロウを⟦責|せ⟧めずに⟦受|う⟧け⟦入|い⟧れるやさしさの⟦表|あらわ⟧れです。"
+   "text_r": "⟦祖母|そぼ⟧は、タロウが⟦落|お⟧ち⟦込|こ⟧んでいると⟦気|き⟧づいていながら、いつもと⟦同|おな⟧じように⟦接|せっ⟧しました。それは、タロウを⟦責|せ⟧めずに⟦受|う⟧け⟦入|い⟧れるやさしさの⟦表|あらわ⟧れです。",
+   "en": "His grandmother noticed that Taro was feeling down, but treated him just as always. This shows the kindness of accepting Taro without blaming him."
   },
   {
    "t": "p",
    "text": "この行動によってタロウは安心し、元気を少し取り戻しました。",
    "style": "plain",
-   "text_r": "この⟦行動|こうどう⟧によってタロウは⟦安心|あんしん⟧し、⟦元気|げんき⟧を⟦少|すこ⟧し⟦取|と⟧り⟦戻|もど⟧しました。"
+   "text_r": "この⟦行動|こうどう⟧によってタロウは⟦安心|あんしん⟧し、⟦元気|げんき⟧を⟦少|すこ⟧し⟦取|と⟧り⟦戻|もど⟧しました。",
+   "en": "Because of this, Taro felt safe and got a little of his energy back."
   },
   {
    "t": "hr"
@@ -130,7 +144,8 @@
   {
    "t": "h2",
    "text": "🌍 欧米式読解問題（自由記述）",
-   "text_r": "🌍 欧米式読解⟦問題|もんだい⟧（⟦自由|じゆう⟧⟦記述|きじゅつ⟧）"
+   "text_r": "🌍 欧米式読解⟦問題|もんだい⟧（⟦自由|じゆう⟧⟦記述|きじゅつ⟧）",
+   "en": "🌍 Western-style reading question (free answer)"
   },
   {
    "t": "p",
@@ -151,7 +166,8 @@
    "t": "p",
    "text": "太郎は、悲しい気持ちだったにもかかわらず、おばあちゃんが同じように接してくれたおかげで、気持ちが楽になったと思います。おばあちゃんの優しさに、受け入れられていると感じたのです。",
    "style": "plain",
-   "text_r": "⟦太郎|たろう⟧は、⟦悲|かな⟧しい⟦気持|きも⟧ちだったにもかかわらず、おばあちゃんが⟦同|おな⟧じように⟦接|せっ⟧してくれたおかげで、⟦気持|きも⟧ちが⟦楽|らく⟧になったと⟦思|おも⟧います。おばあちゃんの⟦優|やさ⟧しさに、⟦受|う⟧け⟦入|い⟧れられていると⟦感|かん⟧じたのです。"
+   "text_r": "⟦太郎|たろう⟧は、⟦悲|かな⟧しい⟦気持|きも⟧ちだったにもかかわらず、おばあちゃんが⟦同|おな⟧じように⟦接|せっ⟧してくれたおかげで、⟦気持|きも⟧ちが⟦楽|らく⟧になったと⟦思|おも⟧います。おばあちゃんの⟦優|やさ⟧しさに、⟦受|う⟧け⟦入|い⟧れられていると⟦感|かん⟧じたのです。",
+   "en": "I think that even though Taro was sad, he felt better because his grandmother treated him the same as always. He felt accepted by her kindness."
   },
   {
    "t": "hr"
@@ -159,7 +175,8 @@
   {
    "t": "h2",
    "text": "🧭 日本と欧米の読解スタイルの違い",
-   "text_r": "🧭 ⟦日本|にっぽん⟧と⟦欧米|おうべい⟧の⟦読解|どっかい⟧スタイルの⟦違|ちが⟧い"
+   "text_r": "🧭 ⟦日本|にっぽん⟧と⟦欧米|おうべい⟧の⟦読解|どっかい⟧スタイルの⟦違|ちが⟧い",
+   "en": "🧭 Differences between Japanese and Western reading styles"
   },
   {
    "t": "table",
@@ -206,6 +223,28 @@
      "⟦黙読|もくどく⟧・⟦模範|もはん⟧⟦解答|かいとう⟧あり",
      "ディスカッション⟦中心|ちゅうしん⟧、⟦正解|せいかい⟧は一つでなくてもよい"
     ]
+   ],
+   "rows_en": [
+    [
+     "Item",
+     "🇯🇵 Japanese style",
+     "🌍 Western style (e.g. USA, UK)"
+    ],
+    [
+     "Question format",
+     "Multiple choice; read the writer's or characters' intentions accurately",
+     "Free answers; asks for the reader's own ideas and reasons"
+    ],
+    [
+     "Purpose of learning",
+     "Empathy, reading the atmosphere, cooperation",
+     "Self-expression, logical explanation, accepting different opinions"
+    ],
+    [
+     "Teaching method",
+     "Silent reading; there is a model answer",
+     "Centered on discussion; there need not be only one right answer"
+    ]
    ]
   },
   {
@@ -214,12 +253,14 @@
   {
    "t": "h2",
    "text": "📚 背景と理由：なぜ違うのか？",
-   "text_r": "📚 ⟦背景|はいけい⟧と⟦理由|りゆう⟧：なぜ⟦違|ちが⟧うのか？"
+   "text_r": "📚 ⟦背景|はいけい⟧と⟦理由|りゆう⟧：なぜ⟦違|ちが⟧うのか？",
+   "en": "📚 Background: why are they different?"
   },
   {
    "t": "h3",
    "text": "🇯🇵 日本の読解文化の背景",
-   "text_r": "🇯🇵 ⟦日本|にっぽん⟧の⟦読解|どっかい⟧⟦文化|ぶんか⟧の⟦背景|はいけい⟧"
+   "text_r": "🇯🇵 ⟦日本|にっぽん⟧の⟦読解|どっかい⟧⟦文化|ぶんか⟧の⟦背景|はいけい⟧",
+   "en": "🇯🇵 Background of Japanese reading culture"
   },
   {
    "t": "list",
@@ -233,12 +274,18 @@
     "⟦神道|しんとう⟧や⟦仏教|ぶっきょう⟧の⟦影響|えいきょう⟧：⟦感情|かんじょう⟧を⟦言葉|ことば⟧にせず、⟦行間|ぎょうかん⟧を⟦読|よ⟧む⟦文化|ぶんか⟧が⟦育|はぐく⟧まれました。",
     "⟦和|わ⟧の⟦精神|せいしん⟧：⟦個|こ⟧より⟦集団|しゅうだん⟧、⟦意見|いけん⟧より⟦共感|きょうかん⟧。⟦他人|たにん⟧の⟦気持|きも⟧ちを⟦考|かんが⟧えることが⟦美徳|びとく⟧とされる。",
     "⟦教育|きょういく⟧の⟦歴史|れきし⟧：⟦戦後|せんご⟧の⟦国語|こくご⟧⟦教育|きょういく⟧では、「⟦登場|とうじょう⟧⟦人物|じんぶつ⟧の⟦気持|きも⟧ちを⟦正確|せいかく⟧に⟦理解|りかい⟧する」ことが⟦重視|じゅうし⟧され、⟦共通|きょうつう⟧の⟦解釈|かいしゃく⟧＝⟦模範|もはん⟧⟦解答|かいとう⟧が⟦中心|ちゅうしん⟧になりました。"
+   ],
+   "items_en": [
+    "Influence of Shinto and Buddhism: a culture grew of not putting feelings into words and reading between the lines.",
+    "The spirit of \"wa\": the group over the individual, empathy over opinions. Thinking of others' feelings is seen as a virtue.",
+    "History of education: in postwar Japanese-language classes, \"understanding the characters' feelings accurately\" was stressed, and a shared interpretation (the model answer) became central."
    ]
   },
   {
    "t": "h3",
    "text": "🌍 欧米の読解文化の背景",
-   "text_r": "🌍 ⟦欧米|おうべい⟧の⟦読解|どっかい⟧⟦文化|ぶんか⟧の⟦背景|はいけい⟧"
+   "text_r": "🌍 ⟦欧米|おうべい⟧の⟦読解|どっかい⟧⟦文化|ぶんか⟧の⟦背景|はいけい⟧",
+   "en": "🌍 Background of Western reading culture"
   },
   {
    "t": "list",
@@ -252,6 +299,11 @@
     "キリスト⟦教|きょう⟧と⟦個人|こじん⟧⟦主義|しゅぎ⟧の⟦影響|えいきょう⟧：⟦個|こ⟧の⟦意見|いけん⟧を⟦重視|じゅうし⟧し、⟦正|ただ⟧しさは一つではないと⟦考|かんが⟧える。",
     "⟦古代|こだい⟧ギリシャ⟦哲学|てつがく⟧の⟦伝統|でんとう⟧：⟦論理的思考|ろんりてきしこう⟧や⟦対話|たいわ⟧による⟦真理|しんり⟧⟦探究|たんきゅう⟧が⟦教育|きょういく⟧の⟦中心|ちゅうしん⟧。",
     "⟦教育|きょういく⟧⟦方針|ほうしん⟧：「⟦自分|じぶん⟧の⟦考|かんが⟧えを⟦持|も⟧ち、⟦理由|りゆう⟧を⟦説明|せつめい⟧すること」が⟦求|もと⟧められる。"
+   ],
+   "items_en": [
+    "Influence of Christianity and individualism: the individual's opinion is valued, and there is not thought to be only one right answer.",
+    "The tradition of ancient Greek philosophy: logical thinking and seeking truth through dialogue are at the center of education.",
+    "Educational policy: students are expected to \"have their own ideas and explain their reasons\"."
    ]
   }
  ]

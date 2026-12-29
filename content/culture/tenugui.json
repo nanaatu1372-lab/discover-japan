@@ -17,7 +17,8 @@
   {
    "t": "h2",
    "text": "🧵 手ぬぐい",
-   "text_r": "🧵 ⟦手|て⟧ぬぐい"
+   "text_r": "🧵 ⟦手|て⟧ぬぐい",
+   "en": "🧵 Tenugui"
   },
   {
    "t": "image",
@@ -27,25 +28,29 @@
   },
   {
    "t": "h3",
-   "text": "はじめに"
+   "text": "はじめに",
+   "en": "Introduction"
   },
   {
    "t": "p",
    "text": "手ぬぐいは、日本の伝統的な布（ぬの）です。",
    "style": "plain",
-   "text_r": "⟦手|て⟧ぬぐいは、⟦日本|にっぽん⟧の⟦伝統的|でんとうてき⟧な⟦布|ぬの⟧です。"
+   "text_r": "⟦手|て⟧ぬぐいは、⟦日本|にっぽん⟧の⟦伝統的|でんとうてき⟧な⟦布|ぬの⟧です。",
+   "en": "Tenugui is a traditional Japanese cloth."
   },
   {
    "t": "p",
    "text": "長さは約90cm、幅は約35cmほどで、木綿（もめん）でできています。",
    "style": "plain",
-   "text_r": "⟦長|なが⟧さは約90cm、⟦幅|はば⟧は約35cmほどで、⟦木綿|もめん⟧でできています。"
+   "text_r": "⟦長|なが⟧さは約90cm、⟦幅|はば⟧は約35cmほどで、⟦木綿|もめん⟧でできています。",
+   "en": "It is about 90 cm long and about 35 cm wide, and made of cotton."
   },
   {
    "t": "p",
    "text": "手や顔をふくために使われるだけでなく、さまざまな使い方ができる便利な布です。",
    "style": "plain",
-   "text_r": "手や⟦顔|かお⟧をふくために⟦使|つか⟧われるだけでなく、さまざまな⟦使|つか⟧い⟦方|かた⟧ができる⟦便利|べんり⟧な⟦布|ぬの⟧です。"
+   "text_r": "手や⟦顔|かお⟧をふくために⟦使|つか⟧われるだけでなく、さまざまな⟦使|つか⟧い⟦方|かた⟧ができる⟦便利|べんり⟧な⟦布|ぬの⟧です。",
+   "en": "It is not only used to wipe hands and faces; it is a handy cloth with many uses."
   },
   {
    "t": "image",
@@ -56,30 +61,35 @@
   {
    "t": "h3",
    "text": "📜 歴史",
-   "text_r": "📜 ⟦歴史|れきし⟧"
+   "text_r": "📜 ⟦歴史|れきし⟧",
+   "en": "📜 History"
   },
   {
    "t": "h3",
    "text": "奈良時代〜平安時代",
-   "text_r": "⟦奈良|なら⟧⟦時代|じだい⟧〜⟦平安|へいあん⟧⟦時代|じだい⟧"
+   "text_r": "⟦奈良|なら⟧⟦時代|じだい⟧〜⟦平安|へいあん⟧⟦時代|じだい⟧",
+   "en": "Nara period to Heian period"
   },
   {
    "t": "p",
    "text": "手ぬぐいのような布は、奈良時代（8世紀ごろ）から使われていたと言われています。",
    "style": "plain",
-   "text_r": "⟦手|て⟧ぬぐいのような⟦布|ぬの⟧は、⟦奈良|なら⟧⟦時代|じだい⟧（8⟦世紀|せいき⟧ごろ）から⟦使|つか⟧われていたと⟦言|い⟧われています。"
+   "text_r": "⟦手|て⟧ぬぐいのような⟦布|ぬの⟧は、⟦奈良|なら⟧⟦時代|じだい⟧（8⟦世紀|せいき⟧ごろ）から⟦使|つか⟧われていたと⟦言|い⟧われています。",
+   "en": "Cloths like tenugui are said to have been used since the Nara period (around the 8th century)."
   },
   {
    "t": "p",
    "text": "当時は「たのごい」や「手布（てぬの）」と呼ばれ、神社や仏像（ぶつぞう）をそうじするために使われていました。",
    "style": "plain",
-   "text_r": "⟦当時|とうじ⟧は「たのごい」や「⟦手布|てぬの⟧」と⟦呼|よ⟧ばれ、⟦神社|じんじゃ⟧や⟦仏像|ぶつぞう⟧をそうじするために⟦使|つか⟧われていました。"
+   "text_r": "⟦当時|とうじ⟧は「たのごい」や「⟦手布|てぬの⟧」と⟦呼|よ⟧ばれ、⟦神社|じんじゃ⟧や⟦仏像|ぶつぞう⟧をそうじするために⟦使|つか⟧われていました。",
+   "en": "At that time they were called \"tanogoi\" or \"tenuno\" and were used to clean shrines and Buddha statues."
   },
   {
    "t": "p",
    "text": "布はとても高価だったため、身分の高い人しか使えませんでした。",
    "style": "plain",
-   "text_r": "⟦布|ぬの⟧はとても⟦高価|こうか⟧だったため、⟦身分|みぶん⟧の⟦高|たか⟧い人しか⟦使|つか⟧えませんでした。"
+   "text_r": "⟦布|ぬの⟧はとても⟦高価|こうか⟧だったため、⟦身分|みぶん⟧の⟦高|たか⟧い人しか⟦使|つか⟧えませんでした。",
+   "en": "Cloth was very expensive, so only people of high rank could use it."
   },
   {
    "t": "image",
@@ -90,19 +100,22 @@
   {
    "t": "h3",
    "text": "鎌倉時代〜室町時代",
-   "text_r": "⟦鎌倉|かまくら⟧⟦時代|じだい⟧〜⟦室町時代|むろまちじだい⟧"
+   "text_r": "⟦鎌倉|かまくら⟧⟦時代|じだい⟧〜⟦室町時代|むろまちじだい⟧",
+   "en": "Kamakura period to Muromachi period"
   },
   {
    "t": "p",
    "text": "この時代になると、麻（あさ）や絹（きぬ）の布が使われるようになり、庶民（しょみん）にも少しずつ広まりました。",
    "style": "plain",
-   "text_r": "この⟦時代|じだい⟧になると、⟦麻|あさ⟧や⟦絹|きぬ⟧の⟦布|ぬの⟧が⟦使|つか⟧われるようになり、⟦庶民|しょみん⟧にも⟦少|すこ⟧しずつ⟦広|ひろ⟧まりました。"
+   "text_r": "この⟦時代|じだい⟧になると、⟦麻|あさ⟧や⟦絹|きぬ⟧の⟦布|ぬの⟧が⟦使|つか⟧われるようになり、⟦庶民|しょみん⟧にも⟦少|すこ⟧しずつ⟦広|ひろ⟧まりました。",
+   "en": "In this period, cloth of hemp and silk came into use, and it slowly spread to ordinary people."
   },
   {
    "t": "p",
    "text": "入浴（にゅうよく）のあとに体をふくために使われたり、戦国武将（せんごくぶしょう）が頭に巻いて使ったりしました。",
    "style": "plain",
-   "text_r": "⟦入浴|にゅうよく⟧のあとに⟦体|からだ⟧をふくために⟦使|つか⟧われたり、⟦戦国武将|せんごくぶしょう⟧が⟦頭|あたま⟧に⟦巻|ま⟧いて⟦使|つか⟧ったりしました。"
+   "text_r": "⟦入浴|にゅうよく⟧のあとに⟦体|からだ⟧をふくために⟦使|つか⟧われたり、⟦戦国武将|せんごくぶしょう⟧が⟦頭|あたま⟧に⟦巻|ま⟧いて⟦使|つか⟧ったりしました。",
+   "en": "It was used to dry the body after bathing, and warlords of the Warring States period wrapped it around their heads."
   },
   {
    "t": "image",
@@ -113,35 +126,41 @@
   {
    "t": "h3",
    "text": "🧺 手ぬぐいの機能と使い方",
-   "text_r": "🧺 ⟦手|て⟧ぬぐいの⟦機能|きのう⟧と⟦使|つか⟧い方"
+   "text_r": "🧺 ⟦手|て⟧ぬぐいの⟦機能|きのう⟧と⟦使|つか⟧い方",
+   "en": "🧺 What tenugui can do and how to use it"
   },
   {
    "t": "p",
    "text": "手ぬぐいは、ただの布ではありません。いろいろな機能があります。",
    "style": "plain",
-   "text_r": "⟦手|て⟧ぬぐいは、ただの⟦布|ぬの⟧ではありません。いろいろな⟦機能|きのう⟧があります。"
+   "text_r": "⟦手|て⟧ぬぐいは、ただの⟦布|ぬの⟧ではありません。いろいろな⟦機能|きのう⟧があります。",
+   "en": "Tenugui is not just a cloth. It has many functions."
   },
   {
    "t": "h3",
    "text": "1. 吸水性（きゅうすいせい）と速乾性（そっかんせい）",
-   "text_r": "1. ⟦吸水性|きゅうすいせい⟧と⟦速乾性|そっかんせい⟧"
+   "text_r": "1. ⟦吸水性|きゅうすいせい⟧と⟦速乾性|そっかんせい⟧",
+   "en": "1. Absorbs water and dries fast"
   },
   {
    "t": "p",
    "text": "木綿でできている手ぬぐいは、水をよく吸い、すぐに乾きます。これは、タオルよりも早く乾くため、衛生的（えいせいてき）です。",
    "style": "plain",
-   "text_r": "⟦木綿|もめん⟧でできている⟦手|て⟧ぬぐいは、⟦水|みず⟧をよく⟦吸|す⟧い、すぐに⟦乾|かわ⟧きます。これは、タオルよりも⟦早|はや⟧く⟦乾|かわ⟧くため、⟦衛生的|えいせいてき⟧です。"
+   "text_r": "⟦木綿|もめん⟧でできている⟦手|て⟧ぬぐいは、⟦水|みず⟧をよく⟦吸|す⟧い、すぐに⟦乾|かわ⟧きます。これは、タオルよりも⟦早|はや⟧く⟦乾|かわ⟧くため、⟦衛生的|えいせいてき⟧です。",
+   "en": "Tenugui made of cotton absorbs water well and dries quickly. It dries faster than a towel, so it is hygienic."
   },
   {
    "t": "h3",
    "text": "2. 切りっぱなしの端（はし）",
-   "text_r": "2. ⟦切|き⟧りっぱなしの⟦端|はし⟧"
+   "text_r": "2. ⟦切|き⟧りっぱなしの⟦端|はし⟧",
+   "en": "2. Unhemmed edges"
   },
   {
    "t": "p",
    "text": "手ぬぐいの端は縫われていません。これは、乾きやすくするためです。また、必要なときに簡単に裂いて使うことができます。昔は、けがをしたときに包帯として使ったり、鼻緒（はなお）が切れたときに応急処置（おうきゅうしょち）として使ったりしました。",
    "style": "plain",
-   "text_r": "⟦手|て⟧ぬぐいの⟦端|はし⟧は⟦縫|ぬ⟧われていません。これは、⟦乾|かわ⟧きやすくするためです。また、⟦必要|ひつよう⟧なときに⟦簡単|かんたん⟧に⟦裂|さ⟧いて⟦使|つか⟧うことができます。⟦昔|むかし⟧は、けがをしたときに⟦包帯|ほうたい⟧として⟦使|つか⟧ったり、⟦鼻緒|はなお⟧が⟦切|き⟧れたときに⟦応急処置|おうきゅうしょち⟧として⟦使|つか⟧ったりしました。"
+   "text_r": "⟦手|て⟧ぬぐいの⟦端|はし⟧は⟦縫|ぬ⟧われていません。これは、⟦乾|かわ⟧きやすくするためです。また、⟦必要|ひつよう⟧なときに⟦簡単|かんたん⟧に⟦裂|さ⟧いて⟦使|つか⟧うことができます。⟦昔|むかし⟧は、けがをしたときに⟦包帯|ほうたい⟧として⟦使|つか⟧ったり、⟦鼻緒|はなお⟧が⟦切|き⟧れたときに⟦応急処置|おうきゅうしょち⟧として⟦使|つか⟧ったりしました。",
+   "en": "The ends of a tenugui are not sewn. This helps it dry easily. You can also tear it easily when needed. In the old days, people used it as a bandage when they got hurt, or as a quick fix when a sandal strap broke."
   },
   {
    "t": "image",
@@ -152,13 +171,15 @@
   {
    "t": "h3",
    "text": "3. 多用途（たようと）",
-   "text_r": "3. ⟦多用途|たようと⟧"
+   "text_r": "3. ⟦多用途|たようと⟧",
+   "en": "3. Many uses"
   },
   {
    "t": "p",
    "text": "手ぬぐいは、ハンカチ、タオル、マスク、包み布、ファッションアイテムなど、いろいろな使い方ができます。最近では、インテリアやラッピングにも使われています。",
    "style": "plain",
-   "text_r": "⟦手|て⟧ぬぐいは、ハンカチ、タオル、マスク、⟦包|つつ⟧み⟦布|ぬの⟧、ファッションアイテムなど、いろいろな⟦使|つか⟧い⟦方|かた⟧ができます。⟦最近|さいきん⟧では、インテリアやラッピングにも⟦使|つか⟧われています。"
+   "text_r": "⟦手|て⟧ぬぐいは、ハンカチ、タオル、マスク、⟦包|つつ⟧み⟦布|ぬの⟧、ファッションアイテムなど、いろいろな⟦使|つか⟧い⟦方|かた⟧ができます。⟦最近|さいきん⟧では、インテリアやラッピングにも⟦使|つか⟧われています。",
+   "en": "Tenugui can be used as a handkerchief, towel, mask, wrapping cloth, fashion item and more. Recently it is also used for interior decoration and gift wrapping."
   },
   {
    "t": "image",
@@ -169,24 +190,28 @@
   {
    "t": "h3",
    "text": "🧵 手ぬぐいの背景と文化",
-   "text_r": "🧵 ⟦手|て⟧ぬぐいの⟦背景|はいけい⟧と⟦文化|ぶんか⟧"
+   "text_r": "🧵 ⟦手|て⟧ぬぐいの⟦背景|はいけい⟧と⟦文化|ぶんか⟧",
+   "en": "🧵 The background and culture of tenugui"
   },
   {
    "t": "p",
    "text": "手ぬぐいは、日本の文化や美意識（びいしき）を表すものでもあります。",
    "style": "plain",
-   "text_r": "⟦手|て⟧ぬぐいは、⟦日本|にっぽん⟧の⟦文化|ぶんか⟧や⟦美意識|びいしき⟧を⟦表|あらわ⟧すものでもあります。"
+   "text_r": "⟦手|て⟧ぬぐいは、⟦日本|にっぽん⟧の⟦文化|ぶんか⟧や⟦美意識|びいしき⟧を⟦表|あらわ⟧すものでもあります。",
+   "en": "Tenugui also expresses Japanese culture and sense of beauty."
   },
   {
    "t": "p",
    "text": "模様には意味があり、縁起（えんぎ）のよい柄が多く使われています。",
    "style": "plain",
-   "text_r": "⟦模様|もよう⟧には⟦意味|いみ⟧があり、⟦縁起|えんぎ⟧のよい⟦柄|がら⟧が⟦多|おお⟧く⟦使|つか⟧われています。"
+   "text_r": "⟦模様|もよう⟧には⟦意味|いみ⟧があり、⟦縁起|えんぎ⟧のよい⟦柄|がら⟧が⟦多|おお⟧く⟦使|つか⟧われています。",
+   "en": "The patterns have meanings, and many lucky designs are used."
   },
   {
    "t": "h3",
    "text": "代表的な模様と意味",
-   "text_r": "⟦代表的|だいひょうてき⟧な⟦模様|もよう⟧と⟦意味|いみ⟧"
+   "text_r": "⟦代表的|だいひょうてき⟧な⟦模様|もよう⟧と⟦意味|いみ⟧",
+   "en": "Typical patterns and their meanings"
   },
   {
    "t": "list",
@@ -196,6 +221,9 @@
    ],
    "items_r": [
     "⟦豆絞|まめしぼ⟧り（まめしぼり）：⟦子孫繁栄|しそんはんえい⟧や⟦魔除|まよ⟧け（まよけ）"
+   ],
+   "items_en": [
+    "Mameshibori (dots): prosperity of descendants and protection from evil"
    ]
   },
   {
@@ -212,6 +240,9 @@
    ],
    "items_r": [
     "⟦矢絣|やがすり⟧：⟦的|まと⟧を⟦射|い⟧る → ⟦縁起|えんぎ⟧がよい、⟦結婚|けっこん⟧の⟦象徴|しょうちょう⟧"
+   ],
+   "items_en": [
+    "Yagasuri (arrow feathers): hitting the target, so it is lucky and a symbol of marriage"
    ]
   },
   {
@@ -228,6 +259,9 @@
    ],
    "items_r": [
     "⟦麻|あさ⟧の⟦葉|あさのは⟧：⟦成長|せいちょう⟧が⟦早|はや⟧い → ⟦子|こ⟧どもの⟦健|すこ⟧やかな⟦成長|せいちょう⟧を⟦願|ねが⟧う"
+   ],
+   "items_en": [
+    "Asanoha (hemp leaf): hemp grows fast, so it is a wish for children to grow up healthy"
    ]
   },
   {
@@ -244,6 +278,9 @@
    ],
    "items_r": [
     "⟦市松模様|いちまつもよう⟧：⟦永遠|えいえん⟧に⟦続|つづ⟧く → ⟦繁栄|はんえい⟧の⟦象徴|しょうちょう⟧"
+   ],
+   "items_en": [
+    "Ichimatsu (checkerboard): goes on forever, so it is a symbol of prosperity"
    ]
   },
   {
@@ -256,13 +293,15 @@
    "t": "p",
    "text": "手ぬぐいは、季節や行事に合わせて使われることもあります。夏祭りでは鉢巻きとして使われ、",
    "style": "plain",
-   "text_r": "⟦手|て⟧ぬぐいは、⟦季節|きせつ⟧や⟦行事|ぎょうじ⟧に⟦合|あ⟧わせて⟦使|つか⟧われることもあります。⟦夏祭|なつまつ⟧りでは⟦鉢巻|はちま⟧きとして⟦使|つか⟧われ、"
+   "text_r": "⟦手|て⟧ぬぐいは、⟦季節|きせつ⟧や⟦行事|ぎょうじ⟧に⟦合|あ⟧わせて⟦使|つか⟧われることもあります。⟦夏祭|なつまつ⟧りでは⟦鉢巻|はちま⟧きとして⟦使|つか⟧われ、",
+   "en": "Tenugui are also used to match the season or events. At summer festivals they are worn as headbands,"
   },
   {
    "t": "p",
    "text": "正月にはお祝いの柄が人気です。",
    "style": "plain",
-   "text_r": "⟦正月|しょうがつ⟧にはお⟦祝|いわ⟧いの⟦柄|がら⟧が⟦人気|にんき⟧です。"
+   "text_r": "⟦正月|しょうがつ⟧にはお⟦祝|いわ⟧いの⟦柄|がら⟧が⟦人気|にんき⟧です。",
+   "en": "and at New Year festive patterns are popular."
   },
   {
    "t": "image",
@@ -273,13 +312,15 @@
   {
    "t": "h3",
    "text": "👘 現在の手ぬぐい",
-   "text_r": "👘 ⟦現在|げんざい⟧の⟦手|て⟧ぬぐい"
+   "text_r": "👘 ⟦現在|げんざい⟧の⟦手|て⟧ぬぐい",
+   "en": "👘 Tenugui today"
   },
   {
    "t": "p",
    "text": "現代では、手ぬぐいは生活必需品ではなくなりましたが、伝統工芸品（でんとうこうげいひん）やおしゃれな雑貨（ざっか）として人気があります。",
    "style": "plain",
-   "text_r": "⟦現代|げんだい⟧では、⟦手|て⟧ぬぐいは⟦生活|せいかつ⟧⟦必需品|ひつじゅひん⟧ではなくなりましたが、⟦伝統工芸品|でんとうこうげいひん⟧やおしゃれな⟦雑貨|ざっか⟧として⟦人気|にんき⟧があります。"
+   "text_r": "⟦現代|げんだい⟧では、⟦手|て⟧ぬぐいは⟦生活|せいかつ⟧⟦必需品|ひつじゅひん⟧ではなくなりましたが、⟦伝統工芸品|でんとうこうげいひん⟧やおしゃれな⟦雑貨|ざっか⟧として⟦人気|にんき⟧があります。",
+   "en": "Today tenugui are no longer an everyday necessity, but they are popular as traditional crafts and stylish goods."
   },
   {
    "t": "image",
@@ -289,13 +330,15 @@
   },
   {
    "t": "h3",
-   "text": "ファッションアイテムとして"
+   "text": "ファッションアイテムとして",
+   "en": "As a fashion item"
   },
   {
    "t": "p",
    "text": "手ぬぐいは、スカーフやヘアバンド、バッグのアクセントとして使われています。若者の間でも「和モダン」なスタイルとして注目されています。",
    "style": "plain",
-   "text_r": "⟦手|て⟧ぬぐいは、スカーフやヘアバンド、バッグのアクセントとして⟦使|つか⟧われています。⟦若者|わかもの⟧の間でも「⟦和|わ⟧モダン」なスタイルとして⟦注目|ちゅうもく⟧されています。"
+   "text_r": "⟦手|て⟧ぬぐいは、スカーフやヘアバンド、バッグのアクセントとして⟦使|つか⟧われています。⟦若者|わかもの⟧の間でも「⟦和|わ⟧モダン」なスタイルとして⟦注目|ちゅうもく⟧されています。",
+   "en": "Tenugui are used as scarves, hair bands and accents on bags. Among young people they are noticed as a \"wa-modern\" style."
   },
   {
    "t": "image",
@@ -305,13 +348,15 @@
   },
   {
    "t": "h3",
-   "text": "インテリアとして"
+   "text": "インテリアとして",
+   "en": "As interior decoration"
   },
   {
    "t": "p",
    "text": "壁に飾ったり、テーブルクロスとして使ったり、季節の模様を楽しむアイテムとして使われています。",
    "style": "plain",
-   "text_r": "⟦壁|かべ⟧に⟦飾|かざ⟧ったり、テーブルクロスとして⟦使|つか⟧ったり、⟦季節|きせつ⟧の⟦模様|もよう⟧を⟦楽|たの⟧しむアイテムとして⟦使|つか⟧われています。"
+   "text_r": "⟦壁|かべ⟧に⟦飾|かざ⟧ったり、テーブルクロスとして⟦使|つか⟧ったり、⟦季節|きせつ⟧の⟦模様|もよう⟧を⟦楽|たの⟧しむアイテムとして⟦使|つか⟧われています。",
+   "en": "People hang them on walls, use them as tablecloths, and enjoy them as items with seasonal patterns."
   },
   {
    "t": "image",
@@ -322,24 +367,28 @@
   {
    "t": "h3",
    "text": "プレゼントやお土産として",
-   "text_r": "プレゼントやお⟦土産|みやげ⟧として"
+   "text_r": "プレゼントやお⟦土産|みやげ⟧として",
+   "en": "As gifts and souvenirs"
   },
   {
    "t": "p",
    "text": "手ぬぐいは、軽くてかさばらず、デザインも豊富なので、外国人へのお土産やちょっとしたプレゼントにぴったりです。",
    "style": "plain",
-   "text_r": "⟦手|て⟧ぬぐいは、⟦軽|かる⟧くてかさばらず、デザインも⟦豊富|ほうふ⟧なので、⟦外国人|がいこくじん⟧へのお⟦土産|みやげ⟧やちょっとしたプレゼントにぴったりです。"
+   "text_r": "⟦手|て⟧ぬぐいは、⟦軽|かる⟧くてかさばらず、デザインも⟦豊富|ほうふ⟧なので、⟦外国人|がいこくじん⟧へのお⟦土産|みやげ⟧やちょっとしたプレゼントにぴったりです。",
+   "en": "Tenugui are light, don't take up space and come in many designs, so they are perfect as souvenirs for visitors or small gifts."
   },
   {
    "t": "h3",
    "text": "手ぬぐい専門店やブランド",
-   "text_r": "⟦手|て⟧ぬぐい⟦専門店|せんもんてん⟧やブランド"
+   "text_r": "⟦手|て⟧ぬぐい⟦専門店|せんもんてん⟧やブランド",
+   "en": "Tenugui shops and brands"
   },
   {
    "t": "p",
    "text": "最近では、手ぬぐい専門店が増えています。注染の技術を使った高品質な手ぬぐいや、アーティストとのコラボ商品なども人気です。",
    "style": "plain",
-   "text_r": "⟦最近|さいきん⟧では、⟦手|て⟧ぬぐい⟦専門店|せんもんてん⟧が⟦増|ふ⟧えています。注染の⟦技術|ぎじゅつ⟧を⟦使|つか⟧った⟦高品質|こうひんしつ⟧な⟦手|て⟧ぬぐいや、アーティストとのコラボ⟦商品|しょうひん⟧なども⟦人気|にんき⟧です。"
+   "text_r": "⟦最近|さいきん⟧では、⟦手|て⟧ぬぐい⟦専門店|せんもんてん⟧が⟦増|ふ⟧えています。注染の⟦技術|ぎじゅつ⟧を⟦使|つか⟧った⟦高品質|こうひんしつ⟧な⟦手|て⟧ぬぐいや、アーティストとのコラボ⟦商品|しょうひん⟧なども⟦人気|にんき⟧です。",
+   "en": "Recently, shops that sell only tenugui are increasing. High-quality tenugui made with the \"chūsen\" dyeing technique and collaborations with artists are popular."
   },
   {
    "t": "image",
@@ -350,19 +399,22 @@
   {
    "t": "h3",
    "text": "🌍 海外での人気",
-   "text_r": "🌍 ⟦海外|かいがい⟧での⟦人気|にんき⟧"
+   "text_r": "🌍 ⟦海外|かいがい⟧での⟦人気|にんき⟧",
+   "en": "🌍 Popular abroad"
   },
   {
    "t": "p",
    "text": "手ぬぐいは、海外でも注目されています。特にヨーロッパでは、サステナブル（持続可能）な暮らしに合ったアイテムとして評価されています。",
    "style": "plain",
-   "text_r": "⟦手|て⟧ぬぐいは、⟦海外|かいがい⟧でも⟦注目|ちゅうもく⟧されています。⟦特|とく⟧にヨーロッパでは、サステナブル（⟦持続|じぞく⟧⟦可能|かのう⟧）な⟦暮|く⟧らしに⟦合|あ⟧ったアイテムとして⟦評価|ひょうか⟧されています。"
+   "text_r": "⟦手|て⟧ぬぐいは、⟦海外|かいがい⟧でも⟦注目|ちゅうもく⟧されています。⟦特|とく⟧にヨーロッパでは、サステナブル（⟦持続|じぞく⟧⟦可能|かのう⟧）な⟦暮|く⟧らしに⟦合|あ⟧ったアイテムとして⟦評価|ひょうか⟧されています。",
+   "en": "Tenugui are drawing attention abroad too. In Europe especially, they are valued as items that fit a sustainable lifestyle."
   },
   {
    "t": "p",
    "text": "UNIQLOヨーロッパでは、手ぬぐいを使ったリペアサービスも行われています。",
    "style": "plain",
-   "text_r": "UNIQLOヨーロッパでは、⟦手|て⟧ぬぐいを⟦使|つか⟧ったリペアサービスも⟦行|おこな⟧われています。"
+   "text_r": "UNIQLOヨーロッパでは、⟦手|て⟧ぬぐいを⟦使|つか⟧ったリペアサービスも⟦行|おこな⟧われています。",
+   "en": "UNIQLO Europe even offers a repair service that uses tenugui."
   },
   {
    "t": "image",

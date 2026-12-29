@@ -18,13 +18,15 @@
    "t": "p",
    "text": "日本では、死んだあとの世界（せかい）についての考えがあります。",
    "style": "italic",
-   "text_r": "⟦日本|にっぽん⟧では、⟦死|し⟧んだあとの⟦世界|せかい⟧についての⟦考|かんが⟧えがあります。"
+   "text_r": "⟦日本|にっぽん⟧では、⟦死|し⟧んだあとの⟦世界|せかい⟧についての⟦考|かんが⟧えがあります。",
+   "en": "In Japan, there are ideas about the world after death."
   },
   {
    "t": "p",
    "text": "えんま様（さま）は、じごくの裁判官（さいばんかん）です。",
    "style": "plain",
-   "text_r": "えんま⟦様|さま⟧は、じごくの⟦裁判官|さいばんかん⟧です。"
+   "text_r": "えんま⟦様|さま⟧は、じごくの⟦裁判官|さいばんかん⟧です。",
+   "en": "Enma-sama is the judge of hell."
   },
   {
    "t": "p",
@@ -46,13 +48,15 @@
    "t": "p",
    "text": "人が生（い）きていたときにしたことを見て、良（よ）いことをした人は天国（てんごく）に行けますが、悪（わる）いことをした人はじごくに行くと言われています。",
    "style": "plain",
-   "text_r": "人が⟦生|い⟧きていたときにしたことを⟦見|み⟧て、⟦良|よ⟧いことをした人は⟦天国|てんごく⟧に⟦行|い⟧けますが、⟦悪|わる⟧いことをした人はじごくに⟦行|い⟧くと⟦言|い⟧われています。"
+   "text_r": "人が⟦生|い⟧きていたときにしたことを⟦見|み⟧て、⟦良|よ⟧いことをした人は⟦天国|てんごく⟧に⟦行|い⟧けますが、⟦悪|わる⟧いことをした人はじごくに⟦行|い⟧くと⟦言|い⟧われています。",
+   "en": "He looks at what people did while they were alive. It is said that people who did good go to heaven, and people who did bad go to hell."
   },
   {
    "t": "p",
    "text": "こどもは「うそをつくと、えんま様にしたをぬかれるよ」と言われて、正直（しょうじき）に話すようになります。",
    "style": "plain",
-   "text_r": "こどもは「うそをつくと、えんま様にしたをぬかれるよ」と⟦言|い⟧われて、⟦正直|しょうじき⟧に⟦話|はな⟧すようになります。"
+   "text_r": "こどもは「うそをつくと、えんま様にしたをぬかれるよ」と⟦言|い⟧われて、⟦正直|しょうじき⟧に⟦話|はな⟧すようになります。",
+   "en": "Children are told \"if you lie, Enma-sama will pull out your tongue\", so they learn to speak honestly."
   },
   {
    "t": "p",
@@ -80,13 +84,15 @@
    "t": "p",
    "text": "一方（いっぽう）、お地蔵さん（おじぞうさん）は、子どもをまもる神様（かみさま）として日本中にまつられています。",
    "style": "plain",
-   "text_r": "⟦一方|いっぽう⟧、お⟦地蔵|じぞう⟧さん（おじぞうさん）は、⟦子|こ⟧どもをまもる⟦神様|かみさま⟧として日本中にまつられています。"
+   "text_r": "⟦一方|いっぽう⟧、お⟦地蔵|じぞう⟧さん（おじぞうさん）は、⟦子|こ⟧どもをまもる⟦神様|かみさま⟧として日本中にまつられています。",
+   "en": "Ojizo-sama, on the other hand, is enshrined all over Japan as a god who protects children."
   },
   {
    "t": "p",
    "text": "かおはやさしくて、小さな子どものようです。",
    "style": "plain",
-   "text_r": "かおはやさしくて、⟦小|ちい⟧さな⟦子|こ⟧どものようです。"
+   "text_r": "かおはやさしくて、⟦小|ちい⟧さな⟦子|こ⟧どものようです。",
+   "en": "His face is gentle, like a small child's."
   },
   {
    "t": "p",
@@ -108,13 +114,15 @@
    "t": "p",
    "text": "病気（びょうき）やくるしいことから子どもをまもってくれると言われています。",
    "style": "plain",
-   "text_r": "⟦病気|びょうき⟧やくるしいことから⟦子|こ⟧どもをまもってくれると⟦言|い⟧われています。"
+   "text_r": "⟦病気|びょうき⟧やくるしいことから⟦子|こ⟧どもをまもってくれると⟦言|い⟧われています。",
+   "en": "He is said to protect children from illness and hardship."
   },
   {
    "t": "p",
    "text": "お地蔵（じぞう）さんは、子どもの成長（せいちょう）をねがったり、早くなくなった子どものれいをなぐさめるためにもおまいりされます。",
    "style": "plain",
-   "text_r": "お⟦地蔵|じぞう⟧さんは、⟦子|こ⟧どもの⟦成長|せいちょう⟧をねがったり、⟦早|はや⟧くなくなった⟦子|こ⟧どものれいをなぐさめるためにもおまいりされます。"
+   "text_r": "お⟦地蔵|じぞう⟧さんは、⟦子|こ⟧どもの⟦成長|せいちょう⟧をねがったり、⟦早|はや⟧くなくなった⟦子|こ⟧どものれいをなぐさめるためにもおまいりされます。",
+   "en": "People also pray to Ojizo-sama for children to grow up well, and to comfort the spirits of children who died young."
   },
   {
    "t": "p",
@@ -136,7 +144,8 @@
    "t": "p",
    "text": "京都（きょうと）では、おぼんの時期（じき）にお地蔵さんのまえにおかしをそなえて、子どもたちがあつまっていのる「地蔵盆（じぞうぼん）」という行事（ぎょうじ）があります。",
    "style": "plain",
-   "text_r": "⟦京都|きょうと⟧では、おぼんの⟦時期|じき⟧にお⟦地蔵|じぞう⟧さんのまえにおかしをそなえて、⟦子|こ⟧どもたちがあつまっていのる「⟦地蔵盆|じぞうぼん⟧」という⟦行事|ぎょうじ⟧があります。"
+   "text_r": "⟦京都|きょうと⟧では、おぼんの⟦時期|じき⟧にお⟦地蔵|じぞう⟧さんのまえにおかしをそなえて、⟦子|こ⟧どもたちがあつまっていのる「⟦地蔵盆|じぞうぼん⟧」という⟦行事|ぎょうじ⟧があります。",
+   "en": "In Kyoto, during Obon, there is an event called \"Jizō-bon\", where sweets are offered before Ojizo-sama and children gather to pray."
   },
   {
    "t": "p",
@@ -274,17 +283,81 @@
      "そなえる",
      "to offer (food etc., to spirits)"
     ]
+   ],
+   "rows_en": [
+    [
+     "Vocabulary",
+     "Reading",
+     "Meaning (English)"
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ]
    ]
   },
   {
    "t": "h2",
    "text": "N3 文法",
-   "text_r": "N3 ⟦文法|ぶんぽう⟧"
+   "text_r": "N3 ⟦文法|ぶんぽう⟧",
+   "en": "N3 grammar"
   },
   {
    "t": "p",
    "text": "（まるで）〜のように V・adj／〜みたいに V・adj",
-   "style": "bold"
+   "style": "bold",
+   "en": "~no yō ni (like ~) + verb / adjective; ~mitai ni + verb / adjective"
   },
   {
    "t": "hr"
@@ -292,7 +365,8 @@
   {
    "t": "h3",
    "text": "例文",
-   "text_r": "⟦例文|れいぶん⟧"
+   "text_r": "⟦例文|れいぶん⟧",
+   "en": "Examples"
   },
   {
    "t": "list",
@@ -304,6 +378,10 @@
    "items_r": [
     "⟦彼女|かのじょ⟧は ⟦氷|こおり⟧のように ⟦冷|つめ⟧たい人だ。",
     "⟦彼|かれ⟧は マシンガンのように ⟦話|はな⟧す。"
+   ],
+   "items_en": [
+    "She is a person as cold as ice.",
+    "He talks like a machine gun."
    ]
   },
   {
@@ -329,6 +407,13 @@
     "⟦彼女|かのじょ⟧の手は（　　　　　）のように⟦小|ちい⟧さい。",
     "この⟦肉|にく⟧は（　　　　）のように⟦硬|かた⟧い。",
     "⟦今日|きょう⟧の⟦雨|あめ⟧は（　　　　　）のように⟦強|つよ⟧い。"
+   ],
+   "items_en": [
+    "That person is as thin as ( ).",
+    "He has a body as big as ( ).",
+    "Her hands are as small as ( ).",
+    "This meat is as hard as ( ).",
+    "Today's rain is as strong as ( )."
    ]
   },
   {
@@ -354,6 +439,13 @@
     "すみません、⟦髪|かみ⟧を（　　　　）のように⟦切|き⟧ってください。",
     "あの人はいつも（　　　　）のように⟦話|はな⟧す。",
     "あの⟦選手|せんしゅ⟧は（　　　　　）のように⟦跳|と⟧ぶ。"
+   ],
+   "items_en": [
+    "He runs like ( ).",
+    "She is sleeping like ( ).",
+    "Excuse me, please cut my hair like ( ).",
+    "That person talks the way they always do.",
+    "That athlete jumps like ( )."
    ]
   },
   {
@@ -362,7 +454,8 @@
   {
    "t": "h3",
    "text": "応用問題",
-   "text_r": "⟦応用|おうよう⟧⟦問題|もんだい⟧"
+   "text_r": "⟦応用|おうよう⟧⟦問題|もんだい⟧",
+   "en": "Practice"
   },
   {
    "t": "list",
@@ -378,6 +471,12 @@
     "あの家は（　　　　　）のように⟦大|おお⟧きい。",
     "⟦部長|ぶちょう⟧は（　　　　）のように⟦計算|けいさん⟧が⟦早|はや⟧い。",
     "あの⟦女|おんな⟧の人は（　　　　　）のように⟦歩|ある⟧く。"
+   ],
+   "items_en": [
+    "That person laughs the way they always do.",
+    "That house is as big as ( ).",
+    "The manager calculates as fast as ( ).",
+    "That woman walks like ( )."
    ]
   }
  ]

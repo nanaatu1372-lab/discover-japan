@@ -182,7 +182,8 @@
    "t": "p",
    "text": "「まずまずうまくいきましたが、ともかく今後の方針を決める必要があります。」",
    "style": "plain",
-   "text_r": "「まずまずうまくいきましたが、ともかく⟦今後|こんご⟧の⟦方針|ほうしん⟧を⟦決|き⟧める⟦必要|ひつよう⟧があります。」"
+   "text_r": "「まずまずうまくいきましたが、ともかく⟦今後|こんご⟧の⟦方針|ほうしん⟧を⟦決|き⟧める⟦必要|ひつよう⟧があります。」",
+   "en": "\"It went reasonably well, but anyway, we need to decide our plan from now on.\""
   },
   {
    "t": "image",
@@ -325,34 +326,40 @@
   {
    "t": "h3",
    "text": "【問題１】",
-   "text_r": "【⟦問題|もんだい⟧１】"
+   "text_r": "【⟦問題|もんだい⟧１】",
+   "en": "[Question 1]"
   },
   {
    "t": "p",
    "text": "A：「このアパート、駅から遠いけどどう？」",
    "style": "plain",
-   "text_r": "A：「このアパート、⟦駅|えき⟧から⟦遠|とお⟧いけどどう？」"
+   "text_r": "A：「このアパート、⟦駅|えき⟧から⟦遠|とお⟧いけどどう？」",
+   "en": "A: \"This apartment is far from the station. How is it?\""
   },
   {
    "t": "p",
    "text": "B：「うん、ちょっと不便だけど、________に気に入ってるよ。」",
    "style": "plain",
-   "text_r": "B：「うん、ちょっと⟦不便|ふべん⟧だけど、________に⟦気|き⟧に⟦入|い⟧ってるよ。」"
+   "text_r": "B：「うん、ちょっと⟦不便|ふべん⟧だけど、________に⟦気|き⟧に⟦入|い⟧ってるよ。」",
+   "en": "B: \"Yeah, it's a bit inconvenient, but I like it ________.\""
   },
   {
    "t": "p",
    "text": "A. まあまあ",
-   "style": "plain"
+   "style": "plain",
+   "en": "A. Māmā"
   },
   {
    "t": "p",
    "text": "B. まずまず",
-   "style": "plain"
+   "style": "plain",
+   "en": "B. Mazumazu"
   },
   {
    "t": "p",
    "text": "C. そこそこ",
-   "style": "plain"
+   "style": "plain",
+   "en": "C. Sokosoko"
   },
   {
    "t": "hr"
@@ -360,34 +367,40 @@
   {
    "t": "h3",
    "text": "【問題２】",
-   "text_r": "【⟦問題|もんだい⟧２】"
+   "text_r": "【⟦問題|もんだい⟧２】",
+   "en": "[Question 2]"
   },
   {
    "t": "p",
    "text": "A：「試合、勝ったんだって？」",
    "style": "plain",
-   "text_r": "A：「⟦試合|しあい⟧、⟦勝|か⟧ったんだって？」"
+   "text_r": "A：「⟦試合|しあい⟧、⟦勝|か⟧ったんだって？」",
+   "en": "A: \"I heard you won the game?\""
   },
   {
    "t": "p",
    "text": "B：「うん、________の結果だったけど、全体的にはいい試合だったよ。」",
    "style": "plain",
-   "text_r": "B：「うん、________の⟦結果|けっか⟧だったけど、⟦全体的|ぜんたいてき⟧にはいい⟦試合|しあい⟧だったよ。」"
+   "text_r": "B：「うん、________の⟦結果|けっか⟧だったけど、⟦全体的|ぜんたいてき⟧にはいい⟦試合|しあい⟧だったよ。」",
+   "en": "B: \"Yeah, the result was ________, but overall it was a good game.\""
   },
   {
    "t": "p",
    "text": "A. まあまあ",
-   "style": "plain"
+   "style": "plain",
+   "en": "A. Māmā"
   },
   {
    "t": "p",
    "text": "B. まずまず",
-   "style": "plain"
+   "style": "plain",
+   "en": "B. Mazumazu"
   },
   {
    "t": "p",
    "text": "C. そこそこ",
-   "style": "plain"
+   "style": "plain",
+   "en": "C. Sokosoko"
   },
   {
    "t": "hr"
@@ -395,34 +408,40 @@
   {
    "t": "h3",
    "text": "【問題３】",
-   "text_r": "【⟦問題|もんだい⟧３】"
+   "text_r": "【⟦問題|もんだい⟧３】",
+   "en": "[Question 3]"
   },
   {
    "t": "p",
    "text": "A：「最近どう？仕事は忙しい？」",
    "style": "plain",
-   "text_r": "A：「⟦最近|さいきん⟧どう？⟦仕事|しごと⟧は⟦忙|いそが⟧しい？」"
+   "text_r": "A：「⟦最近|さいきん⟧どう？⟦仕事|しごと⟧は⟦忙|いそが⟧しい？」",
+   "en": "A: \"How have you been? Is work busy?\""
   },
   {
    "t": "p",
    "text": "B：「毎日________に忙しいけど、ちゃんと休めてるよ。」",
    "style": "plain",
-   "text_r": "B：「⟦毎日|まいにち⟧________に⟦忙|いそが⟧しいけど、ちゃんと⟦休|やす⟧めてるよ。」"
+   "text_r": "B：「⟦毎日|まいにち⟧________に⟦忙|いそが⟧しいけど、ちゃんと⟦休|やす⟧めてるよ。」",
+   "en": "B: \"I'm ________ busy every day, but I'm getting enough rest.\""
   },
   {
    "t": "p",
    "text": "A. そこそこ",
-   "style": "plain"
+   "style": "plain",
+   "en": "A. Sokosoko"
   },
   {
    "t": "p",
    "text": "B. まずまず",
-   "style": "plain"
+   "style": "plain",
+   "en": "B. Mazumazu"
   },
   {
    "t": "p",
    "text": "C. まあまあ",
-   "style": "plain"
+   "style": "plain",
+   "en": "C. Māmā"
   }
  ]
 }

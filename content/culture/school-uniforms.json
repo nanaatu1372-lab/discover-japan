@@ -18,7 +18,8 @@
    "t": "p",
    "text": "日本には、中学校や高校など、ほとんどの学校で制服（せいふく）があります。",
    "style": "plain",
-   "text_r": "⟦日本|にっぽん⟧には、⟦中学校|ちゅうがっこう⟧や⟦高校|こうこう⟧など、ほとんどの⟦学校|がっこう⟧で⟦制服|せいふく⟧があります。"
+   "text_r": "⟦日本|にっぽん⟧には、⟦中学校|ちゅうがっこう⟧や⟦高校|こうこう⟧など、ほとんどの⟦学校|がっこう⟧で⟦制服|せいふく⟧があります。",
+   "en": "In Japan, almost every school, such as junior high and high schools, has a uniform."
   },
   {
    "t": "image",
@@ -32,7 +33,8 @@
   {
    "t": "h3",
    "text": "１．制服の歴史（れきし）",
-   "text_r": "１．⟦制服|せいふく⟧の⟦歴史|れきし⟧"
+   "text_r": "１．⟦制服|せいふく⟧の⟦歴史|れきし⟧",
+   "en": "1. The history of school uniforms"
   },
   {
    "t": "list",
@@ -44,13 +46,18 @@
    "items_r": [
     "⟦明治|めいじ⟧⟦時代|じだい⟧に、⟦日本|にっぽん⟧ではじめて⟦学校|がっこう⟧の⟦制服|せいふく⟧ができました。",
     "1879年、⟦学習院|がくしゅういん⟧で、⟦男子|だんし⟧の⟦制服|せいふく⟧ができました。"
+   ],
+   "items_en": [
+    "Japan's first school uniforms were made in the Meiji era.",
+    "In 1879, a uniform for boys was made at Gakushūin."
    ]
   },
   {
    "t": "p",
    "text": "それは、詰めえり（学ラン）という、ぎゅっとしまったえりの服で、軍服（ぐんぷく）をもとにしています。",
    "style": "plain",
-   "text_r": "それは、⟦詰|つ⟧めえり（⟦学|がく⟧ラン）という、ぎゅっとしまったえりの⟦服|ふく⟧で、⟦軍服|ぐんぷく⟧をもとにしています。"
+   "text_r": "それは、⟦詰|つ⟧めえり（⟦学|がく⟧ラン）という、ぎゅっとしまったえりの⟦服|ふく⟧で、⟦軍服|ぐんぷく⟧をもとにしています。",
+   "en": "It was the \"tsume-eri\" (gakuran), a jacket with a tight stand-up collar, based on a military uniform."
   },
   {
    "t": "image",
@@ -66,6 +73,9 @@
    ],
    "items_r": [
     "⟦女子|じょし⟧はまだ⟦着物|きもの⟧やはかまを⟦着|き⟧ていましたが、これは⟦動|うご⟧きにくく、⟦学校|がっこう⟧にあまりむいていませんでした。"
+   ],
+   "items_en": [
+    "Girls still wore kimono and hakama, but these were hard to move in and not very suited to school."
    ]
   },
   {
@@ -77,7 +87,8 @@
   {
    "t": "h3",
    "text": "● 大正～戦前：セーラー服の登場",
-   "text_r": "● ⟦大正|たいしょう⟧～⟦戦前|せんぜん⟧：セーラー⟦服|ふく⟧の⟦登場|とうじょう⟧"
+   "text_r": "● ⟦大正|たいしょう⟧～⟦戦前|せんぜん⟧：セーラー⟦服|ふく⟧の⟦登場|とうじょう⟧",
+   "en": "● Taisho era to prewar: the sailor suit appears"
   },
   {
    "t": "list",
@@ -91,6 +102,11 @@
     "⟦大正|たいしょう⟧⟦時代|じだい⟧、1920年ごろ、⟦京都|きょうと⟧の⟦平安女学院|へいあんじょがくいん⟧で、⟦日本|にっぽん⟧ではじめてセーラー⟦服|ふく⟧が⟦制服|せいふく⟧に⟦導入|どうにゅう⟧されました。",
     "セーラー⟦服|ふく⟧はイギリスの⟦海軍|かいぐん⟧の⟦制服|せいふく⟧がモデルです。",
     "えりが⟦大|おお⟧きくて、ボタンがすくなく、じぶんで⟦着|き⟧られる⟦服|ふく⟧です"
+   ],
+   "items_en": [
+    "In the Taisho era, around 1920, Heian Jogakuin in Kyoto was the first school in Japan to adopt the sailor suit as its uniform.",
+    "The sailor suit was modeled on the British Navy uniform.",
+    "It has a big collar and few buttons, so students could dress themselves."
    ]
   },
   {
@@ -102,7 +118,8 @@
   {
    "t": "h3",
    "text": "● 1960～70年代：ブレザーと自由な制服文化",
-   "text_r": "● 1960～70年代：ブレザーと⟦自由|じゆう⟧な⟦制服|せいふく⟧⟦文化|ぶんか⟧"
+   "text_r": "● 1960～70年代：ブレザーと⟦自由|じゆう⟧な⟦制服|せいふく⟧⟦文化|ぶんか⟧",
+   "en": "● 1960s–70s: blazers and a freer uniform culture"
   },
   {
    "t": "list",
@@ -114,6 +131,10 @@
    "items_r": [
     "1960年代後半には、ブレザー（スーツのような⟦上着|うわぎ⟧）を⟦使|つか⟧う⟦学校|がっこう⟧がふえました。",
     "1970年代には、「⟦変形|へんけい⟧⟦学生服|がくせいふく⟧」⟦文化|ぶんか⟧がありました。"
+   ],
+   "items_en": [
+    "In the late 1960s, more schools began using blazers (a suit-like jacket).",
+    "In the 1970s there was a culture of \"altered school uniforms\"."
    ]
   },
   {
@@ -138,13 +159,18 @@
    "items_r": [
     "⟦男子|だんし⟧は長ラン短ラン・ボンタン",
     "⟦女子|じょし⟧はミニスカート"
+   ],
+   "items_en": [
+    "For boys: long and short gakuran jackets and baggy \"bontan\" trousers",
+    "For girls: miniskirts"
    ]
   },
   {
    "t": "p",
    "text": "が流行り（はやり）ました。",
    "style": "plain",
-   "text_r": "が⟦流行|はや⟧り（はやり）ました。"
+   "text_r": "が⟦流行|はや⟧り（はやり）ました。",
+   "en": "became fashionable."
   },
   {
    "t": "list",
@@ -156,6 +182,10 @@
    "items_r": [
     "1980年代から、⟦制服|せいふく⟧はおしゃれなものに⟦変|か⟧わってきました。",
     "⟦制服|せいふく⟧のメーカー（⟦会社|かいしゃ⟧）は、BEAMS（ビームス）やコシノジュンコなどのブランドとコラボして、かわいい⟦制服|せいふく⟧をつくりました。"
+   ],
+   "items_en": [
+    "From the 1980s, uniforms became more stylish.",
+    "Uniform makers worked with brands such as BEAMS and Junko Koshino to create cute uniforms."
    ]
   },
   {
@@ -190,18 +220,21 @@
   {
    "t": "h3",
    "text": "３．制服の種類（しゅるい）",
-   "text_r": "３．⟦制服|せいふく⟧の⟦種類|しゅるい⟧"
+   "text_r": "３．⟦制服|せいふく⟧の⟦種類|しゅるい⟧",
+   "en": "3. Types of uniform"
   },
   {
    "t": "h3",
    "text": "● 男子の制服",
-   "text_r": "● ⟦男子|だんし⟧の⟦制服|せいふく⟧"
+   "text_r": "● ⟦男子|だんし⟧の⟦制服|せいふく⟧",
+   "en": "● Boys' uniforms"
   },
   {
    "t": "p",
    "text": "詰めえり（学ラン）：",
    "style": "bold",
-   "text_r": "⟦詰|つ⟧めえり（⟦学|がく⟧ラン）："
+   "text_r": "⟦詰|つ⟧めえり（⟦学|がく⟧ラン）：",
+   "en": "Tsume-eri (gakuran):"
   },
   {
    "t": "list",
@@ -213,6 +246,10 @@
    "items_r": [
     "⟦主|おも⟧に⟦中学校|ちゅうがっこう⟧で⟦使|つか⟧われていて、今でも76.6%の⟦学校|がっこう⟧でつかわれています。",
     "⟦昔|むかし⟧ながらのスタイルで、えりが⟦高|たか⟧くてかっちりしています。"
+   ],
+   "items_en": [
+    "Used mainly in junior high schools; 76.6% of schools still use it.",
+    "It is the traditional style, with a high, stiff collar."
    ]
   },
   {
@@ -224,7 +261,8 @@
   {
    "t": "p",
    "text": "ブレザー：",
-   "style": "bold"
+   "style": "bold",
+   "en": "Blazer:"
   },
   {
    "t": "list",
@@ -234,6 +272,9 @@
    ],
    "items_r": [
     "⟦高校|こうこう⟧で⟦人気|にんき⟧です。23.1%の⟦学校|がっこう⟧が⟦使|つか⟧っています。"
+   ],
+   "items_en": [
+    "Popular in high schools; 23.1% of schools use it."
    ]
   },
   {
@@ -245,13 +286,15 @@
   {
    "t": "h3",
    "text": "● 女子の制服",
-   "text_r": "● ⟦女子|じょし⟧の⟦制服|せいふく⟧"
+   "text_r": "● ⟦女子|じょし⟧の⟦制服|せいふく⟧",
+   "en": "● Girls' uniforms"
   },
   {
    "t": "p",
    "text": "セーラー服：",
    "style": "bold",
-   "text_r": "セーラー⟦服|ふく⟧："
+   "text_r": "セーラー⟦服|ふく⟧：",
+   "en": "Sailor suit:"
   },
   {
    "t": "list",
@@ -261,6 +304,9 @@
    ],
    "items_r": [
     "１９１２年から⟦伝|つた⟧わる⟦制服|せいふく⟧で、今でも54.6%の⟦学校|がっこう⟧が⟦使|つか⟧っています。"
+   ],
+   "items_en": [
+    "A uniform handed down since 1912; 54.6% of schools still use it."
    ]
   },
   {
@@ -284,13 +330,15 @@
   {
    "t": "p",
    "text": "ブレザー＋リボン：",
-   "style": "bold"
+   "style": "bold",
+   "en": "Blazer + ribbon:"
   },
   {
    "t": "p",
    "text": "今はもっとも多いスタイルで、35.8%の学校で使われています。",
    "style": "plain",
-   "text_r": "今はもっとも⟦多|おお⟧いスタイルで、35.8%の⟦学校|がっこう⟧で⟦使|つか⟧われています。"
+   "text_r": "今はもっとも⟦多|おお⟧いスタイルで、35.8%の⟦学校|がっこう⟧で⟦使|つか⟧われています。",
+   "en": "Now the most common style, used by 35.8% of schools."
   },
   {
    "t": "image",
@@ -304,7 +352,8 @@
   {
    "t": "h3",
    "text": "● 女子のズボン選択",
-   "text_r": "● ⟦女子|じょし⟧のズボン⟦選択|せんたく⟧"
+   "text_r": "● ⟦女子|じょし⟧のズボン⟦選択|せんたく⟧",
+   "en": "● Trousers for girls"
   },
   {
    "t": "list",
@@ -314,6 +363,9 @@
    ],
    "items_r": [
     "⟦寒|さむ⟧い⟦地域|ちいき⟧（⟦仙台|せんだい⟧・⟦安曇野|あづみの⟧など）では、⟦冬|ふゆ⟧にスラックス（ズボン）を⟦女子|じょし⟧も⟦選|えら⟧べるようになっています。"
+   ],
+   "items_en": [
+    "In cold areas (such as Sendai and Azumino), girls can now also choose slacks (trousers) in winter."
    ]
   },
   {
@@ -325,7 +377,8 @@
   {
    "t": "h3",
    "text": "● 男子のスカート選択",
-   "text_r": "● ⟦男子|だんし⟧のスカート⟦選択|せんたく⟧"
+   "text_r": "● ⟦男子|だんし⟧のスカート⟦選択|せんたく⟧",
+   "en": "● Skirts for boys"
   },
   {
    "t": "list",
@@ -335,6 +388,9 @@
    ],
    "items_r": [
     "⟦制服|せいふく⟧を男女別に⟦区別|くべつ⟧せず、⟦男子|だんし⟧がスカートを⟦着|き⟧ることができる⟦学校|がっこう⟧もあります。"
+   ],
+   "items_en": [
+    "Some schools do not divide uniforms by gender, and boys can wear skirts."
    ]
   },
   {
@@ -349,13 +405,15 @@
   {
    "t": "h3",
    "text": "● 人気アニメと制服の例",
-   "text_r": "● ⟦人気|にんき⟧アニメと⟦制服|せいふく⟧の⟦例|れい⟧"
+   "text_r": "● ⟦人気|にんき⟧アニメと⟦制服|せいふく⟧の⟦例|れい⟧",
+   "en": "● Popular anime and uniforms"
   },
   {
    "t": "p",
    "text": "1. 『美少女戦士セーラームーン』：",
    "style": "bold",
-   "text_r": "1. 『⟦美少女|びしょうじょ⟧⟦戦士|せんし⟧セーラームーン』："
+   "text_r": "1. 『⟦美少女|びしょうじょ⟧⟦戦士|せんし⟧セーラームーン』：",
+   "en": "1. \"Sailor Moon\":"
   },
   {
    "t": "list",
@@ -367,6 +425,10 @@
    "items_r": [
     "⟦主人公|しゅじんこう⟧たちはセーラー⟦服|ふく⟧を⟦着|き⟧ています。",
     "⟦海外|かいがい⟧にもファンが⟦多|おお⟧く、セーラー⟦服|ふく⟧が⟦世界|せかい⟧に⟦知|し⟧られるきっかけとなりました。"
+   ],
+   "items_en": [
+    "The main characters wear sailor suits.",
+    "It has many fans abroad and helped make the sailor suit known around the world."
    ]
   },
   {
@@ -379,7 +441,8 @@
    "t": "p",
    "text": "2. 『涼宮ハルヒの憂鬱（すずみやハルヒのゆううつ）』：",
    "style": "bold",
-   "text_r": "2. 『⟦涼宮|すずみや⟧ハルヒの⟦憂鬱|ゆううつ⟧（すずみやハルヒのゆううつ）』："
+   "text_r": "2. 『⟦涼宮|すずみや⟧ハルヒの⟦憂鬱|ゆううつ⟧（すずみやハルヒのゆううつ）』：",
+   "en": "2. \"The Melancholy of Haruhi Suzumiya\":"
   },
   {
    "t": "list",
@@ -389,6 +452,9 @@
    ],
    "items_r": [
     "ブレザーとミニスカートの⟦制服|せいふく⟧が、とてもかわいくて⟦人気|にんき⟧になりました。"
+   ],
+   "items_en": [
+    "Its blazer and miniskirt uniform became very popular for being cute."
    ]
   },
   {
@@ -400,7 +466,8 @@
   {
    "t": "p",
    "text": "3. 『ラブライブ！』や『けいおん！』：",
-   "style": "bold"
+   "style": "bold",
+   "en": "3. \"Love Live!\" and \"K-On!\":"
   },
   {
    "t": "list",
@@ -412,6 +479,10 @@
    "items_r": [
     "アイドルやバンドの⟦女|おんな⟧の⟦子|こ⟧たちが⟦制服|せいふく⟧を⟦着|き⟧て、⟦制服|せいふく⟧デザインがファンに⟦注目|ちゅうもく⟧されました。",
     "コスプレとして⟦制服|せいふく⟧を⟦真似|まね⟧する人も⟦大|おお⟧ぜいいます。"
+   ],
+   "items_en": [
+    "Girls in idol groups and bands wear uniforms, and fans paid attention to the uniform designs.",
+    "Many people also copy the uniforms as cosplay."
    ]
   },
   {
@@ -424,7 +495,8 @@
    "t": "p",
    "text": "4. 映画『君の名は。』：",
    "style": "bold",
-   "text_r": "4. ⟦映画|えいが⟧『⟦君|きみ⟧の⟦名|な⟧は。』："
+   "text_r": "4. ⟦映画|えいが⟧『⟦君|きみ⟧の⟦名|な⟧は。』：",
+   "en": "4. The film \"Your Name.\":"
   },
   {
    "t": "list",
@@ -436,6 +508,10 @@
    "items_r": [
     "とてもリアルな⟦制服|せいふく⟧が⟦出|で⟧てきて、⟦日本|にっぽん⟧の⟦学校|がっこう⟧⟦生活|せいかつ⟧のようすが⟦世界中|せかいじゅう⟧に⟦伝|つた⟧わる",
     "きっかけになりました"
+   ],
+   "items_en": [
+    "Very realistic uniforms appear in it, and it helped show Japanese school life",
+    "to the whole world."
    ]
   },
   {
