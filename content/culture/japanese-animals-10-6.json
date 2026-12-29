@@ -17,7 +17,8 @@
   {
    "t": "h2",
    "text": "10位：アナグマ",
-   "text_r": "10位：アナグマ"
+   "text_r": "10位：アナグマ",
+   "en": "No. 10: Japanese badger (anaguma)"
   },
   {
    "t": "image",
@@ -29,13 +30,15 @@
    "t": "p",
    "text": "アナグマは、日本の山や草原（くさはら）にすんでいる動物（どうぶつ）で、土をほるのがとくいです。",
    "style": "plain",
-   "text_r": "アナグマは、⟦日本|にっぽん⟧の⟦山|やま⟧や⟦草原|くさはら⟧にすんでいる⟦動物|どうぶつ⟧で、⟦土|つち⟧をほるのがとくいです。"
+   "text_r": "アナグマは、⟦日本|にっぽん⟧の⟦山|やま⟧や⟦草原|くさはら⟧にすんでいる⟦動物|どうぶつ⟧で、⟦土|つち⟧をほるのがとくいです。",
+   "en": "The badger lives in Japan's mountains and grasslands and is very good at digging."
   },
   {
    "t": "p",
    "text": "アナグマは、とてもふくざつなトンネルを作ります。",
    "style": "plain",
-   "text_r": "アナグマは、とてもふくざつなトンネルを⟦作|つく⟧ります。"
+   "text_r": "アナグマは、とてもふくざつなトンネルを⟦作|つく⟧ります。",
+   "en": "Badgers make very complicated tunnels."
   },
   {
    "t": "image",
@@ -46,40 +49,47 @@
   {
    "t": "p",
    "text": "そのトンネルは10メートルもあります。",
-   "style": "plain"
+   "style": "plain",
+   "en": "These tunnels can be as long as 10 meters."
   },
   {
    "t": "p",
    "text": "ねるところやトイレなどわけられています。",
-   "style": "plain"
+   "style": "plain",
+   "en": "They are divided into places for sleeping, toilets and so on."
   },
   {
    "t": "p",
    "text": "また、10年いじょうおなじトンネルにすんでいるアナグマもいます。",
    "style": "plain",
-   "text_r": "また、10年いじょうおなじトンネルにすんでいるアナグマもいます。"
+   "text_r": "また、10年いじょうおなじトンネルにすんでいるアナグマもいます。",
+   "en": "Some badgers live in the same tunnel for more than 10 years."
   },
   {
    "t": "p",
    "text": "アナグマという名まえは「あなにすむクマのようなどうぶつ」といういみです。",
    "style": "plain",
-   "text_r": "アナグマという⟦名|な⟧まえは「あなにすむクマのようなどうぶつ」といういみです。"
+   "text_r": "アナグマという⟦名|な⟧まえは「あなにすむクマのようなどうぶつ」といういみです。",
+   "en": "The name \"anaguma\" means \"a bear-like animal that lives in a hole\"."
   },
   {
    "t": "p",
    "text": "でもクマではなく、イタチのなかまです。",
-   "style": "plain"
+   "style": "plain",
+   "en": "But it is not a bear; it belongs to the weasel family."
   },
   {
    "t": "p",
    "text": "夜に動く「やこうせい」で、ひるはトンネルの中にいます。",
    "style": "plain",
-   "text_r": "⟦夜|よる⟧に⟦動|うご⟧く「やこうせい」で、ひるはトンネルの中にいます。"
+   "text_r": "⟦夜|よる⟧に⟦動|うご⟧く「やこうせい」で、ひるはトンネルの中にいます。",
+   "en": "It is nocturnal, active at night, and stays in its tunnel during the day."
   },
   {
    "t": "h2",
    "text": "9位：ニホンザル",
-   "text_r": "9位：ニホンザル"
+   "text_r": "9位：ニホンザル",
+   "en": "No. 9: Japanese macaque (Nihonzaru)"
   },
   {
    "t": "image",
@@ -91,7 +101,8 @@
    "t": "p",
    "text": "ニホンザルは、日本にすんでいるサルで、山や森にくらしています。",
    "style": "plain",
-   "text_r": "ニホンザルは、⟦日本|にっぽん⟧にすんでいるサルで、⟦山|やま⟧や⟦森|もり⟧にくらしています。"
+   "text_r": "ニホンザルは、⟦日本|にっぽん⟧にすんでいるサルで、⟦山|やま⟧や⟦森|もり⟧にくらしています。",
+   "en": "The Japanese macaque is a monkey that lives in Japan's mountains and forests."
   },
   {
    "t": "image",
@@ -103,19 +114,22 @@
    "t": "p",
    "text": "おもしろいのは、「イモをあらって食べる」ことです。",
    "style": "plain",
-   "text_r": "おもしろいのは、「イモをあらって⟦食|た⟧べる」ことです。"
+   "text_r": "おもしろいのは、「イモをあらって⟦食|た⟧べる」ことです。",
+   "en": "What is interesting is that they \"wash sweet potatoes before eating them\"."
   },
   {
    "t": "p",
    "text": "ある島のサルが、川の水でイモのよごれをあらって食べるようになり、それを子どものさるにも教えるようになりました。",
    "style": "plain",
-   "text_r": "ある⟦島|しま⟧のサルが、⟦川|かわ⟧の⟦水|みず⟧でイモのよごれをあらって⟦食|た⟧べるようになり、それを⟦子|こ⟧どものさるにも⟦教|おし⟧えるようになりました。"
+   "text_r": "ある⟦島|しま⟧のサルが、⟦川|かわ⟧の⟦水|みず⟧でイモのよごれをあらって⟦食|た⟧べるようになり、それを⟦子|こ⟧どものさるにも⟦教|おし⟧えるようになりました。",
+   "en": "Monkeys on one island began washing the dirt off sweet potatoes in river water, and then taught it to their young."
   },
   {
    "t": "p",
    "text": "ニホンザルは学んだことをなかまに教えることができるのです。",
    "style": "plain",
-   "text_r": "ニホンザルは⟦学|まな⟧んだことをなかまに⟦教|おし⟧えることができるのです。"
+   "text_r": "ニホンザルは⟦学|まな⟧んだことをなかまに⟦教|おし⟧えることができるのです。",
+   "en": "Japanese macaques can teach what they have learned to others."
   },
   {
    "t": "image",
@@ -127,12 +141,14 @@
    "t": "p",
    "text": "また、雪がふるところにすむことができ、おんせんに入ってあたたまる行動も見られます。名まえの「ニホンザル」は、なまえのとおり「日本にすんでいるサル」といういみです。",
    "style": "plain",
-   "text_r": "また、⟦雪|ゆき⟧がふるところにすむことができ、おんせんに⟦入|はい⟧ってあたたまる⟦行動|こうどう⟧も⟦見|み⟧られます。⟦名|な⟧まえの「ニホンザル」は、なまえのとおり「⟦日本|にっぽん⟧にすんでいるサル」といういみです。"
+   "text_r": "また、⟦雪|ゆき⟧がふるところにすむことができ、おんせんに⟦入|はい⟧ってあたたまる⟦行動|こうどう⟧も⟦見|み⟧られます。⟦名|な⟧まえの「ニホンザル」は、なまえのとおり「⟦日本|にっぽん⟧にすんでいるサル」といういみです。",
+   "en": "They can also live where it snows, and they have been seen warming themselves in hot springs. \"Nihonzaru\" simply means \"the monkey that lives in Japan\"."
   },
   {
    "t": "h2",
    "text": "8位：ニホンイノシシ",
-   "text_r": "8位：ニホンイノシシ"
+   "text_r": "8位：ニホンイノシシ",
+   "en": "No. 8: Japanese wild boar (Nihon inoshishi)"
   },
   {
    "t": "image",
@@ -144,13 +160,15 @@
    "t": "p",
    "text": "ニホンイノシシは、日本の山や森にすんでいて、においをかぎわけるのがつよい動物です。",
    "style": "plain",
-   "text_r": "ニホンイノシシは、⟦日本|にっぽん⟧の⟦山|やま⟧や⟦森|もり⟧にすんでいて、においをかぎわけるのがつよい⟦動物|どうぶつ⟧です。"
+   "text_r": "ニホンイノシシは、⟦日本|にっぽん⟧の⟦山|やま⟧や⟦森|もり⟧にすんでいて、においをかぎわけるのがつよい⟦動物|どうぶつ⟧です。",
+   "en": "The Japanese wild boar lives in Japan's mountains and forests and has a very strong sense of smell."
   },
   {
    "t": "p",
    "text": "イノシシは鼻で土をほってエサをさがします。",
    "style": "plain",
-   "text_r": "イノシシは⟦鼻|はな⟧で⟦土|つち⟧をほってエサをさがします。"
+   "text_r": "イノシシは⟦鼻|はな⟧で⟦土|つち⟧をほってエサをさがします。",
+   "en": "Wild boars dig in the soil with their noses to look for food."
   },
   {
    "t": "image",
@@ -162,24 +180,28 @@
    "t": "p",
    "text": "土の中の虫や木の根っこ、たねなどを、においで見つけて、ほりおこして食べます。",
    "style": "plain",
-   "text_r": "⟦土|つち⟧の中の⟦虫|むし⟧や⟦木|き⟧の⟦根|ね⟧っこ、たねなどを、においで⟦見|み⟧つけて、ほりおこして⟦食|た⟧べます。"
+   "text_r": "⟦土|つち⟧の中の⟦虫|むし⟧や⟦木|き⟧の⟦根|ね⟧っこ、たねなどを、においで⟦見|み⟧つけて、ほりおこして⟦食|た⟧べます。",
+   "en": "They find insects, tree roots and seeds in the ground by smell, dig them up and eat them."
   },
   {
    "t": "p",
    "text": "また、秋にはドングリやいもなどをたくさん食べて、冬はとうみんします。",
    "style": "plain",
-   "text_r": "また、⟦秋|あき⟧にはドングリやいもなどをたくさん⟦食|た⟧べて、⟦冬|ふゆ⟧はとうみんします。"
+   "text_r": "また、⟦秋|あき⟧にはドングリやいもなどをたくさん⟦食|た⟧べて、⟦冬|ふゆ⟧はとうみんします。",
+   "en": "In autumn they eat lots of acorns and potatoes, and in winter they hibernate."
   },
   {
    "t": "p",
    "text": "「イノシシ」という名前は、むかしの言葉「いの（猪）」＋「しし（けもの）」がくっついてできました。",
    "style": "plain",
-   "text_r": "「イノシシ」という⟦名前|なまえ⟧は、むかしの⟦言葉|ことば⟧「いの（⟦猪|いのしし⟧）」＋「しし（けもの）」がくっついてできました。"
+   "text_r": "「イノシシ」という⟦名前|なまえ⟧は、むかしの⟦言葉|ことば⟧「いの（⟦猪|いのしし⟧）」＋「しし（けもの）」がくっついてできました。",
+   "en": "The name \"inoshishi\" comes from the old words \"i\" (boar) plus \"shishi\" (wild beast)."
   },
   {
    "t": "h2",
    "text": "7位：ムササビ",
-   "text_r": "7位：ムササビ"
+   "text_r": "7位：ムササビ",
+   "en": "No. 7: Japanese giant flying squirrel (musasabi)"
   },
   {
    "t": "image",
@@ -191,25 +213,29 @@
    "t": "p",
    "text": "ムササビは、日本の山や森にすんでいて、木の上から木の上へとすべるようにとびます。",
    "style": "plain",
-   "text_r": "ムササビは、⟦日本|にっぽん⟧の⟦山|やま⟧や⟦森|もり⟧にすんでいて、⟦木|き⟧の上から⟦木|き⟧の上へとすべるようにとびます。"
+   "text_r": "ムササビは、⟦日本|にっぽん⟧の⟦山|やま⟧や⟦森|もり⟧にすんでいて、⟦木|き⟧の上から⟦木|き⟧の上へとすべるようにとびます。",
+   "en": "The musasabi lives in Japan's mountains and forests and glides from treetop to treetop."
   },
   {
    "t": "p",
    "text": "体のよこにあるうすいかわをひろげて風にのることです。",
    "style": "plain",
-   "text_r": "⟦体|からだ⟧のよこにあるうすいかわをひろげて⟦風|かぜ⟧にのることです。"
+   "text_r": "⟦体|からだ⟧のよこにあるうすいかわをひろげて⟦風|かぜ⟧にのることです。",
+   "en": "It spreads the thin skin on the sides of its body and rides the wind."
   },
   {
    "t": "p",
    "text": "グライダーのように空をすべるのです。",
    "style": "plain",
-   "text_r": "グライダーのように⟦空|そら⟧をすべるのです。"
+   "text_r": "グライダーのように⟦空|そら⟧をすべるのです。",
+   "en": "It glides through the air like a glider."
   },
   {
    "t": "p",
    "text": "木のえだからえだへと、10メートルもいどうできます。",
    "style": "plain",
-   "text_r": "⟦木|き⟧のえだからえだへと、10メートルもいどうできます。"
+   "text_r": "⟦木|き⟧のえだからえだへと、10メートルもいどうできます。",
+   "en": "It can travel as far as 10 meters from branch to branch."
   },
   {
    "t": "image",
@@ -221,18 +247,21 @@
    "t": "p",
    "text": "夜にうごいて、ひるは木のあなでねむっています。",
    "style": "plain",
-   "text_r": "⟦夜|よる⟧にうごいて、ひるは⟦木|き⟧のあなでねむっています。"
+   "text_r": "⟦夜|よる⟧にうごいて、ひるは⟦木|き⟧のあなでねむっています。",
+   "en": "It is active at night and sleeps in a hollow tree during the day."
   },
   {
    "t": "p",
    "text": "「ムササビ」という名まえは、「むさ＝ふくらむ」「さび＝けもの」で、はやい動きといういみもあります。",
    "style": "plain",
-   "text_r": "「ムササビ」という⟦名|な⟧まえは、「むさ＝ふくらむ」「さび＝けもの」で、はやい⟦動|うご⟧きといういみもあります。"
+   "text_r": "「ムササビ」という⟦名|な⟧まえは、「むさ＝ふくらむ」「さび＝けもの」で、はやい⟦動|うご⟧きといういみもあります。",
+   "en": "The name \"musasabi\" comes from \"musa\" (to puff up) and \"sabi\" (beast), and also suggests quick movement."
   },
   {
    "t": "h2",
    "text": "6位：ヒグマ",
-   "text_r": "6位：ヒグマ"
+   "text_r": "6位：ヒグマ",
+   "en": "No. 6: Brown bear (higuma)"
   },
   {
    "t": "image",
@@ -244,25 +273,29 @@
    "t": "p",
    "text": "ヒグマは、北海道にすんでいる日本でいちばん大きなクマです。",
    "style": "plain",
-   "text_r": "ヒグマは、⟦北海道|ほっかいどう⟧にすんでいる⟦日本|にっぽん⟧でいちばん⟦大|おお⟧きなクマです。"
+   "text_r": "ヒグマは、⟦北海道|ほっかいどう⟧にすんでいる⟦日本|にっぽん⟧でいちばん⟦大|おお⟧きなクマです。",
+   "en": "The brown bear lives in Hokkaido and is the largest bear in Japan."
   },
   {
    "t": "p",
    "text": "ヒグマは、食べものをかくしておきます。",
    "style": "plain",
-   "text_r": "ヒグマは、⟦食|た⟧べものをかくしておきます。"
+   "text_r": "ヒグマは、⟦食|た⟧べものをかくしておきます。",
+   "en": "Brown bears hide their food."
   },
   {
    "t": "p",
    "text": "木のうらや土の中に、つかまえた魚や木の実をかくして、あとで食べます。",
    "style": "plain",
-   "text_r": "⟦木|き⟧のうらや⟦土|つち⟧の中に、つかまえた⟦魚|さかな⟧や⟦木|こ⟧の⟦実|み⟧をかくして、あとで⟦食|た⟧べます。"
+   "text_r": "⟦木|き⟧のうらや⟦土|つち⟧の中に、つかまえた⟦魚|さかな⟧や⟦木|こ⟧の⟦実|み⟧をかくして、あとで⟦食|た⟧べます。",
+   "en": "They hide the fish and nuts they catch behind trees or in the ground and eat them later."
   },
   {
    "t": "p",
    "text": "また、子グマは冬にうまれ、母グマのよこでねながらそだてられます。",
    "style": "plain",
-   "text_r": "また、⟦子|こ⟧グマは⟦冬|ふゆ⟧にうまれ、⟦母|はは⟧グマのよこでねながらそだてられます。"
+   "text_r": "また、⟦子|こ⟧グマは⟦冬|ふゆ⟧にうまれ、⟦母|はは⟧グマのよこでねながらそだてられます。",
+   "en": "Cubs are born in winter and are raised sleeping beside their mother."
   },
   {
    "t": "image",
@@ -274,19 +307,22 @@
    "t": "p",
    "text": "ヒグマは冬になると、あなの中にこもります。",
    "style": "plain",
-   "text_r": "ヒグマは⟦冬|ふゆ⟧になると、あなの中にこもります。"
+   "text_r": "ヒグマは⟦冬|ふゆ⟧になると、あなの中にこもります。",
+   "en": "In winter, brown bears shut themselves away in dens."
   },
   {
    "t": "p",
    "text": "「ヒグマ」の「ヒ」は「大きな」という意味があり、「大きなクマ」といういみです。",
    "style": "plain",
-   "text_r": "「ヒグマ」の「ヒ」は「⟦大|おお⟧きな」という⟦意味|いみ⟧があり、「⟦大|おお⟧きなクマ」といういみです。"
+   "text_r": "「ヒグマ」の「ヒ」は「⟦大|おお⟧きな」という⟦意味|いみ⟧があり、「⟦大|おお⟧きなクマ」といういみです。",
+   "en": "The \"hi\" in \"higuma\" means \"big\", so the name means \"big bear\"."
   },
   {
    "t": "p",
    "text": "においをかぎ分ける力がとてもすぐれています。",
    "style": "plain",
-   "text_r": "においをかぎ⟦分|わ⟧ける⟦力|ちから⟧がとてもすぐれています。"
+   "text_r": "においをかぎ⟦分|わ⟧ける⟦力|ちから⟧がとてもすぐれています。",
+   "en": "Their sense of smell is excellent."
   }
  ]
 }

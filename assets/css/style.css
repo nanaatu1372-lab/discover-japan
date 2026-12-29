@@ -839,3 +839,10 @@ html.furi-off article.culture ruby.show rt { visibility: visible; color: #bc002d
 .kpop-meta { color: #777; }
 .kpop-more { font-size: 12px; color: #bc002d; font-weight: 700; text-decoration: none; }
 @media print { .kpop, .kanji-hint, .kanji-credit { display: none !important; } html.furi-off article.culture rt { visibility: hidden; } }
+
+/* English translation under Japanese paragraphs (shown with the English switch) */
+article.culture .tr { display: none; }
+html.show-en article.culture .tr { display: block; color: #555; font-size: 0.92em; line-height: 1.6; letter-spacing: normal; margin: -2px 0 14px; padding-left: 12px; border-left: 2px solid #e5c6cf; }
+html.show-en article.culture h2 .tr, html.show-en article.culture h3 .tr { font-size: 0.6em; font-weight: 500; margin: 4px 0 0; }
+html.show-en article.culture li .tr, html.show-en article.culture td .tr { margin: 2px 0 6px; }
+.lesson-tools .tool[data-act="en"][aria-pressed="true"], .lesson-tools .tool[data-act="furi"][aria-pressed="true"] { background: #fff; color: #111; }

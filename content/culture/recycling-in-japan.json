@@ -223,7 +223,8 @@
   {
    "t": "h2",
    "text": "🔷 テーマ1：あなたの国のごみの出し方",
-   "text_r": "🔷 テーマ1：あなたの⟦国|くに⟧のごみの⟦出|だ⟧し⟦方|かた⟧"
+   "text_r": "🔷 テーマ1：あなたの⟦国|くに⟧のごみの⟦出|だ⟧し⟦方|かた⟧",
+   "en": "🔷 Topic 1: How trash is put out in your country"
   },
   {
    "t": "p",
@@ -416,6 +417,80 @@
      "⟦住民|じゅうみん⟧",
      "residents"
     ]
+   ],
+   "rows_en": [
+    [
+     "",
+     ""
+    ],
+    [
+     "put out the trash",
+     ""
+    ],
+    [
+     "separate",
+     ""
+    ],
+    [
+     "burnable trash",
+     ""
+    ],
+    [
+     "non-burnable trash",
+     ""
+    ],
+    [
+     "recyclable resources",
+     ""
+    ],
+    [
+     "recycling",
+     ""
+    ],
+    [
+     "trash bag",
+     ""
+    ],
+    [
+     "day of the week",
+     ""
+    ],
+    [
+     "trash rules",
+     ""
+    ],
+    [
+     "write your name",
+     ""
+    ],
+    [
+     "clear bag",
+     ""
+    ],
+    [
+     "collection",
+     ""
+    ],
+    [
+     "oversized trash",
+     ""
+    ],
+    [
+     "home appliances",
+     ""
+    ],
+    [
+     "repair",
+     ""
+    ],
+    [
+     "public spirit",
+     ""
+    ],
+    [
+     "residents",
+     ""
+    ]
    ]
   },
   {
@@ -430,7 +505,8 @@
    "t": "p",
    "text": "文の構成例：",
    "style": "plain",
-   "text_r": "⟦文|ぶん⟧の構成例："
+   "text_r": "⟦文|ぶん⟧の構成例：",
+   "en": "Example structure:"
   },
   {
    "t": "list",
@@ -444,6 +520,11 @@
     "⟦自分|じぶん⟧の⟦国|くに⟧の⟦方法|ほうほう⟧を⟦説明|せつめい⟧",
     "⟦日本|にっぽん⟧とのちがいを⟦紹介|しょうかい⟧",
     "⟦自分|じぶん⟧の⟦意見|いけん⟧を⟦入|い⟧れる（⟦便利|べんり⟧・⟦大変|たいへん⟧・いいアイディアなど）"
+   ],
+   "items_en": [
+    "Explain how it is done in your country",
+    "Introduce the differences from Japan",
+    "Add your own opinion (convenient, hard work, a good idea, etc.)"
    ]
   },
   {
@@ -458,7 +539,8 @@
    "t": "p",
    "text": "私の国では、ごみを分けるルールはありますが、日本ほどきびしくありません。たとえば、プラスチックや紙は分けますが、ペットボトルは分けない人も多いです。日本では、ごみの種類がとても多くて、曜日も決まっていて、すごいと思いました。リサイクルもちゃんとしていて、びっくりしました。私の国でも、もっとリサイクルが進むといいと思います。",
    "style": "plain",
-   "text_r": "⟦私|わたくし⟧の⟦国|くに⟧では、ごみを⟦分|わ⟧けるルールはありますが、⟦日本|にっぽん⟧ほどきびしくありません。たとえば、プラスチックや⟦紙|かみ⟧は⟦分|わ⟧けますが、ペットボトルは⟦分|わ⟧けない人も⟦多|おお⟧いです。⟦日本|にっぽん⟧では、ごみの⟦種類|しゅるい⟧がとても⟦多|おお⟧くて、⟦曜日|ようび⟧も⟦決|き⟧まっていて、すごいと⟦思|おも⟧いました。リサイクルもちゃんとしていて、びっくりしました。⟦私|わたくし⟧の⟦国|くに⟧でも、もっとリサイクルが⟦進|すす⟧むといいと⟦思|おも⟧います。"
+   "text_r": "⟦私|わたくし⟧の⟦国|くに⟧では、ごみを⟦分|わ⟧けるルールはありますが、⟦日本|にっぽん⟧ほどきびしくありません。たとえば、プラスチックや⟦紙|かみ⟧は⟦分|わ⟧けますが、ペットボトルは⟦分|わ⟧けない人も⟦多|おお⟧いです。⟦日本|にっぽん⟧では、ごみの⟦種類|しゅるい⟧がとても⟦多|おお⟧くて、⟦曜日|ようび⟧も⟦決|き⟧まっていて、すごいと⟦思|おも⟧いました。リサイクルもちゃんとしていて、びっくりしました。⟦私|わたくし⟧の⟦国|くに⟧でも、もっとリサイクルが⟦進|すす⟧むといいと⟦思|おも⟧います。",
+   "en": "In my country there are rules for separating trash, but they are not as strict as in Japan. For example, we separate plastic and paper, but many people do not separate plastic bottles. In Japan there are so many kinds of trash, and the days are fixed too, and I thought that was amazing. People recycle properly, and I was surprised. I hope recycling will go further in my country too."
   }
  ]
 }

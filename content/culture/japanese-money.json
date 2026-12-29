@@ -207,28 +207,33 @@
   {
    "t": "h2",
    "text": "📘文型１：〜ように",
-   "text_r": "📘⟦文型|ぶんけい⟧１：〜ように"
+   "text_r": "📘⟦文型|ぶんけい⟧１：〜ように",
+   "en": "📘 Pattern 1: ~yō ni"
   },
   {
    "t": "p",
    "text": "（〜するために／〜できるように）",
-   "style": "plain"
+   "style": "plain",
+   "en": "(in order to ~ / so that one can ~)"
   },
   {
    "t": "h3",
    "text": "✅ 意味：目的や目標を表す。",
-   "text_r": "✅ ⟦意味|いみ⟧：⟦目的|もくてき⟧や⟦目標|もくひょう⟧を⟦表|あらわ⟧す。"
+   "text_r": "✅ ⟦意味|いみ⟧：⟦目的|もくてき⟧や⟦目標|もくひょう⟧を⟦表|あらわ⟧す。",
+   "en": "✅ Meaning: shows a purpose or goal."
   },
   {
    "t": "p",
    "text": "「〜するために」「〜ができるように」と訳せる。",
    "style": "plain",
-   "text_r": "「〜するために」「〜ができるように」と⟦訳|やく⟧せる。"
+   "text_r": "「〜するために」「〜ができるように」と⟦訳|やく⟧せる。",
+   "en": "It can be translated as \"in order to ~\" or \"so that one can ~\"."
   },
   {
    "t": "h3",
    "text": "📚 例文：",
-   "text_r": "📚 ⟦例文|れいぶん⟧："
+   "text_r": "📚 ⟦例文|れいぶん⟧：",
+   "en": "📚 Examples:"
   },
   {
    "t": "line",
@@ -257,23 +262,27 @@
   {
    "t": "h2",
    "text": "📘文型２：〜とき",
-   "text_r": "📘⟦文型|ぶんけい⟧２：〜とき"
+   "text_r": "📘⟦文型|ぶんけい⟧２：〜とき",
+   "en": "📘 Pattern 2: ~toki"
   },
   {
    "t": "p",
    "text": "（〜する場合／時間）",
    "style": "plain",
-   "text_r": "（〜する⟦場合|ばあい⟧／⟦時間|じかん⟧）"
+   "text_r": "（〜する⟦場合|ばあい⟧／⟦時間|じかん⟧）",
+   "en": "(when ~ / at the time of ~)"
   },
   {
    "t": "h3",
    "text": "✅ 意味：ある行動や状態が起こる「時間」や「場面」を表す。",
-   "text_r": "✅ ⟦意味|いみ⟧：ある⟦行動|こうどう⟧や⟦状態|じょうたい⟧が⟦起|お⟧こる「⟦時間|じかん⟧」や「⟦場面|ばめん⟧」を⟦表|あらわ⟧す。"
+   "text_r": "✅ ⟦意味|いみ⟧：ある⟦行動|こうどう⟧や⟦状態|じょうたい⟧が⟦起|お⟧こる「⟦時間|じかん⟧」や「⟦場面|ばめん⟧」を⟦表|あらわ⟧す。",
+   "en": "✅ Meaning: shows the time or situation when an action or state happens."
   },
   {
    "t": "h3",
    "text": "📚 例文：",
-   "text_r": "📚 ⟦例文|れいぶん⟧："
+   "text_r": "📚 ⟦例文|れいぶん⟧：",
+   "en": "📚 Examples:"
   },
   {
    "t": "line",
@@ -302,22 +311,26 @@
   {
    "t": "h2",
    "text": "📘文型３：〜ても",
-   "text_r": "📘⟦文型|ぶんけい⟧３：〜ても"
+   "text_r": "📘⟦文型|ぶんけい⟧３：〜ても",
+   "en": "📘 Pattern 3: ~te mo"
   },
   {
    "t": "p",
    "text": "（たとえ〜しても）",
-   "style": "plain"
+   "style": "plain",
+   "en": "(even if ~)"
   },
   {
    "t": "h3",
    "text": "✅ 意味：「〜の場合でも…」という逆の条件・困難を乗り越えるニュアンス。",
-   "text_r": "✅ ⟦意味|いみ⟧：「〜の⟦場合|ばあい⟧でも…」という⟦逆|ぎゃく⟧の⟦条件|じょうけん⟧・⟦困難|こんなん⟧を⟦乗|の⟧り⟦越|こ⟧えるニュアンス。"
+   "text_r": "✅ ⟦意味|いみ⟧：「〜の⟦場合|ばあい⟧でも…」という⟦逆|ぎゃく⟧の⟦条件|じょうけん⟧・⟦困難|こんなん⟧を⟦乗|の⟧り⟦越|こ⟧えるニュアンス。",
+   "en": "✅ Meaning: \"even in the case of ~…\", a feeling of overcoming the opposite condition or a difficulty."
   },
   {
    "t": "h3",
    "text": "📚 例文：",
-   "text_r": "📚 ⟦例文|れいぶん⟧："
+   "text_r": "📚 ⟦例文|れいぶん⟧：",
+   "en": "📚 Examples:"
   },
   {
    "t": "line",
@@ -346,17 +359,20 @@
   {
    "t": "h2",
    "text": "📘文型４：〜など（例の提示）",
-   "text_r": "📘⟦文型|ぶんけい⟧４：〜など（⟦例|れい⟧の⟦提示|ていじ⟧）"
+   "text_r": "📘⟦文型|ぶんけい⟧４：〜など（⟦例|れい⟧の⟦提示|ていじ⟧）",
+   "en": "📘 Pattern 4: ~nado (giving examples)"
   },
   {
    "t": "h3",
    "text": "✅ 意味：「たとえば〜のような」「〜や〜といったもの」",
-   "text_r": "✅ ⟦意味|いみ⟧：「たとえば〜のような」「〜や〜といったもの」"
+   "text_r": "✅ ⟦意味|いみ⟧：「たとえば〜のような」「〜や〜といったもの」",
+   "en": "✅ Meaning: \"for example, things like ~\", \"~, ~ and so on\""
   },
   {
    "t": "h3",
    "text": "📚 例文：",
-   "text_r": "📚 ⟦例文|れいぶん⟧："
+   "text_r": "📚 ⟦例文|れいぶん⟧：",
+   "en": "📚 Examples:"
   },
   {
    "t": "line",
@@ -385,30 +401,35 @@
   {
    "t": "h2",
    "text": "📝 練習問題",
-   "text_r": "📝 ⟦練習問題|れんしゅうもんだい⟧"
+   "text_r": "📝 ⟦練習問題|れんしゅうもんだい⟧",
+   "en": "📝 Practice questions"
   },
   {
    "t": "p",
    "text": "（文型確認）",
    "style": "plain",
-   "text_r": "（⟦文型|ぶんけい⟧⟦確認|かくにん⟧）"
+   "text_r": "（⟦文型|ぶんけい⟧⟦確認|かくにん⟧）",
+   "en": "(checking the patterns)"
   },
   {
    "t": "h3",
    "text": "問題1（〜ように）",
-   "text_r": "⟦問題|もんだい⟧1（〜ように）"
+   "text_r": "⟦問題|もんだい⟧1（〜ように）",
+   "en": "Question 1 (~yō ni)"
   },
   {
    "t": "p",
    "text": "（　　　　）ために、毎日漢字を10個おぼえています。",
    "style": "plain",
-   "text_r": "（　　　　）ために、⟦毎日|まいにち⟧⟦漢字|かんじ⟧を10個おぼえています。"
+   "text_r": "（　　　　）ために、⟦毎日|まいにち⟧⟦漢字|かんじ⟧を10個おぼえています。",
+   "en": "I learn 10 kanji every day so that I ( ) kanji."
   },
   {
    "t": "p",
    "text": "A. 行く　B. 見える　C. 読める　D. 話せるように",
    "style": "plain",
-   "text_r": "A. ⟦行|い⟧く　B. ⟦見|み⟧える　C. ⟦読|よ⟧める　D. ⟦話|はな⟧せるように"
+   "text_r": "A. ⟦行|い⟧く　B. ⟦見|み⟧える　C. ⟦読|よ⟧める　D. ⟦話|はな⟧せるように",
+   "en": "A. go  B. can be seen  C. can read  D. so that I can speak"
   },
   {
    "t": "hr"
@@ -416,18 +437,21 @@
   {
    "t": "h3",
    "text": "問題2（〜とき）",
-   "text_r": "⟦問題|もんだい⟧2（〜とき）"
+   "text_r": "⟦問題|もんだい⟧2（〜とき）",
+   "en": "Question 2 (~toki)"
   },
   {
    "t": "p",
    "text": "お金を人にあげる（　　　）、ふくろに入れてわたします。",
    "style": "plain",
-   "text_r": "お⟦金|かね⟧を人にあげる（　　　）、ふくろに⟦入|い⟧れてわたします。"
+   "text_r": "お⟦金|かね⟧を人にあげる（　　　）、ふくろに⟦入|い⟧れてわたします。",
+   "en": "( ) you give money to someone, you put it in an envelope."
   },
   {
    "t": "p",
    "text": "A. のに　B. とき　C. から　D. まえに",
-   "style": "plain"
+   "style": "plain",
+   "en": "A. even though  B. when  C. because  D. before"
   },
   {
    "t": "hr"
@@ -435,19 +459,22 @@
   {
    "t": "h3",
    "text": "問題3（〜ても）",
-   "text_r": "⟦問題|もんだい⟧3（〜ても）"
+   "text_r": "⟦問題|もんだい⟧3（〜ても）",
+   "en": "Question 3 (~te mo)"
   },
   {
    "t": "p",
    "text": "この本は、漢字が多く（　　　）、やさしいです。",
    "style": "plain",
-   "text_r": "この本は、⟦漢字|かんじ⟧が⟦多|おお⟧く（　　　）、やさしいです。"
+   "text_r": "この本は、⟦漢字|かんじ⟧が⟦多|おお⟧く（　　　）、やさしいです。",
+   "en": "This book is easy ( ) it has a lot of kanji."
   },
   {
    "t": "p",
    "text": "A. なくても　B. よくても　C. あっても　D. 見ても",
    "style": "plain",
-   "text_r": "A. なくても　B. よくても　C. あっても　D. ⟦見|み⟧ても"
+   "text_r": "A. なくても　B. よくても　C. あっても　D. ⟦見|み⟧ても",
+   "en": "A. even without  B. even if good  C. even though it has  D. even if you look"
   },
   {
    "t": "hr"
@@ -455,18 +482,21 @@
   {
    "t": "h3",
    "text": "問題4（〜など）",
-   "text_r": "⟦問題|もんだい⟧4（〜など）"
+   "text_r": "⟦問題|もんだい⟧4（〜など）",
+   "en": "Question 4 (~nado)"
   },
   {
    "t": "p",
    "text": "日本には、お年玉や結婚式（　　　）、お金をていねいにわたす文化があります。",
    "style": "plain",
-   "text_r": "⟦日本|にっぽん⟧には、お⟦年玉|としだま⟧や⟦結婚式|けっこんしき⟧（　　　）、お⟦金|かね⟧をていねいにわたす⟦文化|ぶんか⟧があります。"
+   "text_r": "⟦日本|にっぽん⟧には、お⟦年玉|としだま⟧や⟦結婚式|けっこんしき⟧（　　　）、お⟦金|かね⟧をていねいにわたす⟦文化|ぶんか⟧があります。",
+   "en": "Japan has a culture of handing over money politely, ( ) New Year's money and weddings."
   },
   {
    "t": "p",
    "text": "A. など　B. しかし　C. のように　D. それから",
-   "style": "plain"
+   "style": "plain",
+   "en": "A. such as  B. however  C. like  D. and then"
   }
  ]
 }

@@ -339,6 +339,11 @@
     document.querySelectorAll('[data-act="furi"]').forEach(function (b) { b.setAttribute("aria-pressed", String(on)); b.classList.toggle("on", on); });
     try { localStorage.setItem(KEY_FURI, on ? "1" : "0"); } catch (e) {}
   }
+  function setEn(on) {
+    document.documentElement.classList.toggle("show-en", on);
+    document.querySelectorAll('[data-act="en"]').forEach(function (b) { b.setAttribute("aria-pressed", String(on)); });
+    try { localStorage.setItem("dn-en", on ? "1" : "0"); } catch (e) {}
+  }
   function loadKanji() {
     if (kanjiData) return Promise.resolve(kanjiData);
     if (!kanjiLoading) kanjiLoading = fetch("data/kanji.json").then(function (r) { return r.json(); }).then(function (d) { kanjiData = d; return d; }).catch(function () { return {}; });
@@ -395,8 +400,12 @@
     if (!art) return;
     var saved = "1"; try { saved = localStorage.getItem(KEY_FURI) || "1"; } catch (e) {}
     setFuri(saved !== "0");
+    var en = "0"; try { en = localStorage.getItem("dn-en") || "0"; } catch (e) {}
+    setEn(en === "1");
     document.addEventListener("click", function (e) {
       var b = e.target.closest('[data-act="furi"]');
+      var be = e.target.closest('[data-act="en"]');
+      if (be) { setEn(!document.documentElement.classList.contains("show-en")); return; }
       if (b) { setFuri(document.documentElement.classList.contains("furi-off")); document.querySelectorAll("ruby.show").forEach(function (r) { r.classList.remove("show"); }); return; }
       if (pop && pop.contains(e.target)) return;
       var k = e.target.closest("article.culture ruby, article.culture .kj, .practice ruby, .practice .kj");

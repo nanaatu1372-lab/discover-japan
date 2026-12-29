@@ -17,7 +17,8 @@
   {
    "t": "h2",
    "text": "5位：タヌキ",
-   "text_r": "5位：タヌキ"
+   "text_r": "5位：タヌキ",
+   "en": "No. 5: Raccoon dog (tanuki)"
   },
   {
    "t": "image",
@@ -29,19 +30,22 @@
    "t": "p",
    "text": "タヌキは、日本の山や森、町のちかくにもすんでいる動物です。",
    "style": "plain",
-   "text_r": "タヌキは、⟦日本|にっぽん⟧の⟦山|やま⟧や⟦森|もり⟧、⟦町|まち⟧のちかくにもすんでいる⟦動物|どうぶつ⟧です。"
+   "text_r": "タヌキは、⟦日本|にっぽん⟧の⟦山|やま⟧や⟦森|もり⟧、⟦町|まち⟧のちかくにもすんでいる⟦動物|どうぶつ⟧です。",
+   "en": "The tanuki lives in Japan's mountains and forests, and even near towns."
   },
   {
    "t": "p",
    "text": "なんでも食べることができて、くだものや虫、鳥のたまご、人のだすゴミまでたべます。",
    "style": "plain",
-   "text_r": "なんでも⟦食|た⟧べることができて、くだものや⟦虫|むし⟧、⟦鳥|とり⟧のたまご、人のだすゴミまでたべます。"
+   "text_r": "なんでも⟦食|た⟧べることができて、くだものや⟦虫|むし⟧、⟦鳥|とり⟧のたまご、人のだすゴミまでたべます。",
+   "en": "It can eat anything: fruit, insects, birds' eggs and even the trash people throw away."
   },
   {
    "t": "p",
    "text": "タヌキは、よるにうごく「やこうせい」の動物です。",
    "style": "plain",
-   "text_r": "タヌキは、よるにうごく「やこうせい」の⟦動物|どうぶつ⟧です。"
+   "text_r": "タヌキは、よるにうごく「やこうせい」の⟦動物|どうぶつ⟧です。",
+   "en": "Tanuki are nocturnal, active at night."
   },
   {
    "t": "image",
@@ -53,18 +57,21 @@
    "t": "p",
    "text": "タヌキのふしぎな行動は、あぶないときに「死んだふり」をすることです。",
    "style": "plain",
-   "text_r": "タヌキのふしぎな⟦行動|こうどう⟧は、あぶないときに「⟦死|し⟧んだふり」をすることです。"
+   "text_r": "タヌキのふしぎな⟦行動|こうどう⟧は、あぶないときに「⟦死|し⟧んだふり」をすることです。",
+   "en": "A strange habit of the tanuki is \"playing dead\" when it is in danger."
   },
   {
    "t": "p",
    "text": "これは、てきからまもることができます。",
-   "style": "plain"
+   "style": "plain",
+   "en": "This can protect it from enemies."
   },
   {
    "t": "p",
    "text": "「タヌキ」という名まえは、「田んぼにあらわれるけもの（田のけもの）」がもとになったといわれています。",
    "style": "plain",
-   "text_r": "「タヌキ」という⟦名|な⟧まえは、「⟦田|た⟧んぼにあらわれるけもの（⟦田|た⟧のけもの）」がもとになったといわれています。"
+   "text_r": "「タヌキ」という⟦名|な⟧まえは、「⟦田|た⟧んぼにあらわれるけもの（⟦田|た⟧のけもの）」がもとになったといわれています。",
+   "en": "The name \"tanuki\" is said to come from \"the beast that appears in rice fields\" (ta no kemono)."
   },
   {
    "t": "image",
@@ -76,7 +83,8 @@
    "t": "p",
    "text": "むかしばなしにもよく出てくる、おなじみのどうぶつです。",
    "style": "plain",
-   "text_r": "むかしばなしにもよく⟦出|で⟧てくる、おなじみのどうぶつです。"
+   "text_r": "むかしばなしにもよく⟦出|で⟧てくる、おなじみのどうぶつです。",
+   "en": "It is a familiar animal that often appears in folktales."
   },
   {
    "t": "hr"
@@ -84,7 +92,8 @@
   {
    "t": "h2",
    "text": "4位：ニホンジカ",
-   "text_r": "4位：ニホンジカ"
+   "text_r": "4位：ニホンジカ",
+   "en": "No. 4: Sika deer (Nihonjika)"
   },
   {
    "t": "image",
@@ -96,13 +105,15 @@
    "t": "p",
    "text": "ニホンジカは、日本の山や森にすんでいて、オスには大きなつのがあります。",
    "style": "plain",
-   "text_r": "ニホンジカは、⟦日本|にっぽん⟧の⟦山|やま⟧や⟦森|もり⟧にすんでいて、オスには⟦大|おお⟧きなつのがあります。"
+   "text_r": "ニホンジカは、⟦日本|にっぽん⟧の⟦山|やま⟧や⟦森|もり⟧にすんでいて、オスには⟦大|おお⟧きなつのがあります。",
+   "en": "The sika deer lives in Japan's mountains and forests, and males have large antlers."
   },
   {
    "t": "p",
    "text": "このつのは、秋になると大きくなって、オスどうしでぶつかって力くらべをします。",
    "style": "plain",
-   "text_r": "このつのは、⟦秋|あき⟧になると⟦大|おお⟧きくなって、オスどうしでぶつかって⟦力|ちから⟧くらべをします。"
+   "text_r": "このつのは、⟦秋|あき⟧になると⟦大|おお⟧きくなって、オスどうしでぶつかって⟦力|ちから⟧くらべをします。",
+   "en": "The antlers grow big in autumn, and males clash with each other to test their strength."
   },
   {
    "t": "image",
@@ -114,7 +125,8 @@
    "t": "p",
    "text": "春になると、そのつのはぬけて、またあたらしいつのがはえてきます。",
    "style": "plain",
-   "text_r": "⟦春|はる⟧になると、そのつのはぬけて、またあたらしいつのがはえてきます。"
+   "text_r": "⟦春|はる⟧になると、そのつのはぬけて、またあたらしいつのがはえてきます。",
+   "en": "In spring the antlers fall off, and new ones grow again."
   },
   {
    "t": "image",
@@ -126,13 +138,15 @@
    "t": "p",
    "text": "このように、つのが毎年はえかわるのはめずらしいです。",
    "style": "plain",
-   "text_r": "このように、つのが⟦毎年|まいとし⟧はえかわるのはめずらしいです。"
+   "text_r": "このように、つのが⟦毎年|まいとし⟧はえかわるのはめずらしいです。",
+   "en": "It is unusual for antlers to be replaced every year like this."
   },
   {
    "t": "p",
    "text": "また、あぶないときは、しっぽをピンとのばしてなかまにあいずを送ります。",
    "style": "plain",
-   "text_r": "また、あぶないときは、しっぽをピンとのばしてなかまにあいずを⟦送|おく⟧ります。"
+   "text_r": "また、あぶないときは、しっぽをピンとのばしてなかまにあいずを⟦送|おく⟧ります。",
+   "en": "When there is danger, they raise their tails straight up to signal the others."
   },
   {
    "t": "image",
@@ -144,13 +158,15 @@
    "t": "p",
    "text": "「ニホンジカ」という名まえは、「日本にすんでいるシカ」という意味です。",
    "style": "plain",
-   "text_r": "「ニホンジカ」という⟦名|な⟧まえは、「⟦日本|にっぽん⟧にすんでいるシカ」という⟦意味|いみ⟧です。"
+   "text_r": "「ニホンジカ」という⟦名|な⟧まえは、「⟦日本|にっぽん⟧にすんでいるシカ」という⟦意味|いみ⟧です。",
+   "en": "The name \"Nihonjika\" means \"the deer that lives in Japan\"."
   },
   {
    "t": "p",
    "text": "北海道にすむシカは、もっと大きくて「エゾジカ」とよばれています。",
    "style": "plain",
-   "text_r": "⟦北海道|ほっかいどう⟧にすむシカは、もっと⟦大|おお⟧きくて「エゾジカ」とよばれています。"
+   "text_r": "⟦北海道|ほっかいどう⟧にすむシカは、もっと⟦大|おお⟧きくて「エゾジカ」とよばれています。",
+   "en": "The deer in Hokkaido are bigger and are called \"Ezo deer\"."
   },
   {
    "t": "image",
@@ -164,7 +180,8 @@
   {
    "t": "h2",
    "text": "3位：ニホンカモシカ",
-   "text_r": "3位：ニホンカモシカ"
+   "text_r": "3位：ニホンカモシカ",
+   "en": "No. 3: Japanese serow (Nihon kamoshika)"
   },
   {
    "t": "image",
@@ -176,19 +193,22 @@
    "t": "p",
    "text": "ニホンカモシカは、日本の高い山にすんでいるウシのなかまです。",
    "style": "plain",
-   "text_r": "ニホンカモシカは、⟦日本|にっぽん⟧の⟦高|たか⟧い⟦山|やま⟧にすんでいるウシのなかまです。"
+   "text_r": "ニホンカモシカは、⟦日本|にっぽん⟧の⟦高|たか⟧い⟦山|やま⟧にすんでいるウシのなかまです。",
+   "en": "The Japanese serow lives high in Japan's mountains and belongs to the cattle family."
   },
   {
    "t": "p",
    "text": "毛がふかくて、さむいところでも元気にくらしています。",
    "style": "plain",
-   "text_r": "⟦毛|け⟧がふかくて、さむいところでも⟦元気|げんき⟧にくらしています。"
+   "text_r": "⟦毛|け⟧がふかくて、さむいところでも⟦元気|げんき⟧にくらしています。",
+   "en": "Its fur is thick, so it lives happily even in cold places."
   },
   {
    "t": "p",
    "text": "足がじょうぶで、岩の上もすべらずにあるけます。",
    "style": "plain",
-   "text_r": "⟦足|あし⟧がじょうぶで、⟦岩|いわ⟧の上もすべらずにあるけます。"
+   "text_r": "⟦足|あし⟧がじょうぶで、⟦岩|いわ⟧の上もすべらずにあるけます。",
+   "en": "Its legs are strong, and it can walk on rocks without slipping."
   },
   {
    "t": "image",
@@ -200,19 +220,22 @@
    "t": "p",
    "text": "ふしぎな行動は、「人と出あっても、すぐににげずにじーっと見つめる」ことです。",
    "style": "plain",
-   "text_r": "ふしぎな⟦行動|こうどう⟧は、「人と⟦出|で⟧あっても、すぐににげずにじーっと⟦見|み⟧つめる」ことです。"
+   "text_r": "ふしぎな⟦行動|こうどう⟧は、「人と⟦出|で⟧あっても、すぐににげずにじーっと⟦見|み⟧つめる」ことです。",
+   "en": "Its strange habit is that \"when it meets a person, it does not run away at once but stares at them\"."
   },
   {
    "t": "p",
    "text": "山道を歩いていると、カモシカが高い岩の上から見てくることがあります。",
    "style": "plain",
-   "text_r": "⟦山道|さんどう⟧を⟦歩|ある⟧いていると、カモシカが⟦高|たか⟧い⟦岩|いわ⟧の上から⟦見|み⟧てくることがあります。"
+   "text_r": "⟦山道|さんどう⟧を⟦歩|ある⟧いていると、カモシカが⟦高|たか⟧い⟦岩|いわ⟧の上から⟦見|み⟧てくることがあります。",
+   "en": "When you walk along a mountain path, a serow may look down at you from a high rock."
   },
   {
    "t": "p",
    "text": "「カモシカ」という名まえは、シカににているといういみです。",
    "style": "plain",
-   "text_r": "「カモシカ」という⟦名|な⟧まえは、シカににているといういみです。"
+   "text_r": "「カモシカ」という⟦名|な⟧まえは、シカににているといういみです。",
+   "en": "The name \"kamoshika\" means it looks like a deer (shika)."
   },
   {
    "t": "hr"
@@ -220,7 +243,8 @@
   {
    "t": "h2",
    "text": "2位：ニホンカワウソ",
-   "text_r": "2位：ニホンカワウソ"
+   "text_r": "2位：ニホンカワウソ",
+   "en": "No. 2: Japanese river otter (Nihon kawauso)"
   },
   {
    "t": "image",
@@ -232,25 +256,29 @@
    "t": "p",
    "text": "ニホンカワウソは、むかし日本の川や海の近くにすんでいた動物です。",
    "style": "plain",
-   "text_r": "ニホンカワウソは、むかし⟦日本|にっぽん⟧の⟦川|かわ⟧や⟦海|うみ⟧の⟦近|ちか⟧くにすんでいた⟦動物|どうぶつ⟧です。"
+   "text_r": "ニホンカワウソは、むかし⟦日本|にっぽん⟧の⟦川|かわ⟧や⟦海|うみ⟧の⟦近|ちか⟧くにすんでいた⟦動物|どうぶつ⟧です。",
+   "en": "The Japanese river otter used to live near Japan's rivers and seas."
   },
   {
    "t": "p",
    "text": "水の中で泳ぐのがとても上手で、魚やカニをとって食べていました。",
    "style": "plain",
-   "text_r": "⟦水|みず⟧の中で⟦泳|およ⟧ぐのがとても⟦上手|じょうず⟧で、⟦魚|さかな⟧やカニをとって⟦食|た⟧べていました。"
+   "text_r": "⟦水|みず⟧の中で⟦泳|およ⟧ぐのがとても⟦上手|じょうず⟧で、⟦魚|さかな⟧やカニをとって⟦食|た⟧べていました。",
+   "en": "It was very good at swimming and caught fish and crabs to eat."
   },
   {
    "t": "p",
    "text": "カワウソは、あるいたあとに足あとといっしょに「しっぽのあと」もつけます。",
    "style": "plain",
-   "text_r": "カワウソは、あるいたあとに⟦足|あし⟧あとといっしょに「しっぽのあと」もつけます。"
+   "text_r": "カワウソは、あるいたあとに⟦足|あし⟧あとといっしょに「しっぽのあと」もつけます。",
+   "en": "When an otter walks, it leaves \"tail marks\" along with its footprints."
   },
   {
    "t": "p",
    "text": "また、自分のなわばりしらせるために、魚のほねやふんを、見えるところにおいておきます。",
    "style": "plain",
-   "text_r": "また、⟦自分|じぶん⟧のなわばりしらせるために、⟦魚|さかな⟧のほねやふんを、⟦見|み⟧えるところにおいておきます。"
+   "text_r": "また、⟦自分|じぶん⟧のなわばりしらせるために、⟦魚|さかな⟧のほねやふんを、⟦見|み⟧えるところにおいておきます。",
+   "en": "To mark its territory, it left fish bones and droppings where they could be seen."
   },
   {
    "t": "image",
@@ -262,18 +290,21 @@
    "t": "p",
    "text": "カワウソのゆびのつめが小さいことから「コツメカワウソ」とよばれるようになりました。",
    "style": "plain",
-   "text_r": "カワウソのゆびのつめが⟦小|ちい⟧さいことから「コツメカワウソ」とよばれるようになりました。"
+   "text_r": "カワウソのゆびのつめが⟦小|ちい⟧さいことから「コツメカワウソ」とよばれるようになりました。",
+   "en": "Because otters have small claws, some came to be called \"small-clawed otters\" (kotsume kawauso)."
   },
   {
    "t": "p",
    "text": "1979年をさいごに見つからなくなり、2012年に日本ではぜつめつしたとされました。",
    "style": "plain",
-   "text_r": "1979年をさいごに⟦見|み⟧つからなくなり、2012年に⟦日本|にっぽん⟧ではぜつめつしたとされました。"
+   "text_r": "1979年をさいごに⟦見|み⟧つからなくなり、2012年に⟦日本|にっぽん⟧ではぜつめつしたとされました。",
+   "en": "None were found after 1979, and in 2012 it was declared extinct in Japan."
   },
   {
    "t": "h2",
    "text": "1位：ヤマネ",
-   "text_r": "1位：ヤマネ"
+   "text_r": "1位：ヤマネ",
+   "en": "No. 1: Japanese dormouse (yamane)"
   },
   {
    "t": "image",
@@ -285,31 +316,36 @@
    "t": "p",
    "text": "ヤマネは、日本の山にすんでいる、とても小さな動物です。",
    "style": "plain",
-   "text_r": "ヤマネは、⟦日本|にっぽん⟧の⟦山|やま⟧にすんでいる、とても⟦小|ちい⟧さな⟦動物|どうぶつ⟧です。"
+   "text_r": "ヤマネは、⟦日本|にっぽん⟧の⟦山|やま⟧にすんでいる、とても⟦小|ちい⟧さな⟦動物|どうぶつ⟧です。",
+   "en": "The Japanese dormouse is a very small animal that lives in Japan's mountains."
   },
   {
    "t": "p",
    "text": "体の大きさは大人の人の指くらいで、重さはたまご1こぶんくらいしかありません。",
    "style": "plain",
-   "text_r": "⟦体|からだ⟧の⟦大|おお⟧きさは⟦大人|おとな⟧の人の⟦指|ゆび⟧くらいで、⟦重|おも⟧さはたまご1こぶんくらいしかありません。"
+   "text_r": "⟦体|からだ⟧の⟦大|おお⟧きさは⟦大人|おとな⟧の人の⟦指|ゆび⟧くらいで、⟦重|おも⟧さはたまご1こぶんくらいしかありません。",
+   "en": "Its body is about the size of an adult's finger, and it weighs only about as much as one egg."
   },
   {
    "t": "p",
    "text": "ヤマネは、「とても長いあいだねむる」ことです。",
    "style": "plain",
-   "text_r": "ヤマネは、「とても⟦長|なが⟧いあいだねむる」ことです。"
+   "text_r": "ヤマネは、「とても⟦長|なが⟧いあいだねむる」ことです。",
+   "en": "The special thing about the dormouse is that it \"sleeps for a very long time\"."
   },
   {
    "t": "p",
    "text": "ヤマネは、冬になる前に木のあなや落ち葉の中にかくれて、ぐっすりとねむります。",
    "style": "plain",
-   "text_r": "ヤマネは、⟦冬|ふゆ⟧になる前に⟦木|き⟧のあなや⟦落|お⟧ち⟦葉|ば⟧の中にかくれて、ぐっすりとねむります。"
+   "text_r": "ヤマネは、⟦冬|ふゆ⟧になる前に⟦木|き⟧のあなや⟦落|お⟧ち⟦葉|ば⟧の中にかくれて、ぐっすりとねむります。",
+   "en": "Before winter, it hides in a hollow tree or in fallen leaves and sleeps deeply."
   },
   {
    "t": "p",
    "text": "なんと半年以上ねていることもあります。",
    "style": "plain",
-   "text_r": "なんと⟦半年|はんとし⟧⟦以上|いじょう⟧ねていることもあります。"
+   "text_r": "なんと⟦半年|はんとし⟧⟦以上|いじょう⟧ねていることもあります。",
+   "en": "It can sleep for more than half a year."
   },
   {
    "t": "image",
@@ -321,19 +357,22 @@
    "t": "p",
    "text": "「ヤマネ」という名前は、「山にすむネズミのような小さいどうぶつ」といういみです。",
    "style": "plain",
-   "text_r": "「ヤマネ」という⟦名前|なまえ⟧は、「⟦山|やま⟧にすむネズミのような⟦小|ちい⟧さいどうぶつ」といういみです。"
+   "text_r": "「ヤマネ」という⟦名前|なまえ⟧は、「⟦山|やま⟧にすむネズミのような⟦小|ちい⟧さいどうぶつ」といういみです。",
+   "en": "The name \"yamane\" means \"a small mouse-like animal that lives in the mountains\"."
   },
   {
    "t": "p",
    "text": "じっさいにはネズミとはちがうなかまで、日本にしかいないとても大切などうぶつです。",
    "style": "plain",
-   "text_r": "じっさいにはネズミとはちがうなかまで、⟦日本|にっぽん⟧にしかいないとても⟦大切|たいせつ⟧などうぶつです。"
+   "text_r": "じっさいにはネズミとはちがうなかまで、⟦日本|にっぽん⟧にしかいないとても⟦大切|たいせつ⟧などうぶつです。",
+   "en": "In fact it is not related to mice; it is a very precious animal found only in Japan."
   },
   {
    "t": "p",
    "text": "国の天然記念物（てんねんきねんぶつ）にもなっています。",
    "style": "plain",
-   "text_r": "⟦国|くに⟧の⟦天然記念物|てんねんきねんぶつ⟧にもなっています。"
+   "text_r": "⟦国|くに⟧の⟦天然記念物|てんねんきねんぶつ⟧にもなっています。",
+   "en": "It is also a national natural monument."
   }
  ]
 }

@@ -22,13 +22,15 @@
    "t": "p",
    "text": "猫（ねこ）は、「ねー、ねー」と鳴（な）くので「ねこ」とよばれるようになったという説があります。",
    "style": "plain",
-   "text_r": "⟦猫|ねこ⟧は、「ねー、ねー」と⟦鳴|な⟧くので「ねこ」とよばれるようになったという⟦説|せつ⟧があります。"
+   "text_r": "⟦猫|ねこ⟧は、「ねー、ねー」と⟦鳴|な⟧くので「ねこ」とよばれるようになったという⟦説|せつ⟧があります。",
+   "en": "One theory says cats came to be called \"neko\" because they cry \"nee, nee\"."
   },
   {
    "t": "p",
    "text": "また、猫はよく寝（ね）る動物（どうぶつ）なので、「寝る子（ねるこ）」→「ねこ」になったという説もあります。",
    "style": "plain",
-   "text_r": "また、⟦猫|ねこ⟧はよく⟦寝|ね⟧る⟦動物|どうぶつ⟧なので、「⟦寝|ね⟧る⟦子|こ⟧」→「ねこ」になったという⟦説|せつ⟧もあります。"
+   "text_r": "また、⟦猫|ねこ⟧はよく⟦寝|ね⟧る⟦動物|どうぶつ⟧なので、「⟦寝|ね⟧る⟦子|こ⟧」→「ねこ」になったという⟦説|せつ⟧もあります。",
+   "en": "Another theory says that because cats sleep a lot, \"neru ko\" (the child who sleeps) became \"neko\"."
   },
   {
    "t": "p",
@@ -54,19 +56,22 @@
    "t": "p",
    "text": "たぬきは、人をばける動物と昔（むかし）から言われてきました。",
    "style": "plain",
-   "text_r": "たぬきは、人をばける⟦動物|どうぶつ⟧と⟦昔|むかし⟧から⟦言|い⟧われてきました。"
+   "text_r": "たぬきは、人をばける⟦動物|どうぶつ⟧と⟦昔|むかし⟧から⟦言|い⟧われてきました。",
+   "en": "Since long ago, tanuki have been said to be animals that fool people by changing shape."
   },
   {
    "t": "p",
    "text": "「たぬき」は「たましいをぬく（魂を抜く）」という言葉からきたと言われています。",
    "style": "plain",
-   "text_r": "「たぬき」は「たましいをぬく（⟦魂|たましい⟧を⟦抜|ぬ⟧く）」という⟦言葉|ことば⟧からきたと⟦言|い⟧われています。"
+   "text_r": "「たぬき」は「たましいをぬく（⟦魂|たましい⟧を⟦抜|ぬ⟧く）」という⟦言葉|ことば⟧からきたと⟦言|い⟧われています。",
+   "en": "\"Tanuki\" is said to come from the phrase \"tamashii o nuku\" (to pull out someone's soul)."
   },
   {
    "t": "p",
    "text": "「たまぬき」→「たぬき」になったという説です。",
    "style": "plain",
-   "text_r": "「たまぬき」→「たぬき」になったという⟦説|せつ⟧です。"
+   "text_r": "「たまぬき」→「たぬき」になったという⟦説|せつ⟧です。",
+   "en": "The theory is that \"tamanuki\" became \"tanuki\"."
   },
   {
    "t": "p",
@@ -97,7 +102,8 @@
    "t": "p",
    "text": "犬（いぬ）は、「いぬぬ（鳴き声）」という言葉が短くなって「いぬ」になったとも言われています。",
    "style": "plain",
-   "text_r": "⟦犬|いぬ⟧は、「いぬぬ（⟦鳴|な⟧き⟦声|ごえ⟧）」という⟦言葉|ことば⟧が⟦短|みじか⟧くなって「いぬ」になったとも⟦言|い⟧われています。"
+   "text_r": "⟦犬|いぬ⟧は、「いぬぬ（⟦鳴|な⟧き⟦声|ごえ⟧）」という⟦言葉|ことば⟧が⟦短|みじか⟧くなって「いぬ」になったとも⟦言|い⟧われています。",
+   "en": "It is also said that \"inu\" comes from a shortened form of \"inunu\", the sound of a dog's bark."
   },
   {
    "t": "p",
@@ -118,19 +124,22 @@
    "t": "p",
    "text": "猿（さる）は、「さる」は、「まさる（勝る）」という言葉から来たと言われています。",
    "style": "plain",
-   "text_r": "⟦猿|さる⟧は、「さる」は、「まさる（⟦勝|まさ⟧る）」という⟦言葉|ことば⟧から⟦来|き⟧たと⟦言|い⟧われています。"
+   "text_r": "⟦猿|さる⟧は、「さる」は、「まさる（⟦勝|まさ⟧る）」という⟦言葉|ことば⟧から⟦来|き⟧たと⟦言|い⟧われています。",
+   "en": "\"Saru\" (monkey) is said to come from the word \"masaru\" (to be better than)."
   },
   {
    "t": "p",
    "text": "「まさる」は「他の動物より頭がいい」という意味です。",
    "style": "plain",
-   "text_r": "「まさる」は「⟦他|た⟧の⟦動物|どうぶつ⟧より⟦頭|あたま⟧がいい」という⟦意味|いみ⟧です。"
+   "text_r": "「まさる」は「⟦他|た⟧の⟦動物|どうぶつ⟧より⟦頭|あたま⟧がいい」という⟦意味|いみ⟧です。",
+   "en": "\"Masaru\" means \"smarter than other animals\"."
   },
   {
    "t": "p",
    "text": "それが変化して「まさる」→「さる」になったと言われています。",
    "style": "plain",
-   "text_r": "それが⟦変化|へんか⟧して「まさる」→「さる」になったと⟦言|い⟧われています。"
+   "text_r": "それが⟦変化|へんか⟧して「まさる」→「さる」になったと⟦言|い⟧われています。",
+   "en": "It is said that this changed from \"masaru\" to \"saru\"."
   },
   {
    "t": "p",
@@ -161,25 +170,29 @@
    "t": "p",
    "text": "「いのしし」の語源には、いくつかの説（せつ）がありますが、",
    "style": "plain",
-   "text_r": "「いのしし」の⟦語源|ごげん⟧には、いくつかの⟦説|せつ⟧がありますが、"
+   "text_r": "「いのしし」の⟦語源|ごげん⟧には、いくつかの⟦説|せつ⟧がありますが、",
+   "en": "There are several theories about where the word \"inoshishi\" comes from,"
   },
   {
    "t": "p",
    "text": "有力（ゆうりょく）な説",
    "style": "bold",
-   "text_r": "⟦有力|ゆうりょく⟧な⟦説|せつ⟧"
+   "text_r": "⟦有力|ゆうりょく⟧な⟦説|せつ⟧",
+   "en": "and the leading theory"
   },
   {
    "t": "p",
    "text": "は、鳴き声「ウィー」が変化して、昔の言葉「ヰ（ゐ）」になったというものです。",
    "style": "plain",
-   "text_r": "は、⟦鳴|な⟧き⟦声|ごえ⟧「ウィー」が⟦変化|へんか⟧して、⟦昔|むかし⟧の⟦言葉|ことば⟧「ヰ（ゐ）」になったというものです。"
+   "text_r": "は、⟦鳴|な⟧き⟦声|ごえ⟧「ウィー」が⟦変化|へんか⟧して、⟦昔|むかし⟧の⟦言葉|ことば⟧「ヰ（ゐ）」になったというものです。",
+   "en": "is that its cry, \"wee\", changed into the old word \"wi\"."
   },
   {
    "t": "p",
    "text": "それが「ゐのしし」→「いのしし」となったと言われています。",
    "style": "plain",
-   "text_r": "それが「ゐのしし」→「いのしし」となったと⟦言|い⟧われています。"
+   "text_r": "それが「ゐのしし」→「いのしし」となったと⟦言|い⟧われています。",
+   "en": "It is said that this became \"winoshishi\" and then \"inoshishi\"."
   },
   {
    "t": "p",
@@ -204,12 +217,14 @@
   },
   {
    "t": "h2",
-   "text": "🐇 うさぎ"
+   "text": "🐇 うさぎ",
+   "en": "🐇 Usagi (rabbit)"
   },
   {
    "t": "h3",
    "text": "① 「ウ」に「サギ」がついたという説",
-   "text_r": "① 「ウ」に「サギ」がついたという⟦説|せつ⟧"
+   "text_r": "① 「ウ」に「サギ」がついたという⟦説|せつ⟧",
+   "en": "① The theory that \"sagi\" was added to \"u\""
   },
   {
    "t": "list",
@@ -225,6 +240,12 @@
     "「サギ」は、⟦白|しろ⟧い⟦鳥|とり⟧の「さぎ」から⟦来|き⟧たと⟦言|い⟧われています。→ ウサギの⟦白|しろ⟧い⟦毛|け⟧がサギににているからです。",
     "また、ウサギの⟦足|あし⟧の⟦形|うちまた⟧が、サギの⟦歩|ある⟧き方ににているため、「サギ」がつけ⟦加|くわ⟧えられたという⟦説|せつ⟧もあります。",
     "⟦古代|こだい⟧インドの⟦言葉|ことば⟧で、ウサギを「サカ」と⟦言|い⟧いました。→ それが⟦変化|へんか⟧して「うさぎ」になった、という⟦説|せつ⟧もあります。"
+   ],
+   "items_en": [
+    "\"U\" is \"卯\" (u), one of the twelve zodiac signs. People are thought to have called this animal \"u\" since long ago.",
+    "\"Sagi\" is said to come from the white bird, the heron (sagi), because a rabbit's white fur looks like a heron's.",
+    "Another theory says \"sagi\" was added because the shape of a rabbit's feet looks like the way a heron walks.",
+    "In an ancient Indian language a rabbit was called \"saka\", and another theory says this changed into \"usagi\"."
    ]
   },
   {

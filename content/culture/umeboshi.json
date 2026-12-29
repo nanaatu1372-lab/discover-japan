@@ -17,23 +17,27 @@
   {
    "t": "h2",
    "text": "「梅干しの歴史と文化」",
-   "text_r": "「⟦梅干|うめぼ⟧しの⟦歴史|れきし⟧と⟦文化|ぶんか⟧」"
+   "text_r": "「⟦梅干|うめぼ⟧しの⟦歴史|れきし⟧と⟦文化|ぶんか⟧」",
+   "en": "The history and culture of umeboshi"
   },
   {
    "t": "p",
    "text": "難しさ：★☆☆☆☆",
    "style": "bold",
-   "text_r": "⟦難|むずか⟧しさ：★☆☆☆☆"
+   "text_r": "⟦難|むずか⟧しさ：★☆☆☆☆",
+   "en": "Difficulty: ★☆☆☆☆"
   },
   {
    "t": "h3",
-   "text": "キーワード"
+   "text": "キーワード",
+   "en": "Keywords"
   },
   {
    "t": "p",
    "text": "伝説 / 和食 / 保存食 / 薬 / 老舗",
    "style": "plain",
-   "text_r": "⟦伝説|でんせつ⟧ / ⟦和食|わしょく⟧ / ⟦保存食|ほぞんしょく⟧ / ⟦薬|くすり⟧ / ⟦老舗|しにせ⟧"
+   "text_r": "⟦伝説|でんせつ⟧ / ⟦和食|わしょく⟧ / ⟦保存食|ほぞんしょく⟧ / ⟦薬|くすり⟧ / ⟦老舗|しにせ⟧",
+   "en": "Legend / Japanese food / preserved food / medicine / long-established shop"
   },
   {
    "t": "hr"
@@ -41,31 +45,36 @@
   {
    "t": "h3",
    "text": "梅干し（うめぼし）のはじまり",
-   "text_r": "⟦梅干|うめぼ⟧し（うめぼし）のはじまり"
+   "text_r": "⟦梅干|うめぼ⟧し（うめぼし）のはじまり",
+   "en": "How umeboshi began"
   },
   {
    "t": "p",
    "text": "日本の伝統的な食べ物の中で、梅干しはおにぎりやお弁当に使われることで有名です。梅干しはただの食べ物ではなく、日本の歴史や文化と深い関係があります。",
    "style": "plain",
-   "text_r": "⟦日本|にっぽん⟧の⟦伝統的|でんとうてき⟧な⟦食|た⟧べ⟦物|もの⟧の中で、⟦梅干|うめぼ⟧しはおにぎりやお⟦弁当|べんとう⟧に⟦使|つか⟧われることで⟦有名|ゆうめい⟧です。⟦梅干|うめぼ⟧しはただの⟦食|た⟧べ⟦物|もの⟧ではなく、⟦日本|にっぽん⟧の⟦歴史|れきし⟧や⟦文化|ぶんか⟧と⟦深|ふか⟧い⟦関係|かんけい⟧があります。"
+   "text_r": "⟦日本|にっぽん⟧の⟦伝統的|でんとうてき⟧な⟦食|た⟧べ⟦物|もの⟧の中で、⟦梅干|うめぼ⟧しはおにぎりやお⟦弁当|べんとう⟧に⟦使|つか⟧われることで⟦有名|ゆうめい⟧です。⟦梅干|うめぼ⟧しはただの⟦食|た⟧べ⟦物|もの⟧ではなく、⟦日本|にっぽん⟧の⟦歴史|れきし⟧や⟦文化|ぶんか⟧と⟦深|ふか⟧い⟦関係|かんけい⟧があります。",
+   "en": "Among Japan's traditional foods, umeboshi is famous for being used in rice balls and bento. Umeboshi is not just food; it is deeply connected to Japan's history and culture."
   },
   {
    "t": "p",
    "text": "梅干しのはじまりについては、いろいろな話があります。",
    "style": "plain",
-   "text_r": "⟦梅干|うめぼ⟧しのはじまりについては、いろいろな⟦話|はなし⟧があります。"
+   "text_r": "⟦梅干|うめぼ⟧しのはじまりについては、いろいろな⟦話|はなし⟧があります。",
+   "en": "There are many stories about how umeboshi began."
   },
   {
    "t": "p",
    "text": "平安時代の文献（ぶんけん）には、梅を塩でつけたものが病気の予防に使われていたという記録があります。",
    "style": "plain",
-   "text_r": "⟦平安|へいあん⟧⟦時代|じだい⟧の⟦文献|ぶんけん⟧には、⟦梅|うめ⟧を⟦塩|しお⟧でつけたものが⟦病気|びょうき⟧の⟦予防|よぼう⟧に⟦使|つか⟧われていたという⟦記録|きろく⟧があります。"
+   "text_r": "⟦平安|へいあん⟧⟦時代|じだい⟧の⟦文献|ぶんけん⟧には、⟦梅|うめ⟧を⟦塩|しお⟧でつけたものが⟦病気|びょうき⟧の⟦予防|よぼう⟧に⟦使|つか⟧われていたという⟦記録|きろく⟧があります。",
+   "en": "Records from the Heian period say that plums pickled in salt were used to prevent illness."
   },
   {
    "t": "p",
    "text": "最初は食べ物というよりも、薬として使われていたのです。",
    "style": "plain",
-   "text_r": "⟦最初|さいしょ⟧は⟦食|た⟧べ⟦物|もの⟧というよりも、⟦薬|くすり⟧として⟦使|つか⟧われていたのです。"
+   "text_r": "⟦最初|さいしょ⟧は⟦食|た⟧べ⟦物|もの⟧というよりも、⟦薬|くすり⟧として⟦使|つか⟧われていたのです。",
+   "en": "At first they were used more as medicine than as food."
   },
   {
    "t": "image",
@@ -77,13 +86,15 @@
    "t": "p",
    "text": "また、梅干しは戦国時代（せんごくじだい）には、武士が戦のときに持っていく保存食（ほぞんしょく）として使われていました。",
    "style": "plain",
-   "text_r": "また、⟦梅干|うめぼ⟧しは⟦戦国時代|せんごくじだい⟧には、⟦武士|ぶし⟧が⟦戦|いくさ⟧のときに⟦持|も⟧っていく⟦保存食|ほぞんしょく⟧として⟦使|つか⟧われていました。"
+   "text_r": "また、⟦梅干|うめぼ⟧しは⟦戦国時代|せんごくじだい⟧には、⟦武士|ぶし⟧が⟦戦|いくさ⟧のときに⟦持|も⟧っていく⟦保存食|ほぞんしょく⟧として⟦使|つか⟧われていました。",
+   "en": "In the Warring States period, samurai took umeboshi to battle as preserved food."
   },
   {
    "t": "p",
    "text": "長い間保存でき、体にいい食べ物だったからです。",
    "style": "plain",
-   "text_r": "⟦長|なが⟧い間保存でき、⟦体|からだ⟧にいい⟦食|た⟧べ⟦物|もの⟧だったからです。"
+   "text_r": "⟦長|なが⟧い間保存でき、⟦体|からだ⟧にいい⟦食|た⟧べ⟦物|もの⟧だったからです。",
+   "en": "That is because it kept for a long time and was good for the body."
   },
   {
    "t": "hr"
@@ -92,7 +103,8 @@
    "t": "p",
    "text": "12世紀に活躍（かつやく）した後醍醐天皇（ごだいごてんのう）が病気になったとき、梅干しと昆布を食べて元気になったといわれています。",
    "style": "plain",
-   "text_r": "12⟦世紀|せいき⟧に⟦活躍|かつやく⟧した⟦後醍醐天皇|ごだいごてんのう⟧が⟦病気|びょうき⟧になったとき、⟦梅干|うめぼ⟧しと⟦昆布|こんぶ⟧を⟦食|た⟧べて⟦元気|げんき⟧になったといわれています。"
+   "text_r": "12⟦世紀|せいき⟧に⟦活躍|かつやく⟧した⟦後醍醐天皇|ごだいごてんのう⟧が⟦病気|びょうき⟧になったとき、⟦梅干|うめぼ⟧しと⟦昆布|こんぶ⟧を⟦食|た⟧べて⟦元気|げんき⟧になったといわれています。",
+   "en": "It is said that when Emperor Go-Daigo became ill, he ate umeboshi and kombu and got well."
   },
   {
    "t": "image",
@@ -104,13 +116,15 @@
    "t": "p",
    "text": "戦国時代の武将（ぶしょう）、武田信玄（たけだしんげん）も梅干しを重宝していたといわれています。",
    "style": "plain",
-   "text_r": "⟦戦国|せんごく⟧⟦時代|じだい⟧の⟦武将|ぶしょう⟧、⟦武田信玄|たけだしんげん⟧も⟦梅干|うめぼ⟧しを⟦重宝|ちょうほう⟧していたといわれています。"
+   "text_r": "⟦戦国|せんごく⟧⟦時代|じだい⟧の⟦武将|ぶしょう⟧、⟦武田信玄|たけだしんげん⟧も⟦梅干|うめぼ⟧しを⟦重宝|ちょうほう⟧していたといわれています。",
+   "en": "Takeda Shingen, a warlord of the Warring States period, is also said to have valued umeboshi highly."
   },
   {
    "t": "p",
    "text": "戦の前に兵士たちに梅干しを食べさせ、体力をつけさせたという話があります。",
    "style": "plain",
-   "text_r": "⟦戦|いくさ⟧の前に⟦兵士|へいし⟧たちに⟦梅干|うめぼ⟧しを⟦食|た⟧べさせ、⟦体力|たいりょく⟧をつけさせたという⟦話|はなし⟧があります。"
+   "text_r": "⟦戦|いくさ⟧の前に⟦兵士|へいし⟧たちに⟦梅干|うめぼ⟧しを⟦食|た⟧べさせ、⟦体力|たいりょく⟧をつけさせたという⟦話|はなし⟧があります。",
+   "en": "There is a story that he had his soldiers eat umeboshi before battle to build their strength."
   },
   {
    "t": "hr"
@@ -119,13 +133,15 @@
    "t": "p",
    "text": "日本には、何百年も梅干しを作りつづけている「老舗」があります。",
    "style": "plain",
-   "text_r": "⟦日本|にっぽん⟧には、何百年も⟦梅干|うめぼ⟧しを⟦作|つく⟧りつづけている「⟦老舗|しにせ⟧」があります。"
+   "text_r": "⟦日本|にっぽん⟧には、何百年も⟦梅干|うめぼ⟧しを⟦作|つく⟧りつづけている「⟦老舗|しにせ⟧」があります。",
+   "en": "Japan has \"shinise\", long-established shops that have made umeboshi for hundreds of years."
   },
   {
    "t": "p",
    "text": "和歌山県（わかやまけん）の「中田食品」は明治30年（1897年）に創業し、今も全国に梅干しを届けています。",
    "style": "plain",
-   "text_r": "⟦和歌山県|わかやまけん⟧の「⟦中田|なかた⟧⟦食品|しょくひん⟧」は⟦明治|めいじ⟧30年（1897年）に⟦創業|そうぎょう⟧し、今も⟦全国|ぜんこく⟧に⟦梅干|うめぼ⟧しを⟦届|とど⟧けています。"
+   "text_r": "⟦和歌山県|わかやまけん⟧の「⟦中田|なかた⟧⟦食品|しょくひん⟧」は⟦明治|めいじ⟧30年（1897年）に⟦創業|そうぎょう⟧し、今も⟦全国|ぜんこく⟧に⟦梅干|うめぼ⟧しを⟦届|とど⟧けています。",
+   "en": "\"Nakata Foods\" in Wakayama was founded in 1897 (Meiji 30) and still sends umeboshi all over Japan."
   },
   {
    "t": "image",
@@ -137,7 +153,8 @@
    "t": "p",
    "text": "京都には、江戸時代からつづく梅干しの店があり、皇室（こうしつ）にも納品（のうひん）していたという歴史があります。",
    "style": "plain",
-   "text_r": "⟦京都|きょうと⟧には、⟦江戸|えど⟧⟦時代|じだい⟧からつづく⟦梅干|うめぼ⟧しの⟦店|みせ⟧があり、⟦皇室|こうしつ⟧にも⟦納品|のうひん⟧していたという⟦歴史|れきし⟧があります。"
+   "text_r": "⟦京都|きょうと⟧には、⟦江戸|えど⟧⟦時代|じだい⟧からつづく⟦梅干|うめぼ⟧しの⟦店|みせ⟧があり、⟦皇室|こうしつ⟧にも⟦納品|のうひん⟧していたという⟦歴史|れきし⟧があります。",
+   "en": "In Kyoto there is an umeboshi shop dating from the Edo period that once supplied the Imperial family."
   },
   {
    "t": "image",
@@ -152,13 +169,15 @@
    "t": "p",
    "text": "昔のように毎日梅干しを食べる人は少なくなりましたが、「健康にいい」「日本らしい味」として、今も人気があります。",
    "style": "plain",
-   "text_r": "⟦昔|むかし⟧のように⟦毎日|まいにち⟧⟦梅干|うめぼ⟧しを⟦食|た⟧べる人は⟦少|すく⟧なくなりましたが、「⟦健康|けんこう⟧にいい」「⟦日本|にっぽん⟧らしい⟦味|あじ⟧」として、今も⟦人気|にんき⟧があります。"
+   "text_r": "⟦昔|むかし⟧のように⟦毎日|まいにち⟧⟦梅干|うめぼ⟧しを⟦食|た⟧べる人は⟦少|すく⟧なくなりましたが、「⟦健康|けんこう⟧にいい」「⟦日本|にっぽん⟧らしい⟦味|あじ⟧」として、今も⟦人気|にんき⟧があります。",
+   "en": "Fewer people eat umeboshi every day as they did long ago, but it is still popular as \"good for your health\" and \"a truly Japanese taste\"."
   },
   {
    "t": "p",
    "text": "海外でも「UMEBOSHI」として知られるようになり、日本食レストランで出されることもあります。",
    "style": "plain",
-   "text_r": "⟦海外|かいがい⟧でも「UMEBOSHI」として⟦知|し⟧られるようになり、⟦日本食|にほんしょく⟧レストランで⟦出|だ⟧されることもあります。"
+   "text_r": "⟦海外|かいがい⟧でも「UMEBOSHI」として⟦知|し⟧られるようになり、⟦日本食|にほんしょく⟧レストランで⟦出|だ⟧されることもあります。",
+   "en": "It has become known abroad as \"UMEBOSHI\" too, and is sometimes served in Japanese restaurants."
   },
   {
    "t": "hr"
@@ -216,6 +235,32 @@
      "⟦重宝|ちょうほう⟧する（ちょうほうする）",
      "⟦大切|たいせつ⟧にしてよく⟦使|つか⟧うこと"
     ]
+   ],
+   "rows_en": [
+    [
+     "Vocabulary",
+     "Meaning"
+    ],
+    [
+     "Fushigi (strange, mysterious)",
+     "Something interesting and unexplained that you would not normally expect"
+    ],
+    [
+     "Kusuri (medicine)",
+     "Something used to cure illness"
+    ],
+    [
+     "Hozonshoku (preserved food)",
+     "Food that can be kept for a long time"
+    ],
+    [
+     "Shinise (long-established shop)",
+     "A shop that has continued for a long time since the old days"
+    ],
+    [
+     "Chōhō suru (to value)",
+     "To treasure something and use it often"
+    ]
    ]
   },
   {
@@ -228,6 +273,10 @@
    "items_r": [
     "あなたの⟦国|くに⟧にも、⟦健康|けんこう⟧のために⟦昔|むかし⟧から⟦食|た⟧べられている⟦食|た⟧べ⟦物|もの⟧はありますか？その⟦食|た⟧べ⟦物|もの⟧は、どんな⟦歴史|れきし⟧や⟦伝説|でんせつ⟧がありますか？",
     "⟦梅干|うめぼ⟧しのように、今ではあまり⟦食|た⟧べられなくなったけれど、⟦文化|ぶんか⟧として⟦大切|たいせつ⟧にされているものはありますか？その⟦理由|りゆう⟧は何ですか？"
+   ],
+   "items_en": [
+    "Does your country have a food that people have eaten for health since long ago? What history or legends does it have?",
+    "Is there something, like umeboshi, that people eat less now but still treasure as culture? Why?"
    ]
   }
  ]

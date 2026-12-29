@@ -234,6 +234,8 @@ def page_html(p, cards, prev, nxt, h):
                f'<button type="button" class="tool" data-act="print">{B("Print / PDF", "印刷・PDF")}</button>'
                + (f'<button type="button" class="tool" data-act="cards">{B("Flashcards", "フラッシュカード")}</button>'
                   f'<button type="button" class="tool" data-act="quiz">{B("Quick quiz", "小テスト")}</button>' if len(lines) >= 4 else "")
+               + (f'<button type="button" class="tool" data-act="en" aria-pressed="false">{B("English", "英語訳")} <span class="sw" aria-hidden="true"></span></button>'
+                  if any(b.get("en") or b.get("items_en") or b.get("rows_en") for b in p["blocks"]) else "")
                + f'<button type="button" class="tool" data-act="furi" aria-pressed="true">{B("Furigana", "ふりがな")} <span class="sw" aria-hidden="true"></span></button>'
                + f'<button type="button" class="tool learned" data-act="learned" aria-pressed="false">{B("Mark as learned", "学習済みにする")}</button>'
                '</div>\n')
@@ -243,7 +245,8 @@ def page_html(p, cards, prev, nxt, h):
     for b in p["blocks"]:
         t = b["t"]
         if t in ("h2", "h3"):
-            out.append(f'<{t}>{_rich(b.get("text_r") or b["text"])}</{t}>\n')
+            tr = f'<span class="tr" lang="en">{esc(b["en"])}</span>' if b.get("en") else ""
+            out.append(f'<{t}>{_rich(b.get("text_r") or b["text"])}{tr}</{t}>\n')
         elif t == "line":
             parts = []
             if b.get("ja"):
@@ -261,13 +264,17 @@ def page_html(p, cards, prev, nxt, h):
             st = b.get("style")
             s = f"<strong>{s}</strong>" if st == "bold" else f"<em>{s}</em>" if st == "italic" else s
             out.append(f"<p>{s}</p>\n")
+            if b.get("en"):
+                out.append(f'<p class="tr" lang="en">{esc(b["en"])}</p>\n')
         elif t == "list":
             tag = "ol" if b.get("ordered") else "ul"
-            out.append(f"<{tag}>" + "".join(f"<li>{_rich(i)}</li>" for i in (b.get("items_r") or b.get("items", []))) + f"</{tag}>\n")
+            out.append(f"<{tag}>" + "".join(f"<li>{_rich(i)}" + (f'<span class="tr" lang="en">{esc(e)}</span>' if e else "") + "</li>"
+                                                for i, e in zip(b.get("items_r") or b.get("items", []), b.get("items_en") or [""] * len(b.get("items", [])))) + f"</{tag}>\n")
         elif t == "table":
             rows = b.get("rows_r") or b.get("rows") or []
             if rows:
-                body = "".join("<tr>" + "".join(f"<td>{_rich(c)}</td>" for c in r) + "</tr>" for r in rows)
+                ens = b.get("rows_en") or [[""] * len(r) for r in rows]
+                body = "".join("<tr>" + "".join(f"<td>{_rich(c)}" + (f'<span class="tr" lang="en">{esc(e)}</span>' if e else "") + "</td>" for c, e in zip(r, er)) + "</tr>" for r, er in zip(rows, ens))
                 out.append(f'<div class="table-wrap"><table>{body}</table></div>\n')
         elif t == "hr":
             out.append("<hr>\n")

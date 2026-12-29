@@ -167,77 +167,91 @@
   },
   {
    "t": "h3",
-   "text": "【もんだい１】（せんたくし）"
+   "text": "【もんだい１】（せんたくし）",
+   "en": "[Question 1]"
   },
   {
    "t": "p",
    "text": "「懐石料理（かいせきりょうり）」は、どんなことをお皿の上であらわしていますか。",
    "style": "bold",
-   "text_r": "「⟦懐石料理|かいせきりょうり⟧」は、どんなことをお⟦皿|さら⟧の上であらわしていますか。"
+   "text_r": "「⟦懐石料理|かいせきりょうり⟧」は、どんなことをお⟦皿|さら⟧の上であらわしていますか。",
+   "en": "What does a \"kaiseki\" meal show on the plate?"
   },
   {
    "t": "p",
    "text": "A. にんげんの顔",
    "style": "plain",
-   "text_r": "A. にんげんの⟦顔|かお⟧"
+   "text_r": "A. にんげんの⟦顔|かお⟧",
+   "en": "A. A human face"
   },
   {
    "t": "p",
    "text": "B. にくのしゅるい",
-   "style": "plain"
+   "style": "plain",
+   "en": "B. Kinds of meat"
   },
   {
    "t": "p",
    "text": "C. 庭の景色（にわのけしき）",
    "style": "plain",
-   "text_r": "C. ⟦庭|にわ⟧の⟦景色|にわのけしき⟧"
+   "text_r": "C. ⟦庭|にわ⟧の⟦景色|にわのけしき⟧",
+   "en": "C. A garden scene"
   },
   {
    "t": "p",
    "text": "D. えのかたち",
-   "style": "plain"
+   "style": "plain",
+   "en": "D. The shape of a picture"
   },
   {
    "t": "p",
    "text": "正解：C. にわのけしき",
    "style": "plain",
-   "text_r": "⟦正解|せいかい⟧：C. にわのけしき"
+   "text_r": "⟦正解|せいかい⟧：C. にわのけしき",
+   "en": "Answer: C. A garden scene"
   },
   {
    "t": "h3",
-   "text": "【もんだい２】"
+   "text": "【もんだい２】",
+   "en": "[Question 2]"
   },
   {
    "t": "p",
    "text": "「出汁（だし）」は、なにからつくりますか。",
    "style": "bold",
-   "text_r": "「⟦出汁|だし⟧」は、なにからつくりますか。"
+   "text_r": "「⟦出汁|だし⟧」は、なにからつくりますか。",
+   "en": "What is \"dashi\" made from?"
   },
   {
    "t": "p",
    "text": "A. ぎゅうにくやぶたにく",
-   "style": "plain"
+   "style": "plain",
+   "en": "A. Beef or pork"
   },
   {
    "t": "p",
    "text": "B. くだものとさとう",
-   "style": "plain"
+   "style": "plain",
+   "en": "B. Fruit and sugar"
   },
   {
    "t": "p",
    "text": "C. こんぶやかつおぶし",
-   "style": "plain"
+   "style": "plain",
+   "en": "C. Kelp (kombu) and dried bonito flakes (katsuobushi)"
   },
   {
    "t": "p",
    "text": "D. パンやバター",
-   "style": "plain"
+   "style": "plain",
+   "en": "D. Bread and butter"
   },
   {
    "t": "p",
    "text": "正解：C. こんぶやかつおぶし",
    "style": "plain",
-   "text_r": "⟦正解|せいかい⟧：C. こんぶやかつおぶし"
+   "text_r": "⟦正解|せいかい⟧：C. こんぶやかつおぶし",
+   "en": "Answer: C. Kelp and dried bonito flakes"
   }
  ]
 }

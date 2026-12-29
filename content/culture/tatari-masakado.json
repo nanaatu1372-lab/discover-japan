@@ -17,43 +17,50 @@
   {
    "t": "h2",
    "text": "平将門（たいらのまさかど）と首塚（くびづか）",
-   "text_r": "⟦平将門|たいらのまさかど⟧と⟦首塚|くびづか⟧"
+   "text_r": "⟦平将門|たいらのまさかど⟧と⟦首塚|くびづか⟧",
+   "en": "Taira no Masakado and his head mound"
   },
   {
    "t": "p",
    "text": "平将門（たいらのまさかど）は、1000年くらい前の日本（へいあん時代）に生きた人です。",
    "style": "plain",
-   "text_r": "⟦平将門|たいらのまさかど⟧は、1000年くらい前の⟦日本|にっぽん⟧（へいあん⟦時代|じだい⟧）に⟦生|い⟧きた人です。"
+   "text_r": "⟦平将門|たいらのまさかど⟧は、1000年くらい前の⟦日本|にっぽん⟧（へいあん⟦時代|じだい⟧）に⟦生|い⟧きた人です。",
+   "en": "Taira no Masakado lived in Japan about 1,000 years ago (the Heian period)."
   },
   {
    "t": "p",
    "text": "関東（今の東京や千葉）で、悪い政治をしていた人たちを止めるために戦いました。でも、朝廷（ちょうてい＝天皇の政府）にさからったので、",
    "style": "plain",
-   "text_r": "⟦関東|かんとう⟧（今の⟦東京|とうきょう⟧や⟦千葉|ちば⟧）で、⟦悪|わる⟧い⟦政治|せいじ⟧をしていた人たちを⟦止|と⟧めるために⟦戦|たたか⟧いました。でも、⟦朝廷|ちょうてい⟧（ちょうてい＝⟦天皇|てんのう⟧の⟦政府|せいふ⟧）にさからったので、"
+   "text_r": "⟦関東|かんとう⟧（今の⟦東京|とうきょう⟧や⟦千葉|ちば⟧）で、⟦悪|わる⟧い⟦政治|せいじ⟧をしていた人たちを⟦止|と⟧めるために⟦戦|たたか⟧いました。でも、⟦朝廷|ちょうてい⟧（ちょうてい＝⟦天皇|てんのう⟧の⟦政府|せいふ⟧）にさからったので、",
+   "en": "In Kanto (today's Tokyo and Chiba), he fought to stop people who were governing badly. But because he went against the imperial court (the Emperor's government),"
   },
   {
    "t": "p",
    "text": "「はんらんしゃ」（反乱をおこした人）として殺されてしまいました。",
    "style": "plain",
-   "text_r": "「はんらんしゃ」（⟦反乱|はんらん⟧をおこした人）として⟦殺|ころ⟧されてしまいました。"
+   "text_r": "「はんらんしゃ」（⟦反乱|はんらん⟧をおこした人）として⟦殺|ころ⟧されてしまいました。",
+   "en": "he was killed as a \"rebel\" (someone who started an uprising)."
   },
   {
    "t": "p",
    "text": "そのあと、将門の首（くび）は京都に送られて、町の中に見せられました。",
    "style": "plain",
-   "text_r": "そのあと、⟦将門|まさかど⟧の⟦首|くび⟧は⟦京都|きょうと⟧に⟦送|おく⟧られて、⟦町|まち⟧の中に⟦見|み⟧せられました。"
+   "text_r": "そのあと、⟦将門|まさかど⟧の⟦首|くび⟧は⟦京都|きょうと⟧に⟦送|おく⟧られて、⟦町|まち⟧の中に⟦見|み⟧せられました。",
+   "en": "After that, Masakado's head was sent to Kyoto and shown in the middle of the city."
   },
   {
    "t": "p",
    "text": "しかし、伝説では、将門の首が夜に光って空を飛び、関東（むさしのくに）に落ちたと言われています。",
    "style": "plain",
-   "text_r": "しかし、⟦伝説|でんせつ⟧では、⟦将門|まさかど⟧の⟦首|くび⟧が⟦夜|よる⟧に⟦光|ひか⟧って⟦空|そら⟧を⟦飛|と⟧び、⟦関東|むさしのくに⟧に⟦落|お⟧ちたと⟦言|い⟧われています。"
+   "text_r": "しかし、⟦伝説|でんせつ⟧では、⟦将門|まさかど⟧の⟦首|くび⟧が⟦夜|よる⟧に⟦光|ひか⟧って⟦空|そら⟧を⟦飛|と⟧び、⟦関東|むさしのくに⟧に⟦落|お⟧ちたと⟦言|い⟧われています。",
+   "en": "But the legend says that Masakado's head glowed at night, flew through the sky and fell in Kanto."
   },
   {
    "t": "p",
    "text": "そこに人々はおそろしい力（たたり）を感じて、小さな「塚（つか）」をつくって、供養（くよう）しました。これが「将門の首塚（くびづか）」です。",
    "style": "plain",
-   "text_r": "そこに⟦人々|ひとびと⟧はおそろしい⟦力|たたり⟧を⟦感|かん⟧じて、⟦小|ちい⟧さな「⟦塚|つか⟧」をつくって、⟦供養|くよう⟧しました。これが「⟦将門|まさかど⟧の⟦首塚|くびづか⟧」です。"
+   "text_r": "そこに⟦人々|ひとびと⟧はおそろしい⟦力|たたり⟧を⟦感|かん⟧じて、⟦小|ちい⟧さな「⟦塚|つか⟧」をつくって、⟦供養|くよう⟧しました。これが「⟦将門|まさかど⟧の⟦首塚|くびづか⟧」です。",
+   "en": "People felt a frightening power there, so they built a small mound (tsuka) and held services for him. This is the \"Masakado Kubizuka\"."
   },
   {
    "t": "hr"
@@ -61,18 +68,21 @@
   {
    "t": "h2",
    "text": "👻 たたりの伝説（でんせつ）",
-   "text_r": "👻 たたりの⟦伝説|でんせつ⟧"
+   "text_r": "👻 たたりの⟦伝説|でんせつ⟧",
+   "en": "👻 The legend of the curse"
   },
   {
    "t": "p",
    "text": "将門の首塚をこわしたり、無くそうとすると、事故（じこ）や病気が続くと言われています。",
    "style": "plain",
-   "text_r": "⟦将門|まさかど⟧の⟦首塚|くびづか⟧をこわしたり、⟦無|な⟧くそうとすると、⟦事故|じこ⟧や⟦病気|びょうき⟧が⟦続|つづ⟧くと⟦言|い⟧われています。"
+   "text_r": "⟦将門|まさかど⟧の⟦首塚|くびづか⟧をこわしたり、⟦無|な⟧くそうとすると、⟦事故|じこ⟧や⟦病気|びょうき⟧が⟦続|つづ⟧くと⟦言|い⟧われています。",
+   "en": "It is said that if anyone breaks the mound or tries to remove it, accidents and illnesses follow."
   },
   {
    "t": "h3",
    "text": "例：",
-   "text_r": "⟦例|れい⟧："
+   "text_r": "⟦例|れい⟧：",
+   "en": "Examples:"
   },
   {
    "t": "list",
@@ -86,13 +96,19 @@
     "1923年、関東大しんさいのあと、⟦役所|やくしょ⟧が⟦塚|つか⟧をこわして⟦建物|たてもの⟧をたてました。すると、⟦大臣|だいじん⟧や⟦役人|やくにん⟧がたくさん⟦亡|な⟧くなりました。",
     "1970年代にビルをたてたときも、⟦工事|こうじ⟧の人が⟦何人|なんにん⟧も⟦事故|じこ⟧で⟦死|し⟧んだそうです。",
     "⟦戦争|せんそう⟧のあと、アメリカの⟦軍隊|ぐんたい⟧（GHQ）がこの⟦塚|つか⟧をなくそうとしたとき、⟦工事|こうじ⟧でブルドーザーがこわれて人が⟦亡|な⟧くなりました。"
+   ],
+   "items_en": [
+    "In 1923, after the Great Kanto Earthquake, the government broke the mound and put up a building. Then many ministers and officials died.",
+    "When a building was put up in the 1970s too, several construction workers are said to have died in accidents.",
+    "After the war, when the US forces (GHQ) tried to remove the mound, a bulldozer broke during the work and a person died."
    ]
   },
   {
    "t": "p",
    "text": "人々は「これは将門のたたりだ」と考え、塚を元に戻しておまいりを続けました。",
    "style": "plain",
-   "text_r": "⟦人々|ひとびと⟧は「これは⟦将門|まさかど⟧のたたりだ」と⟦考|かんが⟧え、⟦塚|つか⟧を⟦元|もと⟧に⟦戻|もど⟧しておまいりを⟦続|つづ⟧けました。"
+   "text_r": "⟦人々|ひとびと⟧は「これは⟦将門|まさかど⟧のたたりだ」と⟦考|かんが⟧え、⟦塚|つか⟧を⟦元|もと⟧に⟦戻|もど⟧しておまいりを⟦続|つづ⟧けました。",
+   "en": "People thought \"this is Masakado's curse\", so they restored the mound and kept praying there."
   },
   {
    "t": "image",
@@ -106,13 +122,15 @@
   {
    "t": "h2",
    "text": "⛩️ 今の信仰（しんこう）",
-   "text_r": "⛩️ 今の⟦信仰|しんこう⟧"
+   "text_r": "⛩️ 今の⟦信仰|しんこう⟧",
+   "en": "⛩️ Belief today"
   },
   {
    "t": "p",
    "text": "今の日本では、将門のことを「民（たみ）のために戦ったヒーロー」と考える人がふえました。",
    "style": "plain",
-   "text_r": "今の⟦日本|にっぽん⟧では、⟦将門|まさかど⟧のことを「⟦民|たみ⟧のために⟦戦|たたか⟧ったヒーロー」と⟦考|かんが⟧える人がふえました。"
+   "text_r": "今の⟦日本|にっぽん⟧では、⟦将門|まさかど⟧のことを「⟦民|たみ⟧のために⟦戦|たたか⟧ったヒーロー」と⟦考|かんが⟧える人がふえました。",
+   "en": "In Japan today, more people think of Masakado as \"a hero who fought for the people\"."
   },
   {
    "t": "list",
@@ -126,6 +144,11 @@
     "⟦神田明神|かんだみょうじん⟧という⟦神社|じんじゃ⟧では、⟦将門|まさかど⟧をまつっています。",
     "⟦商売|しょうばい⟧や⟦仕事|しごと⟧でがんばりたい人たちが、「⟦勝負運|しょうぶうん⟧」や「⟦商売繁盛|しょうばいはんじょう⟧の神様」としておまいりします。",
     "⟦東京|とうきょう⟧の⟦大手町|おおてまち⟧という⟦町|まち⟧の中に、今も⟦小|ちい⟧さな⟦塚|つか⟧（将門塚）が⟦残|のこ⟧っています。⟦多|おお⟧くの⟦会社員|かいしゃいん⟧や⟦観光客|かんこうきゃく⟧が、しずかに手をあわせています。"
+   ],
+   "items_en": [
+    "Kanda Myojin shrine enshrines Masakado.",
+    "People who want to do well in business or work pray to him as a god of \"luck in competition\" and \"thriving business\".",
+    "In the Otemachi area of Tokyo, the small mound (Masakado-zuka) still remains. Many office workers and tourists quietly put their hands together there."
    ]
   },
   {

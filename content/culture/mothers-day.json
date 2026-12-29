@@ -18,7 +18,8 @@
    "t": "p",
    "text": "世界の母の日：",
    "style": "bold",
-   "text_r": "⟦世界|せかい⟧の⟦母|はは⟧の⟦日|ひ⟧："
+   "text_r": "⟦世界|せかい⟧の⟦母|はは⟧の⟦日|ひ⟧：",
+   "en": "Mother's Day around the world:"
   },
   {
    "t": "list",
@@ -30,13 +31,18 @@
    "items_r": [
     "アメリカ：5月の第2⟦日曜日|にちようび⟧。1907年にアンナ・ジャービスが⟦始|はじ⟧め、1914年に⟦国|くに⟧の⟦祝日|しゅくじつ⟧になりました。",
     "メキシコ：⟦毎年|まいとし⟧5月10日。1922年に⟦新聞|しんぶん⟧⟦記者|きしゃ⟧のラファエル・アルドゥシンが⟦提案|ていあん⟧し、⟦国民的|こくみんてき⟧な⟦祝日|しゅくじつ⟧となりました。"
+   ],
+   "items_en": [
+    "USA: the second Sunday of May. Anna Jarvis started it in 1907, and it became a national holiday in 1914.",
+    "Mexico: May 10 every year. Newspaper reporter Rafael Alducin proposed it in 1922, and it became a national celebration."
    ]
   },
   {
    "t": "p",
    "text": "日本の母の日：",
    "style": "bold",
-   "text_r": "⟦日本|にっぽん⟧の⟦母|はは⟧の⟦日|ひ⟧："
+   "text_r": "⟦日本|にっぽん⟧の⟦母|はは⟧の⟦日|ひ⟧：",
+   "en": "Mother's Day in Japan:"
   },
   {
    "t": "list",
@@ -46,12 +52,16 @@
    ],
    "items_r": [
     "⟦日本|にっぽん⟧では、1949年からアメリカと⟦同|おな⟧じく5月の第2⟦日曜日|にちようび⟧に⟦母|はは⟧の⟦日|ひ⟧を⟦祝|いわ⟧うようになりました。"
+   ],
+   "items_en": [
+    "Since 1949, Japan has celebrated Mother's Day on the second Sunday of May, the same as the USA."
    ]
   },
   {
    "t": "h2",
    "text": "母の日のはじまり",
-   "text_r": "⟦母|はは⟧の⟦日|ひ⟧のはじまり"
+   "text_r": "⟦母|はは⟧の⟦日|ひ⟧のはじまり",
+   "en": "How Mother's Day began"
   },
   {
    "t": "p",
