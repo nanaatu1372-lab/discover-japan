@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Learn Japanese with Japanese Culture | Discover Nippon</title>
+<link>https://nanaatu1372-lab.github.io/discover-japan/japanese-culture.html</link>
+<atom:link href="https://nanaatu1372-lab.github.io/discover-japan/podcast.xml" rel="self" type="application/rss+xml"/>
+<language>ja</language>
+<description><![CDATA[Learn Japanese by listening to short stories about Japanese culture, read slowly in natural Japanese. Each episode is one lesson from Discover Nippon: tea ceremony, festivals, food, manners and everyday life in Japan, for JLPT N5 to N1 learners. At the end, the key sentences are read again slowly. Read along with furigana, English translations, a kanji dictionary and a quick quiz on the website. Japanese listening practice / Japanese podcast for beginners and intermediate learners. 日本語 リスニング・日本文化・やさしい日本語。 Voice: VOICEVOX:冥鳴ひまり]]></description>
+<itunes:summary><![CDATA[Learn Japanese by listening to short stories about Japanese culture, read slowly in natural Japanese. Each episode is one lesson from Discover Nippon: tea ceremony, festivals, food, manners and everyday life in Japan, for JLPT N5 to N1 learners. At the end, the key sentences are read again slowly. Read along with furigana, English translations, a kanji dictionary and a quick quiz on the website. Japanese listening practice / Japanese podcast for beginners and intermediate learners. 日本語 リスニング・日本文化・やさしい日本語。 Voice: VOICEVOX:冥鳴ひまり]]></itunes:summary>
+<itunes:author>Nihongo Michi</itunes:author>
+<itunes:owner><itunes:name>Nihongo Michi</itunes:name><itunes:email>nihongomichi.support@gmail.com</itunes:email></itunes:owner>
+<itunes:image href="https://nanaatu1372-lab.github.io/discover-japan/assets/podcast/cover.jpg"/>
+<itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
+<itunes:explicit>false</itunes:explicit>
+<itunes:type>episodic</itunes:type>
+<copyright>© Nihongo Michi</copyright>
+
+</channel>
+</rss>

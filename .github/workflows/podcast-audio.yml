@@ -1,0 +1,53 @@
+name: Podcast audio
+# Reads each culture lesson aloud with VOICEVOX (voice: 冥鳴ひまり, credit "VOICEVOX:冥鳴ひまり")
+# and saves assets/podcast/audio/<lesson>.mp3. Only new or changed lessons are made again.
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - "scripts/podcast_audio.py"
+      - "data/podcast.json"
+      - ".github/workflows/podcast-audio.yml"
+concurrency:
+  group: podcast-audio
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    services:
+      voicevox:
+        image: voicevox/voicevox_engine:cpu-latest
+        ports:
+          - 50021:50021
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Make audio, saving every few episodes
+        env:
+          MAX_EPISODES: "8"
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for round in $(seq 1 12); do
+            python scripts/podcast_audio.py | tee /tmp/out.txt
+            grep -q "episodes made: 0" /tmp/out.txt && break
+            mkdir -p /tmp/keep && cp -r assets/podcast/audio /tmp/keep/ && cp data/podcast-audio.json /tmp/keep/
+            for i in 1 2 3; do
+              git reset -q --hard && git clean -qfd -e assets/podcast/audio
+              git pull -q --rebase origin main
+              cp -r /tmp/keep/audio/. assets/podcast/audio/ && cp /tmp/keep/podcast-audio.json data/
+              python -m pip install --quiet segno >/dev/null 2>&1 || true
+              python scripts/build_pages.py >/dev/null
+              git add -A .
+              git diff --cached --quiet && break
+              git commit -qm "Podcast audio: more episodes" && git push -q origin HEAD:main && break
+              sleep 5
+            done
+          done

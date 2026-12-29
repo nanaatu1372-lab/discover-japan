@@ -313,6 +313,7 @@ def page_html(p, cards, prev, nxt, h):
                + f'<button type="button" class="tool learned" data-act="learned" aria-pressed="false">{B("Mark as learned", "学習済みにする")}</button>'
                '</div>')
     out = [o.replace("TOOLS_HERE", tools) for o in out]
+    out.append(listen_box(p))
     out.append(f'<p class="kanji-hint no-print">{B("Tip: tap any kanji to see its reading, meaning and stroke count.", "ヒント：漢字をタップすると、読み方・意味・画数が見られます。")}</p>\n')
     ids = by_id()
     n_h2 = 0
@@ -537,6 +538,22 @@ def support_box():
             f'<p>{B("This site is free. 3 bowls of matcha = 1 new culture page.", "このサイトは無料です。抹茶3杯で、新しいページが1つ増えます。")}</p>'
             f'<a class="btn-buy" href="{esc(cfg["url"])}" target="_blank" rel="noopener">{B("Buy me a matcha", "抹茶で応援する")} <span aria-hidden="true">→</span></a>'
             '</div></aside>\n')
+
+
+def listen_box(p):
+    """Audio of the lesson (read in Japanese) and, once the show is on Spotify, a Listen on Spotify button."""
+    st = os.path.join(ROOT, "data", "podcast-audio.json")
+    audio = json.load(open(st, encoding="utf-8")).get(p["slug"]) if os.path.exists(st) else None
+    cfg = json.load(open(os.path.join(ROOT, "data", "podcast.json"), encoding="utf-8")) if os.path.exists(os.path.join(ROOT, "data", "podcast.json")) else {}
+    sp = (cfg.get("spotify_episodes") or {}).get(p["slug"]) or cfg.get("spotify_url")
+    if not audio and not sp:
+        return ""
+    mins = f' · {max(1, round(audio["seconds"] / 60))} min' if audio else ""
+    return ('<section class="listen no-print" aria-label="Listen">'
+            f'<p class="listen-h">{B("Listen to this lesson" + mins, "このレッスンを聞く" + mins)}</p>'
+            + (f'<audio controls preload="none" src="assets/podcast/audio/{esc(p["slug"])}.mp3"></audio>' if audio else "")
+            + (f'<a class="btn-spotify" href="{esc(sp)}" target="_blank" rel="noopener">Listen on Spotify ↗</a>' if sp else "")
+            + '<p class="listen-note">Voice: VOICEVOX:冥鳴ひまり</p></section>\n')
 
 
 def float_html():

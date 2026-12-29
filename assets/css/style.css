@@ -965,3 +965,11 @@ article.culture .mcq .print-ans { display: none; }
 .culture-card .ph-art { border-radius: inherit; }
 @media (max-width: 760px) { .level-switch { margin-left: -20px; margin-right: -20px; padding-left: 20px; padding-right: 20px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .level-switch::-webkit-scrollbar { display: none; } .level-switch .pill { flex: none; } }
 .level-bento .culture-card .thumb { border-radius: 20px; }
+
+/* ---------- Listen (lesson audio and Spotify) ---------- */
+.listen { margin: 0 0 22px; padding: 16px 18px; border: 1.5px solid #111; border-radius: 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.listen-h { margin: 0; font-weight: 700; flex: 1 1 100%; }
+.listen audio { flex: 1 1 260px; height: 40px; }
+.btn-spotify { display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; border-radius: 999px; background: #111; color: #fff; font-weight: 700; text-decoration: none; }
+.btn-spotify:hover { background: #bc002d; }
+.listen-note { margin: 0; flex: 1 1 100%; font-size: 12px; color: #777; }
