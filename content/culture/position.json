@@ -94,14 +94,14 @@
    "t": "p",
    "text": "ものには「あります」、人や動物には「います」を使います。",
    "en": "Use arimasu for things, and imasu for people and animals.",
-   "text_r": "ものには「あります」、人や⟦動物|どうぶつ⟧には「います」を⟦使|つか⟧います。"
+   "text_r": "ものには「あります」、⟦人|ひと⟧や⟦動物|どうぶつ⟧には「います」を⟦使|つか⟧います。"
   },
   {
    "t": "line",
    "ja": "本はつくえの上にあります。",
    "en": "The book is on the desk.",
    "romaji": "Hon wa tsukue no ue ni arimasu.",
-   "ja_r": "本はつくえの上にあります。",
+   "ja_r": "⟦本|ほん⟧はつくえの⟦上|うえ⟧にあります。",
    "pic": "📕"
   },
   {
@@ -109,7 +109,7 @@
    "ja": "ねこはいすの下にいます。",
    "en": "The cat is under the chair.",
    "romaji": "Neko wa isu no shita ni imasu.",
-   "ja_r": "ねこはいすの下にいます。",
+   "ja_r": "ねこはいすの⟦下|した⟧にいます。",
    "pic": "🐈"
   },
   {
