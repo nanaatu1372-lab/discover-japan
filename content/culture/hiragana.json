@@ -382,6 +382,9 @@
    ]
   },
   {
+   "t": "wordpanel"
+  },
+  {
    "t": "h2",
    "text": "濁音・半濁音",
    "en": "Dakuten and handakuten",
@@ -507,6 +510,70 @@
      ]
     ]
    ]
+  },
+  {
+   "t": "h2",
+   "text": "ことばであそぼう",
+   "text_r": "ことばであそぼう",
+   "en": "Play with words"
+  },
+  {
+   "t": "p",
+   "text": "上のひらがな表の字を押すと、その字で始まることばが出ます。下のキーボードでことばを作って「しらべる」を押すと、意味がわかります。",
+   "text_r": "⟦上|うえ⟧のひらがな⟦表|ひょう⟧の⟦字|じ⟧を⟦押|お⟧すと、その⟦字|じ⟧で⟦始|はじ⟧まることばが⟦出|で⟧ます。⟦下|した⟧のキーボードでことばを⟦作|つく⟧って「しらべる」を⟦押|お⟧すと、⟦意味|いみ⟧がわかります。",
+   "en": "Tap a letter in the chart above to see words that start with it. Build a word with the keyboard below and tap Look it up to see what it means."
+  },
+  {
+   "t": "h3",
+   "text": "しりとりのルール",
+   "text_r": "しりとりのルール",
+   "en": "Shiritori rules"
+  },
+  {
+   "t": "p",
+   "text": "しりとりは、日本の子どもがよくするあそびです。前のことばの最後の字で、つぎのことばを始めます。",
+   "text_r": "しりとりは、⟦日本|にほん⟧の⟦子|こ⟧どもがよくするあそびです。⟦前|まえ⟧のことばの⟦最後|さいご⟧の⟦字|じ⟧で、つぎのことばを⟦始|はじ⟧めます。",
+   "en": "Shiritori is a word game every Japanese child knows. Each word starts with the last letter of the word before it."
+  },
+  {
+   "t": "list",
+   "items": [
+    "前のことばの最後の字から始める",
+    "「ん」で終わったら負け",
+    "同じことばは2回使えない",
+    "小さい「ゃ・ゅ・ょ」は大きい字で、「ー」はその前の字で続ける",
+    "「゛」「゜」はつけても、とってもOK（ご→こ、は→ば）"
+   ],
+   "items_r": [
+    "⟦前|まえ⟧のことばの⟦最後|さいご⟧の⟦字|じ⟧から⟦始|はじ⟧める",
+    "「ん」で⟦終|お⟧わったら⟦負|ま⟧け",
+    "⟦同|おな⟧じことばは2回⟦使|つか⟧えない",
+    "⟦小|ちい⟧さい「ゃ・ゅ・ょ」は⟦大|おお⟧きい⟦字|じ⟧で、「ー」はその⟦前|まえ⟧の⟦字|じ⟧で⟦続|つづ⟧ける",
+    "「゛」「゜」はつけても、とってもOK（ご→こ、は→ば）"
+   ],
+   "items_en": [
+    "Start with the last letter of the previous word",
+    "End a word with ん and you lose (almost no Japanese words start with ん)",
+    "You can't use the same word twice",
+    "For a small ゃゅょ use the big letter, and for ー use the letter before it",
+    "You may add or drop ゛ and ゜ (ご → こ, は → ば)"
+   ]
+  },
+  {
+   "t": "line",
+   "ja": "りんご → ごりら → らっぱ → ぱんだ",
+   "ja_r": "りんご → ごりら → らっぱ → ぱんだ",
+   "en": "apple → gorilla → trumpet → panda",
+   "romaji": "ringo → gorira → rappa → panda"
+  },
+  {
+   "t": "wordlab"
+  },
+  {
+   "t": "p",
+   "text": "ことばのリストは、このサイトのために作ったものです。",
+   "text_r": "ことばのリストは、このサイトのために⟦作|つく⟧ったものです。",
+   "en": "The word list was made for this site."
   },
   {
    "t": "h2",

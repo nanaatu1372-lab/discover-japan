@@ -389,6 +389,24 @@ def page_html(p, cards, prev, nxt, h):
             out.append(f'<div class="mcq" data-ans="{int(b["ans"])}"><p class="q" lang="ja">{_rich(b.get("q_r") or b["q"])}{tr}</p><ol>'
                        + "".join(f'<li><button type="button" class="mcq-opt">{_rich(o)}</button></li>' for o in opts)
                        + f'</ol><p class="mcq-fb" aria-live="polite"></p><details class="print-ans"><summary>{B("Answer", "答え")}</summary><p>{int(b["ans"])}</p></details></div>\n')
+        elif t == "wordpanel":
+            out.append('<div class="kana-words" aria-live="polite" hidden></div>\n')
+        elif t == "wordlab":
+            rows = ["あいうえお", "かきくけこ", "さしすせそ", "たちつてと", "なにぬねの", "はひふへほ", "まみむめも", "や゛ゆ゜よ", "らりるれろ", "わ小をー⌫"]
+            keys = "".join('<div class="wl-row">' + "".join(f'<button type="button" data-k="{c}">{c}</button>' for c in r) + "</div>" for r in rows)
+            keys = keys.replace('<div class="wl-row"><button type="button" data-k="わ">', '<div class="wl-row"><button type="button" data-k="わ">', 1).replace('data-k="を">を</button>', 'data-k="を">を</button><button type="button" data-k="ん">ん</button>')
+            out.append('<section class="wordlab no-print">'
+                       f'<div class="wl-box"><label class="wl-label" for="wl-in">{B("Your word", "あなたのことば")}</label>'
+                       '<input id="wl-in" class="wl-input" lang="ja" autocomplete="off" inputmode="text" placeholder="ねこ">'
+                       f'<div class="wl-keys" aria-label="Hiragana keyboard">{keys}</div>'
+                       f'<div class="wl-actions"><button type="button" class="btn wl-check">{B("Look it up", "しらべる")}</button>'
+                       f'<button type="button" class="btn ghost wl-play">{B("Play in shiritori", "しりとりで出す")}</button>'
+                       f'<button type="button" class="btn ghost wl-clear">{B("Clear", "けす")}</button></div>'
+                       '<div class="wl-result" aria-live="polite"></div></div>'
+                       f'<div class="wl-game"><h3>{B("Shiritori game", "しりとりゲーム")}</h3><p class="wl-need" aria-live="polite"></p>'
+                       '<ol class="wl-chain" aria-live="polite"></ol>'
+                       f'<button type="button" class="btn ghost wl-reset">{B("New game", "はじめから")}</button></div>'
+                       '</section><script src="assets/js/kana-play.js" defer></script>\n')
         elif t == "fig":
             cap = _rich(b.get("cap_r") or b.get("cap", ""))
             cen = f'<span class="tr" lang="en">{esc(b["cap_en"])}</span>' if b.get("cap_en") else ""
