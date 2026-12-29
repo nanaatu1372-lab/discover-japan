@@ -1,7 +1,7 @@
 {
  "slug": "korakuen-garden",
  "notion_id": "242bd3115e1881aa8d21e65b5113f041",
- "order": 47,
+ "order": 23,
  "emoji": "🏯",
  "level": "",
  "title_en": "Korakuen, One of Japan's Three Great Gardens",
@@ -242,5 +242,8 @@
    "text": "日本のように「静けさ」「自然の調和」を大切にしていますか？それとも別の考え方がありますか？",
    "style": "plain"
   }
+ ],
+ "also_notion_ids": [
+  "246bd3115e188036901ec0e461673f5e"
  ]
 }

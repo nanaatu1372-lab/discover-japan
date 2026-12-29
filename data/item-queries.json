@@ -2011,10 +2011,10 @@
    "en": "A Don Quijote discount store in Japan",
    "ja": "ドン・キホーテの店"
   },
-  "korakuen-garden-2": {
-   "q": "Okayama Korakuen garden Okayama Castle",
-   "en": "Korakuen Garden with Okayama Castle",
-   "ja": "後楽園と岡山城"
+  "korakuen-garden": {
+   "q": "Korakuen garden Okayama castle",
+   "en": "Korakuen Garden with Okayama Castle behind it",
+   "ja": "岡山城を背にした後楽園"
   },
   "kairakuen-garden": {
    "q": "Kairakuen plum blossoms Mito",
@@ -2130,11 +2130,6 @@
    "q": "Shukkeien garden Hiroshima pond bridge",
    "en": "The pond and arched stone bridge of Shukkeien Garden",
    "ja": "縮景園の池とアーチの石橋"
-  },
-  "korakuen-garden": {
-   "q": "Korakuen garden Okayama castle",
-   "en": "Korakuen Garden with Okayama Castle behind it",
-   "ja": "岡山城を背にした後楽園"
   },
   "tengu": {
    "q": "tengu mask Japan",
@@ -2415,16 +2410,16 @@
    "ja": "森永チョコボール"
   }
  },
- "culture-korakuen-garden-2": {
+ "culture-korakuen-garden": {
   "img1": {
-   "q": "Okayama Korakuen garden pond",
-   "en": "Korakuen Garden in Okayama",
-   "ja": "岡山の後楽園"
+   "q": "Kenrokuen garden Kanazawa",
+   "en": "Kenrokuen Garden (caption: 兼六園)",
+   "ja": "兼六園"
   },
   "img2": {
-   "q": "Okayama Castle from Korakuen",
-   "en": "Okayama Castle seen from Korakuen",
-   "ja": "後楽園から見た岡山城"
+   "q": "Kairakuen garden Mito plum",
+   "en": "Kairakuen Garden (caption: 偕楽園)",
+   "ja": "偕楽園"
   }
  },
  "culture-kairakuen-garden": {
@@ -2679,18 +2674,6 @@
    "q": "West Lake Hangzhou",
    "en": "West Lake in China",
    "ja": "中国の西湖"
-  }
- },
- "culture-korakuen-garden": {
-  "img1": {
-   "q": "Kenrokuen garden Kanazawa",
-   "en": "Kenrokuen Garden (caption: 兼六園)",
-   "ja": "兼六園"
-  },
-  "img2": {
-   "q": "Kairakuen garden Mito plum",
-   "en": "Kairakuen Garden (caption: 偕楽園)",
-   "ja": "偕楽園"
   }
  },
  "culture-tengu": {

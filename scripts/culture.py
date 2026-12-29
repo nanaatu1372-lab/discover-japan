@@ -23,7 +23,12 @@ def pages():
 
 
 def by_id():
-    return {p["notion_id"]: p for p in pages()}
+    out = {}
+    for p in pages():
+        out[p["notion_id"]] = p
+        for other in p.get("also_notion_ids", []):     # the same lesson kept twice in Notion
+            out[other] = p
+    return out
 
 
 def B(en, ja):
@@ -92,20 +97,27 @@ def index_blocks(blocks):
     return tidy, cards
 
 
+def card_of(p, cards):
+    for i in [p["notion_id"]] + p.get("also_notion_ids", []):
+        if i in cards:
+            return cards[i]
+    return {}
+
+
 def ordered(cards):
     ps = pages()
-    first = sorted((p for p in ps if p["notion_id"] in cards), key=lambda p: cards[p["notion_id"]]["seq"])
-    rest = [p for p in ps if p["notion_id"] not in cards]
+    first = sorted((p for p in ps if card_of(p, cards)), key=lambda p: card_of(p, cards)["seq"])
+    rest = [p for p in ps if not card_of(p, cards)]
     return first + rest
 
 
 def level(p, cards):
-    return (cards.get(p["notion_id"]) or {}).get("level") or (p.get("level") if re.match(r"N[1-5]$", p.get("level") or "") else "")
+    return card_of(p, cards).get("level") or (p.get("level") if re.match(r"N[1-5]$", p.get("level") or "") else "")
 
 
 def card_photo(p, cards, local_photo, item_photo):
     """The owner's own picture from the old culture page, else a free Commons photo."""
-    src = local_photo((cards.get(p["notion_id"]) or {}).get("img", ""))
+    src = local_photo(card_of(p, cards).get("img", ""))
     if src:
         return {"src": src, "alt": p["title_en"], "own": True}
     x = item_photo("culture", p["slug"])
