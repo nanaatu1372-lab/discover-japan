@@ -175,13 +175,14 @@ def grid(cards, local_photo, item_photo):
 
 def level_cards(cur):
     """The level choice as cards, like "Choose your level" on the PDF page."""
-    cards = [("japanese-0-class", ("From zero", "0から"), ("Start here · N5", "ここから · N5")),
-             ("japanese-beginner", ("Beginner", "初級"), ("JLPT N5–N4", "JLPT N5〜N4")),
-             ("japanese-intermediate", ("Intermediate", "中級"), ("JLPT N3", "JLPT N3")),
-             ("japanese-advanced", ("Advanced", "上級"), ("JLPT N2–N1", "JLPT N2〜N1"))]
+    cards = [("japanese-0-class", ("From zero", "0から"), ("Start here · N5", "ここから · N5"), "back"),
+             ("japanese-beginner", ("Beginner", "初級"), ("JLPT N5–N4", "JLPT N5〜N4"), "stance"),
+             ("japanese-intermediate", ("Intermediate", "中級"), ("JLPT N3", "JLPT N3"), "crouch"),
+             ("japanese-advanced", ("Advanced", "上級"), ("JLPT N2–N1", "JLPT N2〜N1"), "bout")]
     return ('<nav class="level-cards" id="levels" aria-label="Levels"><p class="level-cards-h">' + B("Choose your level", "レベルを選ぶ") + '</p><div class="level-grid level-grid-4">'
             + "".join(f'<a class="chip level{" on" if s2 == cur else ""}" href="{s2}.html#levels"{" aria-current=\"page\"" if s2 == cur else ""}>'
-                      f'<b>{B(*t)}</b><span>{B(*sub)}</span></a>' for s2, t, sub in cards)
+                      f'<img class="lv-sumo" src="assets/sumo/{pic}.svg" alt="" loading="lazy">'
+                      f'<b>{B(*t)}</b><span>{B(*sub)}</span></a>' for s2, t, sub, pic in cards)
             + '</div></nav>')
 
 LEVEL_PAGES = [
@@ -258,8 +259,11 @@ def build_levels(cards, h):
                f'<p class="lead">{B("Start with the letters, then the words you need every day. Every page has audio, furigana, English, flashcards and a quick quiz.", "まず文字、それから毎日使うことば。どのページにも音声・ふりがな・英語訳・フラッシュカード・小テストがあります。")}</p>'
                f'<ul class="lx-meta"><li><b>{len(ps)}</b> {B("lessons", "レッスン")}</li><li><b>N5</b> {B("level", "レベル")}</li><li><b>0</b> {B("experience needed", "経験なしでOK")}</li><li><b>⭐ <span data-stars>0</span></b> {B("your stars", "あなたの星")}</li></ul>'
                f'<div class="lesson-tools"><button type="button" class="tool like" data-like="japanese-0-class" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> {B("Like", "いいね")} <span class="like-n" hidden></span></button></div>'
-               '</div><figure class="lx-photo kid-art"><img src="assets/kids/hub.svg" alt="" fetchpriority="high"></figure></header>\n<div class="wrap level-body">'
+               '</div><figure class="lx-photo sumo-guide">'
+               f'<p class="sumo-say">{B("Hello! I am your sumo guide. Start from zero with me, or pick your level below.", "こんにちは！ぼくが案内するよ。0からいっしょに始めよう。レベルは下から選べるよ。")}</p>'
+               '<img src="assets/sumo/guide.svg" alt="A cute sumo wrestler waving hello" fetchpriority="high"></figure></header>\n<div class="wrap level-body">'
                + level_cards("japanese-0-class")
+               + f'<p class="sumo-say sumo-say-sm">{B("These are the lessons from zero. Let’s start with hiragana!", "0からのレッスンだよ。まずはひらがなから始めよう！")}</p>'
                + '<div class="bento culture-bento level-bento">'
                + "".join(lesson_card(p, cards, h["local_photo"], h["item_photo"], n) for n, p in enumerate(ps))
                + '</div>' + support_box() + '</div><script src="assets/js/play.js" defer></script>\n' + h["FOOT"])
