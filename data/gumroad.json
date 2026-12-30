@@ -14,7 +14,9 @@
      "blurb": "The first unit of the everyday-Japanese course: the polite little words that open every conversation in Japan.",
      "lv": [
       "n5"
-     ]
+     ],
+     "tag_ja": "無料PDF · 旅行と暮らし",
+     "blurb_ja": "毎日の日本語コースの第1課。日本の会話のはじめに使う、ていねいな短いことば。"
     },
     {
      "p": "wfqhlo",
@@ -23,7 +25,9 @@
      "blurb": "One full lesson with games, conversation practice and self-check exercises, ready to print at home or use in class.",
      "lv": [
       "kids"
-     ]
+     ],
+     "tag_ja": "無料PDF · 子ども 9〜15歳",
+     "blurb_ja": "ゲーム・会話練習・セルフチェックつきの1課ぶん。家でも教室でも印刷して使えます。"
     }
    ]
   },
@@ -39,7 +43,9 @@
      "blurb": "A beginner textbook with a matching notebook, so you read, write and review every lesson in one set.",
      "lv": [
       "n5"
-     ]
+     ],
+     "tag_ja": "JLPT N5 · 教科書＋ノート",
+     "blurb_ja": "初級の教科書とノートのセット。各課を読んで、書いて、復習できます。"
     },
     {
      "p": "uhhxnu",
@@ -48,7 +54,9 @@
      "blurb": "The next step after N5: more grammar, kanji and real conversations, with a notebook for review.",
      "lv": [
       "n4"
-     ]
+     ],
+     "tag_ja": "JLPT N4 · 教科書＋ノート",
+     "blurb_ja": "N5の次のステップ。文法・漢字・実際の会話を増やし、ノートで復習します。"
     },
     {
      "p": "idlyhh",
@@ -57,7 +65,9 @@
      "blurb": "Intermediate Japanese for daily life and work, with a notebook to practise each lesson.",
      "lv": [
       "n3"
-     ]
+     ],
+     "tag_ja": "JLPT N3 · 教科書＋ノート",
+     "blurb_ja": "暮らしと仕事のための中級の日本語。各課をノートで練習できます。"
     },
     {
      "p": "ixgvyz",
@@ -66,7 +76,9 @@
      "blurb": "Upper-intermediate reading, grammar and vocabulary for the JLPT N2, with a review notebook.",
      "lv": [
       "n2"
-     ]
+     ],
+     "tag_ja": "JLPT N2 · 教科書＋ノート",
+     "blurb_ja": "JLPT N2のための中上級の読解・文法・語彙。復習用ノートつき。"
     },
     {
      "p": "meiycr",
@@ -75,7 +87,9 @@
      "blurb": "Advanced Japanese for the JLPT N1, with a notebook to keep track of what you learn.",
      "lv": [
       "n1"
-     ]
+     ],
+     "tag_ja": "JLPT N1 · 教科書＋ノート",
+     "blurb_ja": "JLPT N1のための上級の日本語。学んだことをノートで整理できます。"
     }
    ]
   },
@@ -91,7 +105,9 @@
      "blurb": "One more lesson with a sugoroku board game and cut-out cards for playing in Japanese.",
      "lv": [
       "kids"
-     ]
+     ],
+     "tag_ja": "PDF · 子ども 9〜15歳",
+     "blurb_ja": "すごろくと切り取りカードで、日本語で遊べるもう1課。"
     },
     {
      "p": "tcoxee",
@@ -100,7 +116,9 @@
      "blurb": "All 16 units (Lessons 14–29) with answer keys and a challenge chart.",
      "lv": [
       "kids"
-     ]
+     ],
+     "tag_ja": "PDF · 子ども 9〜15歳 · 16課",
+     "blurb_ja": "全16課（14〜29課）、解答とチャレンジ表つき。"
     },
     {
      "p": "xktkbm",
@@ -109,7 +127,9 @@
      "blurb": "The complete workbook plus a study plan made for your child.",
      "lv": [
       "kids"
-     ]
+     ],
+     "tag_ja": "セット · 子ども 9〜15歳",
+     "blurb_ja": "ワークブック全部と、お子さんに合わせた学習プラン。"
     },
     {
      "p": "hajimete-nurie-1sai",
@@ -118,7 +138,9 @@
      "blurb": "Simple shapes to color, made for toddlers and the people who color with them.",
      "lv": [
       "kids"
-     ]
+     ],
+     "tag_ja": "PDF · 1歳から",
+     "blurb_ja": "小さな子どもと、いっしょに塗る大人のための、かんたんな形のぬりえ。"
     }
    ]
   },
@@ -134,7 +156,9 @@
      "blurb": "The phrases you need at the station, the hotel, restaurants and shops in Japan.",
      "lv": [
       "n5"
-     ]
+     ],
+     "tag_ja": "PDF · 旅行",
+     "blurb_ja": "駅・ホテル・レストラン・お店で使うフレーズ。"
     },
     {
      "p": "dzpatp",
@@ -144,21 +168,27 @@
      "lv": [
       "n4",
       "n3"
-     ]
+     ],
+     "tag_ja": "PDF · JLPT N4〜N3 · マンガ",
+     "blurb_ja": "マンガやアニメで聞くくだけた日本語と、その使い方。"
     },
     {
      "p": "ntdwbe",
      "title": "Japanese Phrases at the Hospital (PDF)",
      "tag": "PDF · Daily life",
      "blurb": "Words and phrases for the reception desk, the doctor and the pharmacy in Japan.",
-     "lv": []
+     "lv": [],
+     "tag_ja": "PDF · 暮らし",
+     "blurb_ja": "受付・病院・薬局で使うことばとフレーズ。"
     },
     {
      "p": "tvaqqy",
      "title": "Japanese PDF Bundle: Travel + Manga + Kaigo (3 PDFs)",
      "tag": "Bundle · 3 PDFs",
      "blurb": "The travel phrasebook, the manga Japanese PDF and the care-work practice tests in one set.",
-     "lv": []
+     "lv": [],
+     "tag_ja": "セット · PDF 3冊",
+     "blurb_ja": "旅行フレーズ・マンガの日本語・介護の練習問題を1つのセットに。"
     }
    ]
   },
@@ -172,14 +202,18 @@
      "title": "Japanese for Care Workers (Kaigo) Practice Tests: Care Work Japanese Exam PDF",
      "tag": "PDF · Kaigo",
      "blurb": "Practice tests in the Japanese used at work in care homes.",
-     "lv": []
+     "lv": [],
+     "tag_ja": "PDF · 介護",
+     "blurb_ja": "介護施設の仕事で使う日本語の練習問題。"
     },
     {
      "p": "qenmv",
      "title": "Care Worker National Exam Prep for Foreign Learners (Kaigo Fukushishi)",
      "tag": "Exam prep · Kaigo",
      "blurb": "Study materials for the national certified care worker exam, made for learners from abroad.",
-     "lv": []
+     "lv": [],
+     "tag_ja": "試験対策 · 介護",
+     "blurb_ja": "海外から来た学習者のための、介護福祉士国家試験の学習教材。"
     }
    ]
   },
@@ -199,7 +233,9 @@
       "n3",
       "n2",
       "n1"
-     ]
+     ],
+     "tag_ja": "個人プラン",
+     "blurb_ja": "レベルテストを受けて、あなたに合ったワークブックと単語50語を。"
     },
     {
      "p": "zyckve",
@@ -212,7 +248,9 @@
       "n3",
       "n2",
       "n1"
-     ]
+     ],
+     "tag_ja": "個人プラン · 添削",
+     "blurb_ja": "あなただけの学習プランと、日本語教師からのフィードバック。"
     },
     {
      "p": "snwgr",
@@ -221,7 +259,9 @@
      "blurb": "Read about baseball in Japan and learn the N4 vocabulary and grammar in the text.",
      "lv": [
       "n4"
-     ]
+     ],
+     "tag_ja": "PDF · JLPT N4 · 文化",
+     "blurb_ja": "日本の野球について読みながら、N4の語彙と文法を学びます。"
     },
     {
      "p": "dajdueq",
@@ -234,14 +274,18 @@
       "n3",
       "n2",
       "n1"
-     ]
+     ],
+     "tag_ja": "テンプレート · Notion",
+     "blurb_ja": "語彙と漢字を復習するための、すぐ使えるノート。"
     },
     {
      "p": "xeahtj",
      "title": "Support Nihongo Michi: Tip Jar for Free Japanese Learning",
      "tag": "Pay what you want",
      "blurb": "Help keep the free lessons on this site growing.",
-     "lv": []
+     "lv": [],
+     "tag_ja": "金額は自由",
+     "blurb_ja": "このサイトの無料レッスンを増やすための応援です。"
     }
    ]
   }
