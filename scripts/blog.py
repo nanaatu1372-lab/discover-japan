@@ -58,7 +58,7 @@ def block(x):
         return (f'<figure class="blog-fig"><img src="{e(x["src"])}" alt="{e(x.get("alt"))}" loading="lazy">'
                 f'<figcaption>{b(x.get("cap_en", ""), x.get("cap_ja", ""))}{cr}</figcaption></figure>')
     if t == "link":
-        return f'<p><a class="btn-out" href="{e(x["href"])}" target="_blank" rel="noopener noreferrer">{b(x["en"], x["ja"])} ↗</a></p>'
+        return f'<p><a class="btn-out" href="{e(x["href"])}" target="_blank" rel="noopener noreferrer">{b(x["en"], x["ja"])} &gt;</a></p>'
     return ""
 
 
@@ -94,7 +94,7 @@ def build(head, FOOT):
                 f'<p class="lead">{b(p["description"]["en"], p["description"]["ja"])}</p></header>'
                 f'{cover}<div class="wrap blog-body prose">{"".join(block(x) for x in p.get("blocks", []))}'
                 + (f'<ul class="blog-tags">{tags}</ul>' if tags else "")
-                + f'<p><a class="btn-out" href="japan-blog.html">{b("All blog posts", "ブログ記事の一覧")} →</a></p></div></article>\n' + FOOT)
+                + f'<p><a class="btn-out" href="japan-blog.html">{b("All blog posts", "ブログ記事の一覧")} &gt;</a></p></div></article>\n' + FOOT)
         with open(os.path.join(ROOT, f'blog-{p["slug"]}.html'), "w", encoding="utf-8") as f:
             f.write(doc)
     # the list page

@@ -71,7 +71,7 @@ def card(cfg, it, f, n, key, big=False):
             f'<div class="pbody"><p class="ptag">{esc(it.get("tag", ""))}</p>'
             f'<h3><a href="{esc(url)}" target="_blank" rel="noopener">{esc(it["title"])}</a></h3>'
             f'<p class="pblurb">{esc(it.get("blurb", ""))}</p>{more_html}'
-            f'<a class="btn-buy" href="{esc(url)}" target="_blank" rel="noopener">{btn} <span aria-hidden="true">→</span></a>'
+            f'<a class="btn-buy" href="{esc(url)}" target="_blank" rel="noopener">{btn} <span aria-hidden="true">&gt;</span></a>'
             f'</div></article>')
 
 

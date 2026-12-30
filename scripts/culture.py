@@ -162,11 +162,11 @@ def grid(cards, local_photo, item_photo):
                    + (f'<span class="lv-pill">{esc(lv)}</span>' if lv else "") + f'<span class="like-pill" data-like-count="{esc(p["slug"])}" hidden>♥ <b></b></span><span class="done-pill" hidden>✓</span></div>'
                    f'<div class="meta"><h3 class="name">{B(p["title_en"], p["title_ja"])}</h3>'
                    f'<p class="sub">{B(p.get("excerpt_en", ""), p.get("excerpt_ja", ""))}</p>'
-                   f'<span class="more">{B("Read the lesson", "レッスンを読む")} →</span></div></a>'
+                   f'<span class="more">{B("Read the lesson", "レッスンを読む")} &gt;</span></div></a>'
                    f'<label class="pick"><input type="checkbox" value="{esc(p["slug"])}"> {B("Add to print", "印刷に追加")}</label></div>')
     out.append('</div><p class="empty-note" hidden>Nothing matches. Try another word.</p>\n')
     out.append(f'<div class="print-bar" hidden><span class="n">0</span> {B("selected", "件えらび中")}'
-               f'<a class="btn-buy" href="culture-print.html">{B("Print / PDF", "まとめて印刷・PDF")} →</a>'
+               f'<a class="btn-buy" href="culture-print.html">{B("Print / PDF", "まとめて印刷・PDF")} &gt;</a>'
                f'<button type="button" class="clear">{B("Clear", "解除")}</button></div>\n')
     out.append(support_box())
     return "".join(out)
@@ -202,7 +202,7 @@ def lesson_card(p, cards, local_photo, item_photo, n):
             + (f'<span class="lv-pill">{esc(lv)}</span>' if lv else "") + f'<span class="like-pill" data-like-count="{esc(p["slug"])}" hidden>♥ <b></b></span><span class="done-pill" hidden>✓</span></div>'
             f'<div class="meta"><h3 class="name">{B(p["title_en"], p["title_ja"])}</h3>'
             f'<p class="sub">{B(p.get("excerpt_en", ""), p.get("excerpt_ja", ""))}</p>'
-            f'<span class="more">{B("Read the lesson", "レッスンを読む")} →</span></div></a></div>')
+            f'<span class="more">{B("Read the lesson", "レッスンを読む")} &gt;</span></div></a></div>')
 
 
 def build_levels(cards, h):
@@ -452,11 +452,11 @@ def page_html(p, cards, prev, nxt, h):
         elif t == "link":
             url = b.get("url", "")
             if url.startswith("https://") and "notion." not in url:
-                out.append(f'<ul class="link-list"><li><a class="btn-out" href="{esc(url)}" target="_blank" rel="noopener noreferrer">{_rich(b.get("text") or url)} ↗</a></li></ul>\n')
+                out.append(f'<ul class="link-list"><li><a class="btn-out" href="{esc(url)}" target="_blank" rel="noopener noreferrer">{_rich(b.get("text") or url)} &gt;</a></li></ul>\n')
         elif t == "notion_ref":
             q = ids.get(b.get("notion_id"))
             if q:
-                out.append(f'<ul class="link-list"><li><a href="culture-{esc(q["slug"])}.html">{B(q["title_en"], q["title_ja"])} →</a></li></ul>\n')
+                out.append(f'<ul class="link-list"><li><a href="culture-{esc(q["slug"])}.html">{B(q["title_en"], q["title_ja"])} &gt;</a></li></ul>\n')
         elif t == "image" and b.get("photo_query") and n_img < 2:
             n_img += 1
             x = h["item_photo"]("culture-" + p["slug"], f"img{n_img}")
@@ -468,13 +468,13 @@ def page_html(p, cards, prev, nxt, h):
                '<a href="https://www.edrdg.org/edrdg/licence.html" target="_blank" rel="noopener">licence</a> (CC BY-SA 4.0).</p>\n')
     nav = ['<nav class="culture-nav">']
     if hm:
-        nav.append(f'<a class="all" href="{esc(hm["href"])}">← {B("Back to " + hm["en"], hm["ja"] + "にもどる")}</a>')
+        nav.append(f'<a class="all" href="{esc(hm["href"])}">&lt; {B("Back to " + hm["en"], hm["ja"] + "にもどる")}</a>')
     elif prev:
-        nav.append(f'<a href="culture-{esc(prev["slug"])}.html">← {B(prev["title_en"], prev["title_ja"])}</a>')
+        nav.append(f'<a href="culture-{esc(prev["slug"])}.html">&lt; {B(prev["title_en"], prev["title_ja"])}</a>')
     if not hm:
         nav.append(f'<a class="all" href="japanese-culture.html">{B("All Japanese culture lessons", "日本の文化のレッスン一覧")}</a>')
     if nxt and not hm:
-        nav.append(f'<a href="culture-{esc(nxt["slug"])}.html">{B(nxt["title_en"], nxt["title_ja"])} →</a>')
+        nav.append(f'<a href="culture-{esc(nxt["slug"])}.html">{B(nxt["title_en"], nxt["title_ja"])} &gt;</a>')
     nav.append("</nav>\n")
     out.append("".join(nav))
     out.append("</article></div>\n")
@@ -616,7 +616,7 @@ def support_box():
             '<div class="m-text">'
             f'<h2>{B("Buy me a matcha", "抹茶で応援")}</h2>'
             f'<p>{B("This site is free. 3 bowls of matcha = 1 new culture page.", "このサイトは無料です。抹茶3杯で、新しいページが1つ増えます。")}</p>'
-            f'<a class="btn-buy" href="{esc(cfg["url"])}" target="_blank" rel="noopener">{B("Buy me a matcha", "抹茶で応援する")} <span aria-hidden="true">→</span></a>'
+            f'<a class="btn-buy" href="{esc(cfg["url"])}" target="_blank" rel="noopener">{B("Buy me a matcha", "抹茶で応援する")} <span aria-hidden="true">&gt;</span></a>'
             '</div></aside>\n')
 
 
@@ -632,7 +632,7 @@ def listen_box(p):
     return ('<section class="listen no-print" aria-label="Listen">'
             f'<p class="listen-h">{B("Listen to this lesson" + mins, "このレッスンを聞く" + mins)}</p>'
             + (f'<audio controls preload="none" src="assets/podcast/audio/{esc(p["slug"])}.mp3"></audio>' if audio else "")
-            + (f'<a class="btn-spotify" href="{esc(sp)}" target="_blank" rel="noopener">Listen on Spotify ↗</a>' if sp else "")
+            + (f'<a class="btn-spotify" href="{esc(sp)}" target="_blank" rel="noopener">Listen on Spotify &gt;</a>' if sp else "")
             + '<p class="listen-note">Voice: VOICEVOX:冥鳴ひまり</p></section>\n')
 
 
@@ -685,6 +685,6 @@ def support_float(cfg):
             f'<h2>{B("Buy me a matcha", "抹茶で応援")}</h2>'
             f'<p>{B("3 bowls = 1 new culture page.", "抹茶3杯で、新しいページが1つ。")}</p>'
             + _amounts() +
-            f'<a class="btn-buy" href="{esc(cfg["url"])}" target="_blank" rel="noopener">{B("Buy me a matcha", "抹茶で応援する")} <span aria-hidden="true">→</span></a>'
+            f'<a class="btn-buy" href="{esc(cfg["url"])}" target="_blank" rel="noopener">{B("Buy me a matcha", "抹茶で応援する")} <span aria-hidden="true">&gt;</span></a>'
             f'<p class="m-note">{B("Once, any amount from $3. You choose it on the secure " + cfg.get("provider", "") + " page.", "1回だけ、金額は3ドルから自由です。" + cfg.get("provider", "") + "の安全な画面で選べます。")}</p>'
             '</div></div>\n')

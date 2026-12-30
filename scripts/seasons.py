@@ -87,10 +87,10 @@ def render(k, d):
                      f'<span class="sz-meta">{b(s["pref"])}</span></a></li>')
         links = ""
         if s.get("guide"):
-            links += f'<a class="sz-btn" href="{e(s["guide"][0])}">{b(s["guide"][1:])} →</a>'
+            links += f'<a class="sz-btn" href="{e(s["guide"][0])}">{b(s["guide"][1:])} &gt;</a>'
         if s.get("map"):
             links += (f'<a class="sz-btn sz-btn-line" href="{e(s["map"])}" target="_blank" rel="noopener noreferrer">'
-                      f'{b(["Open in Google Maps", "Googleマップで見る"])} ↗</a>')
+                      f'{b(["Open in Google Maps", "Googleマップで見る"])} &gt;</a>')
         credit = (f'<a class="sz-credit" href="{e(s["credit"][0])}" target="_blank" rel="noopener noreferrer">'
                   f'{b(["Photo", "写真"])}: {e(s["credit"][1])}</a>') if s.get("credit") else ""
         slides.append(
@@ -111,14 +111,76 @@ def render(k, d):
              + (f'<p class="note">{b(d["note"])}</p>' if d["note"][0] else "")
              + d["a8"]
              + f'<h2>{b(["Other seasons", "ほかの季節"])}</h2><ul class="season-links">{others}</ul>'
-             f'<p><a class="btn-out" href="seasons.html">{b(["Back to the seasons picture", "季節の絵にもどる"])} →</a></p></div>')
+             f'<p><a class="btn-out" href="seasons.html">{b(["All seasons", "すべての季節"])} &gt;</a></p></div>')
     head = d["head"]
     if "assets/js/seasons.js" not in head:
         head = head.replace("</head>", '<script src="assets/js/seasons.js" defer></script>\n</head>')
     return head + f'<main id="main" class="sz-page">{hero}{folio}{after}' + d["tail"]
 
 
-def build():
+LEADS = {
+    "spring": ("Cherry blossoms move from south to north, late March to May.", "桜は3月下旬から5月にかけて、南から北へ咲き進みます。"),
+    "summer": ("Festivals, fireworks, cool highlands and blue islands.", "夏祭り、花火、涼しい高原、青い海の島。"),
+    "autumn": ("Red and gold leaves, from Hokkaido in September to Kyoto in late November.", "紅葉は9月の北海道から、11月下旬の京都へ。"),
+    "winter": ("Snow villages, hot springs and winter festivals.", "雪の村、温泉、冬のお祭り。"),
+}
+
+
+def render_all(data, head, FOOT):
+    """seasons.html: all the places from spring to winter on one page, the background changing with the season."""
+    names, slides, total = [], [], sum(len(data[k]["spots"]) for k in SEASONS)
+    i = 0
+    for k in SEASONS:
+        en, ja = NAMES[k]
+        d = data[k]
+        names.append(f'<li class="sza-sh" data-season="{k}">{b([en, ja])}</li>')
+        slides.append(f'<section class="sza-season" id="{k}" data-season="{k}">'
+                      f'<p class="sz-eyebrow">{b([f"{SEASONS.index(k) + 1:02d} / 04", f"{SEASONS.index(k) + 1:02d} / 04"])}</p>'
+                      f'<h2 class="sza-title">{b([en, ja])}</h2>'
+                      f'<p class="sz-lead">{b(LEADS[k])}</p>'
+                      f'<p><a class="sza-link" href="japan-in-{k}.html">{b([f"Japan in {en}: all places", f"{ja}の日本：すべての場所"])} &gt;</a></p></section>')
+        for s in d["spots"]:
+            num = f"{i + 1:02d}"
+            names.append(f'<li><a href="#{k}-{e(s["id"])}" data-i="{i}"><span class="sz-n">{b(s["name"])}</span>'
+                         f'<span class="sz-meta">{b(s["pref"])}</span></a></li>')
+            links = ""
+            if s.get("guide"):
+                links += f'<a class="sz-btn" href="{e(s["guide"][0])}">{b(s["guide"][1:])} &gt;</a>'
+            if s.get("map"):
+                links += (f'<a class="sz-btn sz-btn-line" href="{e(s["map"])}" target="_blank" rel="noopener noreferrer">'
+                          f'{b(["Open in Google Maps", "Googleマップで見る"])} &gt;</a>')
+            credit = (f'<a class="sz-credit" href="{e(s["credit"][0])}" target="_blank" rel="noopener noreferrer">'
+                      f'{b(["Photo", "写真"])}: {e(s["credit"][1])}</a>') if s.get("credit") else ""
+            slides.append(
+                f'<section class="sz-slide" id="{k}-{e(s["id"])}" data-i="{i}" data-season="{k}">'
+                f'<img class="sz-img" src="{e(s["img"])}" alt="{e(s["alt"])}" loading="lazy">'
+                '<div class="sz-shade" aria-hidden="true"></div>'
+                f'<div class="sz-text"><p class="sz-num">{b([en, ja])} · {num} / {total:02d} · {b(s["pref"])}</p>'
+                f'<h3 class="sz-name">{b(s["name"])}</h3>'
+                f'<p class="sz-desc">{b(s["text"])}</p>'
+                f'<p class="sz-links">{links}</p></div>{credit}</section>')
+            i += 1
+    doc = head("Best Time to Visit Japan by Season: Spring, Summer, Autumn & Winter Places",
+               "When to visit Japan: the best places in spring (cherry blossoms), summer (festivals, fireworks), autumn (autumn leaves) and winter (snow, hot springs). 季節ごとの日本のおすすめ観光地：春の桜、夏祭り・花火、秋の紅葉、冬の雪と温泉。")
+    doc = doc.replace("</head>", '<script src="assets/js/seasons.js" defer></script>\n</head>', 1)
+    a8 = data["spring"].get("a8", "")
+    doc += ('<div class="sza" data-season="spring"><canvas class="sz-anim" data-season="spring" aria-hidden="true"></canvas>'
+            '<section class="sza-hero"><div class="sz-hero-in">'
+            f'<p class="sz-eyebrow">{b(["Japan by season", "季節の日本"])}</p>'
+            f'<h1 class="sz-title">{b(["Japan by season: when to go and where", "季節の日本：いつ、どこへ行く？"])}</h1>'
+            f'<p class="sz-lead">{b(["Spring cherry blossoms, summer festivals, autumn leaves and winter snow. Scroll through the year: the background changes with each season.", "春の桜、夏祭り、秋の紅葉、冬の雪。スクロールすると、季節に合わせて背景が変わります。"])}</p>'
+            f'<p class="sz-count">{b(["Spring · Summer · Autumn · Winter", "春・夏・秋・冬"])} ↓</p></div></section>'
+            '<div class="sz-folio sza-folio">'
+            f'<nav class="sz-list" aria-label="Places by season"><p class="sz-counter"><span class="sz-cur">01</span> / {total:02d}<i></i></p>'
+            f'<ol>{"".join(names)}</ol></nav>'
+            f'<div class="sz-slides">{"".join(slides)}</div></div>'
+            f'<div class="sza-end"><div class="wrap sz-after"><p class="note">{b(data["spring"]["note"])}</p>{a8}</div></div>'
+            '</div>\n' + FOOT)
+    with open(os.path.join(ROOT, "seasons.html"), "w", encoding="utf-8") as f:
+        f.write(doc)
+
+
+def build(head=None, FOOT=None):
     if os.path.exists(DATA):
         data = json.load(open(DATA, encoding="utf-8"))
     else:
@@ -126,6 +188,8 @@ def build():
     for k in SEASONS:
         with open(os.path.join(ROOT, f"japan-in-{k}.html"), "w", encoding="utf-8") as f:
             f.write(render(k, data[k]))
+    if head and FOOT:
+        render_all(data, head, FOOT)
     return len(data)
 
 

@@ -5,7 +5,6 @@
 (function () {
   "use strict";
 
-  var SUBSCRIBE_URL = "https://nihongomichi.substack.com/subscribe";
   var CONTACT = "nihongomichi.support@gmail.com";
 
   /* ---------- Words used on every page ---------- */
@@ -165,11 +164,20 @@
       // Each group is a fold-out: tap the group name to show its pages
       var here = location.pathname.split("/").pop() || "index.html";
       (m.groups || []).forEach(function (g) {
+        if (g.direct) {
+          // pages shown straight in the menu, with no fold-out
+          (g.items || []).forEach(function (it) {
+            var a = el("a", { class: "top-link", href: it.href, text: LANG === "ja" ? (it.ja || it.en) : (it.en || it.ja) });
+            if (it.href === here) a.setAttribute("aria-current", "page");
+            drawer.appendChild(a);
+          });
+          return;
+        }
         var list = el("div", { class: "group-items" });
         var isHere = false;
         (g.items || []).forEach(function (it) {
           var label = LANG === "ja" ? (it.ja || it.en) : (it.en || it.ja);
-          var a = it.external ? extLink({ href: it.href }, [label, el("span", { class: "ext", text: "↗" })]) : el("a", { href: it.href, text: label });
+          var a = it.external ? extLink({ href: it.href }, [label, el("span", { class: "ext", text: "›" })]) : el("a", { href: it.href, text: label });
           if (!it.external && it.href === here + location.search.replace(/[?&]lang=(en|ja)/, "")) { isHere = true; a.setAttribute("aria-current", "page"); }
           list.appendChild(a);
         });
@@ -192,8 +200,7 @@
         el("h3", { text: t("footFollow") }),
         extLink({ href: "https://note.com/nihongomichi", text: "note" }),
         extLink({ href: "https://www.instagram.com/nihongo_michi3/", text: "Instagram" }),
-        extLink({ href: "https://www.tiktok.com/@nihongomichi3", text: "TikTok" }),
-        extLink({ href: SUBSCRIBE_URL, text: t("newsletter") })
+        extLink({ href: "https://www.tiktok.com/@nihongomichi3", text: "TikTok" })
       ]));
       w.appendChild(el("div", {}, [
         el("h3", { text: t("footContact") }),
@@ -405,7 +412,7 @@
           el("div", { class: "pc-name", text: pick(s.title) }),
           el("p", { class: "pc-intro", text: pick(s.sub || s.text) }),
           list,
-          el("div", { class: "pc-foot" }, [el("a", { class: "pc-more", href: page, text: (LANG === "ja" ? "もっと見る" : "MORE") + " →" })])
+          el("div", { class: "pc-foot" }, [el("a", { class: "pc-more", href: page, text: (LANG === "ja" ? "もっと見る" : "MORE") + " >" })])
         ]);
         card.hidden = true;
         box.appendChild(card); cards[k] = card;
@@ -475,7 +482,7 @@
         el("p", { class: "price" }, [el("span", { text: t("price") }), pick(p.price)]),
         el("p", { class: "where", text: t("maker") + ": " + pick(p.maker) }),
         badgeFor(p),
-        extLink({ class: "buy", href: p.buy_url, text: (LANG === "ja" ? t("buy") + (p.shop || "") : t("buy") + " " + (p.shop || "")) + " ↗" }, null, p.type === "affiliate")
+        extLink({ class: "buy", href: p.buy_url, text: (LANG === "ja" ? t("buy") + (p.shop || "") : t("buy") + " " + (p.shop || "")) + " >" }, null, p.type === "affiliate")
       ].concat(accs).concat([
         p.type === "affiliate" ? el("p", { class: "disclosure", text: t("disclosure") }) : null,
         null

@@ -30,7 +30,7 @@ def box(keys=("jalan", "ikyu", "nta"), title=("Plan your stay", "宿と旅の予
     for k in keys:
         code, en, ja = LINKS[k]
         items.append(f'<li><a class="btn-out a8" href="https://px.a8.net/svt/ejp?a8mat={code}" '
-                     f'target="_blank" rel="nofollow sponsored noopener">{_b(en, ja)} ↗</a></li>')
+                     f'target="_blank" rel="nofollow sponsored noopener">{_b(en, ja)} &gt;</a></li>')
         pixels.append(f'<img class="a8-px" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat={code}" alt="">')
     return (f'<section class="a8-box" aria-label="{label}">'
             f'<p class="a8-label">PR</p>'

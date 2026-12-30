@@ -389,7 +389,7 @@
         if (e.j) meta.push("JLPT " + jlptLabel(e.j));
         if (e.g) meta.push(T("Grade ", "学年 ") + e.g);
         info.appendChild(el("p", "kpop-meta", meta.join(" · ")));
-        var a = el("a", "kpop-more", T("More on Jisho ↗", "Jishoで詳しく ↗"));
+        var a = el("a", "kpop-more", T("More on Jisho >", "Jishoで詳しく >"));
         a.href = "https://jisho.org/search/" + encodeURIComponent(ch + " #kanji"); a.target = "_blank"; a.rel = "noopener";
         info.appendChild(a);
         row.appendChild(big); row.appendChild(info); body.appendChild(row);

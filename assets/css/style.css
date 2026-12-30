@@ -105,6 +105,7 @@ body.menu-open .drawer-backdrop { display: block; }
 .drawer a { display: block; padding: 5px 0; font-size: 14px; color: #555; }
 .drawer a:hover { color: var(--ink); }
 .drawer a[aria-current="page"] { font-weight: 700; color: var(--ink); }
+.drawer a.top-link { padding: 10px 0; margin-bottom: 6px; font-size: 16px; color: var(--ink); }
 .drawer a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .drawer a .ext { color: var(--muted); font-size: 11px; margin-left: 6px; }
 
@@ -940,7 +941,7 @@ article.culture .mcq .print-ans { display: none; }
 .product-card .code { letter-spacing: .06em; text-transform: uppercase; font-weight: 700; color: #777; }
 .product-card .name { font-size: clamp(19px, 1.8vw, 24px); letter-spacing: -0.02em; line-height: 1.25; margin-top: 6px; }
 .product-card .sub { color: #555; }
-.product-card .name::after { content: " →"; color: #bc002d; opacity: 0; transition: opacity .2s; }
+.product-card .name::after { content: " >"; color: #bc002d; opacity: 0; transition: opacity .2s; }
 .product-card:hover .name::after { opacity: 1; }
 .ph-art { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; padding: 22px; background: #f3f1ed; }
 .ph-art b { font-size: clamp(56px, 9vw, 110px); line-height: 1; letter-spacing: -0.04em; color: #111; }
@@ -1248,3 +1249,31 @@ body:has(.at-stage.has-card) .nl-float { display: none; }
 .blog-fig figcaption { font-size: 12px; color: var(--muted); margin-top: 6px; }
 .blog-tags { list-style: none; padding: 0; margin: 28px 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .blog-tags li { font-size: 13px; color: var(--muted); }
+
+/* ---------- All seasons on one page (seasons.html) ---------- */
+.sza { position: relative; --sza-ink: #141414; --sza-mute: rgba(20,20,20,.38); background: #fbe9ee; color: var(--sza-ink); transition: background-color .9s ease, color .9s ease; }
+.sza[data-season="summer"] { background: #0e162c; --sza-ink: #ffffff; --sza-mute: rgba(255,255,255,.42); }
+.sza[data-season="autumn"] { background: #f8eadb; --sza-ink: #141414; --sza-mute: rgba(20,20,20,.38); }
+.sza[data-season="winter"] { background: #24313d; --sza-ink: #ffffff; --sza-mute: rgba(255,255,255,.42); }
+.sza .sz-anim { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 0; pointer-events: none; }
+.sza > :not(canvas) { position: relative; z-index: 1; }
+.sza-hero { min-height: calc(100svh - 52px); display: flex; align-items: flex-end; padding: 0 var(--pad) clamp(40px, 9vh, 96px); }
+.sza-season { min-height: 72svh; display: flex; flex-direction: column; justify-content: flex-end; padding: 0 var(--pad) 56px; color: var(--sza-ink); }
+.sza-title { margin: 0; font-size: clamp(52px, 9vw, 132px); line-height: .92; letter-spacing: -0.05em; font-weight: 700; }
+.sza-link { color: inherit; font-weight: 700; font-size: 14px; text-decoration: none; border-bottom: 1px solid currentColor; }
+.sza-sh { list-style: none; margin: 18px 0 2px; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; font-weight: 700; color: var(--sza-mute); }
+.sza-sh:first-child { margin-top: 0; }
+.sza[data-season="spring"] .sza-sh[data-season="spring"], .sza[data-season="summer"] .sza-sh[data-season="summer"],
+.sza[data-season="autumn"] .sza-sh[data-season="autumn"], .sza[data-season="winter"] .sza-sh[data-season="winter"] { color: #bc002d; }
+.sza-end { background: #fff; color: var(--ink); }
+@media (min-width: 1000px) {
+  .sza .sz-list { background: transparent; justify-content: flex-start; overflow-y: auto; padding-top: 64px; padding-bottom: 40px; scrollbar-width: none; }
+  .sza .sz-list::-webkit-scrollbar { display: none; }
+  .sza .sz-counter { color: var(--sza-mute); }
+  .sza .sz-counter i { background: var(--sza-mute); }
+  .sza .sz-list a { padding: 4px 0; color: var(--sza-mute); }
+  .sza .sz-list a.on, .sza .sz-list a:hover { color: var(--sza-ink); }
+  .sza .sz-n { font-size: clamp(17px, 1.55vw, 24px); }
+  .sza .sz-meta { color: var(--sza-ink); }
+  .sza-season { min-height: calc(100vh - 52px); }
+}

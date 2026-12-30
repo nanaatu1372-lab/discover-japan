@@ -463,7 +463,7 @@ def map_section(guide_pages):
                      f'<circle class="cap" cx="{sh["cx"]}" cy="{sh["cy"]}" r="9"/></svg>')
         intro = f'<p class="pc-intro">{info["intro"]}</p>' if info and info.get("intro") else ""
         if info:
-            more = (f'<a class="pc-more" href="{slug}.html"><span data-lang="en">MORE</span><span data-lang="ja">もっと見る</span> →</a>')
+            more = (f'<a class="pc-more" href="{slug}.html"><span data-lang="en">MORE</span><span data-lang="ja">もっと見る</span> &gt;</a>')
         else:
             more = '<span class="pc-soon"><span data-lang="en">Guide coming soon</span><span data-lang="ja">ガイドは準備中です</span></span>'
         cards.append(
@@ -492,7 +492,7 @@ def map_section(guide_pages):
             '<div class="jmap-stage">'
             f'<svg class="jmap-svg" viewBox="{vb}" data-full="{vb}" role="group" aria-label="Prefectures of Japan">{frame}{"".join(shapes)}<g class="city-dots">{dots}</g></svg>'
             + modes +
-            '<button type="button" class="jmap-back" hidden><span data-lang="en">← All of Japan</span><span data-lang="ja">← 全国の地図へ</span></button>'
+            '<button type="button" class="jmap-back" hidden><span data-lang="en">&lt; All of Japan</span><span data-lang="ja">&lt; 全国の地図へ</span></button>'
             + "".join(cards) + '</div>'
             '<p class="credit"><span data-lang="en">Map data</span><span data-lang="ja">地図データ</span>: '
             '<a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a> (public domain)</p>'
@@ -534,7 +534,7 @@ def atlas_section(guide_pages):
             slides.append(f'<figure class="at-slide" data-i="0" data-credit="" data-page=""><img src="{esc(info["hero"])}" alt="" loading="lazy" referrerpolicy="no-referrer"></figure>')
         sl = slides
         more = (f'<a class="at-more" href="{slug}.html"><span data-lang="en">Open the {esc(x["en"])} guide</span>'
-                f'<span data-lang="ja">{esc(x["ja"])}のガイドを見る</span> →</a>') if info else ""
+                f'<span data-lang="ja">{esc(x["ja"])}のガイドを見る</span> &gt;</a>') if info else ""
         cards.append(
             f'<article class="at-card" id="pref-{x["slug"]}" data-pref="{x["slug"]}" aria-label="{esc(x["en"])}" hidden>'
             '<button type="button" class="at-close" aria-label="Close / 閉じる">×</button>'
@@ -594,7 +594,7 @@ def maps_link(query):
     """A button that opens Google Maps on a search for the place (no API key needed)."""
     url = "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote(query)
     return (f'<a class="btn-map" href="{esc(url)}" target="_blank" rel="noopener noreferrer">'
-            f'<span data-lang="en">Open in Google Maps</span><span data-lang="ja">Googleマップで見る</span> ↗</a>')
+            f'<span data-lang="en">Open in Google Maps</span><span data-lang="ja">Googleマップで見る</span> &gt;</a>')
 
 
 def pref_intro(key):
@@ -715,7 +715,7 @@ def render(page, slugs):
             shown = url_label(url, label, last_h if since_h <= 1 and run[bi_] == 1 and not GENERIC_H.search(last_h) else "") or name_label(url, label, page["slug"]) or bi(label)
             if ext and not cls:
                 cls = "btn-out"
-            links.append(f'<li><a class="{cls}" href="{esc(url)}"{attrs}>{shown}{" ↗" if ext else " →"}</a></li>')
+            links.append(f'<li><a class="{cls}" href="{esc(url)}"{attrs}>{shown}" &gt;"</a></li>')
             continue
         if (links or "h" in b) and pending_map[0]:
             links.append(f'<li>{maps_link(pending_map[0])}</li>')
@@ -843,7 +843,7 @@ def main():
     import podcast_feed
     podcast_feed.build()
     import seasons
-    seasons.build()
+    seasons.build(head, FOOT)
     import blog
     blog.build(head, FOOT)
     culture.build_levels(culture_cards, {"head": head, "FOOT": FOOT, "local_photo": local_photo, "item_photo": item_photo})
@@ -856,6 +856,10 @@ def main():
         new = doc.replace(old.group(0), fl) if old else doc.replace('<footer class="site-footer"', fl + '<footer class="site-footer"', 1)
         new = new.replace("connect-src 'self';", "connect-src 'self' https://firestore.googleapis.com;")
         new = new.replace("form-action 'none'", "form-action https://*.sibforms.com")   # the newsletter box posts to Brevo
+        # every link and button arrow is a plain ">" (her rule, 12-30); arrows inside lesson text stay
+        for a, b2 in ((" →</a>", " &gt;</a>"), ("→</a>", "&gt;</a>"), (" ↗</a>", " &gt;</a>"), ("↗</a>", "&gt;</a>"),
+                      ('<span aria-hidden="true">→</span>', '<span aria-hidden="true">&gt;</span>'), (" →</span></a>", " &gt;</span></a>")):
+            new = new.replace(a, b2)
         if "m-float" in new and "assets/js/learn.js" not in new:     # the button needs learn.js
             new = re.sub(r'(<script src="assets/js/app\.js[^"]*" defer></script>)', r'\1\n<script src="assets/js/learn.js" defer></script>', new, count=1)
         if new != doc:

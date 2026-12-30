@@ -25,18 +25,15 @@
    ]
   },
   {
-   "title": {
-    "en": "Sightseeing",
-    "ja": "観光"
-   },
+   "direct": true,
    "items": [
     {
-     "en": "Japan travel guide by prefecture",
-     "ja": "都道府県別の観光ガイド",
+     "en": "Where in Japan",
+     "ja": "日本のどこへ",
      "href": "japan-travel-guide.html"
     },
     {
-     "en": "Seasons",
+     "en": "Season",
      "ja": "季節",
      "href": "seasons.html"
     }

@@ -99,6 +99,22 @@
       items.forEach(function (p) { if (kind === "spring") petal(p); else if (kind === "autumn") leaf(p); else snow(p); });
     }
     size(); reset();
+    /* On the all-seasons page the animation follows the season you are reading */
+    var page = document.querySelector(".sza");
+    function setKind(k) {
+      if (!k || k === kind) return;
+      kind = k; sparks = []; items = [];
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+      reset();
+      if (page) page.setAttribute("data-season", k);
+      if (reduce) still();
+    }
+    if (page && "IntersectionObserver" in window) {
+      var so = new IntersectionObserver(function (es) {
+        es.forEach(function (en) { if (en.isIntersecting) setKind(en.target.getAttribute("data-season")); });
+      }, { rootMargin: "-50% 0px -50% 0px" });
+      Array.prototype.forEach.call(page.querySelectorAll(".sza-season, .sz-slide"), function (x) { so.observe(x); });
+    }
     if (reduce) still();
     else {
       if ("IntersectionObserver" in window) {
@@ -120,6 +136,12 @@
     function setActive(i) {
       Array.prototype.forEach.call(links, function (a) { a.classList.toggle("on", Number(a.getAttribute("data-i")) === i); });
       if (cur) cur.textContent = (i < 9 ? "0" : "") + (i + 1);
+      // keep the chosen name in view when the list is longer than the screen
+      var on = list.querySelector("a.on"), box = list.querySelector("ol");
+      if (on && list.scrollHeight > list.clientHeight + 4) {
+        var top = on.offsetTop - list.clientHeight / 2;
+        list.scrollTo({ top: Math.max(0, top), behavior: reduce ? "auto" : "smooth" });
+      }
     }
     setActive(0);
     var io = new IntersectionObserver(function (es) {
