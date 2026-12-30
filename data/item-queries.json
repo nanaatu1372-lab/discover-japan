@@ -1,4 +1,60 @@
 {
+ "crafts": {
+  "zaru-seiro": {
+   "q": "stainless steel steamer basket",
+   "more": [
+    "steamer basket kitchen",
+    "zaru colander stainless"
+   ],
+   "en": "A steamer basket (example photo)",
+   "ja": "蒸しざる（イメージ）"
+  },
+  "washi-slippers": {
+   "q": "washi paper",
+   "more": [
+    "Japanese slippers",
+    "room slippers"
+   ],
+   "en": "Washi paper (example photo)",
+   "ja": "和紙（イメージ）"
+  },
+  "ireko-bowls": {
+   "q": "Mino ware bowls",
+   "more": [
+    "Mino ware",
+    "Japanese porcelain bowls"
+   ],
+   "en": "Mino ware bowls (example photo)",
+   "ja": "美濃焼の碗（イメージ）"
+  },
+  "hat-bowl": {
+   "q": "Hasami ware",
+   "more": [
+    "Hasami porcelain",
+    "Hasami yaki"
+   ],
+   "en": "Hasami ware (example photo)",
+   "ja": "波佐見焼（イメージ）"
+  },
+  "sazanami-plate": {
+   "q": "Seto ware plate",
+   "more": [
+    "Seto ware",
+    "Japanese porcelain plate"
+   ],
+   "en": "Seto ware (example photo)",
+   "ja": "瀬戸焼（イメージ）"
+  },
+  "nakiri-knife": {
+   "q": "Nakiri bocho",
+   "more": [
+    "nakiri knife",
+    "Seki knife"
+   ],
+   "en": "A nakiri knife (example photo)",
+   "ja": "菜切包丁（イメージ）"
+  }
+ },
  "concept": {
   "hero": {
    "q": "Mount Fuji Chureito Pagoda",

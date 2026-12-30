@@ -4,128 +4,290 @@
   {
    "id": "tableware",
    "en": "Tableware",
-   "ja": "器・食器"
+   "ja": "器"
   },
   {
-   "id": "tools",
-   "en": "Tools",
-   "ja": "道具"
+   "id": "kitchen",
+   "en": "Kitchen tools",
+   "ja": "台所道具"
+  },
+  {
+   "id": "living",
+   "en": "Living",
+   "ja": "暮らし"
   }
  ],
  "products": [
   {
-   "id": "hasami-ware",
+   "id": "zaru-seiro",
+   "code": {
+    "en": "NIIGATA · TSUBAME",
+    "ja": "新潟・燕"
+   },
+   "category": "kitchen",
+   "type": "affiliate",
+   "rank": 1,
+   "name": {
+    "en": "Stainless steel steamer baskets",
+    "ja": "ステンレスのザルせいろ"
+   },
+   "tate": "ザルせいろ",
+   "kind": {
+    "en": "Steamer",
+    "ja": "蒸し器"
+   },
+   "maker": {
+    "en": "Three Snow / Shinetsu Works, Tsubame",
+    "ja": "Three Snow／新越ワークス（新潟県燕市）"
+   },
+   "price": {
+    "en": "¥4,378 at Style Store (Dec 2026)",
+    "ja": "4,378円（スタイルストア・2026年12月）"
+   },
+   "yen": 4378,
+   "image": "",
+   "credit": "",
+   "credit_url": "",
+   "story": {
+    "en": "A shallow and a deep basket that stack, so you can steam two dishes on one burner.",
+    "ja": "浅型と深型を重ねて、ひとつのコンロで2品を一度に蒸せます。"
+   },
+   "materials": {
+    "en": "18-8 stainless steel mesh. Dishwasher safe.",
+    "ja": "18-8ステンレスの網。食洗機に対応。"
+   },
+   "background": {
+    "en": "Tsubame in Niigata is known across Japan for its metal tableware and kitchen tools.",
+    "ja": "新潟県燕市は、金属の食器や台所道具で全国に知られる町です。"
+   },
+   "shop": "Style Store",
+   "buy_url": "https://px.a8.net/svt/ejp?a8mat=4BJ2A4+CI3QVU+3Q10+5YJRM"
+  },
+  {
+   "id": "washi-slippers",
+   "code": {
+    "en": "MADE IN JAPAN",
+    "ja": "日本製"
+   },
+   "category": "living",
+   "type": "affiliate",
+   "rank": 2,
+   "name": {
+    "en": "Washi paper pile slippers",
+    "ja": "ささ和紙パイルスリッパ"
+   },
+   "tate": "和紙のスリッパ",
+   "kind": {
+    "en": "Slippers",
+    "ja": "スリッパ"
+   },
+   "maker": {
+    "en": "SASAWASHI",
+    "ja": "SASAWASHI"
+   },
+   "price": {
+    "en": "¥4,400 at Style Store (Dec 2026)",
+    "ja": "4,400円（スタイルストア・2026年12月）"
+   },
+   "yen": 4400,
+   "image": "",
+   "credit": "",
+   "credit_url": "",
+   "story": {
+    "en": "Soft slippers made from washi paper yarn mixed with bamboo grass. Machine washable in a net.",
+    "ja": "笹を混ぜた和紙の糸でつくる、やわらかなスリッパ。ネットに入れて洗濯機で洗えます。"
+   },
+   "materials": {
+    "en": "Body: 100% washi paper fiber. Sole: synthetic leather.",
+    "ja": "本体：和紙100％。底：合成皮革。"
+   },
+   "background": {
+    "en": "Washi is Japan's traditional paper, here spun into yarn and woven like cloth.",
+    "ja": "和紙は日本の伝統の紙。それを糸にして、布のように織っています。"
+   },
+   "shop": "Style Store",
+   "buy_url": "https://px.a8.net/svt/ejp?a8mat=4BJ2A4+CI3QVU+3Q10+5YJRM"
+  },
+  {
+   "id": "ireko-bowls",
+   "code": {
+    "en": "GIFU · TAJIMI",
+    "ja": "岐阜・多治見"
+   },
+   "category": "tableware",
+   "type": "affiliate",
+   "rank": 38,
+   "name": {
+    "en": "Nesting porcelain bowls",
+    "ja": "よりそう入れ子碗"
+   },
+   "tate": "入れ子碗",
+   "kind": {
+    "en": "Bowls",
+    "ja": "碗"
+   },
+   "maker": {
+    "en": "Kihon no Utsuwa, Tajimi",
+    "ja": "きほんのうつわ（岐阜県多治見市）"
+   },
+   "price": {
+    "en": "¥8,910 at Style Store (Dec 2026)",
+    "ja": "8,910円（スタイルストア・2026年12月）"
+   },
+   "yen": 8910,
+   "image": "",
+   "credit": "",
+   "credit_url": "",
+   "story": {
+    "en": "Four bowls that nest inside each other, so they take little space on the shelf.",
+    "ja": "4つの碗が入れ子になり、棚の場所をとりません。"
+   },
+   "materials": {
+    "en": "Porcelain. Microwave, dishwasher and oven safe up to 150°C.",
+    "ja": "磁器。電子レンジ・食洗機・150℃までのオーブンに対応。"
+   },
+   "background": {
+    "en": "Tajimi in Gifu is the home of Mino ware, Japan's largest ceramic tradition.",
+    "ja": "岐阜県多治見市は、日本一の焼き物産地・美濃焼のふるさとです。"
+   },
+   "shop": "Style Store",
+   "buy_url": "https://px.a8.net/svt/ejp?a8mat=4BJ2A4+CI3QVU+3Q10+5YJRM"
+  },
+  {
+   "id": "hat-bowl",
    "code": {
     "en": "NAGASAKI · HASAMI",
     "ja": "長崎・波佐見"
    },
    "category": "tableware",
    "type": "affiliate",
+   "rank": 39,
    "name": {
-    "en": "Hasami ware porcelain",
-    "ja": "波佐見焼の器"
+    "en": "Hasami ware hat bowl",
+    "ja": "ハットボウル"
+   },
+   "tate": "ハットボウル",
+   "kind": {
+    "en": "Bowl",
+    "ja": "鉢"
    },
    "maker": {
-    "en": "Potteries of Hasami, Nagasaki",
-    "ja": "長崎県波佐見町の窯元"
+    "en": "Kamome Seisakusho, Hasami",
+    "ja": "かもめ製作所（長崎県波佐見町）"
    },
    "price": {
-    "en": "See price at shop",
-    "ja": "価格はショップで確認"
+    "en": "¥2,090 at Style Store (Dec 2026)",
+    "ja": "2,090円（スタイルストア・2026年12月）"
    },
-   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Hasami_porcelain.jpg/960px-Hasami_porcelain.jpg",
-   "credit": "Meuse inférieure, CC BY-SA 4.0",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Hasami_porcelain.jpg",
+   "yen": 2090,
+   "image": "",
+   "credit": "",
+   "credit_url": "",
    "story": {
-    "en": "Everyday Japanese porcelain made in Hasami for about 400 years. Light, strong and stackable, made for daily use.",
-    "ja": "波佐見で約400年つくられてきた、毎日使うための磁器。軽くて丈夫、重ねてしまえます。"
+    "en": "A bowl with a wide brim like a hat, which leaves space around the food.",
+    "ja": "帽子のつばのような広い縁で、料理のまわりに余白が生まれます。"
    },
    "materials": {
-    "en": "Porcelain. Most pieces are microwave and dishwasher safe; check each item.",
-    "ja": "磁器。電子レンジ・食洗機に対応する物が多いですが、商品ごとに確認してください。"
+    "en": "Ceramic. Microwave and dishwasher safe.",
+    "ja": "陶器。電子レンジ・食洗機に対応。"
    },
    "background": {
-    "en": "Hasami-yaki grew as the porcelain of ordinary households, divided into many small workshops that each handle one step.",
-    "ja": "波佐見焼は庶民の器として広まり、工程ごとに分かれた小さな工房の分業で作られています。"
+    "en": "Hasami has made everyday porcelain for about 400 years.",
+    "ja": "波佐見では約400年、毎日使う焼き物がつくられてきました。"
    },
-   "shop": "Amazon",
-   "buy_url": "https://www.amazon.co.jp/s?k=%E6%B3%A2%E4%BD%90%E8%A6%8B%E7%84%BC"
+   "shop": "Style Store",
+   "buy_url": "https://px.a8.net/svt/ejp?a8mat=4BJ2A4+CI3QVU+3Q10+5YJRM"
   },
   {
-   "id": "mino-ware",
+   "id": "sazanami-plate",
    "code": {
-    "en": "GIFU · MINO",
-    "ja": "岐阜・美濃"
+    "en": "AICHI",
+    "ja": "愛知"
    },
    "category": "tableware",
    "type": "affiliate",
+   "rank": 50,
    "name": {
-    "en": "Mino ware tableware",
-    "ja": "美濃焼の食器"
+    "en": "Divided plate with ripples",
+    "ja": "さざ波の仕切皿"
+   },
+   "tate": "仕切皿",
+   "kind": {
+    "en": "Plate",
+    "ja": "皿"
    },
    "maker": {
-    "en": "Potteries of Tono, Gifu",
-    "ja": "岐阜県東濃地方の窯元"
+    "en": "tete, by potter Yoshiyasu Kato (Aichi)",
+    "ja": "tete（愛知県の陶芸家・加藤好康）"
    },
    "price": {
-    "en": "See price at shop",
-    "ja": "価格はショップで確認"
+    "en": "¥7,480 at Style Store (Dec 2026)",
+    "ja": "7,480円（スタイルストア・2026年12月）"
    },
-   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Cornered_bowl%2C_Mino_ware%2C_Oribe_type%2C_Japan%2C_Edo_period%2C_1600s_AD%2C_ceramic_with_glazes_-_Tokyo_National_Museum_-_Tokyo%2C_Japan_-_DSC08997.jpg/960px-Cornered_bowl%2C_Mino_ware%2C_Oribe_type%2C_Japan%2C_Edo_period%2C_1600s_AD%2C_ceramic_with_glazes_-_Tokyo_National_Museum_-_Tokyo%2C_Japan_-_DSC08997.jpg",
-   "credit": "Daderot, Public domain",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Cornered_bowl,_Mino_ware,_Oribe_type,_Japan,_Edo_period,_1600s_AD,_ceramic_with_glazes_-_Tokyo_National_Museum_-_Tokyo,_Japan_-_DSC08997.jpg",
+   "yen": 7480,
+   "image": "",
+   "credit": "",
+   "credit_url": "",
    "story": {
-    "en": "Mino ware is the largest ceramic tradition in Japan, from rustic Shino and Oribe to simple modern plates.",
-    "ja": "日本でいちばん生産量の多い焼き物。志野・織部から、シンプルな今の器まで。"
+    "en": "Low, wavy dividers keep foods apart, and you don't have to fill every part.",
+    "ja": "低く波打つ仕切りで料理を分けられ、全部を埋めなくても大丈夫。"
    },
    "materials": {
-    "en": "Stoneware and porcelain.",
-    "ja": "陶器・磁器。"
+    "en": "Porcelain. Microwave and dishwasher safe; not for the oven.",
+    "ja": "磁器。電子レンジ・食洗機に対応、オーブンは不可。"
    },
    "background": {
-    "en": "Made in the Tono area of Gifu for over 1,300 years.",
-    "ja": "岐阜県東濃地方で1300年以上つくられています。"
+    "en": "Aichi, around Seto, is one of Japan's oldest pottery regions.",
+    "ja": "瀬戸を中心とする愛知は、日本で最も古い焼き物の産地のひとつです。"
    },
-   "shop": "Amazon",
-   "buy_url": "https://www.amazon.co.jp/s?k=%E7%BE%8E%E6%BF%83%E7%84%BC+%E9%A3%9F%E5%99%A8"
+   "shop": "Style Store",
+   "buy_url": "https://px.a8.net/svt/ejp?a8mat=4BJ2A4+CI3QVU+3Q10+5YJRM"
   },
   {
-   "id": "sanjo-nail-clipper",
+   "id": "nakiri-knife",
    "code": {
-    "en": "NIIGATA · TSUBAME-SANJO",
-    "ja": "新潟・燕三条"
+    "en": "GIFU · SEKI",
+    "ja": "岐阜・関"
    },
-   "category": "tools",
+   "category": "kitchen",
    "type": "affiliate",
+   "rank": 70,
    "name": {
-    "en": "Japanese nail clippers from Tsubame-Sanjo",
-    "ja": "燕三条の爪切り"
+    "en": "Seki nakiri vegetable knife",
+    "ja": "菜切包丁"
+   },
+   "tate": "菜切包丁",
+   "kind": {
+    "en": "Knife",
+    "ja": "包丁"
    },
    "maker": {
-    "en": "Metalworkers of Tsubame-Sanjo, Niigata",
-    "ja": "新潟県燕三条の金物職人"
+    "en": "Yuri, made by Shizu Hamono, Seki",
+    "ja": "ゆり（志津刃物製作所・岐阜県関市）"
    },
    "price": {
-    "en": "See price at shop",
-    "ja": "価格はショップで確認"
+    "en": "¥9,900 at Style Store (Dec 2026)",
+    "ja": "9,900円（スタイルストア・2026年12月）"
    },
-   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Nail_clippers_silver.JPG/960px-Nail_clippers_silver.JPG",
-   "credit": "BarberJP, Public domain",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Nail_clippers_silver.JPG",
+   "yen": 9900,
+   "image": "",
+   "credit": "",
+   "credit_url": "",
    "story": {
-    "en": "Hand-finished blades that cut cleanly and last for years. A small, useful gift from Japan.",
-    "ja": "手で仕上げた刃で、切り口がなめらか。長く使える、日本からの小さな贈り物。"
+    "en": "A light, thin knife for vegetables, about 110 g.",
+    "ja": "野菜を切るための、約110gの軽くて薄い包丁。"
    },
    "materials": {
-    "en": "Steel or stainless steel.",
-    "ja": "鋼・ステンレス。"
+    "en": "Three-layer steel blade; laminated wood handle that resists water.",
+    "ja": "3層鋼の刃。水に強い強化木の柄。"
    },
    "background": {
-    "en": "Tsubame-Sanjo has been a center of Japanese metalwork since the Edo period.",
-    "ja": "燕三条は江戸時代から続く金物の町です。"
+    "en": "Seki in Gifu has made blades for about 800 years.",
+    "ja": "岐阜県関市は、約800年続く刃物の町です。"
    },
-   "shop": "Amazon",
-   "buy_url": "https://www.amazon.co.jp/s?k=%E7%87%95%E4%B8%89%E6%9D%A1+%E7%88%AA%E5%88%87%E3%82%8A"
+   "shop": "Style Store",
+   "buy_url": "https://px.a8.net/svt/ejp?a8mat=4BJ2A4+CI3QVU+3Q10+5YJRM"
   }
- ]
+ ],
+ "_note_ja": "12-30: スタイルストアの年間人気ランキング（2026年）から選んだ品。価格は12-29時点のスタイルストアの税込価格。写真はWikimedia Commonsの自由に使える写真（同じ種類の品のイメージ）。"
 }

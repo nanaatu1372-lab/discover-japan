@@ -14,7 +14,7 @@
       newsletter: "Newsletter", newsTitle: "Get seasonal picks from Japan", newsSub: "(Free, about once a month)",
       closeNews: "Close newsletter",
       blogTitle: "Japan Blog", blogEmpty: "The first posts are on their way: konbini finds, Japanese brands and everyday Japan.", placesTitle: "Japan by season", placesLead: "Things to do in Japan in each season, with links to each area's guide.",
-      shopTitle: "Japanese crafts & makers", shopLead: "Traditional Japanese crafts made to use every day. Each item links to a shop you can buy from.",
+      shopTitle: "Best-selling Japanese crafts", shopLead: "Six Japanese crafts, made in Japan, from the 2026 yearly ranking of Style Store, a Japanese shop for everyday tools and tableware.",
       notesTitle: "Journal", notesLead: "Notes on Japanese language and culture, from note.",
       learnTitle: "Learn Japanese", skip: "Skip to content", viewAll: "View all", newsTitle: "Travel news", videoTitle: "Watch", watchOnYouTube: "Watch on YouTube", readOnNote: "Read on note",
       all: "All", sort: "Sort", sortDefault: "Recommended", sortName: "Name A–Z",
@@ -34,7 +34,7 @@
       newsletter: "ニュースレター", newsTitle: "日本の季節のおすすめを届けます", newsSub: "（無料・月1回ほど）",
       closeNews: "ニュースレターを閉じる",
       blogTitle: "Japan Blog", blogEmpty: "最初の記事を準備中です。コンビニの新作、日本のブランド、日本の毎日のこと。", placesTitle: "季節の日本", placesLead: "季節ごとに、日本でできること。各地のガイドにつながります。",
-      shopTitle: "日本の工芸と作り手", shopLead: "毎日使うための日本の伝統工芸。各商品から、買えるお店のページへ進めます。",
+      shopTitle: "いま売れている日本の手仕事", shopLead: "暮らしの道具の店「スタイルストア」2026年の年間ランキングから選んだ、日本製の工芸品6点。",
       notesTitle: "読みもの", notesLead: "日本語と日本文化についての記事（note）。",
       learnTitle: "日本語を学ぶ", skip: "本文へ移動", viewAll: "すべて見る", newsTitle: "旅行ニュース（英語の記事）", videoTitle: "動画", watchOnYouTube: "YouTubeで見る", readOnNote: "noteで読む",
       all: "すべて", sort: "並び替え", sortDefault: "おすすめ順", sortName: "名前順",
@@ -270,18 +270,25 @@
       ])
     ]);
   }
-  /* Crafts page: one row per craft (number, title left, story right, ">" button and picture), mount.jp style. */
+  /* Crafts page: laid out like a magazine spread (her reference, 12-30): a free-standing photo, the name written
+     vertically, a small black tag with the kind and price, the place, and a short note. */
   function craftRow(p, i) {
-    addCredit(p.credit, p.credit_url);
-    var no = (i < 9 ? "0" : "") + (i + 1) + " · " + pick(p.code || "") + (p.type === "affiliate" ? " · PR" : "");
-    var story = pick(p.story) || pick(p.maker);
-    return el("li", { class: "crow" }, [
-      el("a", { class: "crow-a", href: "product.html?id=" + encodeURIComponent(p.id) }, [
-        el("p", { class: "crow-no", text: no }),
-        el("h3", { class: "crow-t", text: pick(p.name) }),
-        el("p", { class: "crow-d", text: story }),
-        el("span", { class: "crow-go", "aria-hidden": "true", text: ">" }),
-        el("span", { class: "crow-pic" }, [p.image ? img(p.image, pick(p.name)) : productArt(p)])
+    if (p.credit) addCredit(p.credit, p.credit_url);
+    var tag = pick(p.kind || "") + (p.yen ? (LANG === "ja" ? " " + p.yen.toLocaleString("ja-JP") + "円" : " ¥" + p.yen.toLocaleString("en-US")) : "");
+    var rank = (LANG === "ja" ? "スタイルストア年間ランキング " + p.rank + "位" : "Style Store yearly ranking #" + p.rank) + (p.type === "affiliate" ? " · PR" : "");
+    return el("li", { class: "mz-item" + (i % 2 ? " mz-alt" : "") }, [
+      el("a", { class: "mz-a", href: "product.html?id=" + encodeURIComponent(p.id) }, [
+        el("span", { class: "mz-pic" }, [p.image ? img(p.image, pick(p.name)) : productArt(p)]),
+        el("span", { class: "mz-v" }, [
+          el("span", { class: "mz-name", lang: "ja", text: p.tate || pick(p.name) }),
+          el("span", { class: "mz-tag", text: tag }),
+          el("span", { class: "mz-place", text: pick(p.code || "") })
+        ]),
+        el("span", { class: "mz-txt" }, [
+          el("span", { class: "mz-en", text: pick(p.name) }),
+          el("span", { class: "mz-d", text: pick(p.story) }),
+          el("span", { class: "mz-rank", text: rank + "  >" })
+        ])
       ])
     ]);
   }

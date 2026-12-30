@@ -878,7 +878,19 @@ def main():
             '<img class="ride-bike" src="assets/guide/kabuki-rider.webp" alt="" aria-hidden="true">')
     kana = ('<div class="kana-cover" aria-hidden="true"><p class="kc-row">'
             + "".join(f'<span class="kc-l">{c}</span>' for c in "あいうえお") + '</p></div>')
-    for name in ("japanese-language", "learn-japanese-pdf", "japanese-0-class", "japanese-beginner", "japanese-intermediate",
+    # Crafts page: each best-selling craft gets the free photo found for it (data/item-queries.json "crafts").
+    pf = os.path.join(ROOT, "data", "products.json")
+    with open(pf, encoding="utf-8") as fh:
+        prods = json.load(fh)
+    before = json.dumps(prods, ensure_ascii=False)
+    for pr in prods.get("products", []):
+        x = item_photo("crafts", pr["id"])
+        if x:
+            pr["image"], pr["credit"], pr["credit_url"] = x["local"], f'{x["author"]}, {x["license"]}', x["page"]
+    if json.dumps(prods, ensure_ascii=False) != before:
+        with open(pf, "w", encoding="utf-8") as fh:
+            json.dump(prods, fh, ensure_ascii=False, indent=1)
+    for name in ("shop", "japanese-language", "learn-japanese-pdf", "japanese-0-class", "japanese-beginner", "japanese-intermediate",
                  "japanese-advanced", "japanese-for-kids", "japanese-culture", "book-creator", "wordwall", "journal"):
         fn = os.path.join(ROOT, name + ".html")
         if not os.path.exists(fn):

@@ -1490,45 +1490,44 @@ html:not(.intro) .ride-cover, html:not(.intro) .ride-bike, html:not(.intro) .kan
 .lesson-rows .lrow.lit .lp-new, .lesson-rows .lrow-a:hover .lp-new { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .lesson-rows .lrow-pic .lp-new { transition: none; } }
 
-/* Crafts page: old film -> colour, then crafts in rows (mount.jp style) */
-.film-fx { display: none; }
-html.film-on .film-fx { display: block; position: fixed; inset: 0; z-index: 2500; pointer-events: none; transition: opacity .9s ease; }
-.film-fx.gone { opacity: 0; }
-.film-grain { position: absolute; inset: -50%; background-image: url(../film/grain.png); background-size: 128px 128px; animation: film-grain .25s steps(4) infinite; opacity: .7; }
-.film-scr { position: absolute; top: 0; bottom: 0; width: 1.5px; background: rgba(30, 30, 30, .55); animation: film-scr 1.3s steps(6) infinite; }
-.film-scr.s2 { width: 1px; background: rgba(255, 255, 255, .6); animation-duration: 1.9s; animation-delay: -.7s; }
-.film-vig { position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 55%, rgba(0,0,0,.45) 100%); animation: film-flick .18s steps(2) infinite; }
-@keyframes film-grain { 0% { transform: translate(0, 0); } 25% { transform: translate(-30px, 18px); } 50% { transform: translate(22px, -26px); } 75% { transform: translate(-14px, -8px); } 100% { transform: translate(0, 0); } }
-@keyframes film-scr { 0% { left: 18%; opacity: .2; } 20% { left: 22%; opacity: .8; } 40% { left: 63%; opacity: 0; } 60% { left: 64%; opacity: .7; } 80% { left: 41%; opacity: .4; } 100% { left: 80%; opacity: 0; } }
-@keyframes film-flick { 0% { opacity: .85; } 100% { opacity: 1; } }
-html.film-on main, html.film-on .site-header, html.film-on .site-footer, html.film-on .m-float { filter: grayscale(1) sepia(.18) contrast(1.18) brightness(.96); transition: filter 1s ease; }
-html.film-on.film-colour main, html.film-on.film-colour .site-header, html.film-on.film-colour .site-footer, html.film-on.film-colour .m-float { filter: none; }
-html.film-on .shop-hero .lx-photo img { animation: film-jitter .2s steps(2) infinite; }
-@keyframes film-jitter { 0% { transform: translate(0, 0); } 100% { transform: translate(1px, -1px); } }
-
-.craft-rows { list-style: none; margin: 8px 0 48px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(24px, 4vw, 56px); }
-.craft-rows .crow { border-top: 1px solid #141414; opacity: 0; transform: translateY(28px); transition: opacity .6s ease, transform .6s cubic-bezier(.2, .8, .2, 1); }
-.craft-rows .crow.seen { opacity: 1; transform: none; }
-.craft-rows .crow:nth-last-child(-n+2) { border-bottom: 1px solid #141414; }
-.craft-rows .crow-a { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "no no" "t d" "go pic"; column-gap: 20px; row-gap: 10px; padding: 18px 0 22px; color: #141414; text-decoration: none; }
-.craft-rows .crow-no { grid-area: no; margin: 0; font-size: 12px; color: #6b6b6b; letter-spacing: 0.02em; }
-.craft-rows .crow-t { grid-area: t; margin: 0; font-size: clamp(20px, 2.2vw, 26px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.25; }
-.craft-rows .crow-d { grid-area: d; margin: 0; font-size: 13px; line-height: 1.7; text-align: right; color: #333; }
-.craft-rows .crow-go { grid-area: go; align-self: end; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid #d0d0d0; border-radius: 6px; background: #fff; color: #141414; font-weight: 700; transition: background .2s, color .2s; }
-.craft-rows .crow-pic { grid-area: pic; justify-self: end; width: min(220px, 100%); aspect-ratio: 4 / 3; overflow: hidden; border-radius: 8px; background: #f4f2ee; }
-.craft-rows .crow-pic img, .craft-rows .crow-pic svg { width: 100%; height: 100%; object-fit: cover; display: block; filter: grayscale(1) contrast(1.1); transform: scale(1.06); transition: filter 1.4s ease, transform 1.4s ease; }
-.craft-rows .crow.lit .crow-pic img, .craft-rows .crow.lit .crow-pic svg, .craft-rows .crow-a:hover .crow-pic img { filter: none; transform: none; }
-.craft-rows .crow-a:hover .crow-go, .craft-rows .crow-a:focus-visible .crow-go { background: #141414; color: #fff; border-color: #141414; }
+/* Crafts page: magazine spread (her reference, 12-30) */
+.mz-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px; align-items: start; padding-top: 40px; padding-bottom: 24px; }
+.mz-h1 { margin: 6px 0 12px; font-size: clamp(28px, 3.4vw, 44px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; }
+.mz-head .lead { max-width: 34em; }
+.mz-count { margin: 10px 0 0; font-size: 13px; color: #555; }
+.mz-title { writing-mode: vertical-rl; margin: 0; display: flex; align-items: flex-start; gap: 10px; font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif; color: #141414; }
+.mz-t-s { font-size: 20px; letter-spacing: 0.12em; padding-top: 4px; }
+.mz-t-b { font-size: clamp(44px, 6vw, 80px); font-weight: 800; letter-spacing: 0.04em; line-height: 1; }
+.mz-pill { background: #141414; color: #fff; border-radius: 999px; padding: 14px 8px; font-size: 18px; font-weight: 700; letter-spacing: 0.2em; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; margin-top: 18px; }
+.mz-list { list-style: none; margin: 16px 0 56px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(24px, 5vw, 72px); row-gap: 40px; }
+.mz-item:nth-child(even) { margin-top: 96px; }
+.mz-a { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "pic v" "txt v"; column-gap: 14px; row-gap: 12px; color: #141414; text-decoration: none; }
+.mz-alt .mz-a { grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "v pic" "v txt"; }
+.mz-pic { grid-area: pic; display: block; }
+.mz-pic img, .mz-pic svg { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; transition: transform .5s cubic-bezier(.2, .8, .2, 1); }
+.mz-item:nth-child(3n) .mz-pic img { border-radius: 12px; aspect-ratio: 4 / 3; }
+.mz-a:hover .mz-pic img { transform: scale(1.03) rotate(-1deg); }
+.mz-v { grid-area: v; display: flex; flex-direction: row-reverse; align-items: flex-start; gap: 8px; }
+.mz-name, .mz-tag, .mz-place { writing-mode: vertical-rl; }
+.mz-name { font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif; font-size: clamp(30px, 3.4vw, 44px); font-weight: 700; letter-spacing: 0.06em; line-height: 1; }
+.mz-tag { background: #141414; color: #fff; padding: 10px 5px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; }
+.mz-place { font-size: 12px; color: #555; letter-spacing: 0.12em; padding-top: 6px; }
+.mz-txt { grid-area: txt; display: flex; flex-direction: column; gap: 6px; }
+.mz-en { font-size: 17px; font-weight: 700; letter-spacing: -0.01em; }
+.mz-d { font-size: 13px; line-height: 1.75; color: #333; }
+.mz-rank { font-size: 11px; color: #6b6b6b; letter-spacing: 0.02em; }
+.mz-a:hover .mz-rank { color: #141414; }
 @media (max-width: 760px) {
-  .craft-rows { grid-template-columns: 1fr; }
-  .craft-rows .crow:nth-last-child(2) { border-bottom: 0; }
-  .craft-rows .crow-pic { width: 150px; }
+  .mz-head { grid-template-columns: 1fr auto; gap: 16px; padding-top: 24px; }
+  .mz-t-b { font-size: 40px; } .mz-t-s { font-size: 14px; } .mz-pill { font-size: 14px; padding: 10px 6px; }
+  .mz-list { grid-template-columns: 1fr; row-gap: 44px; }
+  .mz-item:nth-child(even) { margin-top: 0; }
+  .mz-item .mz-a { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "pic v" "txt v"; }
+  .mz-alt .mz-a { grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "v pic" "v txt"; }
+  .mz-pic { width: 82%; }
+  .mz-alt .mz-pic { justify-self: end; }
 }
-@media (prefers-reduced-motion: reduce) {
-  .film-grain, .film-scr, .film-vig { animation: none; }
-  .craft-rows .crow { opacity: 1; transform: none; transition: none; }
-  .craft-rows .crow-pic img, .craft-rows .crow-pic svg { filter: none; transform: none; transition: none; }
-}
+@media (prefers-reduced-motion: reduce) { .mz-pic img { transition: none; } }
 
 /* Lesson pages: her classroom picture shown whole (4:3), never cropped */
 .lx-photo.lesson-art img { aspect-ratio: 4 / 3 !important; height: auto !important; max-height: none !important; object-fit: contain; background: #f6efe0; }
