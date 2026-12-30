@@ -9426,29 +9426,33 @@
  },
  "crafts": {
   "zaru-seiro": {
-   "query": "stainless steel steamer basket",
-   "file": "File:Five Islands Lobster Co. (27274453873).jpg",
-   "author": "Paul VanDerWerf from Brunswick, Maine, USA",
-   "license": "CC BY 2.0",
+   "query": "bamboo steamer",
+   "file": "File:Bamboo steamer-top oblique-fs PNr°0727.jpg",
+   "author": "D-Kuru",
+   "license": "CC BY-SA 4.0",
    "local": "assets/photos/item-crafts-1.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AFive_Islands_Lobster_Co._%2827274453873%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ABamboo_steamer-top_oblique-fs_PNr%C2%B00727.jpg",
    "en": "A steamer basket (example photo)",
-   "ja": "蒸しざる（イメージ）",
-   "others": []
+   "ja": "せいろ（イメージ）",
+   "others": [
+    "File:Bamboo steamer-top cover PNr°0731.jpg",
+    "File:Bamboo steamer-side PNr°0726.jpg",
+    "File:Bamboo steamer-side stacked-fs PNr°0729.jpg"
+   ]
   },
   "washi-slippers": {
-   "query": "washi paper",
-   "file": "File:折鶴 WUXGA.jpg",
-   "author": "Laitche",
-   "license": "Public domain",
+   "query": "house slippers",
+   "file": "File:2023 Kapcie.jpg",
+   "author": "Jacek Halicki",
+   "license": "CC BY-SA 4.0",
    "local": "assets/photos/item-crafts-2.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3A%E6%8A%98%E9%B6%B4_WUXGA.jpg",
-   "en": "Washi paper (example photo)",
-   "ja": "和紙（イメージ）",
+   "page": "https://commons.wikimedia.org/wiki/File%3A2023_Kapcie.jpg",
+   "en": "Slippers (example photo)",
+   "ja": "スリッパ（イメージ）",
    "others": [
-    "File:Washi(Sugihara paper).JPG",
-    "File:Pinhole Washi Paper.jpg",
-    "File:\"Washi\" (Paper) of Fire ballon.jpg"
+    "File:Slippers (AM 2015.51.15-2).jpg",
+    "File:Japanese house slippers for public bath.jpg",
+    "File:Une Restauration by Edouard Dantan.jpg"
    ]
   },
   "ireko-bowls": {
