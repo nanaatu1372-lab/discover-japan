@@ -890,7 +890,7 @@ def main():
         doc = re.sub(r'\n?<div class="ride-cover"[^>]*></div><img class="ride-bike"[^>]*>', "", doc)
         doc = re.sub(r'\n?<div class="kana-cover".*?</p></div>', "", doc, flags=re.S)
         doc = re.sub(r'<script src="assets/js/(ride|aiueo)\.js[^"]*" defer></script>\n', "", doc)
-        js = "ride" if name == "japanese-0-class" else "aiueo"
+        js = "ride"   # her choice (12-30): the kabuki rider on every Learn page; aiueo.js is kept but not used
         doc = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + "\n" + (ride if js == "ride" else kana), doc, count=1)
         doc = re.sub(r'<script src="assets/js/intro-gate\.js[^"]*"></script>\n', "", doc)
         doc = doc.replace("</head>", f'<script src="assets/js/intro-gate.js"></script>\n<script src="assets/js/{js}.js" defer></script>\n</head>', 1)
