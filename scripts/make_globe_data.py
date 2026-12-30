@@ -91,7 +91,11 @@ def land(prefs):
             lat = sum(c[1] for c in r) / len(r)
             if any(b[0] - .3 <= lon <= b[2] + .3 and b[1] - .3 <= lat <= b[3] + .3 for b in boxes):
                 continue   # Japan is drawn from the prefectures
-            s = simplify([(c[0], c[1]) for c in r], 0.06)
+            pts = [(c[0], c[1]) for c in r]
+            if len(pts) > 2 and pts[0] == pts[-1]:
+                pts = pts[:-1]
+            h = len(pts) // 2   # two halves, so the ends of each line are different points
+            s = simplify(pts[: h + 1], 0.06)[:-1] + simplify(pts[h:] + [pts[0]], 0.06)[:-1]
             if len(s) < 4:
                 continue
             rings.append([[round(a, 2), round(b, 2)] for a, b in s])
