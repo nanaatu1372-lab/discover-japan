@@ -637,9 +637,38 @@ def listen_box(p):
 
 
 def float_html():
-    """The floating matcha button for every page (build_pages puts it in the footer)."""
-    cfg = _support_cfg()
-    return support_float(cfg) if cfg else ""
+    """The small box at the bottom right of every page: sign up for news about the prefectures you like (free)."""
+    try:
+        cfg = json.load(open(os.path.join(ROOT, "data", "newsletter.json"), encoding="utf-8"))
+    except Exception:
+        return ""
+    try:
+        prefs = json.load(open(os.path.join(ROOT, "data", "japan-map.json"), encoding="utf-8"))["prefs"]
+    except Exception:
+        prefs = {}
+    opts = '<option value="All of Japan">All of Japan / 日本全国</option>' + "".join(
+        f'<option value="{esc(x["en"])}">{esc(x["en"])} / {esc(x["ja"])}</option>' for c, x in prefs.items())
+    act = cfg.get("action") or ""
+    hidden = "".join(f'<input type="hidden" name="{esc(k)}" value="{esc(v)}">' for k, v in (cfg.get("extra") or {}).items())
+    hp = cfg.get("honeypot")
+    hp_html = (f'<input class="nl-hp" type="text" name="{esc(hp)}" value="" tabindex="-1" autocomplete="off" aria-hidden="true">' if hp else "")
+    return ('<div class="m-float nl-float no-print">'
+            '<div class="nl-card">'
+            '<button type="button" class="nl-tab" aria-expanded="false" aria-controls="nl-form">'
+            f'<span class="nl-k">{B("Newsletter", "ニュースレター")}</span>'
+            f'<span class="nl-t"><i class="nl-dot" aria-hidden="true"></i>{B("News from the prefecture you choose", "好きな県のお知らせを受け取る")}</span>'
+            f'<span class="nl-s">{B("(Free · seasonal spots and events by email)", "（無料・季節の見どころやイベントをメールで）")}</span></button>'
+            '<button type="button" class="nl-x" aria-label="Close / 閉じる">×</button>'
+            f'<form class="nl-form" id="nl-form" method="post" action="{esc(act)}" target="_blank" data-ready="{"1" if act else ""}" hidden>'
+            f'<label class="nl-l" for="nl-pref">{B("Prefecture", "都道府県")}</label>'
+            f'<select id="nl-pref" name="{esc(cfg.get("pref_field", "PREFECTURE"))}">{opts}</select>'
+            f'<label class="nl-l" for="nl-mail">{B("Email", "メールアドレス")}</label>'
+            f'<div class="nl-row"><input id="nl-mail" type="email" name="{esc(cfg.get("email_field", "EMAIL"))}" required autocomplete="email" placeholder="you@example.com">'
+            f'<button type="submit" class="nl-go">{B("Sign up", "登録")}</button></div>'
+            f'{hp_html}{hidden}'
+            f'<p class="nl-note">{B("Free. Unsubscribe any time. Sent by Nihongo Michi.", "無料・いつでも解除できます。配信：Nihongo Michi")}</p>'
+            '<p class="nl-msg" role="status"></p>'
+            '</form></div></div>\n')
 
 
 def support_float(cfg):

@@ -60,7 +60,7 @@ OLD_MAP = {
 
 CSP = ("default-src 'self'; img-src 'self' https://*.a8.net https://upload.wikimedia.org https://assets.st-note.com "
        "https://sites.google.com https://*.googleusercontent.com https://commons.wikimedia.org https://thumb.wikimedia.org data:; script-src 'self'; style-src 'self'; "
-       "connect-src 'self' https://firestore.googleapis.com; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action 'none'; object-src 'none'")
+       "connect-src 'self' https://firestore.googleapis.com; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action https://*.sibforms.com; object-src 'none'")
 
 esc = html.escape
 
@@ -500,7 +500,7 @@ def map_section(guide_pages):
 
 
 def atlas_section(guide_pages):
-    """The globe map: spin the Earth, hover a prefecture to light it red, tap it to fly in and see its sights."""
+    """The map of Japan: hover a prefecture to light it red, tap it to fly in and see its sights."""
     m = japan_map()
     if not m.get("prefs"):
         return ""
@@ -513,22 +513,33 @@ def atlas_section(guide_pages):
         d = pref_intro_data(x["slug"]) or {}
         intro = (f'<p class="at-intro"><span data-lang="en">{esc(d["en"][0])}</span><span data-lang="ja">{esc(d["ja"][0])}</span></p>'
                  if d.get("en") else "")
-        sights = "".join(
-            f'<li><span class="at-sight"><span data-lang="en">{esc(en)}</span><span data-lang="ja">{esc(ja)}</span></span>'
-            f'{maps_link(ja + " " + x["ja"])}</li>' for en, ja in (d.get("sights") or [])[:6])
-        photo = (f'<figure class="at-photo"><img src="{esc(info["hero"])}" alt="" loading="lazy" referrerpolicy="no-referrer"></figure>'
-                 if info.get("hero") else "")
+        sl = (d.get("sights") or [])[:6]
+        slides, items = [], []
+        for i, (en, ja) in enumerate(sl):
+            ph = item_photo("atlas", f'{x["slug"]}|{en}')
+            img = (f'<img src="{esc(ph["local"])}" alt="{esc(en)}" loading="lazy">' if ph
+                   else (f'<img src="{esc(info["hero"])}" alt="" loading="lazy" referrerpolicy="no-referrer">' if i == 0 and info.get("hero") else ""))
+            credit = (f'{esc(ph["author"])}, {esc(ph["license"])}' if ph else "")
+            slides.append(f'<figure class="at-slide{"" if img else " no-img"}" data-i="{i}" data-credit="{credit}" data-page="{esc(ph["page"]) if ph else ""}">{img}'
+                          f'<figcaption><span class="at-sn"><span data-lang="en">{esc(en)}</span><span data-lang="ja">{esc(ja)}</span></span></figcaption></figure>')
+            items.append(f'<li data-i="{i}"><button type="button" class="at-sight"><span data-lang="en">{esc(en)}</span><span data-lang="ja">{esc(ja)}</span></button>'
+                         f'{maps_link(ja + " " + x["ja"])}</li>')
         more = (f'<a class="at-more" href="{slug}.html"><span data-lang="en">Open the {esc(x["en"])} guide</span>'
                 f'<span data-lang="ja">{esc(x["ja"])}のガイドを見る</span> →</a>') if info else ""
         cards.append(
             f'<article class="at-card" id="pref-{x["slug"]}" data-pref="{x["slug"]}" aria-label="{esc(x["en"])}" hidden>'
             '<button type="button" class="at-close" aria-label="Close / 閉じる">×</button>'
-            f'<p class="at-kicker">JP-{code} · <span data-lang="en">{esc(ren.upper())}</span><span data-lang="ja">{esc(rja)}</span></p>'
-            f'<h2 class="at-name"><span data-lang="en">{esc(x["en"])}</span><span data-lang="ja">{esc(x["ja"])}</span></h2>'
-            f'<p class="at-cap"><span data-lang="en">Capital · {esc(x["cap"]["en"])}</span><span data-lang="ja">県庁所在地・{esc(x["cap"]["ja"])}</span></p>'
-            f'{photo}{intro}'
-            + (f'<h3 class="at-h"><span data-lang="en">Top sights</span><span data-lang="ja">主な見どころ</span></h3><ol class="at-sights">{sights}</ol>' if sights else "")
-            + more + '</article>')
+            '<div class="at-top">'
+            f'<div class="at-slides">{"".join(slides)}</div>'
+            f'<div class="at-over"><p class="at-kicker">JP-{code} · <span data-lang="en">{esc(ren.upper())}</span><span data-lang="ja">{esc(rja)}</span></p>'
+            f'<h2 class="at-name"><span data-lang="en">{esc(x["en"])}</span><span data-lang="ja">{esc(x["ja"])}</span></h2></div>'
+            + (f'<p class="at-dots" aria-hidden="true">{"".join("<i></i>" for _ in sl)}</p>' if len(sl) > 1 else "")
+            + '</div>'
+            '<p class="at-credit"></p>'
+            '<div class="at-body">'
+            + (f'<h3 class="at-h"><span data-lang="en">Top sights</span><span data-lang="ja">主な見どころ</span></h3><ol class="at-sights">{"".join(items)}</ol>' if items else "")
+            + f'<p class="at-cap"><span data-lang="en">Capital · {esc(x["cap"]["en"])}</span><span data-lang="ja">県庁所在地・{esc(x["cap"]["ja"])}</span></p>'
+            + intro + more + '</div></article>')
     for en, ja, codes in REGIONS:
         links = "".join(f'<li><a href="sightseeing-{by_code[c]["slug"]}.html" data-pref="{by_code[c]["slug"]}">'
                         f'<span data-lang="en">{esc(by_code[c]["en"])}</span><span data-lang="ja">{esc(by_code[c]["ja"])}</span></a></li>'
@@ -544,11 +555,8 @@ def atlas_section(guide_pages):
             '<canvas class="at-canvas" aria-hidden="true"></canvas>'
             '<div class="at-head"><p class="at-eyebrow"><span data-lang="en">Japan travel map · 47 prefectures</span><span data-lang="ja">日本の観光マップ・47都道府県</span></p>'
             '<h1 class="at-title"><span data-lang="en">Where in Japan?</span><span data-lang="ja">日本のどこへ行く？</span></h1>'
-            '<p class="at-hint"><span data-lang="en">Drag to spin. Tap a prefecture.</span><span data-lang="ja">ドラッグで回して、県をタップ</span></p></div>'
+            '<p class="at-hint"><span data-lang="en">Tap a prefecture to see its sights.</span><span data-lang="ja">県をタップすると見どころが出ます</span></p></div>'
             '<div class="at-tip" hidden></div>'
-            '<div class="at-zoom" role="group" aria-label="Zoom">'
-            '<button type="button" data-view="earth"><span data-lang="en">Earth</span><span data-lang="ja">地球</span></button>'
-            '<button type="button" data-view="japan" aria-pressed="true"><span data-lang="en">Japan</span><span data-lang="ja">日本</span></button></div>'
             + "".join(cards) +
             f'<script type="application/json" id="atlas-names">{json.dumps(names, ensure_ascii=False)}</script>'
             '</div>'
@@ -836,6 +844,7 @@ def main():
         old = re.search(r'<div class="m-float.*?</div></div>\n', doc, re.S)
         new = doc.replace(old.group(0), fl) if old else doc.replace('<footer class="site-footer"', fl + '<footer class="site-footer"', 1)
         new = new.replace("connect-src 'self';", "connect-src 'self' https://firestore.googleapis.com;")
+        new = new.replace("form-action 'none'", "form-action https://*.sibforms.com")   # the newsletter box posts to Brevo
         if "m-float" in new and "assets/js/learn.js" not in new:     # the button needs learn.js
             new = re.sub(r'(<script src="assets/js/app\.js[^"]*" defer></script>)', r'\1\n<script src="assets/js/learn.js" defer></script>', new, count=1)
         if new != doc:

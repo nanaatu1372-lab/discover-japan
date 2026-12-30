@@ -1,4 +1,4 @@
-/* Globe map of Japan (japan-travel-guide.html).
+/* Map of Japan (japan-travel-guide.html).
    Spin the Earth, hover a prefecture to light it red, tap it to fly in and open its sights. Own code, no libraries. */
 (function () {
   "use strict";
@@ -16,14 +16,13 @@
   var RED = "#bc002d";
 
   var prefs = [];          // {slug, rings, box, path}
-  var land = [];
   var W = 0, H = 0, dpr = 1, R0 = 1;
-  var view = { lon: 40, lat: 18, R: 1, cx: 0, cy: 0 };   // R and cx in CSS px
+  var view = { lon: 137, lat: 37, R: 1, cx: 0, cy: 0 };   // R and cx in CSS px
   var hover = null, selected = null, need = true, anim = null, spin = !reduce, lastTouch = 0;
-  var JAPAN = [127.5, 30.5, 146.5, 45.6];
+  var JAPAN = [127.5, 30.8, 146, 45.6];
 
   function isPhone() { return W < 760; }
-  function panelW() { return selected && !isPhone() ? Math.min(420, W * 0.36) : 0; }
+  function panelW() { return selected && !isPhone() ? Math.min(440, W * 0.37) : 0; }
 
   function size() {
     var r = stage.getBoundingClientRect();
@@ -90,32 +89,16 @@
     var v = view;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, W, H);
-    // the Earth
-    ctx.beginPath();
-    ctx.arc(v.cx, v.cy, v.R, 0, Math.PI * 2);
-    ctx.fillStyle = "#141414";
-    ctx.fill();
-    ctx.save();
-    ctx.beginPath();
-    ctx.arc(v.cx, v.cy, v.R, 0, Math.PI * 2);
-    ctx.clip();
-    graticule(v);
-    var lp = new Path2D();
-    ringPath(land, v, lp);
-    ctx.fillStyle = "#2b2b2b";
-    ctx.fill(lp, "nonzero");
     var zoomK = v.R / R0;
     for (var i = 0; i < prefs.length; i++) {
       var p = prefs[i];
       p.path = ringPath(p.rings, v, new Path2D());
       var on = p.slug === hover || p.slug === selected;
-      ctx.fillStyle = on ? RED : (selected ? "#8a8a8a" : "#e9e9e9");
+      ctx.fillStyle = on ? RED : (selected ? "#d9d6d1" : "#a7a29a");
       ctx.fill(p.path);
-      if (zoomK > 4) {
-        ctx.strokeStyle = "#141414";
-        ctx.lineWidth = Math.min(1.4, 0.3 + zoomK / 40);
-        ctx.stroke(p.path);
-      }
+      ctx.strokeStyle = "#ffffff";
+      ctx.lineWidth = Math.min(1.6, 0.6 + zoomK / 60);
+      ctx.stroke(p.path);
     }
     // capital of the chosen prefecture
     if (selected && names[selected] && names[selected].ll) {
@@ -123,26 +106,18 @@
       proj(ll[0], ll[1], v, pt);
       if (pt[2] > 0) {
         ctx.beginPath(); ctx.arc(pt[0], pt[1], 4.5, 0, Math.PI * 2);
-        ctx.fillStyle = "#fff"; ctx.fill();
+        ctx.fillStyle = "#ffffff"; ctx.fill();
         ctx.font = "600 13px Helvetica, Arial, sans-serif";
-        ctx.fillStyle = "#fff";
+        ctx.fillStyle = "#ffffff";
         var lang = document.documentElement.getAttribute("lang") === "ja" ? 1 : 0;
         ctx.fillText(names[selected].cap[lang], pt[0] + 9, pt[1] + 4);
       }
     }
-    ctx.restore();
-    // a thin rim
-    ctx.beginPath();
-    ctx.arc(v.cx, v.cy, v.R, 0, Math.PI * 2);
-    ctx.strokeStyle = "rgba(255,255,255,0.12)";
-    ctx.lineWidth = 1;
-    ctx.stroke();
   }
 
   function loop() {
-    if (spin && !anim && !dragging && view.R < R0 * 1.6) { view.lon += 0.06; need = true; }
     if (inertia && !dragging && !anim) {
-      view.lon -= inertia.x; view.lat = clampLat(view.lat + inertia.y);
+      view.lon -= inertia.x; view.lat = clampLat(view.lat + inertia.y); clampView();
       inertia.x *= 0.93; inertia.y *= 0.93;
       if (Math.abs(inertia.x) + Math.abs(inertia.y) < 0.002) inertia = null;
       need = true;
@@ -151,12 +126,18 @@
     requestAnimationFrame(loop);
   }
 
-  function clampLat(l) { return Math.max(-80, Math.min(80, l)); }
+  function clampLat(l) { return Math.max(24, Math.min(46, l)); }
+  function clampView() {
+    view.lon = Math.max(126, Math.min(148, view.lon));
+    view.lat = clampLat(view.lat);
+    var min = fitBox(JAPAN).R * 0.9;
+    if (view.R < min) view.R = min;
+  }
   function ease(t) { return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
 
   function fitBox(b) {
     var lon = (b[0] + b[2]) / 2, lat = (b[1] + b[3]) / 2;
-    var pw = panelW(), sheet = isPhone() && selected ? H * 0.42 : 0;
+    var pw = panelW(), sheet = isPhone() && selected ? H * 0.62 : 0;
     var aw = (W - pw) * 0.40, ah = (H - sheet) * 0.40;
     var dx = Math.sin(Math.max(0.2, (b[2] - b[0]) / 2) * D) * Math.cos(lat * D);
     var dy = Math.sin(Math.max(0.2, (b[3] - b[1]) / 2) * D);
@@ -172,7 +153,7 @@
     var from = { lon: view.lon, lat: view.lat, R: view.R, cx: view.cx, cy: view.cy };
     var dl = ((to.lon - from.lon) % 360 + 540) % 360 - 180;
     // zoom out a little in the middle of a long flight, then dive in
-    var far = Math.abs(dl) > 40 || from.R < R0 * 2;
+    var far = false;
     var t0 = performance.now();
     anim = { raf: 0 };
     (function step(now) {
@@ -189,13 +170,7 @@
     })(t0);
   }
 
-  function setView(which) {
-    Array.prototype.forEach.call(root.querySelectorAll(".at-zoom button"), function (b) {
-      b.setAttribute("aria-pressed", String(b.getAttribute("data-view") === which));
-    });
-  }
-  function toJapan(d) { spin = false; setView("japan"); fly(fitBox(JAPAN), d === undefined ? 1400 : d); }
-  function toEarth() { close(true); spin = !reduce; setView("earth"); fly({ lon: 138, lat: 25, R: R0, cx: W / 2, cy: H / 2 }, 1400); }
+  function toJapan(d) { fly(fitBox(JAPAN), d === undefined ? 1200 : d); }
 
   function prefBox(slug) {
     for (var i = 0; i < prefs.length; i++) if (prefs[i].slug === slug) return prefs[i].box;
@@ -214,7 +189,6 @@
     b[0] -= pad; b[1] -= pad; b[2] += pad; b[3] += pad;
     fly(fitBox(b), 1500);
     setTimeout(function () { card.classList.add("show"); card.scrollTop = 0; }, reduce ? 0 : 450);
-    setView("");
     if (push !== false && history.replaceState) history.replaceState(null, "", "#pref-" + slug);
     need = true;
   }
@@ -228,6 +202,38 @@
     if (!silent) toJapan();
     need = true;
   }
+
+
+  /* the photos of each prefecture's sights: swipe sideways, the sight's name in the list turns red */
+  Object.keys(cards).forEach(function (k) {
+    var card = cards[k], strip = card.querySelector(".at-slides");
+    if (!strip) return;
+    var slides = strip.querySelectorAll(".at-slide"), lis = card.querySelectorAll(".at-sights li"), dots = card.querySelectorAll(".at-dots i");
+    var credit = card.querySelector(".at-credit"), cur = -1;
+    function mark(i) {
+      if (i === cur) return;
+      cur = i;
+      Array.prototype.forEach.call(lis, function (li, j) { li.classList.toggle("on", j === i); });
+      Array.prototype.forEach.call(dots, function (d, j) { d.classList.toggle("on", j === i); });
+      var s = slides[i];
+      if (credit && s) {
+        var c = s.getAttribute("data-credit"), pg = s.getAttribute("data-page");
+        credit.textContent = "";
+        if (c) {
+          var a = document.createElement("a");
+          a.href = pg; a.target = "_blank"; a.rel = "noopener noreferrer";
+          a.textContent = (document.documentElement.getAttribute("lang") === "ja" ? "写真: " : "Photo: ") + c;
+          credit.appendChild(a);
+        }
+      }
+    }
+    strip.addEventListener("scroll", function () { mark(Math.round(strip.scrollLeft / Math.max(1, strip.clientWidth))); }, { passive: true });
+    Array.prototype.forEach.call(lis, function (li, j) {
+      var b = li.querySelector(".at-sight");
+      if (b) b.addEventListener("click", function () { strip.scrollTo({ left: j * strip.clientWidth, behavior: reduce ? "auto" : "smooth" }); mark(j); });
+    });
+    mark(0);
+  });
 
   /* hit test in CSS px */
   function hit(x, y) {
@@ -246,7 +252,7 @@
     return ja ? n.ja : n.en + "  " + n.ja;
   }
 
-  /* pointer: drag to spin, tap to choose, pinch to zoom */
+  /* pointer: drag to move, tap to choose, pinch to zoom */
   var dragging = false, down = null, moved = 0, inertia = null, last = null, pts = {}, pinch = null;
   function local(e) { var r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; }
   cv.addEventListener("pointerdown", function (e) {
@@ -271,7 +277,7 @@
       var ids = Object.keys(pts);
       if (ids.length === 2) {
         var a = pts[ids[0]], b = pts[ids[1]];
-        view.R = Math.max(R0 * 0.8, Math.min(R0 * 90, pinch.R * Math.hypot(a[0] - b[0], a[1] - b[1]) / pinch.d));
+        view.R = Math.min(R0 * 90, pinch.R * Math.hypot(a[0] - b[0], a[1] - b[1]) / pinch.d); clampView();
         need = true;
       }
       return;
@@ -280,7 +286,7 @@
       var dx = p[0] - last.p[0], dy = p[1] - last.p[1];
       moved += Math.abs(dx) + Math.abs(dy);
       var k = 57.3 / view.R;
-      view.lon -= dx * k; view.lat = clampLat(view.lat + dy * k);
+      view.lon -= dx * k; view.lat = clampLat(view.lat + dy * k); clampView();
       var now = performance.now(), dt = Math.max(8, now - last.t);
       inertia = { x: dx * k * 16 / dt, y: dy * k * 16 / dt };
       last = { p: p, t: now };
@@ -318,15 +324,10 @@
   cv.addEventListener("wheel", function (e) {
     if (!e.ctrlKey) return;
     e.preventDefault();
-    view.R = Math.max(R0 * 0.8, Math.min(R0 * 90, view.R * Math.exp(-e.deltaY * 0.01)));
-    spin = false; need = true;
+    view.R = Math.min(R0 * 90, view.R * Math.exp(-e.deltaY * 0.01)); clampView();
+    need = true;
   }, { passive: false });
 
-  root.querySelector(".at-zoom").addEventListener("click", function (e) {
-    var b = e.target.closest("button");
-    if (!b) return;
-    if (b.getAttribute("data-view") === "earth") toEarth(); else { close(true); toJapan(); }
-  });
   Array.prototype.forEach.call(root.querySelectorAll(".at-close"), function (b) { b.addEventListener("click", function () { close(); }); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && selected) close(); });
   // the list under the map flies to the prefecture first; a second tap opens the guide
@@ -350,7 +351,7 @@
       var oldR0 = R0; size();
       view.R *= R0 / oldR0;
       if (selected) open(selected, false);
-      else { view.cx = W / 2; view.cy = H / 2; }
+      else toJapan(0);
       need = true;
     }, 120);
   });
@@ -365,7 +366,6 @@
     need = true;
     var m = /^#pref-([a-z-]+)$/.exec(location.hash);
     if (m && cards[m[1]]) { setTimeout(function () { open(m[1], false); }, reduce ? 0 : 500); }
-    else setTimeout(function () { toJapan(2600); }, reduce ? 0 : 900);
+    else toJapan(0);
   });
-  json("data/globe-land.json").then(function (l) { land = l; need = true; }).catch(function () {});
 })();

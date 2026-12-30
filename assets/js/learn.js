@@ -279,7 +279,7 @@
       });
     });
     var wrap = document.querySelector(".m-float");
-    if (!wrap) return;
+    if (!wrap || !wrap.querySelector(".m-fab")) return;
     var fab = wrap.querySelector(".m-fab"), pop = wrap.querySelector(".m-pop"), key = "dn-matcha-closed:" + location.pathname;
     var closed = false;
     try { closed = sessionStorage.getItem(key) === "1"; } catch (e) {}
@@ -531,4 +531,46 @@
   function start() { if (started) return; started = true; initLesson(); initIndex(); initPack(); initMatcha(); initThanks(); initKanji(); initProgress(); initMcq(); initLikes(); initKana(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
   if (canSpeak) speechSynthesis.onvoiceschanged = function () {};
+})();
+
+/* ---------- Newsletter box (bottom right): pick a prefecture, get its news by email ---------- */
+(function () {
+  "use strict";
+  function start() {
+    var w = document.querySelector(".nl-float");
+    if (!w) return;
+    var tab = w.querySelector(".nl-tab"), form = w.querySelector(".nl-form"), x = w.querySelector(".nl-x"), msg = w.querySelector(".nl-msg");
+    var key = "dn-nl-closed";
+    try { var c = Number(localStorage.getItem(key) || 0); if (c && Date.now() - c < 7 * 864e5) { w.hidden = true; return; } } catch (e) {}
+    function ja() { return document.documentElement.getAttribute("lang") === "ja"; }
+    function setOpen(on) {
+      form.hidden = !on; tab.setAttribute("aria-expanded", String(on)); w.classList.toggle("open", on);
+      if (on) { var s = form.querySelector("select"); if (s) s.focus(); }
+    }
+    tab.addEventListener("click", function () { setOpen(form.hidden); });
+    x.addEventListener("click", function () {
+      w.hidden = true;
+      try { localStorage.setItem(key, String(Date.now())); } catch (e) {}
+    });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !form.hidden) setOpen(false); });
+    // on a prefecture page, that prefecture is chosen already
+    var m = /sightseeing-([a-z-]+)\.html/.exec(location.pathname);
+    var sel = form.querySelector("select");
+    if (m && sel) {
+      var want = m[1].replace(/-/g, " ").toLowerCase();
+      for (var i = 0; i < sel.options.length; i++) if (sel.options[i].value.toLowerCase() === want) sel.selectedIndex = i;
+    }
+    form.addEventListener("submit", function (e) {
+      if (!form.getAttribute("data-ready")) {
+        e.preventDefault();
+        msg.textContent = ja() ? "登録の受付はもうすぐ始まります。" : "Sign-up opens soon.";
+        return;
+      }
+      setTimeout(function () {
+        msg.textContent = ja() ? "あと少し：届いたメールで登録を確かめてください。" : "Almost done: please confirm in the email we just sent.";
+        form.reset();
+      }, 300);
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();

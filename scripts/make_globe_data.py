@@ -107,7 +107,3 @@ def land(prefs):
 if __name__ == "__main__":
     p = japan()
     print("prefectures", len(p))
-    try:
-        land(p)
-    except Exception as e:
-        print("land not made:", e)
