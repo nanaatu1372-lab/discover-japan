@@ -1483,3 +1483,9 @@ html:not(.intro) .ride-cover, html:not(.intro) .ride-bike, html:not(.intro) .kan
   .lesson-rows .lrow:nth-last-child(2) { border-bottom: 0; }
   .lesson-rows .lrow-pic { width: 110px; }
 }
+/* old print -> modern colour */
+.lesson-rows .lrow-pic { position: relative; width: min(180px, 100%); }
+.lesson-rows .lrow-pic img { position: absolute; inset: 0; }
+.lesson-rows .lrow-pic .lp-new { opacity: 0; transform: scale(1.04); transition: opacity 1.4s ease, transform 1.4s ease; }
+.lesson-rows .lrow.lit .lp-new, .lesson-rows .lrow-a:hover .lp-new { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .lesson-rows .lrow-pic .lp-new { transition: none; } }

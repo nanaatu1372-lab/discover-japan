@@ -223,7 +223,8 @@ def lesson_row(p, cards, local_photo, item_photo, n):
     a short line on the right, a small square ">" button and the lesson's picture below."""
     own = os.path.join(ROOT, "assets", "lessons", p["slug"] + ".svg")
     ph = None if os.path.exists(own) else card_photo(p, cards, local_photo, item_photo)
-    thumb = (f'<img src="assets/lessons/{esc(p["slug"])}.svg" alt="" loading="lazy">' if os.path.exists(own)
+    thumb = (f'<img class="lp-old" src="assets/lessons/{esc(p["slug"])}.svg" alt="" loading="lazy">'
+             f'<img class="lp-new" src="assets/lessons/{esc(p["slug"])}-new.svg" alt="" loading="lazy">' if os.path.exists(own)
              else f'<img src="{esc(p["cover"])}" alt="" loading="lazy">' if p.get("cover")
              else f'<img src="{esc(ph["src"])}" alt="" loading="lazy" referrerpolicy="no-referrer">' if ph
              else f'<img src="assets/kids/card-{esc(p["slug"])}.svg" alt="" loading="lazy">')
@@ -285,7 +286,7 @@ def build_levels(cards, h):
                + f'<p class="guide-say guide-say-sm">{B("These are the lessons from zero. Let’s start with hiragana!", "0からのレッスンだよ。まずはひらがなから始めよう！")}</p>'
                + '<ul class="lesson-rows">'
                + "".join(lesson_row(p, cards, h["local_photo"], h["item_photo"], n) for n, p in enumerate(ps))
-               + '</ul>' + support_box() + '</div><script src="assets/js/play.js" defer></script>\n' + h["FOOT"])
+               + '</ul>' + support_box() + '</div><script src="assets/js/play.js" defer></script><script src="assets/js/lrow.js" defer></script>\n' + h["FOOT"])
     with open(os.path.join(ROOT, "japanese-0-class.html"), "w", encoding="utf-8") as f:
         f.write("".join(out))
     return len(LEVEL_PAGES)
