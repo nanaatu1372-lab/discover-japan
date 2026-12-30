@@ -1489,3 +1489,29 @@ html:not(.intro) .ride-cover, html:not(.intro) .ride-bike, html:not(.intro) .kan
 .lesson-rows .lrow-pic .lp-new { opacity: 0; transform: scale(1.04); transition: opacity 1.4s ease, transform 1.4s ease; }
 .lesson-rows .lrow.lit .lp-new, .lesson-rows .lrow-a:hover .lp-new { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .lesson-rows .lrow-pic .lp-new { transition: none; } }
+
+/* Crafts page: old film -> colour, moving on an original beat */
+.film-fx, .film-ui, .film-music { display: none; }
+html.film-on .film-fx { display: block; position: fixed; inset: 0; z-index: 2500; pointer-events: none; transition: opacity .9s ease; }
+html.film-on .film-fx.gone { opacity: 0; }
+.film-grain { position: absolute; inset: -50%; background-image: url(../film/grain.png); background-size: 128px 128px; animation: film-grain .25s steps(4) infinite; opacity: .9; }
+.film-scr { position: absolute; top: 0; bottom: 0; width: 1.5px; background: rgba(30, 30, 30, .55); animation: film-scr 1.3s steps(6) infinite; }
+.film-scr.s2 { width: 1px; background: rgba(255, 255, 255, .6); animation-duration: 1.9s; animation-delay: -.7s; }
+.film-vig { position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 55%, rgba(0,0,0,.45) 100%); animation: film-flick .18s steps(2) infinite; }
+@keyframes film-grain { 0% { transform: translate(0, 0); } 25% { transform: translate(-30px, 18px); } 50% { transform: translate(22px, -26px); } 75% { transform: translate(-14px, -8px); } 100% { transform: translate(0, 0); } }
+@keyframes film-scr { 0% { left: 18%; opacity: .2; } 20% { left: 22%; opacity: .8; } 40% { left: 63%; opacity: 0; } 60% { left: 64%; opacity: .7; } 80% { left: 41%; opacity: .4; } 100% { left: 80%; opacity: 0; } }
+@keyframes film-flick { 0% { opacity: .85; } 100% { opacity: 1; } }
+html.film-on main { filter: grayscale(1) sepia(.18) contrast(1.18) brightness(.96); transition: filter 1s ease; }
+html.film-on.film-colour main { filter: none; }
+html.film-on #shop-grid > *, html.film-on .a8-box, html.film-done #shop-grid > *:not(.fr-on), html.film-done .a8-box:not(.fr-on) { opacity: 0; transform: translateY(26px); }
+#shop-grid > *, .a8-box { transition: opacity .45s ease, transform .45s cubic-bezier(.2,.9,.25,1.2); }
+.fr-on { opacity: 1 !important; transform: none !important; }
+html.film-on .film-ui { display: flex; position: fixed; left: 50%; bottom: 12vh; transform: translateX(-50%); z-index: 2600; flex-direction: column; align-items: center; gap: 10px; transition: opacity .3s; }
+.film-ui.gone { opacity: 0; pointer-events: none; }
+.film-ui .film-play { padding: 14px 26px; border: 1.5px solid #141414; border-radius: 999px; background: #fff; color: #141414; font: 700 16px/1 Helvetica, "Helvetica Neue", Arial, sans-serif; letter-spacing: .02em; cursor: pointer; }
+.film-ui .film-skip { border: 0; background: none; color: #141414; font-size: 13px; text-decoration: underline; cursor: pointer; }
+.film-music:not([hidden]) { display: inline-flex; position: fixed; left: 16px; bottom: 16px; z-index: 900; align-items: center; gap: 6px; padding: 10px 14px; border: 1.5px solid #141414; border-radius: 999px; background: #fff; color: #141414; font-size: 13px; font-weight: 700; cursor: pointer; }
+.film-music.on { background: #141414; color: #fff; }
+.shop-hero .lx-title.beat { animation: film-nod .32s ease-out; }
+@keyframes film-nod { 0% { transform: scale(1.035); } 100% { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .film-grain, .film-scr, .film-vig { animation: none; } .shop-hero .lx-title.beat { animation: none; } }
