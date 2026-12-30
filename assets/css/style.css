@@ -1535,3 +1535,4 @@ html:not(.intro) .ride-cover, html:not(.intro) .ride-bike, html:not(.intro) .kan
 /* Example lines: her watercolour pictures (12-30) */
 .jl-pic .wc-pic { width: 96px; height: 96px; object-fit: contain; display: block; }
 @media (max-width: 760px) { .jl-pic .wc-pic { width: 76px; height: 76px; } }
+.beat-pic .wc-pic { width: 64px; height: 64px; object-fit: contain; display: block; }

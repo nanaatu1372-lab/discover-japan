@@ -457,9 +457,13 @@ def page_html(p, cards, prev, nxt, h):
                        f'<div class="g-stage"><p>{B(b.get("intro_en", ""), b.get("intro_ja", ""))}</p><button type="button" class="btn g-start">{B("Start", "スタート")}</button></div>'
                        '<div class="g-opts"></div><p class="g-fb" aria-live="polite"></p></section><script src="assets/js/play.js" defer></script>\n')
         elif t == "beats":
+            def _bp(k, pic):   # her watercolour picture for beat row k, when she has sent it
+                wc = f'assets/kids/w/{p["slug"]}-beat-{k:02d}.webp'
+                return (f'<img class="wc-pic" src="{wc}" alt="" width="600" height="600" loading="lazy">'
+                        if os.path.exists(os.path.join(ROOT, wc)) else pic_html(pic))
             out.append('<div class="beat-set no-print">' + "".join(
-                f'<button type="button" class="beat-row" data-w="{esc(w)}"><span class="beat-pic" aria-hidden="true">{pic_html(pic)}</span><span class="beat-w" lang="ja">{esc(w)}</span><span class="beats" lang="ja"></span><span class="beat-en">{esc(en)}</span></button>'
-                for w, pic, en in b["rows"]) + f'<p class="beat-tip">{B("Tap a word: each box is one beat. Long sounds take one more box.", "ことばを押してね。四角1つが1拍です。のばす音は1拍ふえます。")}</p></div>'
+                f'<button type="button" class="beat-row" data-w="{esc(w)}"><span class="beat-pic" aria-hidden="true">{_bp(k, pic)}</span><span class="beat-w" lang="ja">{esc(w)}</span><span class="beats" lang="ja"></span><span class="beat-en">{esc(en)}</span></button>'
+                for k, (w, pic, en) in enumerate(b["rows"], start=1)) + f'<p class="beat-tip">{B("Tap a word: each box is one beat. Long sounds take one more box.", "ことばを押してね。四角1つが1拍です。のばす音は1拍ふえます。")}</p></div>'
                 + '<script src="assets/js/play.js" defer></script>\n')
         elif t == "trace":
             out.append(f'<div class="trace-pad no-print"><p class="tr-head">{B("Trace it with your finger. Tap a letter in the chart to change it.", "指でなぞってみよう。表の字を押すと、字がかわります。")}</p>'
