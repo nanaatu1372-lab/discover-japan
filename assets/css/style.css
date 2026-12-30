@@ -1371,3 +1371,20 @@ body:has(.at-stage.has-card) .nl-float { display: none; }
 .mt-thumb .bowl { width: 52px; height: auto; display: block; }
 .mt-art .bowl { width: 160px; }
 .level-cards { scroll-margin-top: 64px; }
+/* Matcha box (bottom right): undo the big in-page matcha layout so everything fits the card */
+.mt-float .mt-pop.matcha { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 12px 0 0; padding: 0; background: none; border-radius: 0; align-items: stretch; }
+.mt-float .mt-pop.matcha[hidden] { display: none; }
+.mt-float .mt-pop p { margin: 0; }
+.mt-float .mt-art { justify-content: center; }
+.mt-float .mt-art .bowl { width: 120px; }
+.mt-float.open .mt-thumb { display: none; }
+.mt-float.open .mt-tab { grid-template-columns: 1fr; }
+.mt-float.open .mt-tab > .nl-k, .mt-float.open .mt-tab > .nl-t, .mt-float.open .mt-tab > .nl-s { grid-column: 1; }
+.mt-float .mt-tab .nl-t { padding-left: 12px; }
+.mt-float .mt-tab .nl-dot { left: 0; }
+.mt-float .m-amts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin: 0; }
+.mt-float .m-amt { width: 100%; min-width: 0; padding: 8px 8px; border-radius: 12px; }
+.mt-float .m-amt b { font-size: 16px; }
+.mt-float .m-amt span { font-size: 10.5px; line-height: 1.3; }
+.mt-float .btn-buy.mt-buy { display: flex; width: 100%; justify-content: center; white-space: nowrap; font-size: 14px; padding: 10px 16px; border-radius: 999px; }
+.mt-float .nl-note { font-size: 11px; line-height: 1.45; }
