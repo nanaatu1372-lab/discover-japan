@@ -2931,6 +2931,736 @@
    ]
   }
  },
+ "spots": {
+  "yoshino|1": {
+   "q": "Yoshino cherry blossoms mountain",
+   "more": [
+    "Mount Yoshino Nara",
+    "吉野山"
+   ],
+   "en": "Mount Yoshino, Nara",
+   "ja": "吉野山（奈良県）",
+   "not": [
+    "File:From_Mount_Yoshino_(6988360150).jpg",
+    "File:From Mount Yoshino (6988360150).jpg"
+   ]
+  },
+  "yoshino|2": {
+   "q": "Kinpusen-ji Zaodo Yoshino",
+   "more": [
+    "Mount Yoshino Nara",
+    "吉野山"
+   ],
+   "en": "Mount Yoshino, Nara",
+   "ja": "吉野山（奈良県）",
+   "not": [
+    "File:From_Mount_Yoshino_(6988360150).jpg",
+    "File:From Mount Yoshino (6988360150).jpg"
+   ]
+  },
+  "hirosaki|1": {
+   "q": "Hirosaki Castle cherry blossoms",
+   "more": [
+    "Hirosaki Park Aomori",
+    "弘前公園"
+   ],
+   "en": "Hirosaki Park, Aomori",
+   "ja": "弘前公園（青森県）",
+   "not": [
+    "File:Hirosaki_park_night_cherry_blossoms.jpg",
+    "File:Hirosaki park night cherry blossoms.jpg"
+   ]
+  },
+  "hirosaki|2": {
+   "q": "Hirosaki park sakura moat",
+   "more": [
+    "Hirosaki Park Aomori",
+    "弘前公園"
+   ],
+   "en": "Hirosaki Park, Aomori",
+   "ja": "弘前公園（青森県）",
+   "not": [
+    "File:Hirosaki_park_night_cherry_blossoms.jpg",
+    "File:Hirosaki park night cherry blossoms.jpg"
+   ]
+  },
+  "chidorigafuchi|1": {
+   "q": "Chidorigafuchi cherry blossoms boats",
+   "more": [
+    "Chidorigafuchi Tokyo",
+    "千鳥ヶ淵"
+   ],
+   "en": "Chidorigafuchi, Tokyo",
+   "ja": "千鳥ヶ淵（東京都）",
+   "not": [
+    "File:Chidorigafuchi_Green_Way_-_Tokyo,_Japan_-_DSC06038.jpg",
+    "File:Chidorigafuchi Green Way - Tokyo, Japan - DSC06038.jpg"
+   ]
+  },
+  "chidorigafuchi|2": {
+   "q": "Chidorigafuchi moat Tokyo sakura",
+   "more": [
+    "Chidorigafuchi Tokyo",
+    "千鳥ヶ淵"
+   ],
+   "en": "Chidorigafuchi, Tokyo",
+   "ja": "千鳥ヶ淵（東京都）",
+   "not": [
+    "File:Chidorigafuchi_Green_Way_-_Tokyo,_Japan_-_DSC06038.jpg",
+    "File:Chidorigafuchi Green Way - Tokyo, Japan - DSC06038.jpg"
+   ]
+  },
+  "philosophers-path|1": {
+   "q": "Philosopher's Walk Kyoto canal",
+   "more": [
+    "Philosopher's Path Kyoto",
+    "哲学の道"
+   ],
+   "en": "Philosopher's Path, Kyoto",
+   "ja": "哲学の道（京都府）",
+   "not": [
+    "File:Cherry_Blossom_@_Philosopher's_Path_,Kyoto_-_panoramio.jpg",
+    "File:Cherry Blossom @ Philosopher's Path ,Kyoto - panoramio.jpg"
+   ]
+  },
+  "philosophers-path|2": {
+   "q": "Tetsugaku no michi Kyoto",
+   "more": [
+    "Philosopher's Path Kyoto",
+    "哲学の道"
+   ],
+   "en": "Philosopher's Path, Kyoto",
+   "ja": "哲学の道（京都府）",
+   "not": [
+    "File:Cherry_Blossom_@_Philosopher's_Path_,Kyoto_-_panoramio.jpg",
+    "File:Cherry Blossom @ Philosopher's Path ,Kyoto - panoramio.jpg"
+   ]
+  },
+  "hitachi|1": {
+   "q": "Nemophila Hitachi Seaside Park hill",
+   "more": [
+    "Hitachi Seaside Park Ibaraki",
+    "国営ひたち海浜公園"
+   ],
+   "en": "Hitachi Seaside Park, Ibaraki",
+   "ja": "国営ひたち海浜公園（茨城県）",
+   "not": [
+    "File:Nemophila_Hitachi_Seaside_Park.JPG",
+    "File:Nemophila Hitachi Seaside Park.JPG"
+   ]
+  },
+  "hitachi|2": {
+   "q": "Hitachi Seaside Park Miharashi hill",
+   "more": [
+    "Hitachi Seaside Park Ibaraki",
+    "国営ひたち海浜公園"
+   ],
+   "en": "Hitachi Seaside Park, Ibaraki",
+   "ja": "国営ひたち海浜公園（茨城県）",
+   "not": [
+    "File:Nemophila_Hitachi_Seaside_Park.JPG",
+    "File:Nemophila Hitachi Seaside Park.JPG"
+   ]
+  },
+  "ashikaga|1": {
+   "q": "Ashikaga Flower Park wisteria",
+   "more": [
+    "Ashikaga Flower Park Tochigi",
+    "あしかがフラワーパーク"
+   ],
+   "en": "Ashikaga Flower Park, Tochigi",
+   "ja": "あしかがフラワーパーク（栃木県）",
+   "not": [
+    "File:Japanese_wisteria,_Ashikaga_Flower_Park_1.jpg",
+    "File:Japanese wisteria, Ashikaga Flower Park 1.jpg"
+   ]
+  },
+  "ashikaga|2": {
+   "q": "Ashikaga Flower Park white wisteria tunnel",
+   "more": [
+    "Ashikaga Flower Park Tochigi",
+    "あしかがフラワーパーク"
+   ],
+   "en": "Ashikaga Flower Park, Tochigi",
+   "ja": "あしかがフラワーパーク（栃木県）",
+   "not": [
+    "File:Japanese_wisteria,_Ashikaga_Flower_Park_1.jpg",
+    "File:Japanese wisteria, Ashikaga Flower Park 1.jpg"
+   ]
+  },
+  "takato|1": {
+   "q": "Takato castle park cherry blossoms",
+   "more": [
+    "Takato Castle Park Nagano",
+    "高遠城址公園"
+   ],
+   "en": "Takato Castle Park, Nagano",
+   "ja": "高遠城址公園（長野県）",
+   "not": [
+    "File:Takato_Joushi_Park1.jpg",
+    "File:Takato Joushi Park1.jpg"
+   ]
+  },
+  "takato|2": {
+   "q": "Takato Ina cherry blossom bridge",
+   "more": [
+    "Takato Castle Park Nagano",
+    "高遠城址公園"
+   ],
+   "en": "Takato Castle Park, Nagano",
+   "ja": "高遠城址公園（長野県）",
+   "not": [
+    "File:Takato_Joushi_Park1.jpg",
+    "File:Takato Joushi Park1.jpg"
+   ]
+  },
+  "furano|1": {
+   "q": "Farm Tomita lavender Furano",
+   "more": [
+    "Furano lavender fields Hokkaido",
+    "富良野のラベンダー畑"
+   ],
+   "en": "Furano lavender fields, Hokkaido",
+   "ja": "富良野のラベンダー畑（北海道）",
+   "not": [
+    "File:ファーム富田_(Farm_Tomita)_@_富良野_(Furano)_-_panoramio_(1).jpg",
+    "File:ファーム富田 (Farm Tomita) @ 富良野 (Furano) - panoramio (1).jpg"
+   ]
+  },
+  "furano|2": {
+   "q": "Biei patchwork hills Hokkaido",
+   "more": [
+    "Furano lavender fields Hokkaido",
+    "富良野のラベンダー畑"
+   ],
+   "en": "Furano lavender fields, Hokkaido",
+   "ja": "富良野のラベンダー畑（北海道）",
+   "not": [
+    "File:ファーム富田_(Farm_Tomita)_@_富良野_(Furano)_-_panoramio_(1).jpg",
+    "File:ファーム富田 (Farm Tomita) @ 富良野 (Furano) - panoramio (1).jpg"
+   ]
+  },
+  "kouri|1": {
+   "q": "Kouri Bridge Okinawa",
+   "more": [
+    "Kouri Island Okinawa",
+    "古宇利島"
+   ],
+   "en": "Kouri Island, Okinawa",
+   "ja": "古宇利島（沖縄県）",
+   "not": [
+    "File:Nago_Okinawa_Kouri-Bridge-01.jpg",
+    "File:Nago Okinawa Kouri-Bridge-01.jpg"
+   ]
+  },
+  "kouri|2": {
+   "q": "Kouri island beach Okinawa",
+   "more": [
+    "Kouri Island Okinawa",
+    "古宇利島"
+   ],
+   "en": "Kouri Island, Okinawa",
+   "ja": "古宇利島（沖縄県）",
+   "not": [
+    "File:Nago_Okinawa_Kouri-Bridge-01.jpg",
+    "File:Nago Okinawa Kouri-Bridge-01.jpg"
+   ]
+  },
+  "nebuta|1": {
+   "q": "Aomori Nebuta float",
+   "more": [
+    "Aomori Nebuta Festival Aomori",
+    "青森ねぶた祭"
+   ],
+   "en": "Aomori Nebuta Festival, Aomori",
+   "ja": "青森ねぶた祭（青森県）",
+   "not": [
+    "File:Aomori_Nebuta_Festival_Float_August_2006.jpg",
+    "File:Aomori Nebuta Festival Float August 2006.jpg"
+   ]
+  },
+  "nebuta|2": {
+   "q": "Nebuta Matsuri Aomori night",
+   "more": [
+    "Aomori Nebuta Festival Aomori",
+    "青森ねぶた祭"
+   ],
+   "en": "Aomori Nebuta Festival, Aomori",
+   "ja": "青森ねぶた祭（青森県）",
+   "not": [
+    "File:Aomori_Nebuta_Festival_Float_August_2006.jpg",
+    "File:Aomori Nebuta Festival Float August 2006.jpg"
+   ]
+  },
+  "gion|1": {
+   "q": "Gion Matsuri Yamaboko float",
+   "more": [
+    "Gion Festival Kyoto",
+    "祇園祭"
+   ],
+   "en": "Gion Festival, Kyoto",
+   "ja": "祇園祭（京都府）",
+   "not": [
+    "File:Float_Iwatoyama,_Gion_Matsuri_festival,_Kyoto_-_July_2017.jpg",
+    "File:Float Iwatoyama, Gion Matsuri festival, Kyoto - July 2017.jpg"
+   ]
+  },
+  "gion|2": {
+   "q": "Gion Matsuri Yoiyama lanterns",
+   "more": [
+    "Gion Festival Kyoto",
+    "祇園祭"
+   ],
+   "en": "Gion Festival, Kyoto",
+   "ja": "祇園祭（京都府）",
+   "not": [
+    "File:Float_Iwatoyama,_Gion_Matsuri_festival,_Kyoto_-_July_2017.jpg",
+    "File:Float Iwatoyama, Gion Matsuri festival, Kyoto - July 2017.jpg"
+   ]
+  },
+  "sumida|1": {
+   "q": "Sumida River fireworks Tokyo",
+   "more": [
+    "Sumida River Fireworks Tokyo",
+    "隅田川花火大会"
+   ],
+   "en": "Sumida River Fireworks, Tokyo",
+   "ja": "隅田川花火大会（東京都）",
+   "not": [
+    "File:Sumidagawa_Fireworks_Festival_2023_(53328821856).jpg",
+    "File:Sumidagawa Fireworks Festival 2023 (53328821856).jpg"
+   ]
+  },
+  "sumida|2": {
+   "q": "Sumidagawa fireworks Skytree",
+   "more": [
+    "Sumida River Fireworks Tokyo",
+    "隅田川花火大会"
+   ],
+   "en": "Sumida River Fireworks, Tokyo",
+   "ja": "隅田川花火大会（東京都）",
+   "not": [
+    "File:Sumidagawa_Fireworks_Festival_2023_(53328821856).jpg",
+    "File:Sumidagawa Fireworks Festival 2023 (53328821856).jpg"
+   ]
+  },
+  "kamikochi|1": {
+   "q": "Kamikochi Kappa bridge Hotaka",
+   "more": [
+    "Kamikochi Nagano",
+    "上高地"
+   ],
+   "en": "Kamikochi, Nagano",
+   "ja": "上高地（長野県）",
+   "not": [
+    "File:150920_Kappa-bashi_Kamikochi_Japan01n.jpg",
+    "File:150920 Kappa-bashi Kamikochi Japan01n.jpg"
+   ]
+  },
+  "kamikochi|2": {
+   "q": "Taisho pond Kamikochi",
+   "more": [
+    "Kamikochi Nagano",
+    "上高地"
+   ],
+   "en": "Kamikochi, Nagano",
+   "ja": "上高地（長野県）",
+   "not": [
+    "File:150920_Kappa-bashi_Kamikochi_Japan01n.jpg",
+    "File:150920 Kappa-bashi Kamikochi Japan01n.jpg"
+   ]
+  },
+  "fuji|1": {
+   "q": "Mount Fuji Yoshida trail climbers",
+   "more": [
+    "Climbing Mount Fuji Yamanashi",
+    "富士登山"
+   ],
+   "en": "Climbing Mount Fuji, Yamanashi",
+   "ja": "富士登山（山梨県）",
+   "not": [
+    "File:Mount_Fuji_-_Switchbacks_and_Retaining_Walls,_May_2004.jpg",
+    "File:Mount Fuji - Switchbacks and Retaining Walls, May 2004.jpg"
+   ]
+  },
+  "fuji|2": {
+   "q": "Mount Fuji summit sunrise",
+   "more": [
+    "Climbing Mount Fuji Yamanashi",
+    "富士登山"
+   ],
+   "en": "Climbing Mount Fuji, Yamanashi",
+   "ja": "富士登山（山梨県）",
+   "not": [
+    "File:Mount_Fuji_-_Switchbacks_and_Retaining_Walls,_May_2004.jpg",
+    "File:Mount Fuji - Switchbacks and Retaining Walls, May 2004.jpg"
+   ]
+  },
+  "tofukuji|1": {
+   "q": "Tofukuji Tsutenkyo autumn",
+   "more": [
+    "Tofuku-ji Kyoto",
+    "東福寺"
+   ],
+   "en": "Tofuku-ji, Kyoto",
+   "ja": "東福寺（京都府）",
+   "not": [
+    "File:Tofukuji_Tsutenkyo_01.JPG",
+    "File:Tofukuji Tsutenkyo 01.JPG"
+   ]
+  },
+  "tofukuji|2": {
+   "q": "Tofuku-ji maple Kyoto",
+   "more": [
+    "Tofuku-ji Kyoto",
+    "東福寺"
+   ],
+   "en": "Tofuku-ji, Kyoto",
+   "ja": "東福寺（京都府）",
+   "not": [
+    "File:Tofukuji_Tsutenkyo_01.JPG",
+    "File:Tofukuji Tsutenkyo 01.JPG"
+   ]
+  },
+  "eikando|1": {
+   "q": "Eikando autumn Kyoto",
+   "more": [
+    "Eikan-do Kyoto",
+    "永観堂"
+   ],
+   "en": "Eikan-do, Kyoto",
+   "ja": "永観堂（京都府）",
+   "not": [
+    "File:Eikan-do_Zenrin-ji,_November_2016_-03.jpg",
+    "File:Eikan-do Zenrin-ji, November 2016 -03.jpg"
+   ]
+  },
+  "eikando|2": {
+   "q": "Eikan-do pond maple",
+   "more": [
+    "Eikan-do Kyoto",
+    "永観堂"
+   ],
+   "en": "Eikan-do, Kyoto",
+   "ja": "永観堂（京都府）",
+   "not": [
+    "File:Eikan-do_Zenrin-ji,_November_2016_-03.jpg",
+    "File:Eikan-do Zenrin-ji, November 2016 -03.jpg"
+   ]
+  },
+  "nikko|1": {
+   "q": "Irohazaka autumn Nikko",
+   "more": [
+    "Nikko and Irohazaka Tochigi",
+    "日光・いろは坂"
+   ],
+   "en": "Nikko and Irohazaka, Tochigi",
+   "ja": "日光・いろは坂（栃木県）",
+   "not": [
+    "File:Irohazaka_(52506196693).jpg",
+    "File:Irohazaka (52506196693).jpg"
+   ]
+  },
+  "nikko|2": {
+   "q": "Kegon Falls autumn",
+   "more": [
+    "Nikko and Irohazaka Tochigi",
+    "日光・いろは坂"
+   ],
+   "en": "Nikko and Irohazaka, Tochigi",
+   "ja": "日光・いろは坂（栃木県）",
+   "not": [
+    "File:Irohazaka_(52506196693).jpg",
+    "File:Irohazaka (52506196693).jpg"
+   ]
+  },
+  "oirase|1": {
+   "q": "Oirase stream autumn",
+   "more": [
+    "Oirase Gorge Aomori",
+    "奥入瀬渓流"
+   ],
+   "en": "Oirase Gorge, Aomori",
+   "ja": "奥入瀬渓流（青森県）",
+   "not": [
+    "File:Oirase_Gorge_-_OiraseGorge7015.jpg",
+    "File:Oirase Gorge - OiraseGorge7015.jpg"
+   ]
+  },
+  "oirase|2": {
+   "q": "Choshi Otaki Oirase",
+   "more": [
+    "Oirase Gorge Aomori",
+    "奥入瀬渓流"
+   ],
+   "en": "Oirase Gorge, Aomori",
+   "ja": "奥入瀬渓流（青森県）",
+   "not": [
+    "File:Oirase_Gorge_-_OiraseGorge7015.jpg",
+    "File:Oirase Gorge - OiraseGorge7015.jpg"
+   ]
+  },
+  "korankei|1": {
+   "q": "Korankei autumn Toyota",
+   "more": [
+    "Korankei Aichi",
+    "香嵐渓"
+   ],
+   "en": "Korankei, Aichi",
+   "ja": "香嵐渓（愛知県）",
+   "not": [
+    "File:秋色の香嵐渓_(Autumn_Colored_Korankei_Gorge)_26_Nov,_2012_-_panoramio.jpg",
+    "File:秋色の香嵐渓 (Autumn Colored Korankei Gorge) 26 Nov, 2012 - panoramio.jpg"
+   ]
+  },
+  "korankei|2": {
+   "q": "Taigetsukyo bridge Korankei",
+   "more": [
+    "Korankei Aichi",
+    "香嵐渓"
+   ],
+   "en": "Korankei, Aichi",
+   "ja": "香嵐渓（愛知県）",
+   "not": [
+    "File:秋色の香嵐渓_(Autumn_Colored_Korankei_Gorge)_26_Nov,_2012_-_panoramio.jpg",
+    "File:秋色の香嵐渓 (Autumn Colored Korankei Gorge) 26 Nov, 2012 - panoramio.jpg"
+   ]
+  },
+  "daisetsuzan|1": {
+   "q": "Asahidake autumn Daisetsuzan",
+   "more": [
+    "Daisetsuzan Hokkaido",
+    "大雪山"
+   ],
+   "en": "Daisetsuzan, Hokkaido",
+   "ja": "大雪山（北海道）",
+   "not": [
+    "File:Asahidake,_Daisetsuzan_Volcanic_Group_-_Asahidake6047.jpg",
+    "File:Asahidake, Daisetsuzan Volcanic Group - Asahidake6047.jpg"
+   ]
+  },
+  "daisetsuzan|2": {
+   "q": "Daisetsuzan autumn colours",
+   "more": [
+    "Daisetsuzan Hokkaido",
+    "大雪山"
+   ],
+   "en": "Daisetsuzan, Hokkaido",
+   "ja": "大雪山（北海道）",
+   "not": [
+    "File:Asahidake,_Daisetsuzan_Volcanic_Group_-_Asahidake6047.jpg",
+    "File:Asahidake, Daisetsuzan Volcanic Group - Asahidake6047.jpg"
+   ]
+  },
+  "kochia|1": {
+   "q": "Kochia Hitachi Seaside Park red",
+   "more": [
+    "Hitachi Seaside Park kochia Ibaraki",
+    "ひたち海浜公園のコキア"
+   ],
+   "en": "Hitachi Seaside Park kochia, Ibaraki",
+   "ja": "ひたち海浜公園のコキア（茨城県）",
+   "not": [
+    "File:Kochia_Hitachi_Seaside_Park.jpg",
+    "File:Kochia Hitachi Seaside Park.jpg"
+   ]
+  },
+  "kochia|2": {
+   "q": "Bassia scoparia Hitachi hill",
+   "more": [
+    "Hitachi Seaside Park kochia Ibaraki",
+    "ひたち海浜公園のコキア"
+   ],
+   "en": "Hitachi Seaside Park kochia, Ibaraki",
+   "ja": "ひたち海浜公園のコキア（茨城県）",
+   "not": [
+    "File:Kochia_Hitachi_Seaside_Park.jpg",
+    "File:Kochia Hitachi Seaside Park.jpg"
+   ]
+  },
+  "shirakawa|1": {
+   "q": "Shirakawa-go winter snow",
+   "more": [
+    "Shirakawa-go Gifu",
+    "白川郷"
+   ],
+   "en": "Shirakawa-go, Gifu",
+   "ja": "白川郷（岐阜県）",
+   "not": [
+    "File:Shirakawa-go_20170202-4.jpg",
+    "File:Shirakawa-go 20170202-4.jpg"
+   ]
+  },
+  "shirakawa|2": {
+   "q": "Shirakawago gassho house",
+   "more": [
+    "Shirakawa-go Gifu",
+    "白川郷"
+   ],
+   "en": "Shirakawa-go, Gifu",
+   "ja": "白川郷（岐阜県）",
+   "not": [
+    "File:Shirakawa-go_20170202-4.jpg",
+    "File:Shirakawa-go 20170202-4.jpg"
+   ]
+  },
+  "jigokudani|1": {
+   "q": "Jigokudani snow monkeys",
+   "more": [
+    "Jigokudani Monkey Park Nagano",
+    "地獄谷野猿公苑"
+   ],
+   "en": "Jigokudani Monkey Park, Nagano",
+   "ja": "地獄谷野猿公苑（長野県）",
+   "not": [
+    "File:Jigokudani_hotspring_in_Nagano_Japan_001.jpg",
+    "File:Jigokudani hotspring in Nagano Japan 001.jpg"
+   ]
+  },
+  "jigokudani|2": {
+   "q": "Jigokudani monkey park winter",
+   "more": [
+    "Jigokudani Monkey Park Nagano",
+    "地獄谷野猿公苑"
+   ],
+   "en": "Jigokudani Monkey Park, Nagano",
+   "ja": "地獄谷野猿公苑（長野県）",
+   "not": [
+    "File:Jigokudani_hotspring_in_Nagano_Japan_001.jpg",
+    "File:Jigokudani hotspring in Nagano Japan 001.jpg"
+   ]
+  },
+  "ginzan|1": {
+   "q": "Ginzan Onsen snow night",
+   "more": [
+    "Ginzan Onsen Yamagata",
+    "銀山温泉"
+   ],
+   "en": "Ginzan Onsen, Yamagata",
+   "ja": "銀山温泉（山形県）",
+   "not": [
+    "File:Ginzan_Onsen_Takimi_Bridge.jpg",
+    "File:Ginzan Onsen Takimi Bridge.jpg"
+   ]
+  },
+  "ginzan|2": {
+   "q": "Ginzan Onsen Yamagata",
+   "more": [
+    "Ginzan Onsen Yamagata",
+    "銀山温泉"
+   ],
+   "en": "Ginzan Onsen, Yamagata",
+   "ja": "銀山温泉（山形県）",
+   "not": [
+    "File:Ginzan_Onsen_Takimi_Bridge.jpg",
+    "File:Ginzan Onsen Takimi Bridge.jpg"
+   ]
+  },
+  "sapporo-snow|1": {
+   "q": "Sapporo Snow Festival sculpture",
+   "more": [
+    "Sapporo Snow Festival Hokkaido",
+    "さっぽろ雪まつり"
+   ],
+   "en": "Sapporo Snow Festival, Hokkaido",
+   "ja": "さっぽろ雪まつり（北海道）",
+   "not": [
+    "File:Sapporo_Snow_Festival_2025_(8846078).jpg",
+    "File:Sapporo Snow Festival 2025 (8846078).jpg"
+   ]
+  },
+  "sapporo-snow|2": {
+   "q": "Sapporo Snow Festival Odori park",
+   "more": [
+    "Sapporo Snow Festival Hokkaido",
+    "さっぽろ雪まつり"
+   ],
+   "en": "Sapporo Snow Festival, Hokkaido",
+   "ja": "さっぽろ雪まつり（北海道）",
+   "not": [
+    "File:Sapporo_Snow_Festival_2025_(8846078).jpg",
+    "File:Sapporo Snow Festival 2025 (8846078).jpg"
+   ]
+  },
+  "zao|1": {
+   "q": "Zao juhyo snow monsters",
+   "more": [
+    "Zao snow monsters Yamagata",
+    "蔵王の樹氷"
+   ],
+   "en": "Zao snow monsters, Yamagata",
+   "ja": "蔵王の樹氷（山形県）",
+   "not": [
+    "File:Snow_Monsters,_Zao_Onsen_Ski_Resort.jpg",
+    "File:Snow Monsters, Zao Onsen Ski Resort.jpg"
+   ]
+  },
+  "zao|2": {
+   "q": "Zao Onsen rime ice trees",
+   "more": [
+    "Zao snow monsters Yamagata",
+    "蔵王の樹氷"
+   ],
+   "en": "Zao snow monsters, Yamagata",
+   "ja": "蔵王の樹氷（山形県）",
+   "not": [
+    "File:Snow_Monsters,_Zao_Onsen_Ski_Resort.jpg",
+    "File:Snow Monsters, Zao Onsen Ski Resort.jpg"
+   ]
+  },
+  "nyuto|1": {
+   "q": "Nyuto Onsen Tsurunoyu winter",
+   "more": [
+    "Nyuto Onsen Akita",
+    "乳頭温泉郷"
+   ],
+   "en": "Nyuto Onsen, Akita",
+   "ja": "乳頭温泉郷（秋田県）",
+   "not": [
+    "File:Tsurunoyu_onsen_rotenburo.JPG",
+    "File:Tsurunoyu onsen rotenburo.JPG"
+   ]
+  },
+  "nyuto|2": {
+   "q": "Nyuto onsen Akita",
+   "more": [
+    "Nyuto Onsen Akita",
+    "乳頭温泉郷"
+   ],
+   "en": "Nyuto Onsen, Akita",
+   "ja": "乳頭温泉郷（秋田県）",
+   "not": [
+    "File:Tsurunoyu_onsen_rotenburo.JPG",
+    "File:Tsurunoyu onsen rotenburo.JPG"
+   ]
+  },
+  "kenrokuen|1": {
+   "q": "Kenrokuen yukitsuri snow",
+   "more": [
+    "Kenroku-en in winter Ishikawa",
+    "冬の兼六園"
+   ],
+   "en": "Kenroku-en in winter, Ishikawa",
+   "ja": "冬の兼六園（石川県）",
+   "not": [
+    "File:Yukitsuri_in_Kenroku_Garden.jpg",
+    "File:Yukitsuri in Kenroku Garden.jpg"
+   ]
+  },
+  "kenrokuen|2": {
+   "q": "Kenroku-en Kotoji lantern",
+   "more": [
+    "Kenroku-en in winter Ishikawa",
+    "冬の兼六園"
+   ],
+   "en": "Kenroku-en in winter, Ishikawa",
+   "ja": "冬の兼六園（石川県）",
+   "not": [
+    "File:Yukitsuri_in_Kenroku_Garden.jpg",
+    "File:Yukitsuri in Kenroku Garden.jpg"
+   ]
+  }
+ },
  "atlas": {
   "hokkaido|Sapporo": {
    "q": "Sapporo Hokkaido",

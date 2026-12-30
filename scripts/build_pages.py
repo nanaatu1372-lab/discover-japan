@@ -843,7 +843,7 @@ def main():
     import podcast_feed
     podcast_feed.build()
     import seasons
-    seasons.build(head, FOOT)
+    seasons.build(head, FOOT, {"pref": pref_of, "pref_shape": pref_shape, "item_photo": item_photo})
     import blog
     blog.build(head, FOOT)
     culture.build_levels(culture_cards, {"head": head, "FOOT": FOOT, "local_photo": local_photo, "item_photo": item_photo})

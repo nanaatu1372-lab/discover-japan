@@ -85,7 +85,7 @@ def render(k, d):
         num = f"{i + 1:02d}"
         names.append(f'<li><a href="#{e(s["id"])}" data-i="{i}"><span class="sz-n">{b(s["name"])}</span>'
                      f'<span class="sz-meta">{b(s["pref"])}</span></a></li>')
-        links = ""
+        links = f'<a class="sz-btn" href="{k}-{e(s["id"])}.html">{b(["About " + s["name"][0], s["name"][1] + "のくわしい情報"])} &gt;</a>'
         if s.get("guide"):
             links += f'<a class="sz-btn" href="{e(s["guide"][0])}">{b(s["guide"][1:])} &gt;</a>'
         if s.get("map"):
@@ -138,7 +138,7 @@ def render_all(data, head, FOOT):
             num = f"{i + 1:02d}"
             names.append(f'<li><a class="szf-name" href="#{k}-{e(s["id"])}" data-i="{i}" data-season="{k}">'
                          f'<span class="szf-s">{b([en, ja])}</span><span class="szf-n">{b(s["name"])}</span><span class="szf-p">{b(s["pref"])}</span></a></li>')
-            links = ""
+            links = f'<a class="szf-btn" href="{k}-{e(s["id"])}.html">{b(["About this place", "くわしく見る"])} &gt;</a>'
             if s.get("guide"):
                 links += f'<a class="szf-btn" href="{e(s["guide"][0])}">{b(s["guide"][1:])} &gt;</a>'
             if s.get("map"):
@@ -173,7 +173,70 @@ def render_all(data, head, FOOT):
         f.write(doc)
 
 
-def build(head=None, FOOT=None):
+
+def build_spots(data, head, FOOT, h):
+    """One page for each seasonal place: <season>-<id>.html, in the format of the prefecture guides."""
+    try:
+        det = json.load(open(os.path.join(ROOT, "data", "spot-details.json"), encoding="utf-8"))
+    except Exception:
+        return 0
+    n = 0
+    for k in SEASONS:
+        en, ja = NAMES[k]
+        spots = data[k]["spots"]
+        for s in spots:
+            d = det.get(s["id"])
+            if not d:
+                continue
+            slug = f'{k}-{s["id"]}'
+            nm, pref = s["name"], s["pref"]
+            title_en, title_ja = d["kw"]
+            pslug = (s.get("guide") or [""])[0].replace(".html", "")
+            code, x = h["pref"](pslug) if pslug else (None, None)
+            doc = head(f"{title_en} | {title_ja}",
+                       f'{nm[0]} ({pref[0]}, Japan) in {en.lower()}: {d["best"][0]} {s["text"][0]} '
+                       f'{nm[1]}（{pref[1]}）{ja}の見どころ：{d["best"][1]}')
+            rows = [(["Best time", "見頃・時期"], d["best"]),
+                    (["Where", "場所"], [f'{pref[0]}, Japan · best in {en.lower()}', f'{pref[1]} · {ja}の名所']),
+                    (["Getting there", "アクセス"], d["access"]),
+                    (["Tip", "ひとこと"], d["tip"])]
+            gal = ""
+            for i in (1, 2):
+                ph = h["item_photo"]("spots", f'{s["id"]}|{i}')
+                if ph:
+                    gal += (f'<figure class="photo item"><img src="{e(ph["local"])}" alt="{e(ph["en"])}" loading="lazy">'
+                            f'<figcaption>{b([ph["en"], ph["ja"]])} · <a href="{e(ph["page"])}" target="_blank" rel="noopener noreferrer">{e(ph["author"])}, {e(ph["license"])}</a></figcaption></figure>')
+            others = "".join(f'<li><a class="btn-out" href="{k}-{e(o["id"])}.html">{b(o["name"])} &gt;</a></li>' for o in spots if o["id"] != s["id"])
+            btns = (f'<li><a class="btn-out" href="{e(s["map"])}" target="_blank" rel="noopener noreferrer">{b(["Open in Google Maps", "Googleマップで見る"])} &gt;</a></li>' if s.get("map") else "")
+            if s.get("guide"):
+                btns += f'<li><a class="btn-out" href="{e(s["guide"][0])}">{b(s["guide"][1:])} &gt;</a></li>'
+            btns += (f'<li><a class="btn-out" href="japan-in-{k}.html">{b([f"Japan in {en}", f"{ja}の日本"])} &gt;</a></li>'
+                     f'<li><a class="btn-out" href="seasons.html#{slug}">{b(["All seasons", "季節の日本"])} &gt;</a></li>')
+            doc += ('<section class="hero hero-page"><figure>'
+                    f'<img src="{e(s["img"])}" alt="{e(s["alt"])}" fetchpriority="high"></figure>'
+                    f'<div class="caption"><h1>{b([title_en, title_ja])}</h1></div></section>\n'
+                    '<div class="wrap"><article class="prose article spot-page">'
+                    f'<p class="credit photo-credit">{b(["Photo", "写真"])}: <a href="{e(s["credit"][0])}" target="_blank" rel="noopener noreferrer">{e(s["credit"][1])}</a>, via Wikimedia Commons</p>'
+                    f'<p class="eyebrow">{b([f"{en} in Japan · {pref[0]}", f"{ja}の日本 · {pref[1]}"])}</p>'
+                    f'<p class="lead">{b([nm[0] + ": " + s["text"][0], nm[1] + "：" + s["text"][1]])}</p>'
+                    + (h["pref_shape"](x, "pref-shape page-shape") if x else "")
+                    + f'<section class="pref-intro"><h2>{b([f"{nm[0]} travel guide: when to go and how to get there", f"{nm[1]}の観光ガイド：見頃とアクセス"])}</h2><dl>'
+                    + "".join(f'<div class="pi-row"><dt>{b(t)}</dt><dd>{b(v)}</dd></div>' for t, v in rows)
+                    + '</dl></section>'
+                    f'<h2>{b([f"Things to see at {nm[0]}", f"{nm[1]}の見どころ"])}</h2>'
+                    '<ul>' + "".join(f'<li>{b(it)}</li>' for it in d["see"]) + '</ul>'
+                    + (f'<div class="spot-gallery">{gal}</div>' if gal else "")
+                    + f'<ul class="link-list">{btns}</ul>'
+                    + f'<h2>{b([f"More places in {en.lower()}", f"{ja}のほかの名所"])}</h2><ul class="link-list">{others}</ul>'
+                    + f'<p class="note">{b(data[k]["note"]) if isinstance(data[k].get("note"), list) else ""}</p>'
+                    + data[k].get("a8", "")
+                    + '</article></div>\n' + FOOT)
+            with open(os.path.join(ROOT, slug + ".html"), "w", encoding="utf-8") as f:
+                f.write(doc)
+            n += 1
+    return n
+
+def build(head=None, FOOT=None, helpers=None):
     if os.path.exists(DATA):
         data = json.load(open(DATA, encoding="utf-8"))
     else:
@@ -183,6 +246,8 @@ def build(head=None, FOOT=None):
             f.write(render(k, data[k]))
     if head and FOOT:
         render_all(data, head, FOOT)
+        if helpers:
+            build_spots(data, head, FOOT, helpers)
     return len(data)
 
 

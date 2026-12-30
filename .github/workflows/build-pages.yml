@@ -17,6 +17,7 @@ on:
       - "scripts/seasons.py"
       - "scripts/blog.py"
       - "data/season-pages.json"
+      - "data/spot-details.json"
       - "scripts/build_pages.py"
       - "scripts/stamp_assets.py"
       - "assets/css/**"
