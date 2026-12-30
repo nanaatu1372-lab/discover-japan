@@ -134,11 +134,10 @@ def render_all(data, head, FOOT):
     i = 0
     for k in SEASONS:
         en, ja = NAMES[k]
-        names.append(f'<li class="szf-sh" aria-hidden="true">{b([en, ja])}</li>')
         for s in data[k]["spots"]:
             num = f"{i + 1:02d}"
             names.append(f'<li><a class="szf-name" href="#{k}-{e(s["id"])}" data-i="{i}" data-season="{k}">'
-                         f'<span class="szf-n">{b(s["name"])}</span><span class="szf-p">{b(s["pref"])}</span></a></li>')
+                         f'<span class="szf-s">{b([en, ja])}</span><span class="szf-n">{b(s["name"])}</span><span class="szf-p">{b(s["pref"])}</span></a></li>')
             links = ""
             if s.get("guide"):
                 links += f'<a class="szf-btn" href="{e(s["guide"][0])}">{b(s["guide"][1:])} &gt;</a>'
@@ -162,11 +161,6 @@ def render_all(data, head, FOOT):
     a8 = data["spring"].get("a8", "")
     more = "".join(f'<li><a href="japan-in-{k}.html">{b([f"Japan in {NAMES[k][0]}", f"{NAMES[k][1]}の日本"])} &gt;</a></li>' for k in SEASONS)
     doc += ('<div class="sza" data-season="spring"><canvas class="sz-anim" data-season="spring" aria-hidden="true"></canvas>'
-            '<section class="sza-hero"><div class="sz-hero-in">'
-            f'<p class="sz-eyebrow">{b(["Japan by season", "季節の日本"])}</p>'
-            f'<h1 class="sz-title">{b(["Japan by season: when to go and where", "季節の日本：いつ、どこへ行く？"])}</h1>'
-            f'<p class="sz-lead">{b(["Spring cherry blossoms, summer festivals, autumn leaves and winter snow. Scroll through the year: the place in front turns red, and the photo and the background change with it.", "春の桜、夏祭り、秋の紅葉、冬の雪。スクロールすると、正面に来た場所が赤くなり、写真と背景がその季節に変わります。"])}</p>'
-            f'<p class="sz-count">{b(["Spring · Summer · Autumn · Winter", "春・夏・秋・冬"])} ↓</p></div></section>'
             f'<section class="szf" aria-label="Places by season"><div class="szf-stage">'
             f'<p class="szf-count"><span class="szf-cur">01</span> / {total:02d}</p>'
             f'<div class="szf-names"><ol class="szf-list">{"".join(names)}</ol></div>'

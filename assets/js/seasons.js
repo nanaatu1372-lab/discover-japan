@@ -164,32 +164,22 @@
     });
   }
 
-  /* ---------- seasons.html: folio. Names scroll past a line; the one on the line turns red,
-     the photo below shows that place, and the background follows its season ---------- */
+  /* ---------- seasons.html: one fixed screen. The names scroll in the upper half; the one in the
+     middle turns red, the photo below shows that place, and the background follows its season ---------- */
   var fo = document.querySelector(".szf");
   if (fo) {
-    var stage = fo.querySelector(".szf-stage"), box = fo.querySelector(".szf-names"), ol = fo.querySelector(".szf-list");
+    var box = fo.querySelector(".szf-names");
     var names = Array.prototype.slice.call(fo.querySelectorAll(".szf-name"));
     var phs = Array.prototype.slice.call(fo.querySelectorAll(".szf-ph"));
     var curEl = fo.querySelector(".szf-cur");
-    var N = names.length, centers = [], active = -1, ticking = false;
-    fo.style.setProperty("--n", String(N));   // set here: the page's security rules block inline styles
-    function headerH() { var h = document.querySelector("header"); return h ? h.getBoundingClientRect().height : 0; }
-    function measure() {
-      centers = names.map(function (a) { return a.offsetTop + a.offsetHeight / 2; });
-    }
-    function focusY() { return box.clientHeight * (window.innerWidth >= 900 ? 0.5 : 0.42); }
-    function range() {
-      var top = fo.getBoundingClientRect().top + window.pageYOffset - headerH();
-      return { top: top, len: Math.max(1, fo.offsetHeight - stage.offsetHeight) };
-    }
+    var active = -1, ticking = false;
     function load(i) {
       var f = phs[i]; if (!f) return;
       var im = f.querySelector("img[data-src]");
       if (im) { im.src = im.getAttribute("data-src"); im.removeAttribute("data-src"); }
     }
     function setActive(i) {
-      if (i === active) return;
+      if (i === active || i < 0) return;
       active = i;
       names.forEach(function (a, j) { a.classList.toggle("on", j === i); if (j === i) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
       phs.forEach(function (f, j) { f.classList.toggle("on", j === i); f.setAttribute("aria-hidden", j === i ? "false" : "true"); });
@@ -199,35 +189,28 @@
     }
     function update() {
       ticking = false;
-      var r = range();
-      var p = Math.min(1, Math.max(0, (window.pageYOffset - r.top) / r.len));
-      var f = p * (N - 1), a = Math.floor(f), b = Math.min(N - 1, a + 1), t = f - a;
-      var c = centers[a] + (centers[b] - centers[a]) * t;
-      ol.style.transform = "translate3d(0," + (focusY() - c) + "px,0)";
-      setActive(Math.round(f));
+      var mid = box.scrollTop + box.clientHeight / 2, best = 0, bd = 1e9;
+      names.forEach(function (a, j) { var c = a.offsetTop + a.offsetHeight / 2, d = Math.abs(c - mid); if (d < bd) { bd = d; best = j; } });
+      setActive(best);
     }
-    function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
     function go(i, smooth) {
-      var r = range();
-      window.scrollTo({ top: r.top + (N > 1 ? i / (N - 1) : 0) * r.len + 1, behavior: smooth && !reduce ? "smooth" : "auto" });
+      var a = names[i]; if (!a) return;
+      box.scrollTo({ top: a.offsetTop + a.offsetHeight / 2 - box.clientHeight / 2, behavior: smooth && !reduce ? "smooth" : "auto" });
     }
+    box.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
     names.forEach(function (a, i) {
       a.addEventListener("click", function (e) {
-        e.preventDefault();
-        go(i, true);
+        e.preventDefault(); go(i, true);
         if (history.replaceState) history.replaceState(null, "", a.getAttribute("href"));
       });
     });
-    measure(); update();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", function () { measure(); update(); });
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { measure(); update(); });
-    // a link like seasons.html#autumn-tofukuji, or #winter, opens on that place
+    window.addEventListener("resize", update);
+    setActive(0);
     var h = decodeURIComponent((location.hash || "").slice(1));
     if (h) {
       var idx = -1;
       names.forEach(function (a, i) { var id = a.getAttribute("href").slice(1); if (idx < 0 && (id === h || a.getAttribute("data-season") === h)) idx = i; });
-      if (idx >= 0) setTimeout(function () { measure(); go(idx, false); update(); }, 60);
+      if (idx >= 0) setTimeout(function () { go(idx, false); update(); }, 60);
     }
   }
 })();
