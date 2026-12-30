@@ -210,7 +210,7 @@
     Object.keys(cards).forEach(function (k) { cards[k].hidden = k !== slug; cards[k].classList.remove("show"); });
     stage.classList.add("has-card");
     var b = box.slice();
-    var pad = Math.max(b[2] - b[0], b[3] - b[1]) * 0.25;
+    var pad = Math.max(b[2] - b[0], b[3] - b[1]) * 0.9 + 0.8;
     b[0] -= pad; b[1] -= pad; b[2] += pad; b[3] += pad;
     fly(fitBox(b), 1500);
     setTimeout(function () { card.classList.add("show"); card.scrollTop = 0; }, reduce ? 0 : 450);
@@ -335,7 +335,8 @@
       var s = a.getAttribute("data-pref");
       if (selected === s) return;
       e.preventDefault();
-      stage.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+      var hd = document.querySelector(".site-header");
+      window.scrollTo({ top: stage.getBoundingClientRect().top + window.pageYOffset - (hd ? hd.offsetHeight : 0), behavior: reduce ? "auto" : "smooth" });
       setTimeout(function () { open(s); }, reduce ? 0 : 350);
     });
   });
