@@ -21,7 +21,7 @@ def build(head, FOOT):
         f'<article class="goods-card"><figure><img src="{esc(it["img"])}" alt="{esc(it["name"][0])}" loading="lazy"></figure>'
         f'<p class="goods-type">{B(*it["type"])}</p><h3>{B(*it["name"])}</h3>'
         f'<span class="goods-soon">{B("Coming soon", "準備中")}</span></article>' for it in cfg["items"])
-    doc = head("Japanese T-shirts & Goods: Kappa and Tengu Merch | 日本語Tシャツ・グッズ",
+    doc = head("Shop: Japanese T-shirts & Goods, Kappa and Tengu Merch | ショップ：日本語Tシャツ・グッズ",
                "Japanese T-shirts, tote bags, keychains and stickers with Kappa and Tengu, from Discover Nippon. "
                "Made to order and shipped worldwide. 日本語Tシャツ、トートバッグ、キーホルダー、ステッカー。カッパとテングのグッズ。")
     if worker:
@@ -29,7 +29,7 @@ def build(head, FOOT):
         doc = doc.replace("img-src 'self'", "img-src 'self' https://files.cdn.printful.com https://*.printful.com", 1)
     doc = doc.replace("</head>", '<script src="assets/js/goods.js" defer></script>\n</head>', 1)
     doc += (f'<div class="wrap goods" data-worker="{esc(worker)}">'
-            f'<p class="eyebrow">{B("Discover Nippon · Goods", "Discover Nippon · グッズ")}</p>'
+            f'<p class="eyebrow">{B("Discover Nippon · Shop", "Discover Nippon · ショップ")}</p>'
             f'<h1 class="goods-title">{B("Japanese T-shirts and goods", "日本語Tシャツとグッズ")}</h1>'
             f'<p class="lead">{B("T-shirts, tote bags, keychains and stickers with Kappa and Tengu, the two guides of our Japanese textbooks. Every item is made after you order and shipped to you.", "日本語の教科書の案内役、カッパとテングのTシャツ・トートバッグ・キーホルダー・ステッカー。どれも注文を受けてから作り、お届けします。")}</p>'
             f'<p class="goods-thanks" hidden>{B("Thank you for your order! A confirmation email is on its way, and we will email you the tracking number when it ships.", "ご注文ありがとうございます！確認のメールをお送りします。発送したら追跡番号もメールでお知らせします。")}</p>'
