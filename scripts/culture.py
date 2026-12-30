@@ -393,6 +393,7 @@ def page_html(p, cards, prev, nxt, h):
     ids = by_id()
     n_h2 = 0
     n_img = 0
+    n_pic = 0
     for b in p["blocks"]:
         t = b["t"]
         if t in ("h2", "h3"):
@@ -405,7 +406,11 @@ def page_html(p, cards, prev, nxt, h):
         elif t == "line":
             parts = []
             if b.get("pic"):
-                parts.append(f'<span class="jl-pic" aria-hidden="true">{pic_html(b["pic"])}</span>')
+                n_pic += 1
+                wc = f'assets/kids/w/{p["slug"]}-{n_pic:02d}.webp'   # her own watercolour picture for this example, when she has sent it
+                parts.append(f'<span class="jl-pic" aria-hidden="true">'
+                             + (f'<img class="wc-pic" src="{wc}" alt="" width="600" height="600" loading="lazy">' if os.path.exists(os.path.join(ROOT, wc)) else pic_html(b["pic"]))
+                             + '</span>')
             if b.get("ja"):
                 parts.append(f'<p class="ja" lang="ja" data-say="{esc(plain(b.get("ja_r") or b["ja"]))}">{_rich(b.get("ja_r") or b["ja"])}</p>')
             if b.get("romaji"):
