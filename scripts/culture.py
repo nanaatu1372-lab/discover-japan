@@ -221,9 +221,12 @@ def lesson_card(p, cards, local_photo, item_photo, n):
 def lesson_row(p, cards, local_photo, item_photo, n):
     """A lesson as a list row (layout idea from her reference site, 12-30): a line on top, the title on the left,
     a short line on the right, a small square ">" button and the lesson's picture below."""
+    hers = os.path.join(ROOT, "assets", "lessons", p["slug"] + ".webp")
     own = os.path.join(ROOT, "assets", "lessons", p["slug"] + ".svg")
-    ph = None if os.path.exists(own) else card_photo(p, cards, local_photo, item_photo)
-    thumb = (f'<img class="lp-old" src="assets/lessons/{esc(p["slug"])}.svg" alt="" loading="lazy">'
+    ph = None if (os.path.exists(own) or os.path.exists(hers)) else card_photo(p, cards, local_photo, item_photo)
+    thumb = (f'<img class="lp-old" src="assets/lessons/{esc(p["slug"])}-old.webp" alt="" loading="lazy">'
+             f'<img class="lp-new" src="assets/lessons/{esc(p["slug"])}.webp" alt="" loading="lazy">' if os.path.exists(hers)
+             else f'<img class="lp-old" src="assets/lessons/{esc(p["slug"])}.svg" alt="" loading="lazy">'
              f'<img class="lp-new" src="assets/lessons/{esc(p["slug"])}-new.svg" alt="" loading="lazy">' if os.path.exists(own)
              else f'<img src="{esc(p["cover"])}" alt="" loading="lazy">' if p.get("cover")
              else f'<img src="{esc(ph["src"])}" alt="" loading="lazy" referrerpolicy="no-referrer">' if ph
