@@ -127,54 +127,53 @@ LEADS = {
 
 
 def render_all(data, head, FOOT):
-    """seasons.html: all the places from spring to winter on one page, the background changing with the season."""
-    names, slides, total = [], [], sum(len(data[k]["spots"]) for k in SEASONS)
+    """seasons.html: one screen like a folio. Big place names (spring to winter) scroll past a line;
+    the name on the line turns red, the photo below changes to that place, and the background
+    animation follows its season."""
+    names, photos, total = [], [], sum(len(data[k]["spots"]) for k in SEASONS)
     i = 0
     for k in SEASONS:
         en, ja = NAMES[k]
-        d = data[k]
-        names.append(f'<li class="sza-sh" data-season="{k}">{b([en, ja])}</li>')
-        slides.append(f'<section class="sza-season" id="{k}" data-season="{k}">'
-                      f'<p class="sz-eyebrow">{b([f"{SEASONS.index(k) + 1:02d} / 04", f"{SEASONS.index(k) + 1:02d} / 04"])}</p>'
-                      f'<h2 class="sza-title">{b([en, ja])}</h2>'
-                      f'<p class="sz-lead">{b(LEADS[k])}</p>'
-                      f'<p><a class="sza-link" href="japan-in-{k}.html">{b([f"Japan in {en}: all places", f"{ja}の日本：すべての場所"])} &gt;</a></p></section>')
-        for s in d["spots"]:
+        names.append(f'<li class="szf-sh" aria-hidden="true">{b([en, ja])}</li>')
+        for s in data[k]["spots"]:
             num = f"{i + 1:02d}"
-            names.append(f'<li><a href="#{k}-{e(s["id"])}" data-i="{i}"><span class="sz-n">{b(s["name"])}</span>'
-                         f'<span class="sz-meta">{b(s["pref"])}</span></a></li>')
+            names.append(f'<li id="{k}-{e(s["id"])}"><a class="szf-name" href="#{k}-{e(s["id"])}" data-i="{i}" data-season="{k}">'
+                         f'<span class="szf-n">{b(s["name"])}</span><span class="szf-p">{b(s["pref"])}</span></a></li>')
             links = ""
             if s.get("guide"):
-                links += f'<a class="sz-btn" href="{e(s["guide"][0])}">{b(s["guide"][1:])} &gt;</a>'
+                links += f'<a class="szf-btn" href="{e(s["guide"][0])}">{b(s["guide"][1:])} &gt;</a>'
             if s.get("map"):
-                links += (f'<a class="sz-btn sz-btn-line" href="{e(s["map"])}" target="_blank" rel="noopener noreferrer">'
-                          f'{b(["Open in Google Maps", "Googleマップで見る"])} &gt;</a>')
-            credit = (f'<a class="sz-credit" href="{e(s["credit"][0])}" target="_blank" rel="noopener noreferrer">'
+                links += (f'<a class="szf-btn" href="{e(s["map"])}" target="_blank" rel="noopener noreferrer">'
+                          f'{b(["Google Maps", "Googleマップ"])} &gt;</a>')
+            credit = (f'<a class="szf-credit" href="{e(s["credit"][0])}" target="_blank" rel="noopener noreferrer">'
                       f'{b(["Photo", "写真"])}: {e(s["credit"][1])}</a>') if s.get("credit") else ""
-            slides.append(
-                f'<section class="sz-slide" id="{k}-{e(s["id"])}" data-i="{i}" data-season="{k}">'
-                f'<img class="sz-img" src="{e(s["img"])}" alt="{e(s["alt"])}" loading="lazy">'
-                '<div class="sz-shade" aria-hidden="true"></div>'
-                f'<div class="sz-text"><p class="sz-num">{b([en, ja])} · {num} / {total:02d} · {b(s["pref"])}</p>'
-                f'<h3 class="sz-name">{b(s["name"])}</h3>'
-                f'<p class="sz-desc">{b(s["text"])}</p>'
-                f'<p class="sz-links">{links}</p></div>{credit}</section>')
+            photos.append(
+                f'<figure class="szf-ph{" on" if i == 0 else ""}" data-i="{i}" aria-hidden="{"false" if i == 0 else "true"}">'
+                f'<img {"src" if i < 2 else "data-src"}="{e(s["img"])}" alt="{e(s["alt"])}">'
+                '<div class="szf-shade" aria-hidden="true"></div>'
+                f'<figcaption class="szf-text"><p class="szf-num">{b([en, ja])} · {num} / {total:02d} · {b(s["pref"])}</p>'
+                f'<h2 class="szf-title">{b(s["name"])}</h2>'
+                f'<p class="szf-desc">{b(s["text"])}</p>'
+                f'<p class="szf-links">{links}</p></figcaption>{credit}</figure>')
             i += 1
     doc = head("Best Time to Visit Japan by Season: Spring, Summer, Autumn & Winter Places",
                "When to visit Japan: the best places in spring (cherry blossoms), summer (festivals, fireworks), autumn (autumn leaves) and winter (snow, hot springs). 季節ごとの日本のおすすめ観光地：春の桜、夏祭り・花火、秋の紅葉、冬の雪と温泉。")
     doc = doc.replace("</head>", '<script src="assets/js/seasons.js" defer></script>\n</head>', 1)
     a8 = data["spring"].get("a8", "")
+    more = "".join(f'<li><a href="japan-in-{k}.html">{b([f"Japan in {NAMES[k][0]}", f"{NAMES[k][1]}の日本"])} &gt;</a></li>' for k in SEASONS)
     doc += ('<div class="sza" data-season="spring"><canvas class="sz-anim" data-season="spring" aria-hidden="true"></canvas>'
             '<section class="sza-hero"><div class="sz-hero-in">'
             f'<p class="sz-eyebrow">{b(["Japan by season", "季節の日本"])}</p>'
             f'<h1 class="sz-title">{b(["Japan by season: when to go and where", "季節の日本：いつ、どこへ行く？"])}</h1>'
-            f'<p class="sz-lead">{b(["Spring cherry blossoms, summer festivals, autumn leaves and winter snow. Scroll through the year: the background changes with each season.", "春の桜、夏祭り、秋の紅葉、冬の雪。スクロールすると、季節に合わせて背景が変わります。"])}</p>'
+            f'<p class="sz-lead">{b(["Spring cherry blossoms, summer festivals, autumn leaves and winter snow. Scroll through the year: the place in front turns red, and the photo and the background change with it.", "春の桜、夏祭り、秋の紅葉、冬の雪。スクロールすると、正面に来た場所が赤くなり、写真と背景がその季節に変わります。"])}</p>'
             f'<p class="sz-count">{b(["Spring · Summer · Autumn · Winter", "春・夏・秋・冬"])} ↓</p></div></section>'
-            '<div class="sz-folio sza-folio">'
-            f'<nav class="sz-list" aria-label="Places by season"><p class="sz-counter"><span class="sz-cur">01</span> / {total:02d}<i></i></p>'
-            f'<ol>{"".join(names)}</ol></nav>'
-            f'<div class="sz-slides">{"".join(slides)}</div></div>'
-            f'<div class="sza-end"><div class="wrap sz-after"><p class="note">{b(data["spring"]["note"])}</p>{a8}</div></div>'
+            f'<section class="szf" style="--n:{total}" aria-label="Places by season"><div class="szf-stage">'
+            f'<p class="szf-count"><span class="szf-cur">01</span> / {total:02d}</p>'
+            f'<div class="szf-names"><ol class="szf-list">{"".join(names)}</ol></div>'
+            f'<div class="szf-photos">{"".join(photos)}</div>'
+            '</div></section>'
+            f'<div class="sza-end"><div class="wrap sz-after"><h2 class="szf-more-h">{b(["Each season in detail", "季節ごとにくわしく"])}</h2>'
+            f'<ul class="szf-more">{more}</ul><p class="note">{b(data["spring"]["note"])}</p>{a8}</div></div>'
             '</div>\n' + FOOT)
     with open(os.path.join(ROOT, "seasons.html"), "w", encoding="utf-8") as f:
         f.write(doc)

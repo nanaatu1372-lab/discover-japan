@@ -101,20 +101,25 @@
     size(); reset();
     /* On the all-seasons page the animation follows the season you are reading */
     var page = document.querySelector(".sza");
-    function setKind(k) {
-      if (!k || k === kind) return;
-      kind = k; sparks = []; items = [];
+    var want = kind, swapT = 0;
+    function swap() {
+      kind = want; sparks = []; items = [];
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
       reset();
-      if (page) page.setAttribute("data-season", k);
       if (reduce) still();
+      cv.style.opacity = "1";
     }
-    if (page && "IntersectionObserver" in window) {
-      var so = new IntersectionObserver(function (es) {
-        es.forEach(function (en) { if (en.isIntersecting) setKind(en.target.getAttribute("data-season")); });
-      }, { rootMargin: "-50% 0px -50% 0px" });
-      Array.prototype.forEach.call(page.querySelectorAll(".sza-season, .sz-slide"), function (x) { so.observe(x); });
+    // only when the list moves into the next season: the colour blends over, the old animation fades out, the new one fades in
+    function setKind(k) {
+      if (!k || k === want) return;
+      want = k;
+      if (page) page.setAttribute("data-season", k);
+      clearTimeout(swapT);
+      if (reduce) { swap(); return; }
+      cv.style.opacity = "0";
+      swapT = setTimeout(swap, 600);
     }
+    window.__szSetKind = setKind;
     if (reduce) still();
     else {
       if ("IntersectionObserver" in window) {
@@ -157,5 +162,71 @@
         if (history.replaceState) history.replaceState(null, "", a.getAttribute("href"));
       });
     });
+  }
+
+  /* ---------- seasons.html: folio. Names scroll past a line; the one on the line turns red,
+     the photo below shows that place, and the background follows its season ---------- */
+  var fo = document.querySelector(".szf");
+  if (fo) {
+    var stage = fo.querySelector(".szf-stage"), box = fo.querySelector(".szf-names"), ol = fo.querySelector(".szf-list");
+    var names = Array.prototype.slice.call(fo.querySelectorAll(".szf-name"));
+    var phs = Array.prototype.slice.call(fo.querySelectorAll(".szf-ph"));
+    var curEl = fo.querySelector(".szf-cur");
+    var N = names.length, centers = [], active = -1, ticking = false;
+    function headerH() { var h = document.querySelector("header"); return h ? h.getBoundingClientRect().height : 0; }
+    function measure() {
+      centers = names.map(function (a) { return a.offsetTop + a.offsetHeight / 2; });
+    }
+    function focusY() { return box.clientHeight * (window.innerWidth >= 900 ? 0.5 : 0.42); }
+    function range() {
+      var top = fo.getBoundingClientRect().top + window.pageYOffset - headerH();
+      return { top: top, len: Math.max(1, fo.offsetHeight - stage.offsetHeight) };
+    }
+    function load(i) {
+      var f = phs[i]; if (!f) return;
+      var im = f.querySelector("img[data-src]");
+      if (im) { im.src = im.getAttribute("data-src"); im.removeAttribute("data-src"); }
+    }
+    function setActive(i) {
+      if (i === active) return;
+      active = i;
+      names.forEach(function (a, j) { a.classList.toggle("on", j === i); if (j === i) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
+      phs.forEach(function (f, j) { f.classList.toggle("on", j === i); f.setAttribute("aria-hidden", j === i ? "false" : "true"); });
+      for (var k = i - 1; k <= i + 2; k++) load(k);
+      if (curEl) curEl.textContent = (i < 9 ? "0" : "") + (i + 1);
+      if (window.__szSetKind) window.__szSetKind(names[i].getAttribute("data-season"));
+    }
+    function update() {
+      ticking = false;
+      var r = range();
+      var p = Math.min(1, Math.max(0, (window.pageYOffset - r.top) / r.len));
+      var f = p * (N - 1), a = Math.floor(f), b = Math.min(N - 1, a + 1), t = f - a;
+      var c = centers[a] + (centers[b] - centers[a]) * t;
+      ol.style.transform = "translate3d(0," + (focusY() - c) + "px,0)";
+      setActive(Math.round(f));
+    }
+    function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
+    function go(i, smooth) {
+      var r = range();
+      window.scrollTo({ top: r.top + (N > 1 ? i / (N - 1) : 0) * r.len + 1, behavior: smooth && !reduce ? "smooth" : "auto" });
+    }
+    names.forEach(function (a, i) {
+      a.addEventListener("click", function (e) {
+        e.preventDefault();
+        go(i, true);
+        if (history.replaceState) history.replaceState(null, "", a.getAttribute("href"));
+      });
+    });
+    measure(); update();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", function () { measure(); update(); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { measure(); update(); });
+    // a link like seasons.html#autumn-tofukuji, or #winter, opens on that place
+    var h = decodeURIComponent((location.hash || "").slice(1));
+    if (h) {
+      var idx = -1;
+      names.forEach(function (a, i) { var id = a.getAttribute("href").slice(1); if (idx < 0 && (id === h || a.getAttribute("data-season") === h)) idx = i; });
+      if (idx >= 0) setTimeout(function () { measure(); go(idx, false); update(); }, 60);
+    }
   }
 })();

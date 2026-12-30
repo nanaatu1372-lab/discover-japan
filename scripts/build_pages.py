@@ -179,7 +179,7 @@ def head(title, desc):
 
 import culture as _culture
 FOOT = """</main>
-""" + _culture.float_html() + """<footer class="site-footer" id="site-footer"></footer>
+<footer class="site-footer" id="site-footer"></footer>
 </body>
 </html>
 """
@@ -853,7 +853,9 @@ def main():
         with open(fn, encoding="utf-8") as fh:
             doc = fh.read()
         old = re.search(r'<div class="m-float.*?</div></div>\n', doc, re.S)
-        new = doc.replace(old.group(0), fl) if old else doc.replace('<footer class="site-footer"', fl + '<footer class="site-footer"', 1)
+        # the newsletter box is only on the map page "Where in Japan" (her ask, 12-30)
+        here = fl if os.path.basename(fn) == "japan-travel-guide.html" else ""
+        new = doc.replace(old.group(0), here) if old else doc.replace('<footer class="site-footer"', here + '<footer class="site-footer"', 1)
         new = new.replace("connect-src 'self';", "connect-src 'self' https://firestore.googleapis.com;")
         new = new.replace("form-action 'none'", "form-action https://*.sibforms.com")   # the newsletter box posts to Brevo
         # every link and button arrow is a plain ">" (her rule, 12-30); arrows inside lesson text stay
