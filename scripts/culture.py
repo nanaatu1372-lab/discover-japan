@@ -227,7 +227,7 @@ def build_levels(cards, h):
                       + (f'<figcaption class="credit photo-credit">{B("Photo", "写真")}: <a href="{esc(hero["page"])}" target="_blank" rel="noopener noreferrer">{esc(hero["credit"])}</a>, via Wikimedia Commons</figcaption>' if not hero["own"] else "")
                       + '</figure>' if hero else "")
                    + '</header>\n<div class="wrap level-body">'
-                   f'<nav class="level-switch" aria-label="Levels">'
+                   f'<nav class="level-switch" aria-label="Levels"><a class="pill" href="japanese-0-class.html">{B("From zero", "0から")}</a>'
                    + "".join(f'<a class="pill{" on" if s2 == slug else ""}" href="{s2}.html"{" aria-current=\"page\"" if s2 == slug else ""}>{B(t2[0], t2[1])}</a>' for s2, _, t2, _, _ in LEVEL_PAGES)
                    + f'<a class="pill" href="japanese-culture.html">{B("All lessons", "すべてのレッスン")}</a></nav>'
                    '<div class="bento culture-bento level-bento">'

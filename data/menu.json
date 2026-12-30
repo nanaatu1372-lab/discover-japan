@@ -69,34 +69,19 @@
    },
    "items": [
     {
-     "en": "Japanese learning PDFs",
-     "ja": "日本語教材（PDF）",
-     "href": "learn-japanese-pdf.html"
-    },
-    {
      "en": "Japanese language",
      "ja": "日本語について",
      "href": "japanese-language.html"
     },
     {
-     "en": "Japanese from zero",
-     "ja": "0からの日本語",
+     "en": "Japanese learning PDFs",
+     "ja": "日本語教材（PDF）",
+     "href": "learn-japanese-pdf.html"
+    },
+    {
+     "en": "Lessons by level",
+     "ja": "レベル別レッスン",
      "href": "japanese-0-class.html"
-    },
-    {
-     "en": "Beginner (N5–N4)",
-     "ja": "初級（N5〜N4）",
-     "href": "japanese-beginner.html"
-    },
-    {
-     "en": "Intermediate (N3)",
-     "ja": "中級（N3）",
-     "href": "japanese-intermediate.html"
-    },
-    {
-     "en": "Advanced (N2–N1)",
-     "ja": "上級（N2〜N1）",
-     "href": "japanese-advanced.html"
     },
     {
      "en": "Japanese for kids",
