@@ -1,0 +1,139 @@
+/* Season pages: the season's animation at the top, and the list of places that follows the photos. Own code. */
+(function () {
+  "use strict";
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---------- the animation at the top ---------- */
+  var cv = document.querySelector(".sz-anim");
+  if (cv) {
+    var kind = cv.getAttribute("data-season");
+    var ctx = cv.getContext("2d");
+    var W = 0, H = 0, dpr = 1, items = [], sparks = [], running = false, visible = true, t = 0;
+    var rnd = function (a, b) { return a + Math.random() * (b - a); };
+
+    function size() {
+      var r = cv.getBoundingClientRect();
+      W = r.width; H = r.height; dpr = Math.min(2, window.devicePixelRatio || 1);
+      cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    }
+    var COUNT = { spring: 46, autumn: 26, winter: 120, summer: 0 };
+    function make(top) {
+      var x = rnd(-40, W + 40), y = top ? rnd(-H, H) : rnd(-80, -20);
+      if (kind === "spring") return { x: x, y: y, s: rnd(5, 10), vy: rnd(0.5, 1.2), vx: rnd(0.2, 0.9), a: rnd(0, 6.3), va: rnd(0.01, 0.04), f: rnd(0, 6.3), c: ["#f6bccb", "#f9d2dc", "#f2a7ba", "#fde6ec"][Math.floor(rnd(0, 4))] };
+      if (kind === "autumn") return { x: x, y: y, s: rnd(9, 16), vy: rnd(0.6, 1.4), vx: rnd(-0.3, 0.6), a: rnd(0, 6.3), va: rnd(-0.03, 0.03), f: rnd(0, 6.3), c: ["#c2412b", "#dd6a2c", "#e09a35", "#9d2c1f", "#b8562e"][Math.floor(rnd(0, 5))] };
+      return { x: x, y: y, s: rnd(1, 3.4), vy: rnd(0.4, 1.3), vx: rnd(-0.2, 0.2), f: rnd(0, 6.3), o: rnd(0.45, 0.95) };
+    }
+    function reset() { items = []; for (var i = 0; i < (COUNT[kind] || 0) * Math.max(0.5, W / 1200); i++) items.push(make(true)); }
+
+    function petal(p) {
+      ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.a); ctx.scale(Math.cos(p.f) * 0.9 + 0.1, 1);
+      ctx.beginPath();
+      ctx.moveTo(0, -p.s);
+      ctx.bezierCurveTo(p.s * 0.9, -p.s * 0.6, p.s * 0.7, p.s * 0.8, 0, p.s);
+      ctx.bezierCurveTo(-p.s * 0.7, p.s * 0.8, -p.s * 0.9, -p.s * 0.6, 0, -p.s);
+      ctx.fillStyle = p.c; ctx.fill(); ctx.restore();
+    }
+    function leaf(p) {
+      ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.a); ctx.scale(Math.cos(p.f) * 0.85 + 0.15, 1);
+      var s = p.s;
+      ctx.beginPath();
+      // a maple leaf: five points
+      var pts = [[0, -1], [0.22, -0.42], [0.62, -0.62], [0.46, -0.12], [0.95, 0.05], [0.42, 0.22], [0.5, 0.62], [0.06, 0.4], [0, 0.55], [-0.06, 0.4], [-0.5, 0.62], [-0.42, 0.22], [-0.95, 0.05], [-0.46, -0.12], [-0.62, -0.62], [-0.22, -0.42]];
+      for (var i = 0; i < pts.length; i++) { var q = pts[i]; if (i) ctx.lineTo(q[0] * s, q[1] * s); else ctx.moveTo(q[0] * s, q[1] * s); }
+      ctx.closePath(); ctx.fillStyle = p.c; ctx.fill();
+      ctx.beginPath(); ctx.moveTo(0, 0.5 * s); ctx.lineTo(0, 1.05 * s);
+      ctx.strokeStyle = p.c; ctx.lineWidth = 1.2; ctx.stroke();
+      ctx.restore();
+    }
+    function snow(p) {
+      ctx.beginPath(); ctx.arc(p.x, p.y, p.s, 0, Math.PI * 2);
+      ctx.fillStyle = "rgba(255,255,255," + p.o + ")"; ctx.fill();
+    }
+    function firework() {
+      var x = rnd(W * 0.15, W * 0.9), y = rnd(H * 0.12, H * 0.5);
+      var cols = ["#ffd66b", "#ff7a7a", "#ffffff", "#ff9ccf", "#9fd3ff"];
+      var c = cols[Math.floor(rnd(0, cols.length))], n = Math.floor(rnd(40, 70)), sp = rnd(1.6, 3.2);
+      for (var i = 0; i < n; i++) {
+        var a = (i / n) * Math.PI * 2 + rnd(-0.05, 0.05), v = sp * rnd(0.75, 1.05);
+        sparks.push({ x: x, y: y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, life: 1, c: c });
+      }
+    }
+    function frame() {
+      if (!running) return;
+      t++;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      if (kind === "summer") {
+        ctx.globalCompositeOperation = "source-over";
+        ctx.fillStyle = "rgba(14,22,44,0.22)";
+        ctx.fillRect(0, 0, W, H);
+        if (t % 55 === 1 || Math.random() < 0.006) firework();
+        ctx.globalCompositeOperation = "lighter";
+        for (var i = sparks.length - 1; i >= 0; i--) {
+          var s = sparks[i];
+          s.x += s.vx; s.y += s.vy; s.vy += 0.025; s.vx *= 0.985; s.vy *= 0.985; s.life -= 0.011;
+          if (s.life <= 0) { sparks.splice(i, 1); continue; }
+          ctx.globalAlpha = Math.max(0, s.life);
+          ctx.fillStyle = s.c;
+          ctx.fillRect(s.x, s.y, 2, 2);
+        }
+        ctx.globalAlpha = 1;
+        ctx.globalCompositeOperation = "source-over";
+      } else {
+        ctx.clearRect(0, 0, W, H);
+        for (var j = 0; j < items.length; j++) {
+          var p = items[j];
+          p.f += 0.03; p.y += p.vy; p.x += p.vx + Math.sin(p.f) * 0.5;
+          if (p.a !== undefined) p.a += p.va;
+          if (p.y > H + 30 || p.x > W + 60 || p.x < -60) { items[j] = make(false); continue; }
+          if (kind === "spring") petal(p); else if (kind === "autumn") leaf(p); else snow(p);
+        }
+      }
+      requestAnimationFrame(frame);
+    }
+    function start() { if (!running && visible && !document.hidden) { running = true; requestAnimationFrame(frame); } }
+    function stop() { running = false; }
+    function still() {
+      // one quiet frame for people who prefer less motion
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+      if (kind === "summer") { for (var k = 0; k < 3; k++) firework(); for (var s = 0; s < 34; s++) { sparks.forEach(function (q) { q.x += q.vx; q.y += q.vy; q.vy += 0.025; }); } sparks.forEach(function (q) { ctx.fillStyle = q.c; ctx.fillRect(q.x, q.y, 2, 2); }); return; }
+      items.forEach(function (p) { if (kind === "spring") petal(p); else if (kind === "autumn") leaf(p); else snow(p); });
+    }
+    size(); reset();
+    if (reduce) still();
+    else {
+      if ("IntersectionObserver" in window) {
+        new IntersectionObserver(function (es) { visible = es[0].isIntersecting; if (visible) start(); else stop(); }).observe(cv);
+      }
+      document.addEventListener("visibilitychange", function () { if (document.hidden) stop(); else start(); });
+      start();
+    }
+    var rt;
+    window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(function () { size(); reset(); if (reduce) still(); }, 150); });
+  }
+
+  /* ---------- the list of places follows the photo in view ---------- */
+  var list = document.querySelector(".sz-list");
+  var slides = document.querySelectorAll(".sz-slide");
+  if (list && slides.length && "IntersectionObserver" in window) {
+    var links = list.querySelectorAll("a[data-i]");
+    var cur = list.querySelector(".sz-cur");
+    function setActive(i) {
+      Array.prototype.forEach.call(links, function (a) { a.classList.toggle("on", Number(a.getAttribute("data-i")) === i); });
+      if (cur) cur.textContent = (i < 9 ? "0" : "") + (i + 1);
+    }
+    setActive(0);
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (en.isIntersecting) setActive(Number(en.target.getAttribute("data-i"))); });
+    }, { rootMargin: "-45% 0px -45% 0px" });
+    Array.prototype.forEach.call(slides, function (s) { io.observe(s); });
+    Array.prototype.forEach.call(links, function (a) {
+      a.addEventListener("click", function (e) {
+        var target = document.getElementById(a.getAttribute("href").slice(1));
+        if (!target) return;
+        e.preventDefault();
+        target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+        if (history.replaceState) history.replaceState(null, "", a.getAttribute("href"));
+      });
+    });
+  }
+})();

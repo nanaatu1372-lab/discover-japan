@@ -1,0 +1,834 @@
+{
+ "spring": {
+  "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'self'; img-src 'self' https://*.a8.net https://upload.wikimedia.org https://commons.wikimedia.org https://thumb.wikimedia.org https://assets.st-note.com https://sites.google.com https://*.googleusercontent.com data:; script-src 'self'; style-src 'self'; connect-src 'self' https://firestore.googleapis.com; font-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action 'none'; object-src 'none'\">\n<meta name=\"referrer\" content=\"strict-origin-when-cross-origin\">\n<title>Things to Do in Japan in Spring: Best Cherry Blossom Spots & Flower Parks | 春の日本 おすすめ観光地・お花見スポット</title>\n<meta name=\"claude:search\" content=\"Bilingual (English and Japanese) website for Discover Nippon. A seasonal photo of a place in Japan at the top, then cards for places to visit, Japanese crafts with buy links, and articles. Simple white layout with a three-line menu button and an EN/JA switch.\">\n<meta name=\"description\" content=\"Best places to visit in Japan in spring: cherry blossom spots (sakura), flower parks, wisteria and castles. Japan spring travel guide. 春の日本のおすすめ観光地、桜の名所、花の公園。\">\n<meta property=\"og:title\" content=\"Things to Do in Japan in Spring: Best Cherry Blossom Spots & Flower Parks | 春の日本 おすすめ観光地・お花見スポット\">\n<meta property=\"og:description\" content=\"Best places to visit in Japan in spring: cherry blossom spots (sakura), flower parks, wisteria and castles. Japan spring travel guide. 春の日本のおすすめ観光地、桜の名所、花の公園。\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Shirakawa-go_002.jpg/1280px-Shirakawa-go_002.jpg\">\n<link rel=\"stylesheet\" href=\"assets/css/style.css?v=98e2a1d5\">\n<script src=\"assets/js/app.js?v=b5d78e99\" defer></script>\n<script src=\"assets/js/learn.js?v=9863ac91\" defer></script>\n</head>\n<body data-page=\"season\">\n<a class=\"skip\" href=\"#main\" data-t=\"skip\">Skip to content</a>\n<header class=\"site-header\" id=\"site-header\"></header>\n",
+  "tail": "</main>\n<div class=\"m-float no-print\" hidden><button type=\"button\" class=\"m-fab\" aria-expanded=\"false\" aria-controls=\"m-pop\" aria-label=\"Buy me a matcha\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\"><path d=\"M7 22c0 10 8 18 17 18s17-8 17-18z\" fill=\"#f1e8d3\"/><ellipse cx=\"24\" cy=\"22\" rx=\"17\" ry=\"5\" fill=\"#9bbd5a\"/><circle cx=\"19\" cy=\"21\" r=\"1.6\" fill=\"#d7e8a6\"/><circle cx=\"27\" cy=\"23\" r=\"1.3\" fill=\"#d7e8a6\"/><path d=\"M12 6l4-2 11 15-4 2z\" fill=\"#e3d29a\"/></svg><span class=\"m-fab-label\"><span data-lang=\"en\">Matcha?</span><span data-lang=\"ja\">抹茶？</span></span></button><div class=\"m-pop matcha\" id=\"m-pop\" role=\"dialog\" aria-label=\"Buy me a matcha\" data-level=\"2\" hidden><button type=\"button\" class=\"m-close\" aria-label=\"Close\">×</button><p class=\"m-cheer\" hidden><span data-lang=\"en\">Nice work! How about a matcha?</span><span data-lang=\"ja\">よくできました！抹茶を1杯どうですか？</span></p><div class=\"m-art\"><svg class=\"bowl\" viewBox=\"0 0 300 240\" aria-hidden=\"true\"><defs><filter id=\"wc2\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.035\" numOctaves=\"3\" seed=\"5\" result=\"t\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"t\" scale=\"5\" xChannelSelector=\"R\" yChannelSelector=\"G\" result=\"d\"/><feGaussianBlur in=\"d\" stdDeviation=\"0.6\"/></filter><filter id=\"grain2\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.9\" numOctaves=\"2\" seed=\"7\"/><feColorMatrix values=\"0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.25  0 0 0 0.10 0\"/><feComposite in2=\"SourceGraphic\" operator=\"in\"/></filter><linearGradient id=\"cr2\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#f6efdf\"/><stop offset=\".55\" stop-color=\"#eadfc4\"/><stop offset=\"1\" stop-color=\"#cdbd98\"/></linearGradient><radialGradient id=\"mt2\" cx=\".45\" cy=\".4\" r=\".7\"><stop offset=\"0\" stop-color=\"#b8d47a\"/><stop offset=\".6\" stop-color=\"#93b552\"/><stop offset=\"1\" stop-color=\"#6f923a\"/></radialGradient><linearGradient id=\"lf2\" x1=\"0\" x2=\"1\" y1=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#b6d48a\"/><stop offset=\"1\" stop-color=\"#6e9a4a\"/></linearGradient><linearGradient id=\"bb2\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#f3e9c2\"/><stop offset=\"1\" stop-color=\"#d9c88e\"/></linearGradient><clipPath id=\"rim2\"><ellipse cx=\"160\" cy=\"112\" rx=\"104\" ry=\"24\"/></clipPath></defs><g class=\"steam\"><path d=\"M130 70c-8-10 8-16 0-28\"/><path d=\"M162 64c-8-10 8-16 0-28\"/><path d=\"M194 70c-8-10 8-16 0-28\"/></g><g filter=\"url(#wc2)\"><path d=\"M56 112c0 58 46 100 104 100s104-42 104-100z\" fill=\"url(#cr2)\" opacity=\".96\"/><path d=\"M70 130c10 40 40 66 82 72\" fill=\"none\" stroke=\"#fff\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".55\"/><path d=\"M236 128c-8 38-34 64-70 74\" fill=\"none\" stroke=\"#b9a77c\" stroke-width=\"5\" stroke-linecap=\"round\" opacity=\".35\"/><ellipse cx=\"160\" cy=\"112\" rx=\"108\" ry=\"27\" fill=\"#efe5cd\"/><ellipse cx=\"160\" cy=\"112\" rx=\"104\" ry=\"24\" fill=\"#ddd0b0\"/><g clip-path=\"url(#rim2)\"><g class=\"liquid\"><ellipse cx=\"160\" cy=\"114\" rx=\"104\" ry=\"24\" fill=\"url(#mt2)\"/><g class=\"foam\" fill=\"#d7e8a6\" opacity=\".9\"><circle cx=\"118\" cy=\"110\" r=\"5\"/><circle cx=\"140\" cy=\"118\" r=\"4\"/><circle cx=\"176\" cy=\"106\" r=\"6\"/><circle cx=\"200\" cy=\"116\" r=\"4.5\"/><circle cx=\"222\" cy=\"108\" r=\"3.5\"/><circle cx=\"98\" cy=\"116\" r=\"3\"/><circle cx=\"160\" cy=\"122\" r=\"3\"/><circle cx=\"188\" cy=\"122\" r=\"2.5\"/></g></g></g><path d=\"M58 110c30 10 170 10 204 0\" fill=\"none\" stroke=\"#c9b78e\" stroke-width=\"2\" opacity=\".5\"/></g><g class=\"chasen\" filter=\"url(#wc2)\"><path d=\"M66 22l18-10 64 92-16 10z\" fill=\"url(#bb2)\"/><path d=\"M72 30l14-8\" stroke=\"#c4ad6c\" stroke-width=\"3\" opacity=\".7\"/><path d=\"M120 92l18-10\" stroke=\"#3b3326\" stroke-width=\"3\"/><path d=\"M128 98c-8 10-6 18 10 24M132 96c-2 12 2 20 18 22M136 94c4 12 10 18 26 18M140 90c8 10 16 14 30 12M126 100c-14 6-16 16-4 24\" fill=\"none\" stroke=\"#e6d59c\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M130 98c-4 12 0 20 14 24M138 92c6 12 14 18 28 16\" fill=\"none\" stroke=\"#cbb672\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></g><g class=\"leaves\" filter=\"url(#wc2)\"><path d=\"M34 196c18-40 62-46 86-30-14 30-54 46-86 30z\" fill=\"url(#lf2)\" opacity=\".92\"/><path d=\"M38 194c26-10 52-18 80-28\" fill=\"none\" stroke=\"#e7f1d2\" stroke-width=\"1.6\" opacity=\".8\"/><path d=\"M24 172c4-40 40-62 70-56-2 32-32 58-70 56z\" fill=\"url(#lf2)\" opacity=\".8\"/><path d=\"M28 168c18-18 38-34 62-48\" fill=\"none\" stroke=\"#e7f1d2\" stroke-width=\"1.4\" opacity=\".8\"/></g></svg><span class=\"m-plus\"><svg class=\"newpage\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M16 6h22l12 12v40H16z\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\"/><path d=\"M38 6v12h12\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.5\"/><circle cx=\"33\" cy=\"36\" r=\"7\" fill=\"#bc002d\"/></svg><b>+1</b></span></div><h2><span data-lang=\"en\">Buy me a matcha</span><span data-lang=\"ja\">抹茶で応援</span></h2><p><span data-lang=\"en\">3 bowls = 1 new culture page.</span><span data-lang=\"ja\">抹茶3杯で、新しいページが1つ。</span></p><div class=\"m-amts\" role=\"group\" aria-label=\"Amount\"><button type=\"button\" class=\"m-amt\" data-level=\"1\" aria-pressed=\"false\"><b>$3</b><span><span data-lang=\"en\">A sip</span><span data-lang=\"ja\">ひとくち</span></span></button><button type=\"button\" class=\"m-amt on\" data-level=\"2\" aria-pressed=\"true\"><b>$5</b><span><span data-lang=\"en\">A nice bowl</span><span data-lang=\"ja\">いい一杯</span></span></button><button type=\"button\" class=\"m-amt\" data-level=\"3\" aria-pressed=\"false\"><b>$15</b><span><span data-lang=\"en\">3 bowls = 1 new page!</span><span data-lang=\"ja\">3杯で新ページ1つ！</span></span></button></div><a class=\"btn-buy\" href=\"https://donate.stripe.com/dRm9AT1AW6c81v6gLBaMU07\" target=\"_blank\" rel=\"noopener\"><span data-lang=\"en\">Buy me a matcha</span><span data-lang=\"ja\">抹茶で応援する</span> <span aria-hidden=\"true\">→</span></a><p class=\"m-note\"><span data-lang=\"en\">Once, any amount from $3. You choose it on the secure Stripe page.</span><span data-lang=\"ja\">1回だけ、金額は3ドルから自由です。Stripeの安全な画面で選べます。</span></p></div></div>\n<footer class=\"site-footer\" id=\"site-footer\"></footer>\n</body>\n</html>\n",
+  "h1": [
+   "Japan in Spring: best places to visit",
+   "春の日本：おすすめの観光地"
+  ],
+  "lead": [
+   "Spring in Japan means cherry blossoms (sakura), hanami picnics and fields of flowers. The blossoms move from south to north, from late March in Tokyo and Kyoto to late April and May in Tohoku and Hokkaido.",
+   "春の日本は、桜とお花見、花畑の季節です。桜は南から北へ咲き進み、東京や京都では3月下旬、東北や北海道では4月下旬から5月に見ごろを迎えます。"
+  ],
+  "spots": [
+   {
+    "id": "yoshino",
+    "name": [
+     "Mount Yoshino",
+     "吉野山"
+    ],
+    "pref": [
+     "Nara",
+     "奈良県"
+    ],
+    "img": "assets/photos/item-season-spring-1.jpg",
+    "alt": "Mount Yoshino, Nara",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3AFrom_Mount_Yoshino_%286988360150%29.jpg",
+     "KimonBerlin, CC BY-SA 2.0"
+    ],
+    "text": [
+     "About 30,000 cherry trees cover the mountain in layers, blooming from the foot to the top.",
+     "約3万本の桜が山をおおい、ふもとから山頂へ順に咲いていきます。"
+    ],
+    "guide": [
+     "sightseeing-nara.html",
+     "Nara travel guide",
+     "奈良県の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%90%89%E9%87%8E%E5%B1%B1%20%E5%A5%88%E8%89%AF%E7%9C%8C"
+   },
+   {
+    "id": "hirosaki",
+    "name": [
+     "Hirosaki Park",
+     "弘前公園"
+    ],
+    "pref": [
+     "Aomori",
+     "青森県"
+    ],
+    "img": "assets/photos/item-season-spring-2.jpg",
+    "alt": "Hirosaki Park, Aomori",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3AHirosaki_park_night_cherry_blossoms.jpg",
+     "ブルーノ・プラス, CC BY-SA 4.0"
+    ],
+    "text": [
+     "Cherry trees around a castle with its original keep; petals cover the moat in late April and early May.",
+     "昔のままの天守が残るお城の桜。4月下旬から5月上旬、花びらがお堀を埋めます。"
+    ],
+    "guide": [
+     "sightseeing-aomori.html",
+     "Aomori travel guide",
+     "青森県の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%BC%98%E5%89%8D%E5%85%AC%E5%9C%92%20%E9%9D%92%E6%A3%AE%E7%9C%8C"
+   },
+   {
+    "id": "chidorigafuchi",
+    "name": [
+     "Chidorigafuchi",
+     "千鳥ヶ淵"
+    ],
+    "pref": [
+     "Tokyo",
+     "東京都"
+    ],
+    "img": "assets/photos/item-season-spring-3.jpg",
+    "alt": "Chidorigafuchi, Tokyo",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3AChidorigafuchi_Green_Way_-_Tokyo%2C_Japan_-_DSC06038.jpg",
+     "Daderot, CC0"
+    ],
+    "text": [
+     "A moat of the Imperial Palace lined with cherry trees; rowing boats pass under the branches.",
+     "皇居のお堀に沿って桜が並び、ボートで枝の下を進めます。"
+    ],
+    "guide": [
+     "sightseeing-tokyo.html",
+     "Tokyo travel guide",
+     "東京都の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E9%B3%A5%E3%83%B6%E6%B7%B5%20%E6%9D%B1%E4%BA%AC%E9%83%BD"
+   },
+   {
+    "id": "philosophers-path",
+    "name": [
+     "Philosopher's Path",
+     "哲学の道"
+    ],
+    "pref": [
+     "Kyoto",
+     "京都府"
+    ],
+    "img": "assets/photos/item-season-spring-4.jpg",
+    "alt": "Philosopher's Path, Kyoto",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3ACherry_Blossom_%40_Philosopher%27s_Path_%2CKyoto_-_panoramio.jpg",
+     "::::=UT=::::, CC BY-SA 3.0"
+    ],
+    "text": [
+     "A quiet canal-side walk between temples in eastern Kyoto, under an arch of cherry trees.",
+     "京都の東山、お寺をつなぐ水路沿いの小道。桜のトンネルの下を歩けます。"
+    ],
+    "guide": [
+     "sightseeing-kyoto.html",
+     "Kyoto travel guide",
+     "京都府の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%93%B2%E5%AD%A6%E3%81%AE%E9%81%93%20%E4%BA%AC%E9%83%BD%E5%BA%9C"
+   },
+   {
+    "id": "hitachi",
+    "name": [
+     "Hitachi Seaside Park",
+     "国営ひたち海浜公園"
+    ],
+    "pref": [
+     "Ibaraki",
+     "茨城県"
+    ],
+    "img": "assets/photos/item-season-spring-5.jpg",
+    "alt": "Hitachi Seaside Park, Ibaraki",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3ANemophila_Hitachi_Seaside_Park.JPG",
+     "Tatsundo h, CC BY 2.5"
+    ],
+    "text": [
+     "Hills turn sky-blue with millions of nemophila flowers in late April and early May.",
+     "4月下旬から5月上旬、何百万本ものネモフィラで丘が空色に染まります。"
+    ],
+    "guide": [
+     "sightseeing-ibaraki.html",
+     "Ibaraki travel guide",
+     "茨城県の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%9B%BD%E5%96%B6%E3%81%B2%E3%81%9F%E3%81%A1%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92%20%E8%8C%A8%E5%9F%8E%E7%9C%8C"
+   },
+   {
+    "id": "ashikaga",
+    "name": [
+     "Ashikaga Flower Park",
+     "あしかがフラワーパーク"
+    ],
+    "pref": [
+     "Tochigi",
+     "栃木県"
+    ],
+    "img": "assets/photos/item-season-spring-6.jpg",
+    "alt": "Ashikaga Flower Park, Tochigi",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3AJapanese_wisteria%2C_Ashikaga_Flower_Park_1.jpg",
+     "SLIMHANNYA, CC BY-SA 4.0"
+    ],
+    "text": [
+     "Giant wisteria trees hang in purple, white and yellow from late April to mid-May.",
+     "4月下旬から5月中旬、大きな藤の花が紫・白・黄色に垂れ下がります。"
+    ],
+    "guide": [
+     "sightseeing-tochigi.html",
+     "Tochigi travel guide",
+     "栃木県の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%81%97%E3%81%8B%E3%81%8C%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AF%20%E6%A0%83%E6%9C%A8%E7%9C%8C"
+   },
+   {
+    "id": "takato",
+    "name": [
+     "Takato Castle Park",
+     "高遠城址公園"
+    ],
+    "pref": [
+     "Nagano",
+     "長野県"
+    ],
+    "img": "assets/photos/item-season-spring-7.jpg",
+    "alt": "Takato Castle Park, Nagano",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3ATakato_Joushi_Park1.jpg",
+     "江戸村のとくぞう, CC BY-SA 4.0"
+    ],
+    "text": [
+     "Pink Takato kohigan cherries fill the grounds of an old castle in the mountains.",
+     "山あいの城跡を、ピンク色のタカトオコヒガンザクラが埋めつくします。"
+    ],
+    "guide": [
+     "sightseeing-nagano.html",
+     "Nagano travel guide",
+     "長野県の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%81%A0%E5%9F%8E%E5%9D%80%E5%85%AC%E5%9C%92%20%E9%95%B7%E9%87%8E%E7%9C%8C"
+   }
+  ],
+  "a8": "<section class=\"a8-box\" aria-label=\"Booking links (advertisement)\"><p class=\"a8-label\">PR</p><h2><span data-lang=\"en\">Plan your stay</span><span data-lang=\"ja\">宿と旅の予約</span></h2><ul class=\"link-list\"><li><a class=\"btn-out a8\" href=\"https://px.a8.net/svt/ejp?a8mat=3THDEG+ASS3KQ+14CS+64JTE\" target=\"_blank\" rel=\"nofollow sponsored noopener\"><span data-lang=\"en\">Search hotels and ryokan on Jalan</span><span data-lang=\"ja\">じゃらんnetで宿・旅館を探す</span> ↗</a></li><li><a class=\"btn-out a8\" href=\"https://px.a8.net/svt/ejp?a8mat=45C32D+EJXHWA+1OK+5YJRM\" target=\"_blank\" rel=\"nofollow sponsored noopener\"><span data-lang=\"en\">Luxury hotels and ryokan on Ikyu.com</span><span data-lang=\"ja\">一休.comで上質なホテル・旅館を探す</span> ↗</a></li><li><a class=\"btn-out a8\" href=\"https://px.a8.net/svt/ejp?a8mat=3THDEG+A9Q87U+Z9G+NZ4J6\" target=\"_blank\" rel=\"nofollow sponsored noopener\"><span data-lang=\"en\">Shinkansen + hotel sets on Nippon Travel Agency</span><span data-lang=\"ja\">日本旅行で新幹線＋宿のセットプランを探す</span> ↗</a></li></ul><p class=\"a8-note\"><span data-lang=\"en\">Advertisement (affiliate links via A8.net). These booking sites are in Japanese.</span><span data-lang=\"ja\">広告（A8.netのアフィリエイトリンク）です。予約サイトは日本語です。</span></p><img class=\"a8-px\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=3THDEG+ASS3KQ+14CS+64JTE\" alt=\"\"><img class=\"a8-px\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=45C32D+EJXHWA+1OK+5YJRM\" alt=\"\"><img class=\"a8-px\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=3THDEG+A9Q87U+Z9G+NZ4J6\" alt=\"\"></section>",
+  "note": [
+   "Best times change a little every year. Check each official site before you go.",
+   "見ごろは年によって少し変わります。行く前にそれぞれの公式サイトで確かめてください。"
+  ]
+ },
+ "summer": {
+  "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'self'; img-src 'self' https://*.a8.net https://upload.wikimedia.org https://commons.wikimedia.org https://thumb.wikimedia.org https://assets.st-note.com https://sites.google.com https://*.googleusercontent.com data:; script-src 'self'; style-src 'self'; connect-src 'self' https://firestore.googleapis.com; font-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action 'none'; object-src 'none'\">\n<meta name=\"referrer\" content=\"strict-origin-when-cross-origin\">\n<title>Things to Do in Japan in Summer: Festivals, Fireworks, Islands & Cool Highlands | 夏の日本 おすすめ観光地・夏祭り</title>\n<meta name=\"claude:search\" content=\"Bilingual (English and Japanese) website for Discover Nippon. A seasonal photo of a place in Japan at the top, then cards for places to visit, Japanese crafts with buy links, and articles. Simple white layout with a three-line menu button and an EN/JA switch.\">\n<meta name=\"description\" content=\"Best places to visit in Japan in summer: summer festivals (matsuri), fireworks, Okinawa islands, lavender fields and cool mountain highlands. 夏の日本のおすすめ観光地、夏祭り、花火、沖縄の島、高原。\">\n<meta property=\"og:title\" content=\"Things to Do in Japan in Summer: Festivals, Fireworks, Islands & Cool Highlands | 夏の日本 おすすめ観光地・夏祭り\">\n<meta property=\"og:description\" content=\"Best places to visit in Japan in summer: summer festivals (matsuri), fireworks, Okinawa islands, lavender fields and cool mountain highlands. 夏の日本のおすすめ観光地、夏祭り、花火、沖縄の島、高原。\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Shirakawa-go_002.jpg/1280px-Shirakawa-go_002.jpg\">\n<link rel=\"stylesheet\" href=\"assets/css/style.css?v=98e2a1d5\">\n<script src=\"assets/js/app.js?v=b5d78e99\" defer></script>\n<script src=\"assets/js/learn.js?v=9863ac91\" defer></script>\n</head>\n<body data-page=\"season\">\n<a class=\"skip\" href=\"#main\" data-t=\"skip\">Skip to content</a>\n<header class=\"site-header\" id=\"site-header\"></header>\n",
+  "tail": "</main>\n<div class=\"m-float no-print\" hidden><button type=\"button\" class=\"m-fab\" aria-expanded=\"false\" aria-controls=\"m-pop\" aria-label=\"Buy me a matcha\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\"><path d=\"M7 22c0 10 8 18 17 18s17-8 17-18z\" fill=\"#f1e8d3\"/><ellipse cx=\"24\" cy=\"22\" rx=\"17\" ry=\"5\" fill=\"#9bbd5a\"/><circle cx=\"19\" cy=\"21\" r=\"1.6\" fill=\"#d7e8a6\"/><circle cx=\"27\" cy=\"23\" r=\"1.3\" fill=\"#d7e8a6\"/><path d=\"M12 6l4-2 11 15-4 2z\" fill=\"#e3d29a\"/></svg><span class=\"m-fab-label\"><span data-lang=\"en\">Matcha?</span><span data-lang=\"ja\">抹茶？</span></span></button><div class=\"m-pop matcha\" id=\"m-pop\" role=\"dialog\" aria-label=\"Buy me a matcha\" data-level=\"2\" hidden><button type=\"button\" class=\"m-close\" aria-label=\"Close\">×</button><p class=\"m-cheer\" hidden><span data-lang=\"en\">Nice work! How about a matcha?</span><span data-lang=\"ja\">よくできました！抹茶を1杯どうですか？</span></p><div class=\"m-art\"><svg class=\"bowl\" viewBox=\"0 0 300 240\" aria-hidden=\"true\"><defs><filter id=\"wc2\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.035\" numOctaves=\"3\" seed=\"5\" result=\"t\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"t\" scale=\"5\" xChannelSelector=\"R\" yChannelSelector=\"G\" result=\"d\"/><feGaussianBlur in=\"d\" stdDeviation=\"0.6\"/></filter><filter id=\"grain2\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.9\" numOctaves=\"2\" seed=\"7\"/><feColorMatrix values=\"0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.25  0 0 0 0.10 0\"/><feComposite in2=\"SourceGraphic\" operator=\"in\"/></filter><linearGradient id=\"cr2\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#f6efdf\"/><stop offset=\".55\" stop-color=\"#eadfc4\"/><stop offset=\"1\" stop-color=\"#cdbd98\"/></linearGradient><radialGradient id=\"mt2\" cx=\".45\" cy=\".4\" r=\".7\"><stop offset=\"0\" stop-color=\"#b8d47a\"/><stop offset=\".6\" stop-color=\"#93b552\"/><stop offset=\"1\" stop-color=\"#6f923a\"/></radialGradient><linearGradient id=\"lf2\" x1=\"0\" x2=\"1\" y1=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#b6d48a\"/><stop offset=\"1\" stop-color=\"#6e9a4a\"/></linearGradient><linearGradient id=\"bb2\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#f3e9c2\"/><stop offset=\"1\" stop-color=\"#d9c88e\"/></linearGradient><clipPath id=\"rim2\"><ellipse cx=\"160\" cy=\"112\" rx=\"104\" ry=\"24\"/></clipPath></defs><g class=\"steam\"><path d=\"M130 70c-8-10 8-16 0-28\"/><path d=\"M162 64c-8-10 8-16 0-28\"/><path d=\"M194 70c-8-10 8-16 0-28\"/></g><g filter=\"url(#wc2)\"><path d=\"M56 112c0 58 46 100 104 100s104-42 104-100z\" fill=\"url(#cr2)\" opacity=\".96\"/><path d=\"M70 130c10 40 40 66 82 72\" fill=\"none\" stroke=\"#fff\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".55\"/><path d=\"M236 128c-8 38-34 64-70 74\" fill=\"none\" stroke=\"#b9a77c\" stroke-width=\"5\" stroke-linecap=\"round\" opacity=\".35\"/><ellipse cx=\"160\" cy=\"112\" rx=\"108\" ry=\"27\" fill=\"#efe5cd\"/><ellipse cx=\"160\" cy=\"112\" rx=\"104\" ry=\"24\" fill=\"#ddd0b0\"/><g clip-path=\"url(#rim2)\"><g class=\"liquid\"><ellipse cx=\"160\" cy=\"114\" rx=\"104\" ry=\"24\" fill=\"url(#mt2)\"/><g class=\"foam\" fill=\"#d7e8a6\" opacity=\".9\"><circle cx=\"118\" cy=\"110\" r=\"5\"/><circle cx=\"140\" cy=\"118\" r=\"4\"/><circle cx=\"176\" cy=\"106\" r=\"6\"/><circle cx=\"200\" cy=\"116\" r=\"4.5\"/><circle cx=\"222\" cy=\"108\" r=\"3.5\"/><circle cx=\"98\" cy=\"116\" r=\"3\"/><circle cx=\"160\" cy=\"122\" r=\"3\"/><circle cx=\"188\" cy=\"122\" r=\"2.5\"/></g></g></g><path d=\"M58 110c30 10 170 10 204 0\" fill=\"none\" stroke=\"#c9b78e\" stroke-width=\"2\" opacity=\".5\"/></g><g class=\"chasen\" filter=\"url(#wc2)\"><path d=\"M66 22l18-10 64 92-16 10z\" fill=\"url(#bb2)\"/><path d=\"M72 30l14-8\" stroke=\"#c4ad6c\" stroke-width=\"3\" opacity=\".7\"/><path d=\"M120 92l18-10\" stroke=\"#3b3326\" stroke-width=\"3\"/><path d=\"M128 98c-8 10-6 18 10 24M132 96c-2 12 2 20 18 22M136 94c4 12 10 18 26 18M140 90c8 10 16 14 30 12M126 100c-14 6-16 16-4 24\" fill=\"none\" stroke=\"#e6d59c\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M130 98c-4 12 0 20 14 24M138 92c6 12 14 18 28 16\" fill=\"none\" stroke=\"#cbb672\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></g><g class=\"leaves\" filter=\"url(#wc2)\"><path d=\"M34 196c18-40 62-46 86-30-14 30-54 46-86 30z\" fill=\"url(#lf2)\" opacity=\".92\"/><path d=\"M38 194c26-10 52-18 80-28\" fill=\"none\" stroke=\"#e7f1d2\" stroke-width=\"1.6\" opacity=\".8\"/><path d=\"M24 172c4-40 40-62 70-56-2 32-32 58-70 56z\" fill=\"url(#lf2)\" opacity=\".8\"/><path d=\"M28 168c18-18 38-34 62-48\" fill=\"none\" stroke=\"#e7f1d2\" stroke-width=\"1.4\" opacity=\".8\"/></g></svg><span class=\"m-plus\"><svg class=\"newpage\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M16 6h22l12 12v40H16z\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\"/><path d=\"M38 6v12h12\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.5\"/><circle cx=\"33\" cy=\"36\" r=\"7\" fill=\"#bc002d\"/></svg><b>+1</b></span></div><h2><span data-lang=\"en\">Buy me a matcha</span><span data-lang=\"ja\">抹茶で応援</span></h2><p><span data-lang=\"en\">3 bowls = 1 new culture page.</span><span data-lang=\"ja\">抹茶3杯で、新しいページが1つ。</span></p><div class=\"m-amts\" role=\"group\" aria-label=\"Amount\"><button type=\"button\" class=\"m-amt\" data-level=\"1\" aria-pressed=\"false\"><b>$3</b><span><span data-lang=\"en\">A sip</span><span data-lang=\"ja\">ひとくち</span></span></button><button type=\"button\" class=\"m-amt on\" data-level=\"2\" aria-pressed=\"true\"><b>$5</b><span><span data-lang=\"en\">A nice bowl</span><span data-lang=\"ja\">いい一杯</span></span></button><button type=\"button\" class=\"m-amt\" data-level=\"3\" aria-pressed=\"false\"><b>$15</b><span><span data-lang=\"en\">3 bowls = 1 new page!</span><span data-lang=\"ja\">3杯で新ページ1つ！</span></span></button></div><a class=\"btn-buy\" href=\"https://donate.stripe.com/dRm9AT1AW6c81v6gLBaMU07\" target=\"_blank\" rel=\"noopener\"><span data-lang=\"en\">Buy me a matcha</span><span data-lang=\"ja\">抹茶で応援する</span> <span aria-hidden=\"true\">→</span></a><p class=\"m-note\"><span data-lang=\"en\">Once, any amount from $3. You choose it on the secure Stripe page.</span><span data-lang=\"ja\">1回だけ、金額は3ドルから自由です。Stripeの安全な画面で選べます。</span></p></div></div>\n<footer class=\"site-footer\" id=\"site-footer\"></footer>\n</body>\n</html>\n",
+  "h1": [
+   "Japan in Summer: best places to visit",
+   "夏の日本：おすすめの観光地"
+  ],
+  "lead": [
+   "Summer in Japan is hot and humid, and full of festivals (matsuri) and fireworks. Cool off in the highlands of Hokkaido and Nagano, or on the islands of Okinawa. The rainy season runs from about June to mid-July.",
+   "夏の日本は暑く湿気が多く、夏祭りと花火の季節です。北海道や長野の高原、沖縄の島で涼むのもおすすめです。梅雨はおよそ6月から7月中旬です。"
+  ],
+  "spots": [
+   {
+    "id": "furano",
+    "name": [
+     "Furano lavender fields",
+     "富良野のラベンダー畑"
+    ],
+    "pref": [
+     "Hokkaido",
+     "北海道"
+    ],
+    "img": "assets/photos/item-season-summer-1.jpg",
+    "alt": "Furano lavender fields, Hokkaido",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3A%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E5%AF%8C%E7%94%B0_%28Farm_Tomita%29_%40_%E5%AF%8C%E8%89%AF%E9%87%8E_%28Furano%29_-_panoramio_%281%29.jpg",
+     "Benford Choi, CC BY-SA 3.0"
+    ],
+    "text": [
+     "Purple lavender and rows of colourful flowers on the hills, best in July.",
+     "丘いっぱいの紫のラベンダーと色とりどりの花畑。7月が見ごろです。"
+    ],
+    "guide": [
+     "sightseeing-hokkaido.html",
+     "Hokkaido travel guide",
+     "北海道の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%AF%8C%E8%89%AF%E9%87%8E%E3%81%AE%E3%83%A9%E3%83%99%E3%83%B3%E3%83%80%E3%83%BC%E7%95%91%20%E5%8C%97%E6%B5%B7%E9%81%93"
+   },
+   {
+    "id": "kouri",
+    "name": [
+     "Kouri Island",
+     "古宇利島"
+    ],
+    "pref": [
+     "Okinawa",
+     "沖縄県"
+    ],
+    "img": "assets/photos/item-season-summer-2.jpg",
+    "alt": "Kouri Island, Okinawa",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3ANago_Okinawa_Kouri-Bridge-01.jpg",
+     "CEphoto, Uwe Aranas, CC BY-SA 3.0"
+    ],
+    "text": [
+     "A long bridge over clear blue water leads to a small island with white beaches.",
+     "透き通った青い海に架かる長い橋の先に、白い砂浜の小さな島があります。"
+    ],
+    "guide": [
+     "sightseeing-okinawa.html",
+     "Okinawa travel guide",
+     "沖縄県の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%8F%A4%E5%AE%87%E5%88%A9%E5%B3%B6%20%E6%B2%96%E7%B8%84%E7%9C%8C"
+   },
+   {
+    "id": "nebuta",
+    "name": [
+     "Aomori Nebuta Festival",
+     "青森ねぶた祭"
+    ],
+    "pref": [
+     "Aomori",
+     "青森県"
+    ],
+    "img": "assets/photos/item-season-summer-3.jpg",
+    "alt": "Aomori Nebuta Festival, Aomori",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3AAomori_Nebuta_Festival_Float_August_2006.jpg",
+     "Fisherman, CC BY-SA 3.0"
+    ],
+    "text": [
+     "Huge lantern floats of warriors glow through the streets in early August.",
+     "8月上旬、武者を描いた大きな灯ろうの山車が街を練り歩きます。"
+    ],
+    "guide": [
+     "sightseeing-aomori.html",
+     "Aomori travel guide",
+     "青森県の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E6%A3%AE%E3%81%AD%E3%81%B6%E3%81%9F%E7%A5%AD%20%E9%9D%92%E6%A3%AE%E7%9C%8C"
+   },
+   {
+    "id": "gion",
+    "name": [
+     "Gion Festival",
+     "祇園祭"
+    ],
+    "pref": [
+     "Kyoto",
+     "京都府"
+    ],
+    "img": "assets/photos/item-season-summer-4.jpg",
+    "alt": "Gion Festival, Kyoto",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3AFloat_Iwatoyama%2C_Gion_Matsuri_festival%2C_Kyoto_-_July_2017.jpg",
+     "Ippei Suzuki, CC BY 2.0"
+    ],
+    "text": [
+     "Kyoto's month-long July festival, with tall decorated floats on the main streets.",
+     "7月にひと月かけて行われる京都のお祭り。大通りを豪華な山鉾が進みます。"
+    ],
+    "guide": [
+     "sightseeing-kyoto.html",
+     "Kyoto travel guide",
+     "京都府の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E7%A5%87%E5%9C%92%E7%A5%AD%20%E4%BA%AC%E9%83%BD%E5%BA%9C"
+   },
+   {
+    "id": "sumida",
+    "name": [
+     "Sumida River Fireworks",
+     "隅田川花火大会"
+    ],
+    "pref": [
+     "Tokyo",
+     "東京都"
+    ],
+    "img": "assets/photos/item-season-summer-5.jpg",
+    "alt": "Sumida River Fireworks, Tokyo",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3ASumidagawa_Fireworks_Festival_2023_%2853328821856%29.jpg",
+     "Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0"
+    ],
+    "text": [
+     "One of Tokyo's oldest fireworks shows, over the river near Asakusa in late July.",
+     "7月下旬、浅草近くの川の上で開かれる、東京でも歴史の長い花火大会。"
+    ],
+    "guide": [
+     "sightseeing-tokyo.html",
+     "Tokyo travel guide",
+     "東京都の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E9%9A%85%E7%94%B0%E5%B7%9D%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A%20%E6%9D%B1%E4%BA%AC%E9%83%BD"
+   },
+   {
+    "id": "kamikochi",
+    "name": [
+     "Kamikochi",
+     "上高地"
+    ],
+    "pref": [
+     "Nagano",
+     "長野県"
+    ],
+    "img": "assets/photos/item-season-summer-6.jpg",
+    "alt": "Kamikochi, Nagano",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3A150920_Kappa-bashi_Kamikochi_Japan01n.jpg",
+     "663highland, CC BY 2.5"
+    ],
+    "text": [
+     "A cool mountain valley in the Japan Alps with clear rivers and easy walking trails.",
+     "北アルプスの涼しい山の谷。きれいな川と歩きやすい散策路があります。"
+    ],
+    "guide": [
+     "sightseeing-nagano.html",
+     "Nagano travel guide",
+     "長野県の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8A%E9%AB%98%E5%9C%B0%20%E9%95%B7%E9%87%8E%E7%9C%8C"
+   },
+   {
+    "id": "fuji",
+    "name": [
+     "Climbing Mount Fuji",
+     "富士登山"
+    ],
+    "pref": [
+     "Yamanashi",
+     "山梨県"
+    ],
+    "img": "assets/photos/item-season-summer-7.jpg",
+    "alt": "Climbing Mount Fuji, Yamanashi",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3AMount_Fuji_-_Switchbacks_and_Retaining_Walls%2C_May_2004.jpg",
+     "Mark J. nelson, CC BY-SA 3.0"
+    ],
+    "text": [
+     "Mount Fuji's trails open only in summer, usually from July to early September.",
+     "富士山の登山道が開くのは夏だけで、例年7月から9月上旬です。"
+    ],
+    "guide": [
+     "sightseeing-yamanashi.html",
+     "Yamanashi travel guide",
+     "山梨県の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%AF%8C%E5%A3%AB%E7%99%BB%E5%B1%B1%20%E5%B1%B1%E6%A2%A8%E7%9C%8C"
+   }
+  ],
+  "a8": "<section class=\"a8-box\" aria-label=\"Booking links (advertisement)\"><p class=\"a8-label\">PR</p><h2><span data-lang=\"en\">Plan your stay</span><span data-lang=\"ja\">宿と旅の予約</span></h2><ul class=\"link-list\"><li><a class=\"btn-out a8\" href=\"https://px.a8.net/svt/ejp?a8mat=3THDEG+ASS3KQ+14CS+64JTE\" target=\"_blank\" rel=\"nofollow sponsored noopener\"><span data-lang=\"en\">Search hotels and ryokan on Jalan</span><span data-lang=\"ja\">じゃらんnetで宿・旅館を探す</span> ↗</a></li><li><a class=\"btn-out a8\" href=\"https://px.a8.net/svt/ejp?a8mat=45C32D+EJXHWA+1OK+5YJRM\" target=\"_blank\" rel=\"nofollow sponsored noopener\"><span data-lang=\"en\">Luxury hotels and ryokan on Ikyu.com</span><span data-lang=\"ja\">一休.comで上質なホテル・旅館を探す</span> ↗</a></li><li><a class=\"btn-out a8\" href=\"https://px.a8.net/svt/ejp?a8mat=3THDEG+A9Q87U+Z9G+NZ4J6\" target=\"_blank\" rel=\"nofollow sponsored noopener\"><span data-lang=\"en\">Shinkansen + hotel sets on Nippon Travel Agency</span><span data-lang=\"ja\">日本旅行で新幹線＋宿のセットプランを探す</span> ↗</a></li></ul><p class=\"a8-note\"><span data-lang=\"en\">Advertisement (affiliate links via A8.net). These booking sites are in Japanese.</span><span data-lang=\"ja\">広告（A8.netのアフィリエイトリンク）です。予約サイトは日本語です。</span></p><img class=\"a8-px\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=3THDEG+ASS3KQ+14CS+64JTE\" alt=\"\"><img class=\"a8-px\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=45C32D+EJXHWA+1OK+5YJRM\" alt=\"\"><img class=\"a8-px\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=3THDEG+A9Q87U+Z9G+NZ4J6\" alt=\"\"></section>",
+  "note": [
+   "Best times change a little every year. Check each official site before you go.",
+   "見ごろは年によって少し変わります。行く前にそれぞれの公式サイトで確かめてください。"
+  ]
+ },
+ "autumn": {
+  "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'self'; img-src 'self' https://*.a8.net https://upload.wikimedia.org https://commons.wikimedia.org https://thumb.wikimedia.org https://assets.st-note.com https://sites.google.com https://*.googleusercontent.com data:; script-src 'self'; style-src 'self'; connect-src 'self' https://firestore.googleapis.com; font-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action 'none'; object-src 'none'\">\n<meta name=\"referrer\" content=\"strict-origin-when-cross-origin\">\n<title>Things to Do in Japan in Autumn: Best Autumn Leaves (Koyo) Spots | 秋の日本 おすすめ観光地・紅葉の名所</title>\n<meta name=\"claude:search\" content=\"Bilingual (English and Japanese) website for Discover Nippon. A seasonal photo of a place in Japan at the top, then cards for places to visit, Japanese crafts with buy links, and articles. Simple white layout with a three-line menu button and an EN/JA switch.\">\n<meta name=\"description\" content=\"Best places to visit in Japan in autumn: autumn leaves (koyo, momiji) in Kyoto, Nikko, Hokkaido and Tohoku, gorges and gardens. 秋の日本のおすすめ観光地、紅葉の名所。\">\n<meta property=\"og:title\" content=\"Things to Do in Japan in Autumn: Best Autumn Leaves (Koyo) Spots | 秋の日本 おすすめ観光地・紅葉の名所\">\n<meta property=\"og:description\" content=\"Best places to visit in Japan in autumn: autumn leaves (koyo, momiji) in Kyoto, Nikko, Hokkaido and Tohoku, gorges and gardens. 秋の日本のおすすめ観光地、紅葉の名所。\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Shirakawa-go_002.jpg/1280px-Shirakawa-go_002.jpg\">\n<link rel=\"stylesheet\" href=\"assets/css/style.css?v=98e2a1d5\">\n<script src=\"assets/js/app.js?v=b5d78e99\" defer></script>\n<script src=\"assets/js/learn.js?v=9863ac91\" defer></script>\n</head>\n<body data-page=\"season\">\n<a class=\"skip\" href=\"#main\" data-t=\"skip\">Skip to content</a>\n<header class=\"site-header\" id=\"site-header\"></header>\n",
+  "tail": "</main>\n<div class=\"m-float no-print\" hidden><button type=\"button\" class=\"m-fab\" aria-expanded=\"false\" aria-controls=\"m-pop\" aria-label=\"Buy me a matcha\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\"><path d=\"M7 22c0 10 8 18 17 18s17-8 17-18z\" fill=\"#f1e8d3\"/><ellipse cx=\"24\" cy=\"22\" rx=\"17\" ry=\"5\" fill=\"#9bbd5a\"/><circle cx=\"19\" cy=\"21\" r=\"1.6\" fill=\"#d7e8a6\"/><circle cx=\"27\" cy=\"23\" r=\"1.3\" fill=\"#d7e8a6\"/><path d=\"M12 6l4-2 11 15-4 2z\" fill=\"#e3d29a\"/></svg><span class=\"m-fab-label\"><span data-lang=\"en\">Matcha?</span><span data-lang=\"ja\">抹茶？</span></span></button><div class=\"m-pop matcha\" id=\"m-pop\" role=\"dialog\" aria-label=\"Buy me a matcha\" data-level=\"2\" hidden><button type=\"button\" class=\"m-close\" aria-label=\"Close\">×</button><p class=\"m-cheer\" hidden><span data-lang=\"en\">Nice work! How about a matcha?</span><span data-lang=\"ja\">よくできました！抹茶を1杯どうですか？</span></p><div class=\"m-art\"><svg class=\"bowl\" viewBox=\"0 0 300 240\" aria-hidden=\"true\"><defs><filter id=\"wc2\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.035\" numOctaves=\"3\" seed=\"5\" result=\"t\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"t\" scale=\"5\" xChannelSelector=\"R\" yChannelSelector=\"G\" result=\"d\"/><feGaussianBlur in=\"d\" stdDeviation=\"0.6\"/></filter><filter id=\"grain2\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.9\" numOctaves=\"2\" seed=\"7\"/><feColorMatrix values=\"0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.25  0 0 0 0.10 0\"/><feComposite in2=\"SourceGraphic\" operator=\"in\"/></filter><linearGradient id=\"cr2\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#f6efdf\"/><stop offset=\".55\" stop-color=\"#eadfc4\"/><stop offset=\"1\" stop-color=\"#cdbd98\"/></linearGradient><radialGradient id=\"mt2\" cx=\".45\" cy=\".4\" r=\".7\"><stop offset=\"0\" stop-color=\"#b8d47a\"/><stop offset=\".6\" stop-color=\"#93b552\"/><stop offset=\"1\" stop-color=\"#6f923a\"/></radialGradient><linearGradient id=\"lf2\" x1=\"0\" x2=\"1\" y1=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#b6d48a\"/><stop offset=\"1\" stop-color=\"#6e9a4a\"/></linearGradient><linearGradient id=\"bb2\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#f3e9c2\"/><stop offset=\"1\" stop-color=\"#d9c88e\"/></linearGradient><clipPath id=\"rim2\"><ellipse cx=\"160\" cy=\"112\" rx=\"104\" ry=\"24\"/></clipPath></defs><g class=\"steam\"><path d=\"M130 70c-8-10 8-16 0-28\"/><path d=\"M162 64c-8-10 8-16 0-28\"/><path d=\"M194 70c-8-10 8-16 0-28\"/></g><g filter=\"url(#wc2)\"><path d=\"M56 112c0 58 46 100 104 100s104-42 104-100z\" fill=\"url(#cr2)\" opacity=\".96\"/><path d=\"M70 130c10 40 40 66 82 72\" fill=\"none\" stroke=\"#fff\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".55\"/><path d=\"M236 128c-8 38-34 64-70 74\" fill=\"none\" stroke=\"#b9a77c\" stroke-width=\"5\" stroke-linecap=\"round\" opacity=\".35\"/><ellipse cx=\"160\" cy=\"112\" rx=\"108\" ry=\"27\" fill=\"#efe5cd\"/><ellipse cx=\"160\" cy=\"112\" rx=\"104\" ry=\"24\" fill=\"#ddd0b0\"/><g clip-path=\"url(#rim2)\"><g class=\"liquid\"><ellipse cx=\"160\" cy=\"114\" rx=\"104\" ry=\"24\" fill=\"url(#mt2)\"/><g class=\"foam\" fill=\"#d7e8a6\" opacity=\".9\"><circle cx=\"118\" cy=\"110\" r=\"5\"/><circle cx=\"140\" cy=\"118\" r=\"4\"/><circle cx=\"176\" cy=\"106\" r=\"6\"/><circle cx=\"200\" cy=\"116\" r=\"4.5\"/><circle cx=\"222\" cy=\"108\" r=\"3.5\"/><circle cx=\"98\" cy=\"116\" r=\"3\"/><circle cx=\"160\" cy=\"122\" r=\"3\"/><circle cx=\"188\" cy=\"122\" r=\"2.5\"/></g></g></g><path d=\"M58 110c30 10 170 10 204 0\" fill=\"none\" stroke=\"#c9b78e\" stroke-width=\"2\" opacity=\".5\"/></g><g class=\"chasen\" filter=\"url(#wc2)\"><path d=\"M66 22l18-10 64 92-16 10z\" fill=\"url(#bb2)\"/><path d=\"M72 30l14-8\" stroke=\"#c4ad6c\" stroke-width=\"3\" opacity=\".7\"/><path d=\"M120 92l18-10\" stroke=\"#3b3326\" stroke-width=\"3\"/><path d=\"M128 98c-8 10-6 18 10 24M132 96c-2 12 2 20 18 22M136 94c4 12 10 18 26 18M140 90c8 10 16 14 30 12M126 100c-14 6-16 16-4 24\" fill=\"none\" stroke=\"#e6d59c\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M130 98c-4 12 0 20 14 24M138 92c6 12 14 18 28 16\" fill=\"none\" stroke=\"#cbb672\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></g><g class=\"leaves\" filter=\"url(#wc2)\"><path d=\"M34 196c18-40 62-46 86-30-14 30-54 46-86 30z\" fill=\"url(#lf2)\" opacity=\".92\"/><path d=\"M38 194c26-10 52-18 80-28\" fill=\"none\" stroke=\"#e7f1d2\" stroke-width=\"1.6\" opacity=\".8\"/><path d=\"M24 172c4-40 40-62 70-56-2 32-32 58-70 56z\" fill=\"url(#lf2)\" opacity=\".8\"/><path d=\"M28 168c18-18 38-34 62-48\" fill=\"none\" stroke=\"#e7f1d2\" stroke-width=\"1.4\" opacity=\".8\"/></g></svg><span class=\"m-plus\"><svg class=\"newpage\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M16 6h22l12 12v40H16z\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\"/><path d=\"M38 6v12h12\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.5\"/><circle cx=\"33\" cy=\"36\" r=\"7\" fill=\"#bc002d\"/></svg><b>+1</b></span></div><h2><span data-lang=\"en\">Buy me a matcha</span><span data-lang=\"ja\">抹茶で応援</span></h2><p><span data-lang=\"en\">3 bowls = 1 new culture page.</span><span data-lang=\"ja\">抹茶3杯で、新しいページが1つ。</span></p><div class=\"m-amts\" role=\"group\" aria-label=\"Amount\"><button type=\"button\" class=\"m-amt\" data-level=\"1\" aria-pressed=\"false\"><b>$3</b><span><span data-lang=\"en\">A sip</span><span data-lang=\"ja\">ひとくち</span></span></button><button type=\"button\" class=\"m-amt on\" data-level=\"2\" aria-pressed=\"true\"><b>$5</b><span><span data-lang=\"en\">A nice bowl</span><span data-lang=\"ja\">いい一杯</span></span></button><button type=\"button\" class=\"m-amt\" data-level=\"3\" aria-pressed=\"false\"><b>$15</b><span><span data-lang=\"en\">3 bowls = 1 new page!</span><span data-lang=\"ja\">3杯で新ページ1つ！</span></span></button></div><a class=\"btn-buy\" href=\"https://donate.stripe.com/dRm9AT1AW6c81v6gLBaMU07\" target=\"_blank\" rel=\"noopener\"><span data-lang=\"en\">Buy me a matcha</span><span data-lang=\"ja\">抹茶で応援する</span> <span aria-hidden=\"true\">→</span></a><p class=\"m-note\"><span data-lang=\"en\">Once, any amount from $3. You choose it on the secure Stripe page.</span><span data-lang=\"ja\">1回だけ、金額は3ドルから自由です。Stripeの安全な画面で選べます。</span></p></div></div>\n<footer class=\"site-footer\" id=\"site-footer\"></footer>\n</body>\n</html>\n",
+  "h1": [
+   "Japan in Autumn: best places to visit",
+   "秋の日本：おすすめの観光地"
+  ],
+  "lead": [
+   "Autumn in Japan brings clear skies, harvest food and red and gold leaves (koyo). The colours start in Hokkaido's mountains in late September and reach Kyoto and Tokyo in late November.",
+   "秋の日本は空が澄み、実りの味と紅葉が楽しめる季節です。紅葉は9月下旬に北海道の山から始まり、11月下旬に京都や東京へ届きます。"
+  ],
+  "spots": [
+   {
+    "id": "tofukuji",
+    "name": [
+     "Tofuku-ji",
+     "東福寺"
+    ],
+    "pref": [
+     "Kyoto",
+     "京都府"
+    ],
+    "img": "assets/photos/item-season-autumn-1.jpg",
+    "alt": "Tofuku-ji, Kyoto",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3ATofukuji_Tsutenkyo_01.JPG",
+     "Unknown, CC BY-SA 4.0"
+    ],
+    "text": [
+     "A sea of red maples seen from the wooden Tsutenkyo bridge.",
+     "木の橋・通天橋から、真っ赤なもみじの海が見渡せます。"
+    ],
+    "guide": [
+     "sightseeing-kyoto.html",
+     "Kyoto travel guide",
+     "京都府の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E7%A6%8F%E5%AF%BA%20%E4%BA%AC%E9%83%BD%E5%BA%9C"
+   },
+   {
+    "id": "eikando",
+    "name": [
+     "Eikan-do",
+     "永観堂"
+    ],
+    "pref": [
+     "Kyoto",
+     "京都府"
+    ],
+    "img": "assets/photos/item-season-autumn-2.jpg",
+    "alt": "Eikan-do, Kyoto",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3AEikan-do_Zenrin-ji%2C_November_2016_-03.jpg",
+     "Martin Falbisoner, CC BY-SA 4.0"
+    ],
+    "text": [
+     "A temple long known for its autumn leaves, around a pond and up the hillside.",
+     "昔から「もみじの永観堂」と呼ばれる、池と山すそを紅葉が彩るお寺。"
+    ],
+    "guide": [
+     "sightseeing-kyoto.html",
+     "Kyoto travel guide",
+     "京都府の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%B0%B8%E8%A6%B3%E5%A0%82%20%E4%BA%AC%E9%83%BD%E5%BA%9C"
+   },
+   {
+    "id": "nikko",
+    "name": [
+     "Nikko and Irohazaka",
+     "日光・いろは坂"
+    ],
+    "pref": [
+     "Tochigi",
+     "栃木県"
+    ],
+    "img": "assets/photos/item-season-autumn-3.jpg",
+    "alt": "Nikko and Irohazaka, Tochigi",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3AIrohazaka_%2852506196693%29.jpg",
+     "Raita Futo from Tokyo, Japan, CC BY 2.0"
+    ],
+    "text": [
+     "Hairpin roads, Lake Chuzenji and Kegon Falls framed by autumn colour in October.",
+     "10月、いろは坂のカーブ、中禅寺湖、華厳の滝が紅葉に包まれます。"
+    ],
+    "guide": [
+     "sightseeing-tochigi.html",
+     "Tochigi travel guide",
+     "栃木県の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E5%85%89%E3%83%BB%E3%81%84%E3%82%8D%E3%81%AF%E5%9D%82%20%E6%A0%83%E6%9C%A8%E7%9C%8C"
+   },
+   {
+    "id": "oirase",
+    "name": [
+     "Oirase Gorge",
+     "奥入瀬渓流"
+    ],
+    "pref": [
+     "Aomori",
+     "青森県"
+    ],
+    "img": "assets/photos/item-season-autumn-4.jpg",
+    "alt": "Oirase Gorge, Aomori",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3AOirase_Gorge_-_OiraseGorge7015.jpg",
+     "lumoplank, CC0"
+    ],
+    "text": [
+     "A walking path along a mossy stream with waterfalls, gold and red in late October.",
+     "苔むした渓流と滝に沿う遊歩道。10月下旬は金色と赤に染まります。"
+    ],
+    "guide": [
+     "sightseeing-aomori.html",
+     "Aomori travel guide",
+     "青森県の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%A5%A5%E5%85%A5%E7%80%AC%E6%B8%93%E6%B5%81%20%E9%9D%92%E6%A3%AE%E7%9C%8C"
+   },
+   {
+    "id": "korankei",
+    "name": [
+     "Korankei",
+     "香嵐渓"
+    ],
+    "pref": [
+     "Aichi",
+     "愛知県"
+    ],
+    "img": "assets/photos/item-season-autumn-5.jpg",
+    "alt": "Korankei, Aichi",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3A%E7%A7%8B%E8%89%B2%E3%81%AE%E9%A6%99%E5%B5%90%E6%B8%93_%28Autumn_Colored_Korankei_Gorge%29_26_Nov%2C_2012_-_panoramio.jpg",
+     "Hiroaki Kaneko, CC BY-SA 3.0"
+    ],
+    "text": [
+     "About 4,000 maple trees along a river valley, lit up in the evening in November.",
+     "川沿いの谷に約4,000本のもみじ。11月は夜のライトアップもあります。"
+    ],
+    "guide": [
+     "sightseeing-aichi.html",
+     "Aichi travel guide",
+     "愛知県の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E9%A6%99%E5%B5%90%E6%B8%93%20%E6%84%9B%E7%9F%A5%E7%9C%8C"
+   },
+   {
+    "id": "daisetsuzan",
+    "name": [
+     "Daisetsuzan",
+     "大雪山"
+    ],
+    "pref": [
+     "Hokkaido",
+     "北海道"
+    ],
+    "img": "assets/photos/item-season-autumn-6.jpg",
+    "alt": "Daisetsuzan, Hokkaido",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3AAsahidake%2C_Daisetsuzan_Volcanic_Group_-_Asahidake6047.jpg",
+     "lumoplank, CC0"
+    ],
+    "text": [
+     "Japan's first autumn colours, on high mountain slopes from mid-September.",
+     "日本でいちばん早い紅葉。9月中旬から高い山の斜面が色づきます。"
+    ],
+    "guide": [
+     "sightseeing-hokkaido.html",
+     "Hokkaido travel guide",
+     "北海道の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%9B%AA%E5%B1%B1%20%E5%8C%97%E6%B5%B7%E9%81%93"
+   },
+   {
+    "id": "kochia",
+    "name": [
+     "Hitachi Seaside Park kochia",
+     "ひたち海浜公園のコキア"
+    ],
+    "pref": [
+     "Ibaraki",
+     "茨城県"
+    ],
+    "img": "assets/photos/item-season-autumn-7.jpg",
+    "alt": "Hitachi Seaside Park kochia, Ibaraki",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3AKochia_Hitachi_Seaside_Park.jpg",
+     "dacheket, CC BY 2.0"
+    ],
+    "text": [
+     "Round kochia bushes turn the hill from green to deep red in October.",
+     "丸いコキアが、10月には緑から真っ赤に色を変えます。"
+    ],
+    "guide": [
+     "sightseeing-ibaraki.html",
+     "Ibaraki travel guide",
+     "茨城県の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E3%81%B2%E3%81%9F%E3%81%A1%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92%E3%81%AE%E3%82%B3%E3%82%AD%E3%82%A2%20%E8%8C%A8%E5%9F%8E%E7%9C%8C"
+   }
+  ],
+  "a8": "<section class=\"a8-box\" aria-label=\"Booking links (advertisement)\"><p class=\"a8-label\">PR</p><h2><span data-lang=\"en\">Plan your stay</span><span data-lang=\"ja\">宿と旅の予約</span></h2><ul class=\"link-list\"><li><a class=\"btn-out a8\" href=\"https://px.a8.net/svt/ejp?a8mat=3THDEG+ASS3KQ+14CS+64JTE\" target=\"_blank\" rel=\"nofollow sponsored noopener\"><span data-lang=\"en\">Search hotels and ryokan on Jalan</span><span data-lang=\"ja\">じゃらんnetで宿・旅館を探す</span> ↗</a></li><li><a class=\"btn-out a8\" href=\"https://px.a8.net/svt/ejp?a8mat=45C32D+EJXHWA+1OK+5YJRM\" target=\"_blank\" rel=\"nofollow sponsored noopener\"><span data-lang=\"en\">Luxury hotels and ryokan on Ikyu.com</span><span data-lang=\"ja\">一休.comで上質なホテル・旅館を探す</span> ↗</a></li><li><a class=\"btn-out a8\" href=\"https://px.a8.net/svt/ejp?a8mat=3THDEG+A9Q87U+Z9G+NZ4J6\" target=\"_blank\" rel=\"nofollow sponsored noopener\"><span data-lang=\"en\">Shinkansen + hotel sets on Nippon Travel Agency</span><span data-lang=\"ja\">日本旅行で新幹線＋宿のセットプランを探す</span> ↗</a></li></ul><p class=\"a8-note\"><span data-lang=\"en\">Advertisement (affiliate links via A8.net). These booking sites are in Japanese.</span><span data-lang=\"ja\">広告（A8.netのアフィリエイトリンク）です。予約サイトは日本語です。</span></p><img class=\"a8-px\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=3THDEG+ASS3KQ+14CS+64JTE\" alt=\"\"><img class=\"a8-px\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=45C32D+EJXHWA+1OK+5YJRM\" alt=\"\"><img class=\"a8-px\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=3THDEG+A9Q87U+Z9G+NZ4J6\" alt=\"\"></section>",
+  "note": [
+   "Best times change a little every year. Check each official site before you go.",
+   "見ごろは年によって少し変わります。行く前にそれぞれの公式サイトで確かめてください。"
+  ]
+ },
+ "winter": {
+  "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'self'; img-src 'self' https://*.a8.net https://upload.wikimedia.org https://commons.wikimedia.org https://thumb.wikimedia.org https://assets.st-note.com https://sites.google.com https://*.googleusercontent.com data:; script-src 'self'; style-src 'self'; connect-src 'self' https://firestore.googleapis.com; font-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action 'none'; object-src 'none'\">\n<meta name=\"referrer\" content=\"strict-origin-when-cross-origin\">\n<title>Things to Do in Japan in Winter: Snow Villages, Onsen, Snow Monkeys & Snow Festivals | 冬の日本 おすすめ観光地・雪と温泉</title>\n<meta name=\"claude:search\" content=\"Bilingual (English and Japanese) website for Discover Nippon. A seasonal photo of a place in Japan at the top, then cards for places to visit, Japanese crafts with buy links, and articles. Simple white layout with a three-line menu button and an EN/JA switch.\">\n<meta name=\"description\" content=\"Best places to visit in Japan in winter: snow villages, onsen (hot springs), snow monkeys, Sapporo Snow Festival and snow monsters. 冬の日本のおすすめ観光地、雪の村、温泉、スノーモンキー、雪まつり。\">\n<meta property=\"og:title\" content=\"Things to Do in Japan in Winter: Snow Villages, Onsen, Snow Monkeys & Snow Festivals | 冬の日本 おすすめ観光地・雪と温泉\">\n<meta property=\"og:description\" content=\"Best places to visit in Japan in winter: snow villages, onsen (hot springs), snow monkeys, Sapporo Snow Festival and snow monsters. 冬の日本のおすすめ観光地、雪の村、温泉、スノーモンキー、雪まつり。\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Shirakawa-go_002.jpg/1280px-Shirakawa-go_002.jpg\">\n<link rel=\"stylesheet\" href=\"assets/css/style.css?v=98e2a1d5\">\n<script src=\"assets/js/app.js?v=b5d78e99\" defer></script>\n<script src=\"assets/js/learn.js?v=9863ac91\" defer></script>\n</head>\n<body data-page=\"season\">\n<a class=\"skip\" href=\"#main\" data-t=\"skip\">Skip to content</a>\n<header class=\"site-header\" id=\"site-header\"></header>\n",
+  "tail": "</main>\n<div class=\"m-float no-print\" hidden><button type=\"button\" class=\"m-fab\" aria-expanded=\"false\" aria-controls=\"m-pop\" aria-label=\"Buy me a matcha\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\"><path d=\"M7 22c0 10 8 18 17 18s17-8 17-18z\" fill=\"#f1e8d3\"/><ellipse cx=\"24\" cy=\"22\" rx=\"17\" ry=\"5\" fill=\"#9bbd5a\"/><circle cx=\"19\" cy=\"21\" r=\"1.6\" fill=\"#d7e8a6\"/><circle cx=\"27\" cy=\"23\" r=\"1.3\" fill=\"#d7e8a6\"/><path d=\"M12 6l4-2 11 15-4 2z\" fill=\"#e3d29a\"/></svg><span class=\"m-fab-label\"><span data-lang=\"en\">Matcha?</span><span data-lang=\"ja\">抹茶？</span></span></button><div class=\"m-pop matcha\" id=\"m-pop\" role=\"dialog\" aria-label=\"Buy me a matcha\" data-level=\"2\" hidden><button type=\"button\" class=\"m-close\" aria-label=\"Close\">×</button><p class=\"m-cheer\" hidden><span data-lang=\"en\">Nice work! How about a matcha?</span><span data-lang=\"ja\">よくできました！抹茶を1杯どうですか？</span></p><div class=\"m-art\"><svg class=\"bowl\" viewBox=\"0 0 300 240\" aria-hidden=\"true\"><defs><filter id=\"wc2\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.035\" numOctaves=\"3\" seed=\"5\" result=\"t\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"t\" scale=\"5\" xChannelSelector=\"R\" yChannelSelector=\"G\" result=\"d\"/><feGaussianBlur in=\"d\" stdDeviation=\"0.6\"/></filter><filter id=\"grain2\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.9\" numOctaves=\"2\" seed=\"7\"/><feColorMatrix values=\"0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.25  0 0 0 0.10 0\"/><feComposite in2=\"SourceGraphic\" operator=\"in\"/></filter><linearGradient id=\"cr2\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#f6efdf\"/><stop offset=\".55\" stop-color=\"#eadfc4\"/><stop offset=\"1\" stop-color=\"#cdbd98\"/></linearGradient><radialGradient id=\"mt2\" cx=\".45\" cy=\".4\" r=\".7\"><stop offset=\"0\" stop-color=\"#b8d47a\"/><stop offset=\".6\" stop-color=\"#93b552\"/><stop offset=\"1\" stop-color=\"#6f923a\"/></radialGradient><linearGradient id=\"lf2\" x1=\"0\" x2=\"1\" y1=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#b6d48a\"/><stop offset=\"1\" stop-color=\"#6e9a4a\"/></linearGradient><linearGradient id=\"bb2\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#f3e9c2\"/><stop offset=\"1\" stop-color=\"#d9c88e\"/></linearGradient><clipPath id=\"rim2\"><ellipse cx=\"160\" cy=\"112\" rx=\"104\" ry=\"24\"/></clipPath></defs><g class=\"steam\"><path d=\"M130 70c-8-10 8-16 0-28\"/><path d=\"M162 64c-8-10 8-16 0-28\"/><path d=\"M194 70c-8-10 8-16 0-28\"/></g><g filter=\"url(#wc2)\"><path d=\"M56 112c0 58 46 100 104 100s104-42 104-100z\" fill=\"url(#cr2)\" opacity=\".96\"/><path d=\"M70 130c10 40 40 66 82 72\" fill=\"none\" stroke=\"#fff\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\".55\"/><path d=\"M236 128c-8 38-34 64-70 74\" fill=\"none\" stroke=\"#b9a77c\" stroke-width=\"5\" stroke-linecap=\"round\" opacity=\".35\"/><ellipse cx=\"160\" cy=\"112\" rx=\"108\" ry=\"27\" fill=\"#efe5cd\"/><ellipse cx=\"160\" cy=\"112\" rx=\"104\" ry=\"24\" fill=\"#ddd0b0\"/><g clip-path=\"url(#rim2)\"><g class=\"liquid\"><ellipse cx=\"160\" cy=\"114\" rx=\"104\" ry=\"24\" fill=\"url(#mt2)\"/><g class=\"foam\" fill=\"#d7e8a6\" opacity=\".9\"><circle cx=\"118\" cy=\"110\" r=\"5\"/><circle cx=\"140\" cy=\"118\" r=\"4\"/><circle cx=\"176\" cy=\"106\" r=\"6\"/><circle cx=\"200\" cy=\"116\" r=\"4.5\"/><circle cx=\"222\" cy=\"108\" r=\"3.5\"/><circle cx=\"98\" cy=\"116\" r=\"3\"/><circle cx=\"160\" cy=\"122\" r=\"3\"/><circle cx=\"188\" cy=\"122\" r=\"2.5\"/></g></g></g><path d=\"M58 110c30 10 170 10 204 0\" fill=\"none\" stroke=\"#c9b78e\" stroke-width=\"2\" opacity=\".5\"/></g><g class=\"chasen\" filter=\"url(#wc2)\"><path d=\"M66 22l18-10 64 92-16 10z\" fill=\"url(#bb2)\"/><path d=\"M72 30l14-8\" stroke=\"#c4ad6c\" stroke-width=\"3\" opacity=\".7\"/><path d=\"M120 92l18-10\" stroke=\"#3b3326\" stroke-width=\"3\"/><path d=\"M128 98c-8 10-6 18 10 24M132 96c-2 12 2 20 18 22M136 94c4 12 10 18 26 18M140 90c8 10 16 14 30 12M126 100c-14 6-16 16-4 24\" fill=\"none\" stroke=\"#e6d59c\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M130 98c-4 12 0 20 14 24M138 92c6 12 14 18 28 16\" fill=\"none\" stroke=\"#cbb672\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></g><g class=\"leaves\" filter=\"url(#wc2)\"><path d=\"M34 196c18-40 62-46 86-30-14 30-54 46-86 30z\" fill=\"url(#lf2)\" opacity=\".92\"/><path d=\"M38 194c26-10 52-18 80-28\" fill=\"none\" stroke=\"#e7f1d2\" stroke-width=\"1.6\" opacity=\".8\"/><path d=\"M24 172c4-40 40-62 70-56-2 32-32 58-70 56z\" fill=\"url(#lf2)\" opacity=\".8\"/><path d=\"M28 168c18-18 38-34 62-48\" fill=\"none\" stroke=\"#e7f1d2\" stroke-width=\"1.4\" opacity=\".8\"/></g></svg><span class=\"m-plus\"><svg class=\"newpage\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><path d=\"M16 6h22l12 12v40H16z\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"2.5\"/><path d=\"M38 6v12h12\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.5\"/><circle cx=\"33\" cy=\"36\" r=\"7\" fill=\"#bc002d\"/></svg><b>+1</b></span></div><h2><span data-lang=\"en\">Buy me a matcha</span><span data-lang=\"ja\">抹茶で応援</span></h2><p><span data-lang=\"en\">3 bowls = 1 new culture page.</span><span data-lang=\"ja\">抹茶3杯で、新しいページが1つ。</span></p><div class=\"m-amts\" role=\"group\" aria-label=\"Amount\"><button type=\"button\" class=\"m-amt\" data-level=\"1\" aria-pressed=\"false\"><b>$3</b><span><span data-lang=\"en\">A sip</span><span data-lang=\"ja\">ひとくち</span></span></button><button type=\"button\" class=\"m-amt on\" data-level=\"2\" aria-pressed=\"true\"><b>$5</b><span><span data-lang=\"en\">A nice bowl</span><span data-lang=\"ja\">いい一杯</span></span></button><button type=\"button\" class=\"m-amt\" data-level=\"3\" aria-pressed=\"false\"><b>$15</b><span><span data-lang=\"en\">3 bowls = 1 new page!</span><span data-lang=\"ja\">3杯で新ページ1つ！</span></span></button></div><a class=\"btn-buy\" href=\"https://donate.stripe.com/dRm9AT1AW6c81v6gLBaMU07\" target=\"_blank\" rel=\"noopener\"><span data-lang=\"en\">Buy me a matcha</span><span data-lang=\"ja\">抹茶で応援する</span> <span aria-hidden=\"true\">→</span></a><p class=\"m-note\"><span data-lang=\"en\">Once, any amount from $3. You choose it on the secure Stripe page.</span><span data-lang=\"ja\">1回だけ、金額は3ドルから自由です。Stripeの安全な画面で選べます。</span></p></div></div>\n<footer class=\"site-footer\" id=\"site-footer\"></footer>\n</body>\n</html>\n",
+  "h1": [
+   "Japan in Winter: best places to visit",
+   "冬の日本：おすすめの観光地"
+  ],
+  "lead": [
+   "Winter in Japan means snow villages, steaming onsen (hot springs), light-ups and powder snow. The Sea of Japan side and the north get heavy snow, while the Pacific side is often dry and sunny.",
+   "冬の日本は、雪の里、湯けむりの温泉、ライトアップ、パウダースノーの季節です。日本海側と北は雪が多く、太平洋側は乾いて晴れる日が多くなります。"
+  ],
+  "spots": [
+   {
+    "id": "shirakawa",
+    "name": [
+     "Shirakawa-go",
+     "白川郷"
+    ],
+    "pref": [
+     "Gifu",
+     "岐阜県"
+    ],
+    "img": "assets/photos/item-season-winter-1.jpg",
+    "alt": "Shirakawa-go, Gifu",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3AShirakawa-go_20170202-4.jpg",
+     "Suicasmo, CC BY-SA 4.0"
+    ],
+    "text": [
+     "A World Heritage village of thatched gassho-style houses under deep snow.",
+     "深い雪に包まれる、合掌造りの家が並ぶ世界遺産の村。"
+    ],
+    "guide": [
+     "sightseeing-gifu.html",
+     "Gifu travel guide",
+     "岐阜県の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E5%B7%9D%E9%83%B7%20%E5%B2%90%E9%98%9C%E7%9C%8C"
+   },
+   {
+    "id": "jigokudani",
+    "name": [
+     "Jigokudani Monkey Park",
+     "地獄谷野猿公苑"
+    ],
+    "pref": [
+     "Nagano",
+     "長野県"
+    ],
+    "img": "assets/photos/item-season-winter-2.jpg",
+    "alt": "Jigokudani Monkey Park, Nagano",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3AJigokudani_hotspring_in_Nagano_Japan_001.jpg",
+     "Yosemite, CC BY-SA 3.0"
+    ],
+    "text": [
+     "Wild snow monkeys warm themselves in a hot spring in the mountains.",
+     "山の中で、野生のニホンザルが温泉につかって温まります。"
+    ],
+    "guide": [
+     "sightseeing-nagano.html",
+     "Nagano travel guide",
+     "長野県の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%9C%B0%E7%8D%84%E8%B0%B7%E9%87%8E%E7%8C%BF%E5%85%AC%E8%8B%91%20%E9%95%B7%E9%87%8E%E7%9C%8C"
+   },
+   {
+    "id": "ginzan",
+    "name": [
+     "Ginzan Onsen",
+     "銀山温泉"
+    ],
+    "pref": [
+     "Yamagata",
+     "山形県"
+    ],
+    "img": "assets/photos/item-season-winter-3.jpg",
+    "alt": "Ginzan Onsen, Yamagata",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3AGinzan_Onsen_Takimi_Bridge.jpg",
+     "ブルーノ・プラス, CC BY 4.0"
+    ],
+    "text": [
+     "Wooden inns from the Taisho era line a river, glowing with gas lamps in the snow.",
+     "大正時代の木造の宿が川沿いに並び、雪の中でガス灯がともります。"
+    ],
+    "guide": [
+     "sightseeing-yamagata.html",
+     "Yamagata travel guide",
+     "山形県の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E9%8A%80%E5%B1%B1%E6%B8%A9%E6%B3%89%20%E5%B1%B1%E5%BD%A2%E7%9C%8C"
+   },
+   {
+    "id": "sapporo-snow",
+    "name": [
+     "Sapporo Snow Festival",
+     "さっぽろ雪まつり"
+    ],
+    "pref": [
+     "Hokkaido",
+     "北海道"
+    ],
+    "img": "assets/photos/item-season-winter-4.jpg",
+    "alt": "Sapporo Snow Festival, Hokkaido",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3ASapporo_Snow_Festival_2025_%288846078%29.jpg",
+     "U.S. Navy photo by Petty Officer 2nd Class Matthew Fischer, Public domain"
+    ],
+    "text": [
+     "Giant snow and ice sculptures fill Odori Park in early February.",
+     "2月上旬、大通公園に大きな雪像と氷の像が並びます。"
+    ],
+    "guide": [
+     "sightseeing-hokkaido.html",
+     "Hokkaido travel guide",
+     "北海道の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E9%9B%AA%E3%81%BE%E3%81%A4%E3%82%8A%20%E5%8C%97%E6%B5%B7%E9%81%93"
+   },
+   {
+    "id": "zao",
+    "name": [
+     "Zao snow monsters",
+     "蔵王の樹氷"
+    ],
+    "pref": [
+     "Yamagata",
+     "山形県"
+    ],
+    "img": "assets/photos/item-season-winter-5.jpg",
+    "alt": "Zao snow monsters, Yamagata",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3ASnow_Monsters%2C_Zao_Onsen_Ski_Resort.jpg",
+     "ZAO Ropeway, CC BY 4.0"
+    ],
+    "text": [
+     "Trees covered in ice and snow stand like monsters on the slopes, January to February.",
+     "1月から2月、氷と雪におおわれた木が「スノーモンスター」のように並びます。"
+    ],
+    "guide": [
+     "sightseeing-yamagata.html",
+     "Yamagata travel guide",
+     "山形県の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E8%94%B5%E7%8E%8B%E3%81%AE%E6%A8%B9%E6%B0%B7%20%E5%B1%B1%E5%BD%A2%E7%9C%8C"
+   },
+   {
+    "id": "nyuto",
+    "name": [
+     "Nyuto Onsen",
+     "乳頭温泉郷"
+    ],
+    "pref": [
+     "Akita",
+     "秋田県"
+    ],
+    "img": "assets/photos/item-season-winter-6.jpg",
+    "alt": "Nyuto Onsen, Akita",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3ATsurunoyu_onsen_rotenburo.JPG",
+     "Markmark28, CC BY-SA 3.0"
+    ],
+    "text": [
+     "Milky outdoor baths among old inns deep in snowy beech forest.",
+     "雪深いブナの森の中、古い湯宿の白くにごった露天風呂。"
+    ],
+    "guide": [
+     "sightseeing-akita.html",
+     "Akita travel guide",
+     "秋田県の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E4%B9%B3%E9%A0%AD%E6%B8%A9%E6%B3%89%E9%83%B7%20%E7%A7%8B%E7%94%B0%E7%9C%8C"
+   },
+   {
+    "id": "kenrokuen",
+    "name": [
+     "Kenroku-en in winter",
+     "冬の兼六園"
+    ],
+    "pref": [
+     "Ishikawa",
+     "石川県"
+    ],
+    "img": "assets/photos/item-season-winter-7.jpg",
+    "alt": "Kenroku-en in winter, Ishikawa",
+    "credit": [
+     "https://commons.wikimedia.org/wiki/File%3AYukitsuri_in_Kenroku_Garden.jpg",
+     "そらみみ, CC BY-SA 4.0"
+    ],
+    "text": [
+     "Rope supports called yukitsuri protect the garden's pine trees from heavy snow.",
+     "「雪吊り」の縄が、重い雪から庭園の松を守ります。"
+    ],
+    "guide": [
+     "sightseeing-ishikawa.html",
+     "Ishikawa travel guide",
+     "石川県の観光ガイド"
+    ],
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%86%AC%E3%81%AE%E5%85%BC%E5%85%AD%E5%9C%92%20%E7%9F%B3%E5%B7%9D%E7%9C%8C"
+   }
+  ],
+  "a8": "<section class=\"a8-box\" aria-label=\"Booking links (advertisement)\"><p class=\"a8-label\">PR</p><h2><span data-lang=\"en\">Plan your stay</span><span data-lang=\"ja\">宿と旅の予約</span></h2><ul class=\"link-list\"><li><a class=\"btn-out a8\" href=\"https://px.a8.net/svt/ejp?a8mat=3THDEG+ASS3KQ+14CS+63WO2\" target=\"_blank\" rel=\"nofollow sponsored noopener\"><span data-lang=\"en\">Hot-spring ryokan on Jalan</span><span data-lang=\"ja\">じゃらんnetで温泉宿を探す</span> ↗</a></li><li><a class=\"btn-out a8\" href=\"https://px.a8.net/svt/ejp?a8mat=45C32D+EJXHWA+1OK+5YJRM\" target=\"_blank\" rel=\"nofollow sponsored noopener\"><span data-lang=\"en\">Luxury hotels and ryokan on Ikyu.com</span><span data-lang=\"ja\">一休.comで上質なホテル・旅館を探す</span> ↗</a></li><li><a class=\"btn-out a8\" href=\"https://px.a8.net/svt/ejp?a8mat=3THDEG+A9Q87U+Z9G+NZ4J6\" target=\"_blank\" rel=\"nofollow sponsored noopener\"><span data-lang=\"en\">Shinkansen + hotel sets on Nippon Travel Agency</span><span data-lang=\"ja\">日本旅行で新幹線＋宿のセットプランを探す</span> ↗</a></li></ul><p class=\"a8-note\"><span data-lang=\"en\">Advertisement (affiliate links via A8.net). These booking sites are in Japanese.</span><span data-lang=\"ja\">広告（A8.netのアフィリエイトリンク）です。予約サイトは日本語です。</span></p><img class=\"a8-px\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=3THDEG+ASS3KQ+14CS+63WO2\" alt=\"\"><img class=\"a8-px\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=45C32D+EJXHWA+1OK+5YJRM\" alt=\"\"><img class=\"a8-px\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=3THDEG+A9Q87U+Z9G+NZ4J6\" alt=\"\"></section>",
+  "note": [
+   "Best times change a little every year. Check each official site before you go.",
+   "見ごろは年によって少し変わります。行く前にそれぞれの公式サイトで確かめてください。"
+  ]
+ }
+}

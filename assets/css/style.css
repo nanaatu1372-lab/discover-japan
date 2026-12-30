@@ -1150,3 +1150,44 @@ article.culture .mcq .print-ans { display: none; }
   .at-stage.has-card .at-head { opacity: 0; }
   .at-regions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* ---------- Season pages: animated top, full-screen photos, folio list on computers ---------- */
+.sz-hero { position: relative; overflow: hidden; height: min(88svh, 880px); min-height: 520px; display: flex; align-items: flex-end; padding: 0 var(--pad) clamp(40px, 9vh, 96px); }
+.sz-spring { background: linear-gradient(180deg, #fbe9ee 0%, #fff7f9 100%); color: var(--ink); }
+.sz-summer { background: #0e162c; color: #fff; }
+.sz-autumn { background: linear-gradient(180deg, #f8eadb 0%, #fffaf4 100%); color: var(--ink); }
+.sz-winter { background: linear-gradient(180deg, #1c2733 0%, #3a4a5a 100%); color: #fff; }
+.sz-anim { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; }
+.sz-hero-in { position: relative; max-width: 820px; }
+.sz-eyebrow { margin: 0 0 14px; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; opacity: .7; }
+.sz-title { margin: 0; font-size: clamp(44px, 8vw, 116px); line-height: .95; letter-spacing: -0.045em; font-weight: 700; }
+.sz-lead { margin: 22px 0 0; max-width: 560px; font-size: clamp(15px, 1.4vw, 18px); line-height: 1.75; opacity: .85; }
+.sz-count { margin: 26px 0 0; font-size: 13px; font-weight: 600; letter-spacing: .02em; }
+.sz-list { display: none; }
+.sz-slide { position: relative; height: 100svh; min-height: 560px; max-height: 1100px; overflow: hidden; background: #111; color: #fff; scroll-margin-top: 52px; }
+.sz-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.sz-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(0,0,0,.32) 58%, rgba(0,0,0,.86) 100%); }
+.sz-text { position: absolute; left: var(--pad); right: var(--pad); bottom: clamp(28px, 6vh, 64px); max-width: 640px; }
+.sz-num { margin: 0 0 10px; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; opacity: .8; }
+.sz-name { margin: 0; font-size: clamp(34px, 5vw, 64px); line-height: 1; letter-spacing: -0.04em; color: #fff; }
+.sz-desc { margin: 14px 0 18px; font-size: 15px; line-height: 1.75; color: rgba(255,255,255,.88); }
+.sz-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+.sz-btn { display: inline-flex; align-items: center; gap: 6px; background: #fff; color: #0a0a0a; text-decoration: none; font-size: 13px; font-weight: 700; padding: 10px 16px; border-radius: 999px; }
+.sz-btn-line { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.55); }
+.sz-credit { position: absolute; right: 12px; top: 12px; font-size: 10px; color: rgba(255,255,255,.7); text-decoration: none; max-width: 60%; text-align: right; }
+.sz-after { padding-top: 48px; padding-bottom: 24px; }
+@media (min-width: 1000px) {
+  .sz-folio { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+  .sz-list { display: flex; flex-direction: column; justify-content: center; position: sticky; top: 52px; height: calc(100vh - 52px); padding: 0 var(--pad); background: #fafafa; }
+  .sz-counter { position: absolute; top: 28px; right: 28px; margin: 0; font-size: 11px; letter-spacing: .2em; color: #8c8c8c; display: flex; align-items: center; gap: 10px; }
+  .sz-counter i { display: block; width: 36px; height: 1px; background: #8c8c8c; }
+  .sz-list ol { list-style: none; margin: 0; padding: 0; }
+  .sz-list a { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; padding: 9px 0; text-decoration: none; color: #a6a6a6; transition: color .3s ease; }
+  .sz-n { font-size: clamp(24px, 2.4vw, 38px); line-height: 1.12; letter-spacing: -0.035em; font-weight: 500; }
+  .sz-meta { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: #555; opacity: 0; transition: opacity .3s ease; }
+  .sz-list a.on, .sz-list a:hover { color: #0a0a0a; }
+  .sz-list a.on .sz-n { font-weight: 700; }
+  .sz-list a.on .sz-meta { opacity: 1; }
+  .sz-slide { height: calc(100vh - 52px); min-height: 600px; max-height: none; }
+  .sz-text { max-width: 560px; }
+}
