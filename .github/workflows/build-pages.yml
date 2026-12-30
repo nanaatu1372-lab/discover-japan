@@ -16,6 +16,8 @@ on:
       - "scripts/make_japan_map.py"
       - "scripts/seasons.py"
       - "scripts/blog.py"
+      - "scripts/goods.py"
+      - "data/goods.json"
       - "data/season-pages.json"
       - "data/spot-details.json"
       - "scripts/build_pages.py"

@@ -1,0 +1,11 @@
+{
+ "_help_ja": "グッズのページ（goods.html）の中身です。SUZURIのお店ができたら shop にお店のアドレスを、各商品の url にSUZURIの商品ページのアドレスを入れると「SUZURIで買う」ボタンになります。空のあいだは「準備中」と出ます。",
+ "shop": "",
+ "items": [
+  {"id": "tshirt-studying-japanese", "img": "assets/goods/tshirt-studying-japanese.jpg", "type": ["T-shirt", "Tシャツ"], "name": ["Studying Japanese T-shirt", "日本語べんきょう中！Tシャツ"], "url": ""},
+  {"id": "tote-kappa-tengu", "img": "assets/goods/tote-kappa-tengu.jpg", "type": ["Tote bag", "トートバッグ"], "name": ["Kappa & Tengu tote bag", "カッパとテングのトートバッグ"], "url": ""},
+  {"id": "keychain-kappa", "img": "assets/goods/keychain-kappa.jpg", "type": ["Acrylic keychain", "アクリルキーホルダー"], "name": ["Kappa keychain", "カッパのキーホルダー"], "url": ""},
+  {"id": "keychain-tengu", "img": "assets/goods/keychain-tengu.jpg", "type": ["Acrylic keychain", "アクリルキーホルダー"], "name": ["Tengu keychain", "テングのキーホルダー"], "url": ""},
+  {"id": "sticker-nihongo", "img": "assets/goods/sticker-nihongo.jpg", "type": ["Sticker", "ステッカー"], "name": ["Nihongo sticker", "にほんごステッカー"], "url": ""}
+ ]
+}

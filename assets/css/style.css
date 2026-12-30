@@ -1393,3 +1393,14 @@ body:has(.at-stage.has-card) .nl-float { display: none; }
 .spot-gallery figure { margin: 0; }
 .spot-gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; display: block; }
 @media (max-width: 620px) { .spot-gallery { grid-template-columns: 1fr; } }
+/* Goods page */
+.goods { padding-top: 28px; padding-bottom: 40px; }
+.goods-title { font-size: clamp(34px, 6vw, 64px); letter-spacing: -0.04em; line-height: 1.02; margin: 4px 0 12px; }
+.goods-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin: 26px 0; }
+.goods-card figure { margin: 0 0 10px; }
+.goods-card img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; display: block; background: #f4f3ee; }
+.goods-type { margin: 0; font-size: 12px; color: var(--muted); }
+.goods-card h3 { margin: 2px 0 10px; font-size: 17px; letter-spacing: -0.01em; }
+.goods-soon { display: inline-flex; padding: 7px 14px; border-radius: 999px; border: 1px solid #cfcac0; font-size: 13px; font-weight: 700; color: var(--muted); }
+.goods-note { color: var(--muted); }
+@media (max-width: 760px) { .goods-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

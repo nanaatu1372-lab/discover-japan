@@ -846,6 +846,8 @@ def main():
     seasons.build(head, FOOT, {"pref": pref_of, "pref_shape": pref_shape, "item_photo": item_photo})
     import blog
     blog.build(head, FOOT)
+    import goods
+    goods.build(head, FOOT)
     culture.build_levels(culture_cards, {"head": head, "FOOT": FOOT, "local_photo": local_photo, "item_photo": item_photo})
     # The matcha (tip) button on every page, also the hand-made ones (home, seasons, journal ...).
     fl = _culture.float_html()
