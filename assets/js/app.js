@@ -284,48 +284,82 @@
     var shopBox = document.getElementById("home-shop");
     var notesBox = document.getElementById("home-notes");
 
-    Promise.all([getJSON("data/seasons.json"), getJSON("data/places.json")]).then(function (r) {
+    /* Top: 4 slides that change every 3 seconds and can be swiped (her ask, 12-30):
+       a place from this season (a different one on each visit), the shop, lessons by level, Japan Blog */
+    Promise.all([getJSON("data/seasons.json"), getJSON("data/places.json"), getJSON("data/season-pages.json"),
+                 getJSON("data/blog.json").catch(function () { return { posts: [] }; })]).then(function (r) {
       var cfg = r[0], key = seasonOf(cfg), s = cfg.seasons[key];
-      var heroImg = el("img", { src: s.image, alt: pick(s.alt), fetchpriority: "high", referrerpolicy: "no-referrer" });
-      heroImg.addEventListener("error", function () { heroBox.classList.add("noimg"); heroImg.replaceWith(el("div", { class: "hero-fallback", text: pick(s.alt) })); });
-      heroBox.appendChild(el("figure", {}, [heroImg]));
-      /* Text over the photo is shown at once, with no writing motion. */
-      var caption = el("div", { class: "caption" });
-      heroBox.appendChild(caption);
-      /* Two lines: "Japan Winter", then the rest below it. */
-      caption.appendChild(el("h1", {}, [document.createTextNode(pick(s.title)), el("span", { class: "h1-sub", text: pick(s.sub || "") })]));
-      caption.appendChild(el("p", { class: "lead", text: pick(s.text) }));
-      addCredit(s.credit.replace(/^Photo:\s*/, "").replace(/, via Wikimedia Commons$/, ""), s.credit_url);
-      /* Framed buttons under the hero text: the prefectures of this season's places, each opening its guide. */
-      var seen = {}, prefRow = el("div", { class: "hero-prefs" });
-      (r[1].places || []).filter(function (p) { return (p.seasons || []).indexOf(key) > -1 && p.link; }).forEach(function (p) {
-        if (seen[p.link]) return; seen[p.link] = 1;
-        prefRow.appendChild(el("a", { class: "hero-pref", href: p.link, title: pick(p.name), text: pick(p.prefecture) }));
-      });
-      if (prefRow.children.length) {
-        caption.appendChild(prefRow);
-        /* Turn each button into the prefecture's own outline, from the map data. */
-        getJSON("data/japan-map.json").then(function (m) {
-          var bySlug = {};
-          Object.keys(m.prefs || {}).forEach(function (c) { bySlug[m.prefs[c].slug] = m.prefs[c]; });
-          prefRow.querySelectorAll(".hero-pref").forEach(function (a) {
-            var hit = (a.getAttribute("href") || "").match(/sightseeing-([a-z]+)\.html/);
-            var pr = hit && bySlug[hit[1]];
-            if (!pr || !pr.shape) return;
-            var NS = "http://www.w3.org/2000/svg";
-            var svg = document.createElementNS(NS, "svg");
-            svg.setAttribute("viewBox", "0 0 " + pr.shape.w + " " + pr.shape.h);
-            svg.setAttribute("aria-hidden", "true");
-            var path = document.createElementNS(NS, "path");
-            path.setAttribute("d", pr.shape.d);
-            svg.appendChild(path);
-            var name = el("span", { class: "hp-name", text: a.textContent });
-            a.textContent = "";
-            a.classList.add("shape");
-            a.appendChild(svg); a.appendChild(name);
-          });
-        }).catch(function () {});
+      var spots = ((r[2][key] || {}).spots || []);
+      var sp = spots.length ? spots[Math.floor(Math.random() * spots.length)] : null;
+      var post = (r[3].posts || [])[0];
+      var JA = LANG === "ja";
+      var seasonName = { spring: ["Spring", "春"], summer: ["Summer", "夏"], autumn: ["Autumn", "秋"], winter: ["Winter", "冬"] }[key] || ["", ""];
+      var slides = [];
+      if (sp) {
+        slides.push({ href: key + "-" + sp.id + ".html", img: sp.img, alt: sp.alt, pos: "center",
+          eyebrow: JA ? seasonName[1] + "のおすすめ · " + sp.pref[1] : "Japan in " + seasonName[0] + " · " + sp.pref[0],
+          title: JA ? sp.name[1] : sp.name[0], lead: JA ? sp.text[1] : sp.text[0] });
+        if (sp.credit) addCredit(sp.credit[1], sp.credit[0]);
       }
+      slides.push({ href: "goods.html", img: "assets/goods/shop-hero-shibuya.webp", alt: "Ukiyo-e style picture of a rider crossing a busy Tokyo street",
+        eyebrow: JA ? "Discover Nippon · ショップ" : "Discover Nippon · Shop", title: "REVIVAL JAPANESE CULTURE", lead: "COMING SOON", cls: "hc-shop" });
+      slides.push({ href: "japanese-0-class.html", img: "assets/guide/kabuki-cafe.webp", alt: "Ukiyo-e style picture of a kabuki actor studying in a Shibuya cafe", pos: "center 38%",
+        eyebrow: JA ? "日本語を学ぶ" : "Learn Japanese", title: JA ? "レベル別レッスン" : "Lessons by level",
+        lead: JA ? "0からJLPT N1まで。歌舞伎役者が案内します。" : "From zero to JLPT N1, with a kabuki guide." });
+      slides.push(post
+        ? { href: post.url || "japan-blog.html", img: post.image || "assets/goods/shop-hero-train.webp", alt: pick(post.title), eyebrow: "Japan Blog", title: pick(post.title), lead: pick(post.excerpt || "") }
+        : { href: "japan-blog.html", img: "assets/goods/shop-hero-train.webp", alt: "Ukiyo-e style picture of a samurai reading on a train", pos: "center 40%",
+            eyebrow: "Japan Blog", title: "Japan Blog", lead: t("blogEmpty") });
+
+      heroBox.classList.add("home-carousel");
+      heroBox.setAttribute("aria-label", "Discover Nippon");
+      var track = el("div", { class: "hc-track" });
+      slides.forEach(function (d, i) {
+        var im = el("img", { src: d.img, alt: d.alt || "", referrerpolicy: "no-referrer" });
+        if (i === 0) im.setAttribute("fetchpriority", "high"); else im.setAttribute("loading", "lazy");
+        if (d.pos) im.style.objectPosition = d.pos;
+        var cap = el("div", { class: "caption" }, [
+          el("p", { class: "season-tag", text: d.eyebrow }),
+          el(i === 0 ? "h1" : "h2", { class: "hc-title", text: d.title }),
+          d.lead ? el("p", { class: "lead", text: d.lead }) : null]);
+        track.appendChild(el("a", { class: "hc-slide" + (d.cls ? " " + d.cls : ""), href: d.href, draggable: "false" }, [el("figure", {}, [im]), cap]));
+      });
+      heroBox.appendChild(track);
+      var dots = el("p", { class: "hc-dots" });
+      slides.forEach(function (d, i) {
+        var b = el("button", { type: "button", "aria-label": (i + 1) + " / " + slides.length });
+        b.addEventListener("click", function () { go(i); hold(); });
+        dots.appendChild(b);
+      });
+      heroBox.appendChild(dots);
+
+      function cur() { return Math.round(track.scrollLeft / Math.max(1, track.clientWidth)); }
+      function go(i) { i = (i + slides.length) % slides.length; track.scrollTo({ left: i * track.clientWidth, behavior: "smooth" }); }
+      function mark() { var i = cur(); Array.prototype.forEach.call(dots.children, function (b, k) { b.classList.toggle("on", k === i); }); }
+      track.addEventListener("scroll", function () { window.requestAnimationFrame(mark); }, { passive: true });
+      mark();
+      /* every 3 seconds; waits a little after the visitor swipes or taps */
+      var pausedUntil = 0, hover = false;
+      function hold() { pausedUntil = Date.now() + 6000; }
+      ["pointerdown", "touchstart", "wheel", "keydown"].forEach(function (ev) { track.addEventListener(ev, hold, { passive: true }); });
+      heroBox.addEventListener("mouseenter", function () { hover = true; });
+      heroBox.addEventListener("mouseleave", function () { hover = false; });
+      if (!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) {
+        setInterval(function () {
+          if (document.hidden || hover || Date.now() < pausedUntil) return;
+          go(cur() + 1);
+        }, 3000);
+      }
+      /* mouse: drag sideways; a drag does not open the link */
+      var down = false, moved = false, x0 = 0, s0 = 0;
+      track.addEventListener("mousedown", function (e) { down = true; moved = false; x0 = e.clientX; s0 = track.scrollLeft; track.classList.add("drag"); e.preventDefault(); });
+      window.addEventListener("mousemove", function (e) { if (!down) return; if (Math.abs(e.clientX - x0) > 6) moved = true; track.scrollLeft = s0 - (e.clientX - x0); });
+      window.addEventListener("mouseup", function (e) {
+        if (!down) return; down = false; track.classList.remove("drag");
+        var dx = e.clientX - x0; go(Math.round(s0 / track.clientWidth) + (dx < -40 ? 1 : dx > 40 ? -1 : 0));
+      });
+      track.addEventListener("click", function (e) { if (moved) { e.preventDefault(); moved = false; } }, true);
+
       if (placesBox) {
         var list = (r[1].places || []).filter(function (p) { return (p.seasons || []).indexOf(key) > -1; }).slice(0, 3);
         list.forEach(function (p) { placesBox.appendChild(placeCard(p)); });

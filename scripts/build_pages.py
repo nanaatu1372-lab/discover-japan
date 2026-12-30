@@ -872,6 +872,22 @@ def main():
                 fh.write(new)
     import materials
     materials.page(head, FOOT)
+    # Learn Japanese pages: the kabuki rider opening (her ask, 12-30)
+    ride = ('<div class="ride-cover" aria-hidden="true"></div>'
+            '<img class="ride-bike" src="assets/guide/kabuki-rider.webp" alt="" aria-hidden="true">')
+    for name in ("japanese-language", "learn-japanese-pdf", "japanese-0-class", "japanese-beginner", "japanese-intermediate",
+                 "japanese-advanced", "japanese-for-kids", "japanese-culture", "book-creator", "wordwall", "journal"):
+        fn = os.path.join(ROOT, name + ".html")
+        if not os.path.exists(fn):
+            continue
+        with open(fn, encoding="utf-8") as fh:
+            doc = fh.read()
+        if "ride-cover" in doc:
+            continue
+        doc = re.sub(r"(<body[^>]*>)", r"\1\n" + ride, doc, count=1)
+        doc = doc.replace("</head>", '<script src="assets/js/ride.js" defer></script>\n</head>', 1)
+        with open(fn, "w", encoding="utf-8") as fh:
+            fh.write(doc)
     import stamp_assets
     stamp_assets.stamp()
     print(f"Built {len(pages)} pages + japan-travel-guide.html")
