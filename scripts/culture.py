@@ -151,7 +151,8 @@ def grid(cards, local_photo, item_photo):
            '</div></div>\n<div class="bento culture-bento" data-filter-list>']
     for n, p in enumerate(ps):
         ph = card_photo(p, cards, local_photo, item_photo)
-        thumb = (f'<img class="cover-art" src="{esc(p["cover"])}" alt="" loading="lazy">' if p.get("cover")
+        thumb = (f'<img src="assets/lessons/{esc(p["slug"])}.webp" alt="" loading="lazy">' if os.path.exists(os.path.join(ROOT, "assets", "lessons", p["slug"] + ".webp"))
+             else f'<img class="cover-art" src="{esc(p["cover"])}" alt="" loading="lazy">' if p.get("cover")
              else f'<img src="{esc(ph["src"])}" alt="{esc(ph["alt"])}" loading="lazy" referrerpolicy="no-referrer">' if ph
                  else f'<span class="placeholder">{esc(p["title_en"])}</span>')
         lv = level(p, cards)
@@ -359,7 +360,11 @@ def page_html(p, cards, prev, nxt, h):
                + (f'<li><b>{nlines}</b> {B("example lines", "例文")}</li>' if nlines else "")
                + (f'<li><b>{esc(lv)}</b> {B("level", "レベル")}</li>' if lv else "")
                + '</ul></div>')
-    if not ph:
+    hers = os.path.join(ROOT, "assets", "lessons", p["slug"] + ".webp")
+    if os.path.exists(hers):
+        ph = None
+        out.append(f'<figure class="lx-photo lesson-art"><img src="assets/lessons/{esc(p["slug"])}-l.webp" alt="{esc(p["title_en"])}: Heian classroom illustration" width="1440" height="1080" fetchpriority="high"></figure>')
+    elif not ph:
         out.append(f'<figure class="lx-photo kid-art"><img src="{esc(p.get("cover") or "assets/kids/card-" + p["slug"] + ".svg")}" alt="" fetchpriority="high"></figure>')
     if ph:
         out.append(f'<figure class="lx-photo"><img src="{esc(ph["src"])}" alt="{esc(ph["alt"])}" fetchpriority="high" referrerpolicy="no-referrer">'
