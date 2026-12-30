@@ -123,7 +123,107 @@ def paper():
     return "".join(o)
 
 
+# ---------- test manners panel ----------
+TFONT = 'Inter, Helvetica, &quot;Hiragino Sans&quot;, &quot;Noto Sans JP&quot;, &quot;Yu Gothic&quot;, Meiryo, sans-serif'
+
+
+def head(dx=0, dy=0, cross=False):
+    """Front-view kabuki head, centred on 0,0. dx/dy move the eyes; cross makes the glaring mie eyes."""
+    o = [P("M-64 -6 Q-74 -60 -32 -80 Q0 -92 32 -80 Q74 -60 64 -6 Q68 22 52 38 L38 12 L-38 12 L-52 38 Q-68 22 -64 -6 Z"),
+         f'<ellipse cx="0" cy="4" rx="36" ry="44" fill="{PAPER}" stroke="{INK}" stroke-width="2.5"/>',
+         P("M-38 -18 Q-36 -54 0 -56 Q36 -54 38 -18 Q20 -32 0 -28 Q-20 -32 -38 -18 Z"),
+         P("M-10 -64 Q-14 -96 0 -100 Q14 -96 10 -64 Z"),
+         P("M-8 -12 Q-22 -22 -34 -38", "none", RED, 4.5), P("M8 -12 Q22 -22 34 -38", "none", RED, 4.5),
+         P("M-31 4 Q-36 18 -26 30", "none", RED, 3.5), P("M31 4 Q36 18 26 30", "none", RED, 3.5),
+         P("M-27 -9 L-8 -4", "none", INK, 4.5), P("M27 -9 L8 -4", "none", INK, 4.5),
+         P("M-27 3 Q-17 -5 -7 3 Q-17 8 -27 3 Z", PAPER, INK, 2), P("M27 3 Q17 -5 7 3 Q17 8 27 3 Z", PAPER, INK, 2)]
+    lx, rx = (-12, 12) if cross else (-17 + dx, 17 + dx)
+    o.append(f'<circle cx="{lx}" cy="{2 + dy}" r="3.4" fill="{INK}"/><circle cx="{rx}" cy="{2 + dy}" r="3.4" fill="{INK}"/>')
+    o.append(P("M-12 32 Q0 24 12 32", "none", INK, 3))
+    return "".join(o)
+
+
+def bust():
+    """Shoulders and body under the head: kimono with the kamishimo shoulder panels."""
+    return (P("M-48 46 L48 46 L66 170 L-66 170 Z") +
+            P("M-122 50 L122 50 L112 76 L-112 76 Z") +
+            P("M-16 46 L0 80 L16 46", "none", PAPER, 3))
+
+
+def g(x, y, inner, s=1.0):
+    return f'<g transform="translate({x} {y}) scale({s})">{inner}</g>'
+
+
+def panel(x, y, w, h, cid):
+    return (f'<clipPath id="{cid}"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="18"/></clipPath>'
+            f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="18" fill="#faf8f5" stroke="#9a9a9a" stroke-width="2"/>')
+
+
+def desk(x0, x1, y, paper_cx):
+    return (P(f"M{x0} {y} H{x1} V{y + 40} H{x0} Z") +
+            P(f"M{paper_cx - 62} {y - 18} H{paper_cx + 62} L{paper_cx + 76} {y + 4} H{paper_cx - 76} Z", PAPER, INK, 2.5) +
+            P(f"M{paper_cx - 50} {y - 10} H{paper_cx + 40} M{paper_cx - 56} {y - 3} H{paper_cx + 50}", "none", "#bbb", 1.5) +
+            f'<ellipse cx="{paper_cx - 70}" cy="{y - 2}" rx="16" ry="11" fill="{PAPER}" stroke="{INK}" stroke-width="2.5"/>'
+            f'<ellipse cx="{paper_cx + 62}" cy="{y - 4}" rx="13" ry="10" fill="{PAPER}" stroke="{INK}" stroke-width="2.5"/>' +
+            P(f"M{paper_cx + 56} {y - 8} L{paper_cx + 76} {y - 44}", "none", INK, 5))
+
+
+def tx(x, y, s, size, bold, fill):
+    return (f'<text x="{x}" y="{y}" font-family="{TFONT}" font-size="{size}" font-weight="{700 if bold else 400}" '
+            f'fill="{fill}">{s}</text>')
+
+
+def manners():
+    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" width="800" height="900">',
+         '<rect width="800" height="900" fill="#fff"/>']
+    # 1. eyes on your own paper
+    o.append(panel(40, 40, 340, 310, "c1"))
+    o.append(f'<g clip-path="url(#c1)">{g(210, 150, head(0, 3) + bust())}{desk(40, 380, 300, 210)}</g>')
+    o.append(f'<circle cx="92" cy="90" r="24" fill="none" stroke="{INK}" stroke-width="5"/>')
+    # 2. looking around
+    o.append(panel(420, 40, 340, 310, "c2"))
+    o.append(f'<g clip-path="url(#c2)">{g(580, 150, head(7, -1) + bust())}{desk(420, 760, 300, 580)}</g>')
+    o.append('<rect x="708" y="84" width="34" height="50" rx="3" fill="#fff" stroke="#9a9a9a" stroke-width="2"/>')
+    o.append(dash("M604 152 Q660 140 714 140", 3))
+    o.append(P("M454 68 L494 108 M494 68 L454 108", "none", "#bc002d", 6))
+    o.append(tx(40, 392, "自分の紙だけを見る", 24, True, INK))
+    o.append(tx(40, 420, "Eyes on your own paper", 18, False, "#555"))
+    o.append(tx(420, 392, "キョロキョロ見る", 24, True, "#bc002d"))
+    o.append(tx(420, 420, "Looking around = suspected cheating", 18, False, "#555"))
+    # 3. phone off: he holds the phone up and presses the power button
+    o.append(panel(40, 470, 340, 310, "c3"))
+    phone = (f'<rect x="20" y="70" width="52" height="88" rx="9" fill="{INK}"/>'
+             f'<rect x="26" y="80" width="40" height="66" rx="3" fill="{PAPER}"/>'
+             f'<circle cx="46" cy="116" r="11" fill="none" stroke="{RED}" stroke-width="3.5"/>' +
+             P("M46 100 V114", "none", RED, 3.5) +
+             f'<ellipse cx="34" cy="160" rx="22" ry="15" fill="{PAPER}" stroke="{INK}" stroke-width="2.5"/>' +
+             P("M68 92 Q84 92 80 104 Q76 112 66 108", PAPER, INK, 2.5))
+    o.append(f'<g clip-path="url(#c3)">{g(176, 584, head(5, 5) + bust() + phone)}</g>')
+    o.append(tx(40, 822, "電源を切る", 24, True, INK))
+    o.append(tx(40, 850, "Phone and smartwatch off, breaks too", 18, False, "#555"))
+    # 4. stop on the signal: frozen in a mie pose, sword drawn, glaring
+    o.append(panel(420, 470, 340, 310, "c4"))
+    legs = P("M-50 116 L50 116 L124 214 L-124 214 Z") + P("M0 128 L0 214", "none", PAPER, 3)   # crouched, wide hakama
+    upper = (P("M-46 44 L46 44 L56 124 L-56 124 Z") +
+             P("M-122 48 L122 48 L112 74 L-112 74 Z") +
+             P("M-16 44 L0 78 L16 44", "none", PAPER, 3) +
+             P("M-62 64 L-118 30", "none", INK, 20) +                                     # left arm out, palm open
+             P("M-132 14 Q-146 22 -138 38 Q-126 44 -116 34 L-112 20 Q-120 8 -132 14 Z", PAPER, INK, 2.5) +
+             P("M58 70 L64 108", "none", INK, 20) +                                       # right arm holds the sword
+             P("M66 106 L150 -96", "none", INK, 7) +                                       # blade
+             P("M56 128 L66 106", "none", PAPER, 10) + P("M56 128 L66 106", "none", INK, 2) +
+             P("M54 100 L80 112", "none", INK, 6) +
+             f'<ellipse cx="62" cy="112" rx="15" ry="12" fill="{PAPER}" stroke="{INK}" stroke-width="2.5"/>' +
+             g(-4, 6, head(cross=True)))
+    mie = legs + f'<g transform="rotate(-7 0 120)">{upper}</g>'
+    o.append(f'<g clip-path="url(#c4)">{g(584, 560, mie, 0.96)}</g>')
+    o.append(tx(420, 822, "合図で始める・止める", 24, True, INK))
+    o.append(tx(420, 850, "Start and stop on the signal", 18, False, "#555"))
+    o.append("</svg>")
+    return "".join(o)
+
+
 if __name__ == "__main__":
-    for name, svg in (("posture.svg", posture()), ("paper-position.svg", paper())):
+    for name, svg in (("posture.svg", posture()), ("paper-position.svg", paper()), ("test-manners.svg", manners())):
         open(os.path.join(OUT, name), "w").write(svg)
     print("ok")
