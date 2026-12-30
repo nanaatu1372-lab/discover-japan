@@ -1431,10 +1431,11 @@ body:has(.at-stage.has-card) .nl-float { display: none; }
 @media (max-width: 620px) { .level-cards a.chip.level .lv-pic { height: 76px; } }
 
 /* Home: 4 slides, swipe or wait 3 seconds (same size as the old single photo) */
-.home-carousel .hc-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; cursor: grab; }
+.home-carousel { overflow: hidden; }
+.home-carousel .hc-track { display: flex; transition: transform .7s cubic-bezier(.4,0,.2,1); cursor: grab; touch-action: pan-y; }
 .home-carousel .hc-track::-webkit-scrollbar { display: none; }
-.home-carousel .hc-track.drag { cursor: grabbing; scroll-snap-type: none; }
-.home-carousel .hc-slide { position: relative; flex: 0 0 100%; scroll-snap-align: start; display: block; color: #fff; text-decoration: none; }
+.home-carousel .hc-track.drag { cursor: grabbing; transition: none; }
+.home-carousel .hc-slide { position: relative; flex: 0 0 100%; min-width: 0; overflow: hidden; display: block; color: #fff; text-decoration: none; }
 .home-carousel .hc-slide img { user-select: none; -webkit-user-drag: none; }
 .home-carousel .hc-title { color: #fff; margin: 0.15em 0 0.2em; font-size: clamp(32px, 5.4vw, 64px); letter-spacing: -0.03em; line-height: 1.02; font-weight: 700; }
 .home-carousel .hc-shop .hc-title { font-family: Helvetica, "Helvetica Neue", Arial, sans-serif; text-transform: uppercase; }
@@ -1452,3 +1453,5 @@ body:has(.at-stage.has-card) .nl-float { display: none; }
 .home-carousel .hc-light figure::after { display: none; }
 .home-carousel .hc-light .caption, .home-carousel .hc-light .hc-title, .home-carousel .hc-light .lead, .home-carousel .hc-light .season-tag { color: #141414; }
 .home-carousel .hc-dots button { box-shadow: 0 0 0 1px rgba(0,0,0,.25); }
+
+.home-carousel .caption { box-sizing: border-box; overflow-wrap: anywhere; }

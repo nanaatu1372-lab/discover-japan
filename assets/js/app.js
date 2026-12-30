@@ -305,7 +305,7 @@
         eyebrow: JA ? "Discover Nippon · ショップ" : "Discover Nippon · Shop", title: "REVIVAL JAPANESE CULTURE", lead: "COMING SOON", cls: "hc-shop hc-light" });
       slides.push({ href: "japanese-0-class.html", img: "assets/guide/kabuki-cafe.webp", alt: "Ukiyo-e style picture of a kabuki actor studying in a Shibuya cafe", pos: "center 38%",
         eyebrow: JA ? "日本語を学ぶ" : "Learn Japanese", title: JA ? "レベル別レッスン" : "Lessons by level",
-        lead: JA ? "0からJLPT N1まで。歌舞伎役者が案内します。" : "From zero to JLPT N1, with a kabuki guide." });
+        lead: JA ? "0からJLPT N1まで。" : "From zero to JLPT N1." });
       /* Japan Blog: only once there is a post (her ask, 12-30) */
       if (post) slides.push({ href: post.url || "japan-blog.html", img: post.image || "assets/goods/shop-hero-train.webp", alt: pick(post.title), eyebrow: "Japan Blog", title: pick(post.title), lead: pick(post.excerpt || "") });
 
@@ -331,31 +331,46 @@
       });
       heroBox.appendChild(dots);
 
-      function cur() { return Math.round(track.scrollLeft / Math.max(1, track.clientWidth)); }
-      function go(i) { i = (i + slides.length) % slides.length; track.scrollTo({ left: i * track.clientWidth, behavior: "smooth" }); }
-      function mark() { var i = cur(); Array.prototype.forEach.call(dots.children, function (b, k) { b.classList.toggle("on", k === i); }); }
-      track.addEventListener("scroll", function () { window.requestAnimationFrame(mark); }, { passive: true });
+      /* the slides move with a transform (steady on iPhone); swipe or drag to change them by hand */
+      var idx = 0;
+      function cur() { return idx; }
+      function place(px) { track.style.transform = "translateX(calc(" + (-idx * 100) + "% + " + (px || 0) + "px))"; }
+      function mark() { Array.prototype.forEach.call(dots.children, function (b, k) { b.classList.toggle("on", k === idx); }); }
+      function go(i) { idx = (i + slides.length) % slides.length; track.classList.remove("drag"); place(0); mark(); }
       mark();
       /* every 3 seconds; waits a little after the visitor swipes or taps */
       var pausedUntil = 0, hover = false;
       function hold() { pausedUntil = Date.now() + 6000; }
-      ["pointerdown", "touchstart", "wheel", "keydown"].forEach(function (ev) { track.addEventListener(ev, hold, { passive: true }); });
       heroBox.addEventListener("mouseenter", function () { hover = true; });
       heroBox.addEventListener("mouseleave", function () { hover = false; });
       if (!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) {
         setInterval(function () {
           if (document.hidden || hover || Date.now() < pausedUntil) return;
-          go(cur() + 1);
+          go(idx + 1);
         }, 3000);
       }
-      /* mouse: drag sideways; a drag does not open the link */
-      var down = false, moved = false, x0 = 0, s0 = 0;
-      track.addEventListener("mousedown", function (e) { down = true; moved = false; x0 = e.clientX; s0 = track.scrollLeft; track.classList.add("drag"); e.preventDefault(); });
-      window.addEventListener("mousemove", function (e) { if (!down) return; if (Math.abs(e.clientX - x0) > 6) moved = true; track.scrollLeft = s0 - (e.clientX - x0); });
-      window.addEventListener("mouseup", function (e) {
-        if (!down) return; down = false; track.classList.remove("drag");
-        var dx = e.clientX - x0; go(Math.round(s0 / track.clientWidth) + (dx < -40 ? 1 : dx > 40 ? -1 : 0));
-      });
+      var down = false, moved = false, x0 = 0, y0 = 0, dx = 0, sideways = null;
+      function start(x, y) { down = true; moved = false; sideways = null; x0 = x; y0 = y; dx = 0; hold(); }
+      function move(x, y, e) {
+        if (!down) return;
+        dx = x - x0;
+        if (sideways === null && (Math.abs(dx) > 6 || Math.abs(y - y0) > 6)) sideways = Math.abs(dx) > Math.abs(y - y0);
+        if (!sideways) return;
+        if (e && e.cancelable) e.preventDefault();
+        moved = true; track.classList.add("drag"); place(dx);
+      }
+      function stop() {
+        if (!down) return; down = false;
+        if (sideways) go(idx + (dx < -40 ? 1 : dx > 40 ? -1 : 0)); else place(0);
+        track.classList.remove("drag"); hold();
+      }
+      track.addEventListener("touchstart", function (e) { start(e.touches[0].clientX, e.touches[0].clientY); }, { passive: true });
+      track.addEventListener("touchmove", function (e) { move(e.touches[0].clientX, e.touches[0].clientY, e); }, { passive: false });
+      track.addEventListener("touchend", stop);
+      track.addEventListener("touchcancel", stop);
+      track.addEventListener("mousedown", function (e) { start(e.clientX, e.clientY); e.preventDefault(); });
+      window.addEventListener("mousemove", function (e) { if (down) move(e.clientX, e.clientY); });
+      window.addEventListener("mouseup", stop);
       track.addEventListener("click", function (e) { if (moved) { e.preventDefault(); moved = false; } }, true);
 
       if (placesBox) {
