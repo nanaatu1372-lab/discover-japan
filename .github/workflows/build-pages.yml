@@ -15,6 +15,7 @@ on:
       - "scripts/find_item_photos.py"
       - "scripts/make_japan_map.py"
       - "scripts/seasons.py"
+      - "scripts/blog.py"
       - "data/season-pages.json"
       - "scripts/build_pages.py"
       - "scripts/stamp_assets.py"

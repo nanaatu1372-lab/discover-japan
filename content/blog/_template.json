@@ -1,0 +1,20 @@
+{
+  "_help_ja": "ブログ記事のひな形です。このファイルをコピーして名前を変え（例: seven-eleven-sweets.json）、中身を書くと、次のサイト更新で記事になります。ファイル名が _ で始まるものは記事になりません。draft を true にすると公開されません。",
+  "draft": true,
+  "slug": "example-post",
+  "date": "2027-01-01",
+  "category": {"en": "Food", "ja": "食べもの"},
+  "title": {"en": "Best 7-Eleven sweets in Japan right now (2027)", "ja": "いまセブンで買うべきスイーツ（2027）"},
+  "description": {"en": "One or two sentences with the words people search for, for Google and social media.", "ja": "検索でよく使われる言葉を入れた、1〜2文の説明。"},
+  "keywords": {"en": ["7-Eleven Japan sweets", "Japanese convenience store desserts", "konbini sweets"], "ja": ["セブン スイーツ", "コンビニスイーツ", "新作"]},
+  "hashtags": ["#JapaneseSweets", "#Konbini", "#7ElevenJapan", "#コンビニスイーツ"],
+  "cover": {"src": "assets/blog/example-post.jpg", "alt": "What the photo shows", "credit": "", "credit_url": ""},
+  "blocks": [
+    {"t": "p", "en": "The first paragraph. Put the main search words in the first sentence.", "ja": "最初の段落。いちばん検索される言葉を最初の文に入れます。"},
+    {"t": "h2", "en": "A heading with a search word", "ja": "検索ワードを入れた見出し"},
+    {"t": "p", "en": "Body text.", "ja": "本文。"},
+    {"t": "list", "en": ["Point one", "Point two"], "ja": ["ポイント1", "ポイント2"]},
+    {"t": "img", "src": "assets/blog/example-post-2.jpg", "alt": "What the photo shows", "cap_en": "Caption", "cap_ja": "写真の説明", "credit": "", "credit_url": ""},
+    {"t": "link", "href": "https://www.example.com/", "en": "Official site", "ja": "公式サイト"}
+  ]
+}

@@ -14,7 +14,7 @@
       menu: "Menu", close: "Close menu", concept: "Concept", shop: "Shop",
       newsletter: "Newsletter", newsTitle: "Get seasonal picks from Japan", newsSub: "(Free, about once a month)",
       closeNews: "Close newsletter",
-      placesTitle: "Japan by season", placesLead: "Things to do in Japan in each season, with links to each area's guide.",
+      blogTitle: "Japan Blog", blogEmpty: "The first posts are on their way: konbini finds, Japanese brands and everyday Japan.", placesTitle: "Japan by season", placesLead: "Things to do in Japan in each season, with links to each area's guide.",
       shopTitle: "Japanese crafts & makers", shopLead: "Traditional Japanese crafts made to use every day. Each item links to a shop you can buy from.",
       notesTitle: "Journal", notesLead: "Notes on Japanese language and culture, from note.",
       learnTitle: "Learn Japanese", skip: "Skip to content", viewAll: "View all", newsTitle: "Travel news", videoTitle: "Watch", watchOnYouTube: "Watch on YouTube", readOnNote: "Read on note",
@@ -34,7 +34,7 @@
       menu: "MENU", close: "メニューを閉じる", concept: "コンセプト", shop: "ショップ",
       newsletter: "ニュースレター", newsTitle: "日本の季節のおすすめを届けます", newsSub: "（無料・月1回ほど）",
       closeNews: "ニュースレターを閉じる",
-      placesTitle: "季節の日本", placesLead: "季節ごとに、日本でできること。各地のガイドにつながります。",
+      blogTitle: "Japan Blog", blogEmpty: "最初の記事を準備中です。コンビニの新作、日本のブランド、日本の毎日のこと。", placesTitle: "季節の日本", placesLead: "季節ごとに、日本でできること。各地のガイドにつながります。",
       shopTitle: "日本の工芸と作り手", shopLead: "毎日使うための日本の伝統工芸。各商品から、買えるお店のページへ進めます。",
       notesTitle: "読みもの", notesLead: "日本語と日本文化についての記事（note）。",
       learnTitle: "日本語を学ぶ", skip: "本文へ移動", viewAll: "すべて見る", newsTitle: "旅行ニュース（英語の記事）", videoTitle: "動画", watchOnYouTube: "YouTubeで見る", readOnNote: "noteで読む",
@@ -319,9 +319,25 @@
           });
         }).catch(function () {});
       }
-      var list = (r[1].places || []).filter(function (p) { return (p.seasons || []).indexOf(key) > -1; }).slice(0, 3);
-      list.forEach(function (p) { placesBox.appendChild(placeCard(p)); });
-    }).catch(function () { fail(placesBox); });
+      if (placesBox) {
+        var list = (r[1].places || []).filter(function (p) { return (p.seasons || []).indexOf(key) > -1; }).slice(0, 3);
+        list.forEach(function (p) { placesBox.appendChild(placeCard(p)); });
+      }
+    }).catch(function () { if (placesBox) fail(placesBox); });
+
+    /* Japan Blog: the newest three posts, or a short note while there are none */
+    var blogBox = document.getElementById("home-blog");
+    if (blogBox) getJSON("data/blog.json").then(function (d) {
+      var ps = (d.posts || []).slice(0, 3);
+      if (!ps.length) { blogBox.classList.remove("grid", "three"); blogBox.appendChild(el("p", { class: "blog-empty-h", text: t("blogEmpty") })); return; }
+      ps.forEach(function (p) {
+        var thumb = el("div", { class: "thumb" }, [p.cover ? img(p.cover, pick(p.title)) : el("span", { class: "placeholder", text: pick(p.title) })]);
+        blogBox.appendChild(el("a", { class: "card blog-card", href: "blog-" + p.slug + ".html" }, [thumb, el("div", { class: "meta" }, [
+          el("div", { class: "code", text: (p.category ? pick(p.category).toUpperCase() + " · " : "") + (p.date || "") }),
+          el("h3", { class: "name", text: pick(p.title) }),
+          el("p", { class: "sub", text: pick(p.description) })])]));
+      });
+    }).catch(function () {});
 
     var newsBox = document.getElementById("home-news");
     if (newsBox) getJSON("data/news.json").then(function (d) {

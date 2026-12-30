@@ -835,6 +835,8 @@ def main():
     podcast_feed.build()
     import seasons
     seasons.build()
+    import blog
+    blog.build(head, FOOT)
     culture.build_levels(culture_cards, {"head": head, "FOOT": FOOT, "local_photo": local_photo, "item_photo": item_photo})
     # The matcha (tip) button on every page, also the hand-made ones (home, seasons, journal ...).
     fl = _culture.float_html()
