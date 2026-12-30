@@ -5833,9 +5833,9 @@
    "en": "Nikko Toshogu, Tochigi",
    "ja": "日光東照宮（栃木県）",
    "others": [
+    "File:Nikko Toshogu Yomeimon Gate 2024.jpg",
     "File:Nikko toshogu shrine.jpg",
-    "File:Toshogu Shrine, Nikko - ToshoguShrine7872.jpg",
-    "File:Nikko Toshogu Bell 3165.jpg"
+    "File:Toshogu Three Monkeys Restored 2024.jpg"
    ]
   },
   "gunma|Ikaho Onsen": {
@@ -5855,17 +5855,17 @@
   },
   "saitama|Chichibu Shrine": {
    "query": "Chichibu Shrine Saitama",
-   "file": "File:Chichibu Shrine - 秩父神社 - panoramio (4).jpg",
-   "author": "Carbonium",
-   "license": "CC BY 3.0",
+   "file": "File:秩父神社-稲荷-01 - panoramio.jpg",
+   "author": "TMC48",
+   "license": "CC BY-SA 3.0",
    "local": "assets/photos/item-atlas-54.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AChichibu_Shrine_-_%E7%A7%A9%E7%88%B6%E7%A5%9E%E7%A4%BE_-_panoramio_%284%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A%E7%A7%A9%E7%88%B6%E7%A5%9E%E7%A4%BE-%E7%A8%B2%E8%8D%B7-01_-_panoramio.jpg",
    "en": "Chichibu Shrine, Saitama",
    "ja": "秩父神社（埼玉県）",
    "others": [
-    "File:Chichibu Shrine - 秩父神社 - panoramio (1).jpg",
     "File:Chichibu Shrine - 秩父神社 - panoramio (5).jpg",
-    "File:Chichibu Hijiri Shrine Wado Museum 1.JPG"
+    "File:Chichibu Shrine - 秩父神社 - panoramio (4).jpg",
+    "File:Chichibu Shrine - 秩父神社 - panoramio (1).jpg"
    ]
   },
   "chiba|Sawara": {
@@ -5878,9 +5878,9 @@
    "en": "Sawara, Chiba",
    "ja": "佐原（千葉県）",
    "others": [
-    "File:Chiba-prefectural-route36,sawara,katori-city,japan.JPG",
-    "File:Manhole cover of Sawara, Katori, Chiba.jpg",
-    "File:Sawara mougins.jpg"
+    "File:Fukuoka City Sawara Ward Office 1-1 Momochi-2-chōme Sawara-ku Fukuoka City 20221130.jpg",
+    "File:Sawara mougins.jpg",
+    "File:Akebono Sawara Kaidō view SE from Sohara INT Akebono 1-chōme Sawara-ku Fukuoka 20230209.jpg"
    ]
   },
   "chiba|Nokogiriyama": {
@@ -5894,8 +5894,8 @@
    "ja": "鋸山（千葉県）",
    "others": [
     "File:Quarry remains at Mt Nokogiriyama, Chiba, Japan3.jpg",
-    "File:Quarry remains at Mt Nokogiriyama, Chiba, Japan.jpg",
-    "File:Quarry remains at Mt Nokogiriyama, Chiba, Japan2.jpg"
+    "File:Quarry remains at Mt Nokogiriyama, Chiba, Japan2.jpg",
+    "File:Quarry remains at Mt Nokogiriyama, Chiba, Japan.jpg"
    ]
   },
   "chiba|Kamogawa": {
@@ -5925,7 +5925,7 @@
    "others": [
     "File:Kujukuri be️️️ach 9.jpg",
     "File:Kujukuri be️️️ach 5.jpg",
-    "File:Kujukuri be️️️ach 2.jpg"
+    "File:Kujukuri be️️️ach 6.jpg"
    ]
   },
   "tokyo|Senso-ji, Asakusa": {
@@ -5939,23 +5939,23 @@
    "ja": "浅草寺（東京都）",
    "others": [
     "File:Senso-ji Temple @ Asakusa (13824525803).jpg",
-    "File:Senso-ji Temple @ Asakusa (14019477806).jpg",
-    "File:Senso-ji Temple @ Asakusa (13824839284).jpg"
+    "File:Senso-ji Temple @ Asakusa (13824839284).jpg",
+    "File:Senso-ji Temple @ Asakusa (14019477806).jpg"
    ]
   },
   "tokyo|Meiji Jingu": {
    "query": "Meiji Jingu Tokyo",
-   "file": "File:Meiji Jingu Stadium aerial view.jpg",
-   "author": "Arne Müseler",
-   "license": "CC BY-SA 3.0 de",
+   "file": "File:2009年、明治神宮で初詣.jpg",
+   "author": "Syced",
+   "license": "CC0",
    "local": "assets/photos/item-atlas-64.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AMeiji_Jingu_Stadium_aerial_view.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A2009%E5%B9%B4%E3%80%81%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE%E3%81%A7%E5%88%9D%E8%A9%A3.jpg",
    "en": "Meiji Jingu, Tokyo",
    "ja": "明治神宮（東京都）",
    "others": [
-    "File:Meiji-jingu-pathway.jpg",
-    "File:Meiji Jingu Stadium 2019c.jpg",
-    "File:Meiji-jingu-gate.jpg"
+    "File:明治神宮野球大会優勝旗.jpg",
+    "File:2009年、明治神宮で初詣 3.jpg",
+    "File:2009年、明治神宮で初詣 2.jpg"
    ]
   },
   "tokyo|Shibuya Crossing": {
@@ -5990,17 +5990,17 @@
   },
   "tokyo|Mount Takao": {
    "query": "Mount Takao Tokyo",
-   "file": "File:View of Tokyo from Mount Takao (35777).jpg",
+   "file": "File:Mount Takao hike in January 9.jpg",
    "author": "Syced",
    "license": "CC0",
    "local": "assets/photos/item-atlas-67.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AView_of_Tokyo_from_Mount_Takao_%2835777%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AMount_Takao_hike_in_January_9.jpg",
    "en": "Mount Takao, Tokyo",
    "ja": "高尾山（東京都）",
    "others": [
-    "File:View of Tokyo from Mount Takao (58673).jpg",
-    "File:View of Tokyo from Mount Takao (54933).jpg",
-    "File:Museum at Mount Takao (48900).jpg"
+    "File:Mount Takao hike in January 3.jpg",
+    "File:Mount Takao hike in January 10.jpg",
+    "File:Climbing down Mount Takao route 6.jpg"
    ]
   },
   "tokyo|Shinjuku Gyoen": {
@@ -6020,17 +6020,17 @@
   },
   "kanagawa|Kamakura Great Buddha": {
    "query": "Kamakura Great Buddha Kanagawa",
-   "file": "File:The Great Buddha of Kamakura, Kanagawa Prefecture; May 2011 (30).jpg",
-   "author": "TAKA@P.P.R.S",
-   "license": "CC BY-SA 2.0",
+   "file": "File:鎌倉大仏.jpg",
+   "author": "Akusiroyo",
+   "license": "CC BY-SA 4.0",
    "local": "assets/photos/item-atlas-69.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AThe_Great_Buddha_of_Kamakura%2C_Kanagawa_Prefecture%3B_May_2011_%2830%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A%E9%8E%8C%E5%80%89%E5%A4%A7%E4%BB%8F.jpg",
    "en": "Kamakura Great Buddha, Kanagawa",
    "ja": "鎌倉大仏（神奈川県）",
    "others": [
-    "File:The Great Buddha of Kamakura, Kanagawa Prefecture; May 2011 (26).jpg",
-    "File:The Great Buddha of Kamakura, Kanagawa Prefecture; May 2011 (35).jpg",
-    "File:The Great Buddha of Kamakura, Kanagawa Prefecture; May 2011 (36).jpg"
+    "File:鎌倉大仏 - panoramio.jpg",
+    "File:鎌倉 大仏 (12452371405).jpg",
+    "File:鎌倉大仏5 - panoramio.jpg"
    ]
   },
   "kanagawa|Tsurugaoka Hachimangu": {
@@ -6043,24 +6043,9 @@
    "en": "Tsurugaoka Hachimangu, Kanagawa",
    "ja": "鶴岡八幡宮（神奈川県）",
    "others": [
-    "File:Lion - Tsurugaoka Hachiman-gū - Kamakura, Kanagawa, Japan - DSC08327.JPG",
-    "File:Stele - Tsurugaoka Hachiman-gū - Kamakura, Kanagawa, Japan - DSC08302.JPG",
-    "File:Lion - Tsurugaoka Hachiman-gū - Kamakura, Kanagawa, Japan - DSC08325.JPG"
-   ]
-  },
-  "kanagawa|Enoshima": {
-   "query": "Enoshima Kanagawa",
-   "file": "File:Constructed areas on Enoshima 16.jpg",
-   "author": "Syced",
-   "license": "CC0",
-   "local": "assets/photos/item-atlas-71.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AConstructed_areas_on_Enoshima_16.jpg",
-   "en": "Enoshima, Kanagawa",
-   "ja": "江の島（神奈川県）",
-   "others": [
-    "File:Enoshima Banner.jpg",
-    "File:Enoshima 20170210-2.jpg",
-    "File:Sōshu enoshima benzaiten kaichō sankei gunshū no zu LCCN2008661169.jpg"
+    "File:Tsurugaoka Hachimangu (11417).jpg",
+    "File:Torii of Tsurugaoka Hachimangu, near the seaside.jpg",
+    "File:Tsurugaoka hachimangu himorogi.jpg"
    ]
   },
   "kanagawa|Yokohama Chinatown": {
@@ -6080,30 +6065,30 @@
   },
   "kanagawa|Hakone": {
    "query": "Hakone Kanagawa",
-   "file": "File:August 2009, Rain in Hakone -87760.jpeg",
+   "file": "File:August 2009, rain in Hakone -23351.jpeg",
    "author": "Syced",
    "license": "CC0",
    "local": "assets/photos/item-atlas-73.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AAugust_2009%2C_Rain_in_Hakone_-87760.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AAugust_2009%2C_rain_in_Hakone_-23351.jpeg",
    "en": "Hakone, Kanagawa",
    "ja": "箱根（神奈川県）",
    "others": [
-    "File:September 2008, hiking in Hakone 4.jpg",
     "File:August 2009, Rain in Hakone -93677.jpeg",
-    "File:August 2009, Rain in Hakone -32354.jpeg"
+    "File:August 2009, rain in Hakone -81872.jpeg",
+    "File:August 2009, rain in Hakone -40062.jpeg"
    ]
   },
   "kanagawa|Odawara Castle": {
    "query": "Odawara Castle Kanagawa",
-   "file": "File:Odawara Castle Girls wearing red kimono near the keep tower.jpg",
-   "author": "Ymblanter",
-   "license": "CC BY-SA 4.0",
+   "file": "File:Odawara-jo.jpg",
+   "author": "Akonnchiroll",
+   "license": "CC BY 4.0",
    "local": "assets/photos/item-atlas-74.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AOdawara_Castle_Girls_wearing_red_kimono_near_the_keep_tower.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AOdawara-jo.jpg",
    "en": "Odawara Castle, Kanagawa",
    "ja": "小田原城（神奈川県）",
    "others": [
-    "File:Odawara Castle 20211201.jpg",
+    "File:Odawara Castle Girls wearing red kimono near the keep tower.jpg",
     "File:Odawara Castle Keep seen from Odawara Station.jpg",
     "File:161223 Odawara Castle Odawara Japan04n.jpg"
    ]
@@ -6140,17 +6125,17 @@
   },
   "niigata|Yahiko Shrine": {
    "query": "Yahiko Shrine Niigata",
-   "file": "File:Bō Jinja Shrine, Yahiko, Niigata, Japan, June 2020.jpg",
-   "author": "Tail furry",
+   "file": "File:上諏訪神社（彌彦神社末社）.jpg",
+   "author": "Bernie Ongewe",
    "license": "CC BY-SA 4.0",
    "local": "assets/photos/item-atlas-77.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AB%C5%8D_Jinja_Shrine%2C_Yahiko%2C_Niigata%2C_Japan%2C_June_2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A%E4%B8%8A%E8%AB%8F%E8%A8%AA%E7%A5%9E%E7%A4%BE%EF%BC%88%E5%BD%8C%E5%BD%A6%E7%A5%9E%E7%A4%BE%E6%9C%AB%E7%A4%BE%EF%BC%89.jpg",
    "en": "Yahiko Shrine, Niigata",
    "ja": "彌彦神社（新潟県）",
    "others": [
-    "File:Yahiko Shrine (148949331).jpeg",
-    "File:Iyahiko-jinja 1.JPG",
-    "File:Daidaikagura at Yahiko jinjya 008.jpg"
+    "File:彌彦神社 - panoramio.jpg",
+    "File:彌彦神社 - panoramio (1).jpg",
+    "File:彌彦神社 - panoramio (7).jpg"
    ]
   },
   "niigata|Echigo-Yuzawa": {
@@ -6168,34 +6153,19 @@
     "File:Echigo Yuzawa sden from Yuzawa Kōgen 2.jpg"
    ]
   },
-  "niigata|Tsubame-Sanjo": {
-   "query": "Tsubame-Sanjo Niigata",
-   "file": "File:Tsubane-Sanjo Station Tsubame Entrance Mar2022.jpg",
-   "author": "Drph17",
-   "license": "CC BY 4.0",
-   "local": "assets/photos/item-atlas-79.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ATsubane-Sanjo_Station_Tsubame_Entrance_Mar2022.jpg",
-   "en": "Tsubame-Sanjo, Niigata",
-   "ja": "燕三条（新潟県）",
-   "others": [
-    "File:Tsubame-Sanjo Station 2020.jpg",
-    "File:New tsubame-sanjo sta.jpg",
-    "File:Tsubame-Sanjo Station - wicket of Yahiko Line.JPG"
-   ]
-  },
   "toyama|Tateyama Kurobe Alpine Route": {
    "query": "Tateyama Kurobe Alpine Route Toyama",
-   "file": "File:WV Tateyama Kurobe Alpine Route Banner.jpg",
-   "author": "Batholith",
-   "license": "Public domain",
+   "file": "File:Tateyama Kurobe Alpine Route - AlpineRoute6316.jpg",
+   "author": "lumoplank",
+   "license": "CC0",
    "local": "assets/photos/item-atlas-80.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AWV_Tateyama_Kurobe_Alpine_Route_Banner.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATateyama_Kurobe_Alpine_Route_-_AlpineRoute6316.jpg",
    "en": "Tateyama Kurobe Alpine Route, Toyama",
    "ja": "立山黒部アルペンルート（富山県）",
    "others": [
-    "File:Tateyama Kurobe Alpine Route - AlpineRoute6292.jpg",
-    "File:Tateyama Kurobe Alpine Route (2017-05-02) - Flickr.jpg",
-    "File:Tateyama Kurobe Alpine Route - AlpineRoute6287.jpg"
+    "File:WV Tateyama Kurobe Alpine Route Banner.jpg",
+    "File:Tateyama Kurobe Alpine Route - AlpineRoute6309.jpg",
+    "File:Tateyama Kurobe Alpine Route - AlpineRoute6292.jpg"
    ]
   },
   "toyama|Gokayama": {
@@ -6210,7 +6180,7 @@
    "others": [
     "File:Gokayama traditional houses, Toyama Prefecture; September 2019 (12).jpg",
     "File:Gokayama traditional houses, Toyama Prefecture; September 2019 (06).jpg",
-    "File:Gokayama traditional houses, Toyama Prefecture; September 2019 (09).jpg"
+    "File:Gokayama traditional houses, Toyama Prefecture; September 2019 (01).jpg"
    ]
   },
   "toyama|Kurobe Gorge": {
@@ -6223,9 +6193,9 @@
    "en": "Kurobe Gorge, Toyama",
    "ja": "黒部峡谷（富山県）",
    "others": [
+    "File:Kurobe Gorge Railway 07.jpg",
     "File:Kurobe Gorge in Keyakidaira.JPG",
-    "File:Winter Sidewalk along the Kurobe River in the Kurobe Gorge 02.JPG",
-    "File:Winter Sidewalk along the Kurobe River in the Kurobe Gorge 01.JPG"
+    "File:Kurobe truck 001.JPG"
    ]
   },
   "toyama|Toyama Bay": {
@@ -6240,7 +6210,7 @@
    "others": [
     "File:Toyama Bay - panoramio.jpg",
     "File:Tsurugigozen and Toyama Bay from Bessan.jpg",
-    "File:A mirage in Toyama Bay.jpg"
+    "File:富山湾.jpg"
    ]
   },
   "ishikawa|Kenrokuen": {
@@ -6255,22 +6225,7 @@
    "others": [
     "File:Ishikawa Kenrokuen at night 156 xl.jpg",
     "File:131109 Kenrokuen Kanazawa Ishikawa pref Japan05s3.jpg",
-    "File:Kenrokuen linterna fall.JPG"
-   ]
-  },
-  "ishikawa|Higashi Chaya District": {
-   "query": "Higashi Chaya District Ishikawa",
-   "file": "File:Higashi Chaya District (54142264977).jpg",
-   "author": "Ryohei Noda",
-   "license": "CC BY 2.0",
-   "local": "assets/photos/item-atlas-85.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AHigashi_Chaya_District_%2854142264977%29.jpg",
-   "en": "Higashi Chaya District, Ishikawa",
-   "ja": "ひがし茶屋街（石川県）",
-   "others": [
-    "File:Higashi Chaya District, Kanazawa - Jul 19, 2011.jpg",
-    "File:Inside of a tea house in the Higashi chaya-gai district (Kanazawa) - panoramio.jpg",
-    "File:Old wooden teahouses in Higashi Chaya district, Kanazawa, September 2024.jpg"
+    "File:Ishikawa Kenrokuen at night 608 xl.jpg"
    ]
   },
   "ishikawa|21st Century Museum of Contemporary Art, Kanazawa": {
@@ -6290,32 +6245,32 @@
   },
   "ishikawa|Wajima": {
    "query": "Wajima Ishikawa",
-   "file": "File:Wajima Taisai Kiriko.jpg",
-   "author": "Catalogingcsusb1",
-   "license": "CC BY 4.0",
+   "file": "File:Wajima City Hall.jpg",
+   "author": "2010/09/26",
+   "license": "CC BY-SA 3.0",
    "local": "assets/photos/item-atlas-87.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AWajima_Taisai_Kiriko.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AWajima_City_Hall.jpg",
    "en": "Wajima, Ishikawa",
    "ja": "輪島（石川県）",
    "others": [
-    "File:Wajima City Hall.jpg",
-    "File:Giant tai (red seabream) lantern at the Wajima Taisai festival.jpg",
-    "File:Wajima (Horse).jpg"
+    "File:Wajima Shiroyone Senmaida Rice Terraces.jpg",
+    "File:Wajima Port - May 15, 2012.jpg",
+    "File:Ishikawa prefectural road route 001, Wajima, Ichinosaka.jpg"
    ]
   },
   "ishikawa|Yamanaka Onsen": {
    "query": "Yamanaka Onsen Ishikawa",
-   "file": "File:Yamanaka Onsen branch 20060816.jpg",
-   "author": "Suikotei",
+   "file": "File:山中温泉総湯菊の湯.jpg",
+   "author": "Koda6029",
    "license": "CC BY-SA 4.0",
    "local": "assets/photos/item-atlas-88.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AYamanaka_Onsen_branch_20060816.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A%E5%B1%B1%E4%B8%AD%E6%B8%A9%E6%B3%89%E7%B7%8F%E6%B9%AF%E8%8F%8A%E3%81%AE%E6%B9%AF.jpg",
    "en": "Yamanaka Onsen, Ishikawa",
    "ja": "山中温泉（石川県）",
    "others": [
-    "File:260606 Yamanaka Onsen Kaga Ishikawa pref Japan09s3.jpg",
-    "File:260606 Yamanaka Onsen Kaga Ishikawa pref Japan04s3.jpg",
-    "File:260606 Yamanaka Onsen Kaga Ishikawa pref Japan07s3.jpg"
+    "File:Yamanaka Onsen.JPG",
+    "File:Landscape photography of Yamanaka Onsen Ozuchi Town.jpg",
+    "File:Tebikigasolinepump.jpg"
    ]
   },
   "fukui|Tojinbo": {
@@ -6329,23 +6284,23 @@
    "ja": "東尋坊（福井県）",
    "others": [
     "File:Tojinbo cliffs, Fukui Prefecture; September 2019 (03).jpg",
-    "File:Tojinbo cliffs, Fukui Prefecture; September 2019 (04).jpg",
-    "File:Tojinbo cliffs, Fukui Prefecture; September 2019 (01).jpg"
+    "File:Tojinbo cliffs, Fukui Prefecture; September 2019 (01).jpg",
+    "File:Tojinbo cliffs, Fukui Prefecture; September 2019 (02).jpg"
    ]
   },
   "fukui|Eiheiji": {
    "query": "Eiheiji Fukui",
-   "file": "File:Fukui Prefectural Road Route 245 Eiheiji Line (Shihi, Eiheiji Town).jpg",
-   "author": "小石川人晃",
-   "license": "CC BY-SA 4.0",
+   "file": "File:Eiheiji Town Hall.jpg",
+   "author": "Hirorinmasa",
+   "license": "CC BY-SA 3.0",
    "local": "assets/photos/item-atlas-90.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AFukui_Prefectural_Road_Route_245_Eiheiji_Line_%28Shihi%2C_Eiheiji_Town%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AEiheiji_Town_Hall.jpg",
    "en": "Eiheiji, Fukui",
    "ja": "永平寺（福井県）",
    "others": [
-    "File:Eiheiji Town Hall.jpg",
-    "File:Eiheiji Sansyokaku (Eiheiji Town, Fukui Prefecture).jpg",
-    "File:Eiheiji Butsuden (Eiheiji Town, Fukui Prefecture).jpg"
+    "File:Pond of Eiheiji in September 2024.jpg",
+    "File:Eiheiji 2010 09.jpg",
+    "File:Eiheiji Sansyokaku (Eiheiji Town, Fukui Prefecture).jpg"
    ]
   },
   "fukui|Ichijodani Asakura Family Historic Ruins": {
@@ -6373,8 +6328,8 @@
    "en": "Fukui Prefectural Dinosaur Museum, Fukui",
    "ja": "福井県立恐竜博物館（福井県）",
    "others": [
-    "File:Fukui Prefectural Dinosaur Museum 20210504 59.jpg",
     "File:Fukui Prefectural Dinosaur Museum 20210504 27.jpg",
+    "File:Fukui Prefectural Dinosaur Museum 20210504 59.jpg",
     "File:Fukui Prefectural Dinosaur Museum 20210504 60.jpg"
    ]
   },
@@ -6388,9 +6343,9 @@
    "en": "Maruoka Castle, Fukui",
    "ja": "丸岡城（福井県）",
    "others": [
-    "File:Maruoka-jo Castle 1910.jpg",
     "File:View from Maruoka Castle.jpg",
-    "File:Maruoka stone.jpg"
+    "File:Maruoka-jo Castle 1910.jpg",
+    "File:Maruoka-jo Sakura.JPG"
    ]
   },
   "yamanashi|Lake Kawaguchi": {
@@ -6405,22 +6360,22 @@
    "others": [
     "File:Lake Kawaguchi in Fujikawaguchiko, Yamanashi 16-09-2024.jpg",
     "File:Lake Kawaguchi in Fujikawaguchiko, Yamanashi 16-09-2024 (1).jpg",
-    "File:Mt. Fuji view from Lake Kawaguchi.jpg"
+    "File:Lake Kawaguchi @ Trail to Lake Kawaguchiko @ Hike to Mount Mitsutoge @ Yamanashi (14108176101).jpg"
    ]
   },
   "yamanashi|Chureito Pagoda": {
    "query": "Chureito Pagoda Yamanashi",
-   "file": "File:Chureito Pagoda Snapshot.jpg",
-   "author": "1i1ian",
+   "file": "File:Chureito Pagoda.jpg",
+   "author": "Manish Prabhune",
    "license": "CC BY-SA 4.0",
    "local": "assets/photos/item-atlas-95.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AChureito_Pagoda_Snapshot.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AChureito_Pagoda.jpg",
    "en": "Chureito Pagoda, Yamanashi",
    "ja": "忠霊塔（山梨県）",
    "others": [
-    "File:Chureito Pagoda.jpg",
     "File:Chureito Pagoda and Mount Fuji 2023-03-07.jpg",
-    "File:Chureito Pagoda and Mount Fuji 20241022.jpg"
+    "File:Chureito Pagoda and Mount Fuji 20241022.jpg",
+    "File:Chureito Pagoda and Mount Fuji.jpg"
    ]
   },
   "yamanashi|Oshino Hakkai": {
@@ -6433,24 +6388,24 @@
    "en": "Oshino Hakkai, Yamanashi",
    "ja": "忍野八海（山梨県）",
    "others": [
-    "File:Oshino Hakkai - Oshino6874.jpg",
     "File:231028 Waku-ike Oshino Hakkai springs Oshino Yamanashi pref Japan01s3.jpg",
+    "File:Oshino Hakkai - Oshino6874.jpg",
     "File:A Water Mill at Oshino Hakkai - panoramio.jpg"
    ]
   },
   "yamanashi|Shosenkyo": {
    "query": "Shosenkyo Yamanashi",
-   "file": "File:Yamanashi Shosenkyo xl.jpg",
-   "author": "Unknown authorUnknown author",
-   "license": "CC BY 4.0",
+   "file": "File:Kakuenpou in autumn.jpg",
+   "author": "Captain76",
+   "license": "CC BY-SA 3.0",
    "local": "assets/photos/item-atlas-97.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AYamanashi_Shosenkyo_xl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKakuenpou_in_autumn.jpg",
    "en": "Shosenkyo, Yamanashi",
    "ja": "昇仙峡（山梨県）",
    "others": [
-    "File:Hinomaru-Yamanashi Kotsu OP-06 Sky Bus Shosenkyo 2021.jpg",
-    "File:Shosenkyo-1.jpg",
-    "File:Ujo Noguchi who visited Shosenkyo Valley in 1927.JPG"
+    "File:Yamanashi Shosenkyo xl.jpg",
+    "File:Shosenkyo-2.jpg",
+    "File:Shosenkyo Arakawa-1b.jpg"
    ]
   },
   "yamanashi|Takeda Shrine": {
@@ -6478,7 +6433,7 @@
    "en": "Zenko-ji, Nagano",
    "ja": "善光寺（長野県）",
    "others": [
-    "File:Zenko-ji Shrine, Nagano; October 2018 (11).jpg",
+    "File:Zenko-ji temple buddhas.jpg",
     "File:Zenko-ji Shrine, Nagano; October 2018 (18).jpg",
     "File:Zenko-ji Shrine, Nagano; October 2018 (06).jpg"
    ]
@@ -6493,24 +6448,24 @@
    "en": "Matsumoto Castle, Nagano",
    "ja": "松本城（長野県）",
    "others": [
+    "File:Inui Kotenshu roof details seen from the Dai-Tenshu, Matsumoto Castle, 2016.jpg",
     "File:130608 Matsumoto Castle Matsumoto Nagano pref Japan02bs4.jpg",
-    "File:130608 Matsumoto Castle Matsumoto Nagano pref Japan01bs5.jpg",
-    "File:Inui Kotenshu roof details seen from the Dai-Tenshu, Matsumoto Castle, 2016.jpg"
+    "File:130608 Matsumoto Castle Matsumoto Nagano pref Japan01bs5.jpg"
    ]
   },
   "nagano|Kamikochi": {
    "query": "Kamikochi Nagano",
-   "file": "File:Kamikōchi, Hida Mountains range, Nagano Prefecture; September 2007 (03).jpg",
+   "file": "File:Kamikōchi, Hida Mountains range, Nagano Prefecture; September 2007 (12).jpg",
    "author": "skyseeker",
    "license": "CC BY 2.0",
    "local": "assets/photos/item-atlas-101.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AKamik%C5%8Dchi%2C_Hida_Mountains_range%2C_Nagano_Prefecture%3B_September_2007_%2803%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKamik%C5%8Dchi%2C_Hida_Mountains_range%2C_Nagano_Prefecture%3B_September_2007_%2812%29.jpg",
    "en": "Kamikochi, Nagano",
    "ja": "上高地（長野県）",
    "others": [
     "File:Kamikōchi, Hida Mountains range, Nagano Prefecture; September 2007 (13).jpg",
-    "File:Kamikōchi, Hida Mountains range, Nagano Prefecture; September 2007 (12).jpg",
-    "File:Kamikōchi, Hida Mountains range, Nagano Prefecture; September 2007 (09).jpg"
+    "File:Kamikōchi, Hida Mountains range, Nagano Prefecture; September 2007 (10).jpg",
+    "File:Kamikōchi, Hida Mountains range, Nagano Prefecture; September 2007 (08).jpg"
    ]
   },
   "nagano|Jigokudani Monkey Park": {
@@ -6553,8 +6508,8 @@
    "en": "Tsumago-juku, Nagano",
    "ja": "妻籠宿（長野県）",
    "others": [
-    "File:Tsumago-juku, Nagiso, Nagano, Japan (3599672649).jpg",
     "File:Tsumago-juku, Nagiso, Nagano, Japan (3599669155).jpg",
+    "File:Tsumago-juku, Nagiso, Nagano, Japan (3599672649).jpg",
     "File:Looking up the Nakasendō in the central part of the village, Tsumago-juku, Nagiso, 2016.jpg"
    ]
   },
@@ -6568,9 +6523,9 @@
    "en": "Shirakawa-go, Gifu",
    "ja": "白川郷（岐阜県）",
    "others": [
-    "File:Ogi Shirakawa06n3200.jpg",
-    "File:Shirakawa-go 白川村 close up.jpg",
-    "File:Shirakawa-go 01.jpg"
+    "File:2024-10-26 Shirakawa-go 02.jpg",
+    "File:2024-10-25 Shirakawa-go 2.jpg",
+    "File:2024-10-26 Shirakawa-go 10.jpg"
    ]
   },
   "gifu|Takayama Old Town": {
@@ -6644,8 +6599,8 @@
    "ja": "三保松原（静岡県）",
    "others": [
     "File:Miho no Matsubara 01.jpg",
-    "File:Miho no Matsubara 13.jpg",
-    "File:Miho no Matsubara 08.jpg"
+    "File:Miho no Matsubara 08.jpg",
+    "File:Miho no Matsubara 13.jpg"
    ]
   },
   "shizuoka|Shuzenji": {
@@ -6659,8 +6614,8 @@
    "ja": "修善寺（静岡県）",
    "others": [
     "File:181124 Shuzenji Station Izu Shizuoka pref Japan01s3.jpg",
-    "File:181124 Shuzenji Station Izu Shizuoka pref Japan02s3.jpg",
-    "File:181124 Shuzenji Station Izu Shizuoka pref Japan03s3.jpg"
+    "File:181124 Shuzenji Station Izu Shizuoka pref Japan03s3.jpg",
+    "File:181124 Shuzenji Station Izu Shizuoka pref Japan02s3.jpg"
    ]
   },
   "shizuoka|Atami": {
@@ -6675,937 +6630,7 @@
    "others": [
     "File:Itokawa sakura matsuri.jpg",
     "File:Kamitaga, Atami, Shizuoka Prefecture 413-0101, Japan - panoramio.jpg",
-    "File:Shirakisotima japonica.jpg"
-   ]
-  },
-  "shizuoka|Kunozan Toshogu": {
-   "query": "Kunozan Toshogu Shizuoka",
-   "file": "File:Haiden of Kunozan Toshogu.jpg",
-   "author": "おはぐろ蜻蛉 at Japanese Wikipedia",
-   "license": "Public domain",
-   "local": "assets/photos/item-atlas-113.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AHaiden_of_Kunozan_Toshogu.jpg",
-   "en": "Kunozan Toshogu, Shizuoka",
-   "ja": "久能山東照宮（静岡県）",
-   "others": [
-    "File:Kunosan Toshogu8.jpg",
-    "File:Kunosan Toshogu12d.jpg",
-    "File:231006 Kunozan Tosho-gu Shizuoka Japan32s3.jpg"
-   ]
-  },
-  "aichi|Nagoya Castle": {
-   "query": "Nagoya Castle Aichi",
-   "file": "File:Nagoya Castle(Larger).jpg",
-   "author": "Base64",
-   "license": "CC BY-SA 3.0",
-   "local": "assets/photos/item-atlas-115.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ANagoya_Castle%28Larger%29.jpg",
-   "en": "Nagoya Castle, Aichi",
-   "ja": "名古屋城（愛知県）",
-   "others": [
-    "File:Nagoya Castle(Edit2).jpg",
-    "File:Westin Nagoya Castle and Moat.JPG",
-    "File:Westin Nagoya Castle (2015-03-31).JPG"
-   ]
-  },
-  "aichi|Inuyama Castle": {
-   "query": "Inuyama Castle Aichi",
-   "file": "File:Castle in Inuyama.JPG",
-   "author": "ThorstenS",
-   "license": "CC BY-SA 3.0",
-   "local": "assets/photos/item-atlas-117.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ACastle_in_Inuyama.JPG",
-   "en": "Inuyama Castle, Aichi",
-   "ja": "犬山城（愛知県）",
-   "others": [
-    "File:Inuyama Castle view.jpg",
-    "File:Inuyama Castle (Inuyama Aichi) VLux5 hdsr 24.jpg",
-    "File:Inuyama Castle (Inuyama Aichi) VLux5 hdsr 21.jpg"
-   ]
-  },
-  "aichi|Korankei": {
-   "query": "Korankei Aichi",
-   "file": "File:Kōrankei.jpg",
-   "author": "Bariston",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-118.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AK%C5%8Drankei.jpg",
-   "en": "Korankei, Aichi",
-   "ja": "香嵐渓（愛知県）",
-   "others": [
-    "File:Korankei gorge 1.jpg",
-    "File:Korankei-1.jpg",
-    "File:Korankei in the spring season, Asuke-cho Toyota-city, 2013.jpg"
-   ]
-  },
-  "aichi|Toyota Commemorative Museum": {
-   "query": "Toyota Commemorative Museum Aichi",
-   "file": "File:Toyota 2000GT EV トヨタ産業技術記念館.jpg",
-   "author": "CatseyeTaku",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-119.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AToyota_2000GT_EV_%E3%83%88%E3%83%A8%E3%82%BF%E7%94%A3%E6%A5%AD%E6%8A%80%E8%A1%93%E8%A8%98%E5%BF%B5%E9%A4%A8.jpg",
-   "en": "Toyota Commemorative Museum, Aichi",
-   "ja": "トヨタ産業技術記念館（愛知県）",
-   "others": [
-    "File:Toyota tecno museum.jpg",
-    "File:トヨタグループ館 - 1.jpg",
-    "File:トヨタグループ館 - 2.jpg"
-   ]
-  },
-  "mie|Ise Jingu": {
-   "query": "Ise Jingu Mie",
-   "file": "File:Ise Ise-jingu Kagura-den 06.jpg",
-   "author": "Zairon",
-   "license": "CC BY 4.0",
-   "local": "assets/photos/item-atlas-120.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AIse_Ise-jingu_Kagura-den_06.jpg",
-   "en": "Ise Jingu, Mie",
-   "ja": "伊勢神宮（三重県）",
-   "others": [
-    "File:Ise Ise-jingu Kagura-den 07.jpg",
-    "File:Ise Ise-jingu Kagura-den 05.jpg",
-    "File:Ise Ise-jingu Kagura-den 08.jpg"
-   ]
-  },
-  "mie|Okage Yokocho": {
-   "query": "Okage Yokocho Mie",
-   "file": "File:Okage Yokocho02-r.jpg",
-   "author": "Oilstreet",
-   "license": "CC BY 2.5",
-   "local": "assets/photos/item-atlas-121.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AOkage_Yokocho02-r.jpg",
-   "en": "Okage Yokocho, Mie",
-   "ja": "おかげ横丁（三重県）",
-   "others": [
-    "File:Ise Mie Okage Yokocho 19.jpg",
-    "File:Ise Mie Okage Yokocho 24.jpg",
-    "File:Ise Mie Okage Yokocho 21.jpg"
-   ]
-  },
-  "mie|Ago Bay": {
-   "query": "Ago Bay Mie",
-   "file": "File:Ago Bay and Jirōrokurō Beach.JPG",
-   "author": "Alpsdake",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-123.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AAgo_Bay_and_Jir%C5%8Drokur%C5%8D_Beach.JPG",
-   "en": "Ago Bay, Mie",
-   "ja": "英虞湾（三重県）",
-   "others": [
-    "File:Mie Ago-wan sunset xl.jpg",
-    "File:Ago Bay Boat 01.jpg",
-    "File:Pearl cultivation site in Masaki, Ago bay.jpg"
-   ]
-  },
-  "mie|Iga Ninja Museum": {
-   "query": "Iga Ninja Museum Mie",
-   "file": "File:Ninja MUSEUM of Igaryu , 伊賀流忍者博物館 - panoramio (4).jpg",
-   "author": "z tanuki",
-   "license": "CC BY 3.0",
-   "local": "assets/photos/item-atlas-124.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ANinja_MUSEUM_of_Igaryu_%2C_%E4%BC%8A%E8%B3%80%E6%B5%81%E5%BF%8D%E8%80%85%E5%8D%9A%E7%89%A9%E9%A4%A8_-_panoramio_%284%29.jpg",
-   "en": "Iga Ninja Museum, Mie",
-   "ja": "伊賀流忍者博物館（三重県）",
-   "others": [
-    "File:Ninja MUSEUM of Igaryu , 伊賀流忍者博物館 - panoramio.jpg",
-    "File:Ninja MUSEUM of Igaryu , 伊賀流忍者博物館 - panoramio (1).jpg",
-    "File:Ninja MUSEUM of Igaryu , 伊賀流忍者博物館 - panoramio (3).jpg"
-   ]
-  },
-  "shiga|Lake Biwa": {
-   "query": "Lake Biwa Shiga",
-   "file": "File:LakeBiwa 20190505 085953.jpg",
-   "author": "Ka23 13",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-125.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ALakeBiwa_20190505_085953.jpg",
-   "en": "Lake Biwa, Shiga",
-   "ja": "琵琶湖（滋賀県）",
-   "others": [
-    "File:LakeBiwa 20190503 170513.jpg",
-    "File:Drone shot of Otsu and Lake Biwa 2.jpg",
-    "File:Lake Biwa from Omimaiko beach.jpg"
-   ]
-  },
-  "shiga|Hikone Castle": {
-   "query": "Hikone Castle Shiga",
-   "file": "File:Hikone Castle November 2016 -02.jpg",
-   "author": "Martin Falbisoner",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-126.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AHikone_Castle_November_2016_-02.jpg",
-   "en": "Hikone Castle, Shiga",
-   "ja": "彦根城（滋賀県）",
-   "others": [
-    "File:Hikone Castle November 2016 -01.jpg",
-    "File:Hikone Castle Museum01s3200.jpg",
-    "File:Colored leaves at Hikone castle 彦根城の紅葉 (2114707695).jpg"
-   ]
-  },
-  "shiga|Enryaku-ji": {
-   "query": "Enryaku-ji Shiga",
-   "file": "File:Enryaku-ji building.jpg",
-   "author": "Oilstreet",
-   "license": "CC BY 2.5",
-   "local": "assets/photos/item-atlas-127.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AEnryaku-ji_building.jpg",
-   "en": "Enryaku-ji, Shiga",
-   "ja": "比叡山延暦寺（滋賀県）",
-   "others": [
-    "File:Otsu Enryaku-ji 3.jpg",
-    "File:Otsu Enryaku-ji 04.jpg",
-    "File:Otsu Enryaku-ji Fire Service.jpg"
-   ]
-  },
-  "shiga|Omi-Hachiman": {
-   "query": "Omi-Hachiman Shiga",
-   "file": "File:Omi-Hachiman Station Platform.JPG",
-   "author": "もんじゃ",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-128.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AOmi-Hachiman_Station_Platform.JPG",
-   "en": "Omi-Hachiman, Shiga",
-   "ja": "近江八幡（滋賀県）",
-   "others": [
-    "File:Ohmi Railway Omi-Hachiman station platform.JPG",
-    "File:Ohmi Railway Omi-Hachiman Station platform.jpg",
-    "File:Omihachiman sta01s5s3200.jpg"
-   ]
-  },
-  "shiga|Miho Museum": {
-   "query": "Miho Museum Shiga",
-   "file": "File:241119 MIHO MUSEUM Koga Shiga pref Japan08s3.jpg",
-   "author": "663highland",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-129.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3A241119_MIHO_MUSEUM_Koga_Shiga_pref_Japan08s3.jpg",
-   "en": "Miho Museum, Shiga",
-   "ja": "MIHO MUSEUM（滋賀県）",
-   "others": [
-    "File:Yohen Tenmoku Tea Bowl(MIHO MUSEUM).jpg",
-    "File:241119 MIHO MUSEUM Koga Shiga pref Japan12s3.jpg",
-    "File:241119 MIHO MUSEUM Koga Shiga pref Japan19s3.jpg"
-   ]
-  },
-  "kyoto|Fushimi Inari Taisha": {
-   "query": "Fushimi Inari Taisha Kyoto",
-   "file": "File:Torii path with lantern at Fushimi Inari Taisha Shrine, Kyoto, Japan.jpg",
-   "author": "Basile Morin",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-130.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ATorii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg",
-   "en": "Fushimi Inari Taisha, Kyoto",
-   "ja": "伏見稲荷大社（京都府）",
-   "others": [
-    "File:KyotoFushimiInariLarge.jpg",
-    "File:Inscriptions on torii, Fushimi Inari shrine, Kyoto.jpg",
-    "File:Fushimi Inari-taisha, Kyoto, 20240818 1343 4411.jpg"
-   ]
-  },
-  "kyoto|Kiyomizu-dera": {
-   "query": "Kiyomizu-dera Kyoto",
-   "file": "File:Kiyomizu-dera, Kyoto, November 2016 -07.jpg",
-   "author": "Martin Falbisoner",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-131.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AKiyomizu-dera%2C_Kyoto%2C_November_2016_-07.jpg",
-   "en": "Kiyomizu-dera, Kyoto",
-   "ja": "清水寺（京都府）",
-   "others": [
-    "File:Kiyomizu-dera, Kyoto, November 2016 -01.jpg",
-    "File:Kiyomizu-dera, Kyoto, November 2016 -06.jpg",
-    "File:Interior view of the Buddhist temple Amidado with a golden statue of the Buddha seated Kiyomizu-dera Kyoto Japan.jpg"
-   ]
-  },
-  "kyoto|Kinkaku-ji": {
-   "query": "Kinkaku-ji Kyoto",
-   "file": "File:Water reflection of Kinkaku-ji Temple a sunny day, Kyoto, Japan.jpg",
-   "author": "Basile Morin",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-132.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AWater_reflection_of_Kinkaku-ji_Temple_a_sunny_day%2C_Kyoto%2C_Japan.jpg",
-   "en": "Kinkaku-ji, Kyoto",
-   "ja": "金閣寺（京都府）",
-   "others": [
-    "File:Kinkaku-ji in November 2016 -02.jpg",
-    "File:Kinkaku-ji the Golden Temple in Kyoto overlooking the lake - high rez.JPG",
-    "File:Golden Pavilion, Kinkaku-ji, Kyoto, 20240820 1523 5130.jpg"
-   ]
-  },
-  "kyoto|Arashiyama": {
-   "query": "Arashiyama Kyoto",
-   "file": "File:Bamboo Forest, Arashiyama, Kyoto, Japan.jpg",
-   "author": "Basile Morin",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-133.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ABamboo_Forest%2C_Arashiyama%2C_Kyoto%2C_Japan.jpg",
-   "en": "Arashiyama, Kyoto",
-   "ja": "嵐山（京都府）",
-   "others": [
-    "File:Kimono Forest at night, Arashiyama Station, Arashiyama, Kyoto, Japan.jpg",
-    "File:Japanese buddhist monk by Arashiyama cut.jpg",
-    "File:Bamboo Grove, Arashiyama, Kyoto, Japan.jpg"
-   ]
-  },
-  "kyoto|Gion": {
-   "query": "Gion Kyoto",
-   "file": "File:Wooden and bamboo facades of dwellings with sudare in a cobbled street of Gion, perspective effect with vanishing point, Kyoto, Japan.jpg",
-   "author": "Unknown",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-134.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AWooden_and_bamboo_facades_of_dwellings_with_sudare_in_a_cobbled_street_of_Gion%2C_perspective_effect_with_vanishing_point%2C_Kyoto%2C_Japan.jpg",
-   "en": "Gion, Kyoto",
-   "ja": "祇園（京都府）",
-   "others": [
-    "File:Facade of a dwelling with sudare, wooden balustrades and yellow lamp, Shinbashi-dori, Gion, Kyoto, Japan.jpg",
-    "File:Gion, Kyoto, Japan22.jpg",
-    "File:Kyoto district de Gion vue 433.jpg"
-   ]
-  },
-  "kyoto|Amanohashidate": {
-   "query": "Amanohashidate Kyoto",
-   "file": "File:Amanohashidate view from Kasamatsu Park01s3s4410.jpg",
-   "author": "663highland",
-   "license": "CC BY 2.5",
-   "local": "assets/photos/item-atlas-135.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AAmanohashidate_view_from_Kasamatsu_Park01s3s4410.jpg",
-   "en": "Amanohashidate, Kyoto",
-   "ja": "天橋立（京都府）",
-   "others": [
-    "File:Amanohashidate View Land09n4592.jpg",
-    "File:Amanohashidate shrine.jpg",
-    "File:Amanohashidate view from Mt Moju02s3s4592.jpg"
-   ]
-  },
-  "osaka|Osaka Castle": {
-   "query": "Osaka Castle Osaka",
-   "file": "File:Osaka Castle Outer Moat and Osaka Business Park, November 2016.jpg",
-   "author": "Martin Falbisoner",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-136.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AOsaka_Castle_Outer_Moat_and_Osaka_Business_Park%2C_November_2016.jpg",
-   "en": "Osaka Castle, Osaka",
-   "ja": "大阪城（大阪府）",
-   "others": [
-    "File:The Siege of Osaka Castle.jpg",
-    "File:Osaka Castle 02bs3200.jpg",
-    "File:At Osaka Castle.JPG"
-   ]
-  },
-  "osaka|Dotonbori": {
-   "query": "Dotonbori Osaka",
-   "file": "File:Dotonbori, Osaka, at night, November 2016.jpg",
-   "author": "Martin Falbisoner",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-137.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ADotonbori%2C_Osaka%2C_at_night%2C_November_2016.jpg",
-   "en": "Dotonbori, Osaka",
-   "ja": "道頓堀（大阪府）",
-   "others": [
-    "File:Osaka Dotonbori Canal.jpg",
-    "File:Dotonbori Street, Osaka Prefecture; November 2013 (08).jpg",
-    "File:Dotonbori Street, Osaka Prefecture; November 2013 (05).jpg"
-   ]
-  },
-  "osaka|Shitennoji": {
-   "query": "Shitennoji Osaka",
-   "file": "File:Scenery of the pond at Shitennō-ji Honbō Park in Osaka, November 2015.jpg",
-   "author": "Laitche",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-138.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AScenery_of_the_pond_at_Shitenn%C5%8D-ji_Honb%C5%8D_Park_in_Osaka%2C_November_2015.jpg",
-   "en": "Shitennoji, Osaka",
-   "ja": "四天王寺（大阪府）",
-   "others": [
-    "File:Shitennoji-mae-Yuhigaoka station platform.jpg",
-    "File:Osaka Shitennoji 08 (2413291334).jpg",
-    "File:Shitennoji (Osaka Tennoji-ku) Temple hdsr S5 ch02.jpg"
-   ]
-  },
-  "osaka|Sumiyoshi Taisha": {
-   "query": "Sumiyoshi Taisha Osaka",
-   "file": "File:Sumiyoshi Taisha-45.jpg",
-   "author": "Immanuelle",
-   "license": "CC BY 4.0",
-   "local": "assets/photos/item-atlas-139.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ASumiyoshi_Taisha-45.jpg",
-   "en": "Sumiyoshi Taisha, Osaka",
-   "ja": "住吉大社（大阪府）",
-   "others": [
-    "File:Sumiyoshi Taisha-36.jpg",
-    "File:Sumiyoshi Taisha-35.jpg",
-    "File:Sumiyoshi Taisha-43.jpg"
-   ]
-  },
-  "osaka|Mozu Kofun (Daisen Kofun)": {
-   "query": "Mozu Kofun (Daisen Kofun) Osaka",
-   "file": "File:Haisho of Daisen Kofun, Mozu Kofun Group, Sakai, Osaka.jpg",
-   "author": "Sakai Yayoi",
-   "license": "CC0",
-   "local": "assets/photos/item-atlas-140.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AHaisho_of_Daisen_Kofun%2C_Mozu_Kofun_Group%2C_Sakai%2C_Osaka.jpg",
-   "en": "Mozu Kofun (Daisen Kofun), Osaka",
-   "ja": "大仙古墳（大阪府）",
-   "others": [
-    "File:Mozu Kofun Group zenkei-2.jpg",
-    "File:Haisho of Daisenryo Kofun, Mozu Kofun Group.jpg",
-    "File:Itasuke Kofun 2026.jpg"
-   ]
-  },
-  "hyogo|Himeji Castle": {
-   "query": "Himeji Castle Hyogo",
-   "file": "File:Château de Himeji02.jpg",
-   "author": "Bernard Gagnon",
-   "license": "CC BY-SA 3.0",
-   "local": "assets/photos/item-atlas-141.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ACh%C3%A2teau_de_Himeji02.jpg",
-   "en": "Himeji Castle, Hyogo",
-   "ja": "姫路城（兵庫県）",
-   "others": [
-    "File:Himeji Castle 0804 1.jpg",
-    "File:Himeji Castle The Keep Towers.jpg",
-    "File:Himeji Castle, November 2016 -02.jpg"
-   ]
-  },
-  "hyogo|Kinosaki Onsen": {
-   "query": "Kinosaki Onsen Hyogo",
-   "file": "File:Kinosaki onsen station.jpg",
-   "author": "Drivephotographer",
-   "license": "CC0",
-   "local": "assets/photos/item-atlas-142.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AKinosaki_onsen_station.jpg",
-   "en": "Kinosaki Onsen, Hyogo",
-   "ja": "城崎温泉（兵庫県）",
-   "others": [
-    "File:Kinosaki-Onsen station 2024 4.jpg",
-    "File:Kinosaki-onsen-STA Gate.jpg",
-    "File:Kinosaki Onsen onsen eggs ac (2).jpg"
-   ]
-  },
-  "hyogo|Arima Onsen": {
-   "query": "Arima Onsen Hyogo",
-   "file": "File:170811 Rokko-Arima Ropeway Kobe Japan00n.jpg",
-   "author": "663highland",
-   "license": "CC BY 2.5",
-   "local": "assets/photos/item-atlas-143.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3A170811_Rokko-Arima_Ropeway_Kobe_Japan00n.jpg",
-   "en": "Arima Onsen, Hyogo",
-   "ja": "有馬温泉（兵庫県）",
-   "others": [
-    "File:Arima Onsen River 2013.jpg",
-    "File:Arima Onsen Kobe04s5s4272.jpg",
-    "File:Arima Onsen WV Banner.jpg"
-   ]
-  },
-  "hyogo|Kobe Harborland": {
-   "query": "Kobe Harborland Hyogo",
-   "file": "File:150219 Hotel La Suite Kobe Harborland Japan02s3.jpg",
-   "author": "663highland",
-   "license": "CC BY 2.5",
-   "local": "assets/photos/item-atlas-144.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3A150219_Hotel_La_Suite_Kobe_Harborland_Japan02s3.jpg",
-   "en": "Kobe Harborland, Hyogo",
-   "ja": "神戸ハーバーランド（兵庫県）",
-   "others": [
-    "File:Kobe-subway-K04-Harborland-station-entrance-1-20231001-080128.jpg",
-    "File:150219 Hotel La Suite Kobe Harborland Japan01s3.jpg",
-    "File:Kobe-subway-K04-Harborland-station-entrance-4-20231001-080630.jpg"
-   ]
-  },
-  "hyogo|Awaji Island": {
-   "query": "Awaji Island Hyogo",
-   "file": "File:Awaji Island milk.JPG",
-   "author": "Mti",
-   "license": "CC BY-SA 3.0",
-   "local": "assets/photos/item-atlas-145.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AAwaji_Island_milk.JPG",
-   "en": "Awaji Island, Hyogo",
-   "ja": "淡路島（兵庫県）",
-   "others": [
-    "File:Awaji chicken Bajiru Sand.jpg",
-    "File:The Westin Awaji Island Resort & Conference Center2020.jpg",
-    "File:Awajishima Island from Bridge World Akashi.jpg"
-   ]
-  },
-  "nara|Todai-ji": {
-   "query": "Todai-ji Nara",
-   "file": "File:Tōdai-ji Mar 2025 05.jpg",
-   "author": "Epicgenius",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-146.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AT%C5%8Ddai-ji_Mar_2025_05.jpg",
-   "en": "Todai-ji, Nara",
-   "ja": "東大寺（奈良県）",
-   "others": [
-    "File:People lighting incense at the Chūmon incense burner, Tōdai-ji, Nara, 2016.jpg",
-    "File:Tōdai-ji Mar 2025 08.jpg",
-    "File:Tōdai-ji Mar 2025 09.jpg"
-   ]
-  },
-  "nara|Nara Park": {
-   "query": "Nara Park Nara",
-   "file": "File:Nara Park, November 2016.jpg",
-   "author": "Martin Falbisoner",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-147.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ANara_Park%2C_November_2016.jpg",
-   "en": "Nara Park, Nara",
-   "ja": "奈良公園（奈良県）",
-   "others": [
-    "File:Nara Park - panoramio (2).jpg",
-    "File:Deer (Cervus nippon centralis) drinking from a ditch, Nara Park, Nara, 2016.jpg",
-    "File:20190121 Nara deer-1.jpg"
-   ]
-  },
-  "nara|Kasuga Taisha": {
-   "query": "Kasuga Taisha Nara",
-   "file": "File:Kasuga-taisha Kokuhō-den.jpg",
-   "author": "Kerakon",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-148.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AKasuga-taisha_Kokuh%C5%8D-den.jpg",
-   "en": "Kasuga Taisha, Nara",
-   "ja": "春日大社（奈良県）",
-   "others": [
-    "File:Sacred Sugi inside Kasuga Taisha shrine.jpg",
-    "File:Kasuga Taisha sacred cedar.jpg",
-    "File:Kasuga-taisha 春日大社 IMG 3690.jpg"
-   ]
-  },
-  "nara|Horyu-ji": {
-   "query": "Horyu-ji Nara",
-   "file": "File:Horyu-ji02s3200.jpg",
-   "author": "663highland",
-   "license": "CC BY 2.5",
-   "local": "assets/photos/item-atlas-149.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AHoryu-ji02s3200.jpg",
-   "en": "Horyu-ji, Nara",
-   "ja": "法隆寺（奈良県）",
-   "others": [
-    "File:Horyu-ji10s3200.jpg",
-    "File:Horyu-ji, November 2016.jpg",
-    "File:Horyu-ji36s3200.jpg"
-   ]
-  },
-  "nara|Yoshinoyama": {
-   "query": "Yoshinoyama Nara",
-   "file": "File:Cherry blossoms at Yoshinoyama 01.jpg",
-   "author": "Tawashi2006",
-   "license": "CC BY 2.1 jp",
-   "local": "assets/photos/item-atlas-150.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ACherry_blossoms_at_Yoshinoyama_01.jpg",
-   "en": "Yoshinoyama, Nara",
-   "ja": "吉野山（奈良県）",
-   "others": [
-    "File:Yoshinoyama ropeway.jpg",
-    "File:Yoshinoyama station in 2014-4-19 No,3.JPG",
-    "File:Yoshinoyama station in 2014-4-19 No,1.JPG"
-   ]
-  },
-  "wakayama|Koyasan": {
-   "query": "Koyasan Wakayama",
-   "file": "File:Narrow rock garden, Kongobuji, Koyasan, 2016.jpg",
-   "author": "DimiTalen",
-   "license": "CC0",
-   "local": "assets/photos/item-atlas-151.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ANarrow_rock_garden%2C_Kongobuji%2C_Koyasan%2C_2016.jpg",
-   "en": "Koyasan, Wakayama",
-   "ja": "高野山（和歌山県）",
-   "others": [
-    "File:高野山 一乗院1 Koyasan (Mount Koya) - panoramio.jpg",
-    "File:Golden lanterns of Miedo, Danjogaran, Koyasan, 2016.jpg",
-    "File:Four-seasons courtyard, Kongobuji, Koyasan, 2016.jpg"
-   ]
-  },
-  "wakayama|Kumano Hongu Taisha": {
-   "query": "Kumano Hongu Taisha Wakayama",
-   "file": "File:Inside the Kumano Hongu Taisha.jpg",
-   "author": "Tim Notari from Tanabe-Shi Wakayama-Ken, Japan",
-   "license": "CC BY-SA 2.0",
-   "local": "assets/photos/item-atlas-152.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AInside_the_Kumano_Hongu_Taisha.jpg",
-   "en": "Kumano Hongu Taisha, Wakayama",
-   "ja": "熊野本宮大社（和歌山県）",
-   "others": [
-    "File:Tanabe Kumano Hongu-Taisha Honden Hongu 5.jpg",
-    "File:Tanabe Kumano Hongu-Taisha Honden Hongu 4.jpg",
-    "File:Tanabe Kumano Hongu-Taisha Lanterns.jpg"
-   ]
-  },
-  "wakayama|Nachi Falls": {
-   "query": "Nachi Falls Wakayama",
-   "file": "File:Nachi Falls 2025-10-13.jpg",
-   "author": "Alpsdake",
-   "license": "CC0",
-   "local": "assets/photos/item-atlas-153.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ANachi_Falls_2025-10-13.jpg",
-   "en": "Nachi Falls, Wakayama",
-   "ja": "那智の滝（和歌山県）",
-   "others": [
-    "File:Nachi Falls 2025-10-13 s2.jpg",
-    "File:Three-storied Pagoda of Seiganto-ji and Nachi Falls 201808.jpg",
-    "File:Nachi Falls 201908-2.jpg"
-   ]
-  },
-  "wakayama|Shirahama": {
-   "query": "Shirahama Wakayama",
-   "file": "File:131221 Sandanbeki Shirahama Wakayama pref Japan01bs5.jpg",
-   "author": "663highland",
-   "license": "CC BY 2.5",
-   "local": "assets/photos/item-atlas-154.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3A131221_Sandanbeki_Shirahama_Wakayama_pref_Japan01bs5.jpg",
-   "en": "Shirahama, Wakayama",
-   "ja": "白浜（和歌山県）",
-   "others": [
-    "File:Shirahama, Wakayama 20210725.jpg",
-    "File:131221 Shirarahama Beach Shirahama Wakayama pref Japan07s3bs.jpg",
-    "File:Shirahama-cho 20210724.jpg"
-   ]
-  },
-  "wakayama|Wakayama Castle": {
-   "query": "Wakayama Castle Wakayama",
-   "file": "File:Wakayama Castle Nishinomaru Garden04bs3200.jpg",
-   "author": "663highland",
-   "license": "CC BY 2.5",
-   "local": "assets/photos/item-atlas-155.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AWakayama_Castle_Nishinomaru_Garden04bs3200.jpg",
-   "en": "Wakayama Castle, Wakayama",
-   "ja": "和歌山城（和歌山県）",
-   "others": [
-    "File:Wakayama Castle 2011 Kuruwa.jpg",
-    "File:Wakayama Castle - Apr 4, 2017 (2).jpg",
-    "File:Wakayama castles aerial shot.jpg"
-   ]
-  },
-  "tottori|Tottori Sand Dunes": {
-   "query": "Tottori Sand Dunes Tottori",
-   "file": "File:Tottori-Sakyu Tottori Japan.JPG",
-   "author": "Hashi photo",
-   "license": "CC BY-SA 3.0",
-   "local": "assets/photos/item-atlas-156.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ATottori-Sakyu_Tottori_Japan.JPG",
-   "en": "Tottori Sand Dunes, Tottori",
-   "ja": "鳥取砂丘（鳥取県）",
-   "others": [
-    "File:Tottori Tottori Sand Dunes 68.jpg",
-    "File:Tottori Tottori Sand Dunes 50.jpg",
-    "File:Tottori Sand Dunes 20170128-8.jpg"
-   ]
-  },
-  "tottori|Mount Daisen": {
-   "query": "Mount Daisen Tottori",
-   "file": "File:Daisenzan01a.jpg",
-   "author": "Dokudami",
-   "license": "CC BY-SA 3.0",
-   "local": "assets/photos/item-atlas-157.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ADaisenzan01a.jpg",
-   "en": "Mount Daisen, Tottori",
-   "ja": "大山（鳥取県）",
-   "others": [
-    "File:Daisen highest peak.jpg",
-    "File:Mount Korei viewed from Daisen, Tottori 06.jpg",
-    "File:Mount Korei viewed from Daisen, Tottori 05.jpg"
-   ]
-  },
-  "tottori|Mitokusan Sanbutsu-ji": {
-   "query": "Mitokusan Sanbutsu-ji Tottori",
-   "file": "File:Mitokusan 02.jpg",
-   "author": "Dokudami",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-158.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AMitokusan_02.jpg",
-   "en": "Mitokusan Sanbutsu-ji, Tottori",
-   "ja": "三徳山三佛寺（鳥取県）",
-   "others": [
-    "File:Japan Tottori MitokuSan Nageiredo DSC01248.jpg",
-    "File:Sanbutsu-ji, nageiredou-2-1.jpg",
-    "File:Sanbutsu-ji, nageiredou-1-2.jpg"
-   ]
-  },
-  "tottori|Kurayoshi Shirakabe Dozogun": {
-   "query": "Kurayoshi Shirakabe Dozogun Tottori",
-   "file": "File:倉吉白壁土蔵群(Group of Traditional Buildings in Kurayoshi) 23 Nov, 2015 - panoramio.jpg",
-   "author": "Hiroaki Kaneko",
-   "license": "CC BY-SA 3.0",
-   "local": "assets/photos/item-atlas-159.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3A%E5%80%89%E5%90%89%E7%99%BD%E5%A3%81%E5%9C%9F%E8%94%B5%E7%BE%A4%28Group_of_Traditional_Buildings_in_Kurayoshi%29_23_Nov%2C_2015_-_panoramio.jpg",
-   "en": "Kurayoshi Shirakabe Dozogun, Tottori",
-   "ja": "倉吉白壁土蔵群（鳥取県）",
-   "others": [
-    "File:Kurayoshi Utsubuki-Tamagawa33bs3s4410.jpg",
-    "File:Kurayoshi, Shirakabe-dozo-gun.jpg",
-    "File:Kurayoshi Utsubuki-Tamagawa37n4592.jpg"
-   ]
-  },
-  "tottori|Mizuki Shigeru Road": {
-   "query": "Mizuki Shigeru Road Tottori",
-   "file": "File:Sakaiminato Mizuki Shigeru Road 2.JPG",
-   "author": "京浜にけ",
-   "license": "CC BY-SA 3.0",
-   "local": "assets/photos/item-atlas-160.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ASakaiminato_Mizuki_Shigeru_Road_2.JPG",
-   "en": "Mizuki Shigeru Road, Tottori",
-   "ja": "水木しげるロード（鳥取県）",
-   "others": [
-    "File:Shigeru Mizuki Road No,6.JPG",
-    "File:Mizuki Shigeru-arcade.JPG",
-    "File:Mizuki Shigeru Road -03.jpg"
-   ]
-  },
-  "shimane|Izumo Taisha": {
-   "query": "Izumo Taisha Shimane",
-   "file": "File:Haiden of Izumo-taisha-1.JPG",
-   "author": "Saigen Jiro",
-   "license": "CC0",
-   "local": "assets/photos/item-atlas-161.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AHaiden_of_Izumo-taisha-1.JPG",
-   "en": "Izumo Taisha, Shimane",
-   "ja": "出雲大社（島根県）",
-   "others": [
-    "File:Izumo-taisha Shrine, Izumo City, Shimane Prefecture, September 2014.jpg",
-    "File:Izumo Taisha torii at entrance from street.jpg",
-    "File:Izumo-taisha14bs4592.jpg"
-   ]
-  },
-  "shimane|Matsue Castle": {
-   "query": "Matsue Castle Shimane",
-   "file": "File:Matsue castle01bs4592.jpg",
-   "author": "663highland",
-   "license": "CC BY 2.5",
-   "local": "assets/photos/item-atlas-162.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AMatsue_castle01bs4592.jpg",
-   "en": "Matsue Castle, Shimane",
-   "ja": "松江城（島根県）",
-   "others": [
-    "File:Matsue Castle 01.JPG",
-    "File:Matsue Castle IMG 20161021 115539.jpg",
-    "File:Matsue Castle 03.JPG"
-   ]
-  },
-  "shimane|Iwami Ginzan": {
-   "query": "Iwami Ginzan Shimane",
-   "file": "File:Shimizudani Refinery Ruins at Iwami Ginzan Silver Mine 001.jpg",
-   "author": "Naokijp",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-163.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AShimizudani_Refinery_Ruins_at_Iwami_Ginzan_Silver_Mine_001.jpg",
-   "en": "Iwami Ginzan, Shimane",
-   "ja": "石見銀山（島根県）",
-   "others": [
-    "File:Street near Iwami Ginzan Silver mine 4.jpg",
-    "File:Street near Iwami Ginzan Silver mine 5.jpg",
-    "File:Street near Iwami Ginzan Silver mine 2.jpg"
-   ]
-  },
-  "shimane|Adachi Museum of Art": {
-   "query": "Adachi Museum of Art Shimane",
-   "file": "File:Adachi Museum of Art Garden.jpg",
-   "author": "Bernard Gagnon",
-   "license": "CC BY-SA 3.0",
-   "local": "assets/photos/item-atlas-164.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AAdachi_Museum_of_Art_Garden.jpg",
-   "en": "Adachi Museum of Art, Shimane",
-   "ja": "足立美術館（島根県）",
-   "others": [
-    "File:Adachi Museum of Art01st3200.jpg",
-    "File:Adachi Museum of Art10st3200.jpg",
-    "File:Adachi Museum of Art 01.jpg"
-   ]
-  },
-  "shimane|Lake Shinji": {
-   "query": "Lake Shinji Shimane",
-   "file": "File:Shimane-Evening scene at the shores of Shinji Lake -xl.jpg",
-   "author": "yogiyogi",
-   "license": "CC BY 4.0",
-   "local": "assets/photos/item-atlas-165.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AShimane-Evening_scene_at_the_shores_of_Shinji_Lake_-xl.jpg",
-   "en": "Lake Shinji, Shimane",
-   "ja": "宍道湖（島根県）",
-   "others": [
-    "File:Lake Shinji, Matsue.jpg",
-    "File:Shimane-Lake Shinji-m.jpg",
-    "File:Lake-Shinji Yomegashima sunset.jpg"
-   ]
-  },
-  "okayama|Korakuen": {
-   "query": "Korakuen Okayama",
-   "file": "File:Korakuen Okayama26s3872.jpg",
-   "author": "663highland",
-   "license": "CC BY 2.5",
-   "local": "assets/photos/item-atlas-166.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AKorakuen_Okayama26s3872.jpg",
-   "en": "Korakuen, Okayama",
-   "ja": "後楽園（岡山県）",
-   "others": [
-    "File:20170104 Korakuen Hall.jpg",
-    "File:Korakuen Okayama27n3872.jpg",
-    "File:Korakuen (japanese garden) 1.jpg"
-   ]
-  },
-  "okayama|Okayama Castle": {
-   "query": "Okayama Castle Okayama",
-   "file": "File:Okayama Castle, November 2016 -02.jpg",
-   "author": "Martin Falbisoner",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-167.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AOkayama_Castle%2C_November_2016_-02.jpg",
-   "en": "Okayama Castle, Okayama",
-   "ja": "岡山城（岡山県）",
-   "others": [
-    "File:Okayama castle01s3200.jpg",
-    "File:Okayama Castle, November 2016 -04.jpg",
-    "File:Okayama Castle, November 2016 -03.jpg"
-   ]
-  },
-  "okayama|Kurashiki Bikan Historical Quarter": {
-   "query": "Kurashiki Bikan Historical Quarter Okayama",
-   "file": "File:Kurashiki Bikan historical quarter 2.jpg",
-   "author": "Motokoka",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-168.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AKurashiki_Bikan_historical_quarter_2.jpg",
-   "en": "Kurashiki Bikan Historical Quarter, Okayama",
-   "ja": "倉敷美観地区（岡山県）",
-   "others": [
-    "File:Kurashiki Bikan historical quarter 20190324-3.jpg",
-    "File:Kurashiki Bikan historical quarter 20190324-2.jpg",
-    "File:161015 At Kurashiki Bikan historical quarter Kurashiki Okayama pref Japan01s3.jpg"
-   ]
-  },
-  "okayama|Bizen": {
-   "query": "Bizen Okayama",
-   "file": "File:Imbe Bizen Okayama pref Japan01n.jpg",
-   "author": "663highland",
-   "license": "CC BY 2.5",
-   "local": "assets/photos/item-atlas-169.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AImbe_Bizen_Okayama_pref_Japan01n.jpg",
-   "en": "Bizen, Okayama",
-   "ja": "備前（岡山県）",
-   "others": [
-    "File:Imbe Bizen Okayama pref Japan10n.jpg",
-    "File:No. 13 Bizen suibo 備前水母 (Jellyfish from Bizen) (BM 2008,3037.02111).jpg",
-    "File:No. 13 Bizen suibo 備前水母 (Jellyfish from Bizen) (BM 2008,3037.02111 1).jpg"
-   ]
-  },
-  "okayama|Hiruzen Highlands": {
-   "query": "Hiruzen Highlands Okayama",
-   "file": "File:Hiruzen 01.jpg",
-   "author": "Reggaeman",
-   "license": "CC BY-SA 3.0",
-   "local": "assets/photos/item-atlas-170.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AHiruzen_01.jpg",
-   "en": "Hiruzen Highlands, Okayama",
-   "ja": "蒜山高原（岡山県）",
-   "others": [
-    "File:Hiruzen 02.jpg",
-    "File:Japan National Route 313 -04.jpg",
-    "File:Amano Iwato (Okayama).jpg"
-   ]
-  },
-  "hiroshima|Hiroshima Peace Memorial Park": {
-   "query": "Hiroshima Peace Memorial Park Hiroshima",
-   "file": "File:平和記念公園 - panoramio.jpg",
-   "author": "菅野崇",
-   "license": "CC BY-SA 3.0",
-   "local": "assets/photos/item-atlas-171.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3A%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92_-_panoramio.jpg",
-   "en": "Hiroshima Peace Memorial Park, Hiroshima",
-   "ja": "平和記念公園（広島県）",
-   "others": [
-    "File:広島平和記念公園 - panoramio (9).jpg",
-    "File:平和記念公園, 廣島, Hiroshima (6238312897).jpg",
-    "File:平和記念公園 - panoramio (1).jpg"
-   ]
-  },
-  "hiroshima|Itsukushima Shrine": {
-   "query": "Itsukushima Shrine Hiroshima",
-   "file": "File:Itsukushima Gate.jpg",
-   "author": "JordyMeow",
-   "license": "CC BY-SA 3.0",
-   "local": "assets/photos/item-atlas-172.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AItsukushima_Gate.jpg",
-   "en": "Itsukushima Shrine, Hiroshima",
-   "ja": "厳島神社（広島県）",
-   "others": [
-    "File:20100723 Miyajima Itsukushima 5189.jpg",
-    "File:Torii and Itsukushima Shrine.jpg",
-    "File:Itsukushima (Miyajima Hiroshima) hdsr Shrine S5 13.jpg"
-   ]
-  },
-  "hiroshima|Onomichi": {
-   "query": "Onomichi Hiroshima",
-   "file": "File:Onomichi 91.jpg",
-   "author": "RitikaPahwa4444",
-   "license": "CC BY-SA 4.0",
-   "local": "assets/photos/item-atlas-173.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AOnomichi_91.jpg",
-   "en": "Onomichi, Hiroshima",
-   "ja": "尾道（広島県）",
-   "others": [
-    "File:Onomichi U2 2.jpg",
-    "File:Onomichi 90.jpg",
-    "File:Higashigoshocho, Onomichi, Hiroshima Prefecture 722-0036, Japan - panoramio.jpg"
-   ]
-  },
-  "hiroshima|Tomonoura": {
-   "query": "Tomonoura Hiroshima",
-   "file": "File:Ioji Fukuyama Hiroshima pref02n3200.jpg",
-   "author": "663highland",
-   "license": "CC BY 2.5",
-   "local": "assets/photos/item-atlas-174.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AIoji_Fukuyama_Hiroshima_pref02n3200.jpg",
-   "en": "Tomonoura, Hiroshima",
-   "ja": "鞆の浦（広島県）",
-   "others": [
-    "File:Tomonoura Gangi.jpg",
-    "File:Tomonoura08bs3200.jpg",
-    "File:Fukuyama municipal ferry station.jpg"
-   ]
-  },
-  "hiroshima|Shimanami Kaido": {
-   "query": "Shimanami Kaido Hiroshima",
-   "file": "File:Shimanami Kaido 5.jpg",
-   "author": "Dyota Condrorini",
-   "license": "CC BY-SA 2.0",
-   "local": "assets/photos/item-atlas-175.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AShimanami_Kaido_5.jpg",
-   "en": "Shimanami Kaido, Hiroshima",
-   "ja": "しまなみ海道（広島県）",
-   "others": [
-    "File:Shimanami Kaido Bikeway Banner.jpg",
-    "File:Shimanami Kaido Bikeway (14089291941).jpg",
-    "File:Shimanami kaidō to Tatara Bridge.jpg"
-   ]
-  },
-  "yamaguchi|Kintaikyo Bridge": {
-   "query": "Kintaikyo Bridge Yamaguchi",
-   "file": "File:Kintaikyo bridge pier in 2006.jpg",
-   "author": "Hohoho",
-   "license": "CC BY-SA 3.0",
-   "local": "assets/photos/item-atlas-176.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AKintaikyo_bridge_pier_in_2006.jpg",
-   "en": "Kintaikyo Bridge, Yamaguchi",
-   "ja": "錦帯橋（山口県）",
-   "others": [
-    "File:Iwakuni Castle Ropeway 01.jpg",
-    "File:Kintaikyo North.jpg",
-    "File:Nishikigawa River and Garyubashi Bridge from Kintaikyo Bridge 10.jpg"
-   ]
-  },
-  "yamaguchi|Motonosumi Shrine": {
-   "query": "Motonosumi Shrine Yamaguchi",
-   "file": "File:元乃隅稲荷神社 - panoramio.jpg",
-   "author": "full moon69",
-   "license": "CC BY 3.0",
-   "local": "assets/photos/item-atlas-177.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3A%E5%85%83%E4%B9%83%E9%9A%85%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE_-_panoramio.jpg",
-   "en": "Motonosumi Shrine, Yamaguchi",
-   "ja": "元乃隅神社（山口県）",
-   "others": [
-    "File:元乃隅稲荷神社 (33131861841).jpg",
-    "File:元乃隅稻成神社 (39362300831).jpg",
-    "File:MotonosumiShrine 20260312 105301.jpg"
+    "File:Atami, Shizuoka Prefecture 413-0033, Japan - panoramio (2).jpg"
    ]
   }
  }
