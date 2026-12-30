@@ -1464,3 +1464,22 @@ body:has(.at-stage.has-card) .nl-float { display: none; }
 @media (prefers-reduced-motion: reduce) { .kana-cover { display: none; } }
 /* the openings show only when the page was opened from the menu */
 html:not(.intro) .ride-cover, html:not(.intro) .ride-bike, html:not(.intro) .kana-cover { display: none !important; }
+
+/* Lessons from zero: list rows (2 columns on wide screens, 1 on phones) */
+.lesson-rows { list-style: none; margin: 8px 0 48px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(24px, 4vw, 56px); }
+.lesson-rows .lrow { border-top: 1px solid #141414; }
+.lesson-rows .lrow:nth-last-child(-n+2) { border-bottom: 1px solid #141414; }
+.lesson-rows .lrow-a { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "no no" "t d" "go pic"; column-gap: 20px; row-gap: 10px; padding: 18px 0 22px; color: #141414; text-decoration: none; }
+.lesson-rows .lrow-no { grid-area: no; margin: 0; font-size: 12px; color: #6b6b6b; letter-spacing: 0.02em; }
+.lesson-rows .lrow-no .done-pill, .lesson-rows .lrow-no .like-pill { position: static; margin-left: 8px; }
+.lesson-rows .lrow-t { grid-area: t; margin: 0; font-size: clamp(20px, 2.2vw, 26px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.25; }
+.lesson-rows .lrow-d { grid-area: d; margin: 0; font-size: 13px; line-height: 1.7; text-align: right; color: #333; }
+.lesson-rows .lrow-go { grid-area: go; align-self: end; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid #d0d0d0; border-radius: 6px; background: #fff; color: #141414; font-weight: 700; transition: background .2s, color .2s; }
+.lesson-rows .lrow-pic { grid-area: pic; justify-self: end; width: min(140px, 100%); aspect-ratio: 4 / 3; overflow: hidden; border-radius: 8px; background: #f4f2ee; }
+.lesson-rows .lrow-pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.lesson-rows .lrow-a:hover .lrow-go, .lesson-rows .lrow-a:focus-visible .lrow-go { background: #141414; color: #fff; border-color: #141414; }
+@media (max-width: 760px) {
+  .lesson-rows { grid-template-columns: 1fr; }
+  .lesson-rows .lrow:nth-last-child(2) { border-bottom: 0; }
+  .lesson-rows .lrow-pic { width: 110px; }
+}

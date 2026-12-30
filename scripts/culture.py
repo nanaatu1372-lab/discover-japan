@@ -218,6 +218,25 @@ def lesson_card(p, cards, local_photo, item_photo, n):
             f'<span class="more">{B("Read the lesson", "レッスンを読む")} &gt;</span></div></a></div>')
 
 
+def lesson_row(p, cards, local_photo, item_photo, n):
+    """A lesson as a list row (layout idea from her reference site, 12-30): a line on top, the title on the left,
+    a short line on the right, a small square ">" button and the lesson's picture below."""
+    own = os.path.join(ROOT, "assets", "lessons", p["slug"] + ".svg")
+    ph = None if os.path.exists(own) else card_photo(p, cards, local_photo, item_photo)
+    thumb = (f'<img src="assets/lessons/{esc(p["slug"])}.svg" alt="" loading="lazy">' if os.path.exists(own)
+             else f'<img src="{esc(p["cover"])}" alt="" loading="lazy">' if p.get("cover")
+             else f'<img src="{esc(ph["src"])}" alt="" loading="lazy" referrerpolicy="no-referrer">' if ph
+             else f'<img src="assets/kids/card-{esc(p["slug"])}.svg" alt="" loading="lazy">')
+    lv = level(p, cards)
+    return (f'<li class="cwrap lrow" data-slug="{esc(p["slug"])}"><a class="lrow-a" href="culture-{esc(p["slug"])}.html">'
+            f'<p class="lrow-no">{n + 1:02d}' + (f' · {esc(lv)}' if lv else "") + '<span class="done-pill" hidden>✓</span>'
+            f'<span class="like-pill" data-like-count="{esc(p["slug"])}" hidden>♥ <b></b></span></p>'
+            f'<h3 class="lrow-t">{B(p["title_en"], p["title_ja"])}</h3>'
+            f'<p class="lrow-d">{B(p.get("excerpt_en", ""), p.get("excerpt_ja", ""))}</p>'
+            f'<span class="lrow-go" aria-hidden="true">&gt;</span>'
+            f'<span class="lrow-pic">{thumb}</span></a></li>')
+
+
 def build_levels(cards, h):
     """Beginner / intermediate / advanced pages: the culture lessons sorted by level, laid out like the home page."""
     allp = [p for p in pages()]
@@ -264,9 +283,9 @@ def build_levels(cards, h):
                '<img src="assets/guide/kabuki-guide.webp" alt="Ukiyo-e style picture of a kabuki actor with headphones riding an e-bike across the Shibuya crossing" fetchpriority="high"></figure></header>\n<div class="wrap level-body">'
                + level_cards("japanese-0-class")
                + f'<p class="guide-say guide-say-sm">{B("These are the lessons from zero. Let’s start with hiragana!", "0からのレッスンだよ。まずはひらがなから始めよう！")}</p>'
-               + '<div class="bento culture-bento level-bento">'
-               + "".join(lesson_card(p, cards, h["local_photo"], h["item_photo"], n) for n, p in enumerate(ps))
-               + '</div>' + support_box() + '</div><script src="assets/js/play.js" defer></script>\n' + h["FOOT"])
+               + '<ul class="lesson-rows">'
+               + "".join(lesson_row(p, cards, h["local_photo"], h["item_photo"], n) for n, p in enumerate(ps))
+               + '</ul>' + support_box() + '</div><script src="assets/js/play.js" defer></script>\n' + h["FOOT"])
     with open(os.path.join(ROOT, "japanese-0-class.html"), "w", encoding="utf-8") as f:
         f.write("".join(out))
     return len(LEVEL_PAGES)
