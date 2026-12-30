@@ -301,8 +301,8 @@
           title: JA ? sp.name[1] : sp.name[0], lead: JA ? sp.text[1] : sp.text[0] });
         if (sp.credit) addCredit(sp.credit[1], sp.credit[0]);
       }
-      slides.push({ href: "goods.html", img: "assets/goods/shop-hero-shibuya.webp", alt: "Ukiyo-e style picture of a rider crossing a busy Tokyo street",
-        eyebrow: JA ? "Discover Nippon · ショップ" : "Discover Nippon · Shop", title: "REVIVAL JAPANESE CULTURE", lead: "COMING SOON", cls: "hc-shop" });
+      slides.push({ href: "goods.html", img: "assets/goods/home-shop-nihon.webp", alt: "Ukiyo-e style man in black streetwear looking at his phone, in front of a red sun, with the word Nihon",
+        eyebrow: JA ? "Discover Nippon · ショップ" : "Discover Nippon · Shop", title: "REVIVAL JAPANESE CULTURE", lead: "COMING SOON", cls: "hc-shop hc-light" });
       slides.push({ href: "japanese-0-class.html", img: "assets/guide/kabuki-cafe.webp", alt: "Ukiyo-e style picture of a kabuki actor studying in a Shibuya cafe", pos: "center 38%",
         eyebrow: JA ? "日本語を学ぶ" : "Learn Japanese", title: JA ? "レベル別レッスン" : "Lessons by level",
         lead: JA ? "0からJLPT N1まで。歌舞伎役者が案内します。" : "From zero to JLPT N1, with a kabuki guide." });
