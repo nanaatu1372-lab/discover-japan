@@ -849,12 +849,13 @@ def main():
     culture.build_levels(culture_cards, {"head": head, "FOOT": FOOT, "local_photo": local_photo, "item_photo": item_photo})
     # The matcha (tip) button on every page, also the hand-made ones (home, seasons, journal ...).
     fl = _culture.float_html()
+    mf = _culture.matcha_float()
     for fn in glob.glob(os.path.join(ROOT, "*.html")):
         with open(fn, encoding="utf-8") as fh:
             doc = fh.read()
         old = re.search(r'<div class="m-float.*?</div></div>\n', doc, re.S)
         # the newsletter box is only on the map page "Where in Japan" (her ask, 12-30)
-        here = fl if os.path.basename(fn) == "japan-travel-guide.html" else ""
+        here = fl if os.path.basename(fn) == "japan-travel-guide.html" else mf   # everywhere else: the matcha box (her ask, 12-30)
         new = doc.replace(old.group(0), here) if old else doc.replace('<footer class="site-footer"', here + '<footer class="site-footer"', 1)
         new = new.replace("connect-src 'self';", "connect-src 'self' https://firestore.googleapis.com;")
         new = new.replace("form-action 'none'", "form-action https://*.sibforms.com")   # the newsletter box posts to Brevo

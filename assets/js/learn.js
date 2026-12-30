@@ -574,3 +574,20 @@
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();
+
+/* ---------- Matcha box (bottom right): open it, pick an amount, go to the secure page ---------- */
+(function () {
+  "use strict";
+  function start() {
+    var w = document.querySelector(".mt-float");
+    if (!w) return;
+    var tab = w.querySelector(".mt-tab"), pop = w.querySelector(".mt-pop"), x = w.querySelector(".mt-x");
+    var key = "dn-mt-closed";
+    try { if (sessionStorage.getItem(key) === "1") { w.hidden = true; return; } } catch (e) {}
+    function setOpen(on) { pop.hidden = !on; tab.setAttribute("aria-expanded", String(on)); w.classList.toggle("open", on); }
+    tab.addEventListener("click", function () { setOpen(pop.hidden); });
+    x.addEventListener("click", function () { w.hidden = true; try { sessionStorage.setItem(key, "1"); } catch (e) {} });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !pop.hidden) setOpen(false); });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
+})();

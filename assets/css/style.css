@@ -1357,3 +1357,9 @@ body:has(.at-stage.has-card) .nl-float { display: none; }
 .level-cards a.chip.level.on span { color: #fff; }
 @media (max-width: 620px) { .level-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
 .level-cards a.chip.level:hover span { color: #fff; }
+/* Matcha box: same simple card as the newsletter box */
+.mt-float { right: 16px; bottom: 16px; }
+.mt-pop { margin: 12px 0 0; display: grid; gap: 8px; }
+.mt-pop[hidden] { display: none; }
+.mt-pop .m-amts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.mt-pop .btn-buy { justify-content: center; }

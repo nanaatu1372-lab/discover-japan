@@ -680,6 +680,24 @@ def float_html():
             '</form></div></div>\n')
 
 
+
+def matcha_float():
+    """The small "Buy me a matcha" box at the bottom right (same simple look as the newsletter box)."""
+    cfg = _support_cfg()
+    if not cfg:
+        return ""
+    return ('<div class="m-float mt-float no-print"><div class="nl-card">'
+            '<button type="button" class="nl-tab mt-tab" aria-expanded="false" aria-controls="mt-pop">'
+            f'<span class="nl-k">{B("Support", "応援")}</span>'
+            f'<span class="nl-t"><i class="nl-dot" aria-hidden="true"></i>{B("Buy me a matcha", "抹茶で応援する")}</span>'
+            f'<span class="nl-s">{B("(Once, from $3 · 3 bowls = 1 new page)", "（1回だけ・3ドルから・抹茶3杯で新しいページ1つ）")}</span></button>'
+            '<button type="button" class="nl-x mt-x" aria-label="Close / 閉じる">×</button>'
+            '<section class="mt-pop matcha" id="mt-pop" data-level="2" hidden>'
+            + _amounts() +
+            f'<a class="btn-buy mt-buy" href="{esc(cfg["url"])}" target="_blank" rel="noopener">{B("Buy me a matcha", "抹茶で応援する")} <span aria-hidden="true">&gt;</span></a>'
+            f'<p class="nl-note">{B("Any amount from $3. You choose it on the secure " + cfg.get("provider", "") + " page.", "金額は3ドルから自由です。" + cfg.get("provider", "") + "の安全な画面で選べます。")}</p>'
+            '</section></div></div>\n')
+
 def support_float(cfg):
     """A small floating matcha button (bottom right) that opens the box. Shown only after reading a while."""
     return ('<div class="m-float no-print" hidden>'
