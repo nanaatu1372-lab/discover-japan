@@ -1,6 +1,6 @@
 /* Crafts page: an old black-and-white film flickers; with "Play with music" an original beat (made here with
    Web Audio, no recorded song) starts, the page turns to colour on the drop and the sections come in on the beat.
-   Without a tap, the same happens silently after a few seconds. Sound never starts by itself. Own code. */
+   Without a tap, the same happens silently after 8 seconds. Sound never starts by itself. Own code. */
 (function () {
   "use strict";
   var html = document.documentElement;
@@ -94,6 +94,6 @@
   }
   ui.querySelector(".film-play").addEventListener("click", function () { go(true); });
   ui.querySelector(".film-skip").addEventListener("click", function () { go(false); });
-  auto = setTimeout(function () { go(false); }, 5000);
+  auto = setTimeout(function () { go(false); }, 8000);
   window.addEventListener("pagehide", stopMusic);
 })();
