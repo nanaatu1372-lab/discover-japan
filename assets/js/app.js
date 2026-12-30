@@ -79,7 +79,7 @@
     if (u === "mailto:" + CONTACT) return u;
     if (/^https:\/\//i.test(u)) return u;
     if (/^[a-z0-9_\-]+\.html(\?[a-z0-9=&_\-%]*)?(#[a-z0-9_\-]*)?$/i.test(u)) return u;
-    if (/^assets\/(notes|photos)\/[a-z0-9_\-]+\.(jpg|jpeg|png|webp)$/i.test(u)) return u;
+    if (/^assets\/(notes|photos|goods|guide)\/[a-z0-9_\-]+\.(jpg|jpeg|png|webp)$/i.test(u)) return u;
     return "";
   }
   function el(tag, attrs, children) {
