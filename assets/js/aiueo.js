@@ -9,11 +9,14 @@
   function end() { if (cover.parentNode) cover.remove(); }
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (reduce || !cover.animate) { end(); return; }
-  var STEP = 140, gone = false;
+  var STEP = 170, gone = false;
   function finish() { if (gone) return; gone = true; end(); }
+  /* one at a time in the same spot: each kana shows, then gives way to the next */
   Array.prototype.forEach.call(letters, function (l, i) {
-    l.animate([{ opacity: 0, transform: "translateY(8px)" }, { opacity: 1, transform: "none" }],
-      { duration: 220, delay: i * STEP, easing: "cubic-bezier(.2,.7,.2,1)", fill: "both" });
+    var last = i === letters.length - 1;
+    var frames = last ? [{ opacity: 0, transform: "scale(.9)" }, { opacity: 1, transform: "none" }]
+                      : [{ opacity: 0, transform: "scale(.9)" }, { opacity: 1, transform: "none", offset: 0.35 }, { opacity: 1, transform: "none", offset: 0.8 }, { opacity: 0, transform: "none" }];
+    l.animate(frames, { duration: last ? 120 : STEP, delay: i * STEP, easing: "ease-out", fill: last ? "both" : "both" });
   });
   var o = letters[letters.length - 1];
   setTimeout(function () {
@@ -32,7 +35,7 @@
     cover.animate([{ backgroundColor: "rgba(255,255,255,1)" }, { backgroundColor: "rgba(255,255,255,1)", offset: 0.3 }, { backgroundColor: "rgba(255,255,255,0)" }],
       { duration: 1500, easing: "ease-out", fill: "forwards" });
     grow.onfinish = finish;
-  }, letters.length * STEP + 220);
+  }, letters.length * STEP + 160);
   setTimeout(finish, 5200);
   ["pointerdown", "keydown", "wheel", "touchstart"].forEach(function (ev) { window.addEventListener(ev, finish, { once: true, passive: true }); });
 })();
