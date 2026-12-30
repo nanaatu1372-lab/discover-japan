@@ -107,9 +107,12 @@
       if (pt[2] > 0) {
         ctx.beginPath(); ctx.arc(pt[0], pt[1], 4.5, 0, Math.PI * 2);
         ctx.fillStyle = "#ffffff"; ctx.fill();
-        ctx.font = "600 13px Helvetica, Arial, sans-serif";
-        ctx.fillStyle = "#ffffff";
+        ctx.lineWidth = 2; ctx.strokeStyle = "#141414"; ctx.stroke();
+        ctx.font = "700 13px Helvetica, Arial, sans-serif";
+        ctx.lineWidth = 3; ctx.strokeStyle = "#ffffff";
         var lang = document.documentElement.getAttribute("lang") === "ja" ? 1 : 0;
+        ctx.strokeText(names[selected].cap[lang], pt[0] + 9, pt[1] + 4);
+        ctx.fillStyle = "#141414";
         ctx.fillText(names[selected].cap[lang], pt[0] + 9, pt[1] + 4);
       }
     }
