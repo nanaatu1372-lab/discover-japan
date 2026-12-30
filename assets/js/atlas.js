@@ -213,10 +213,11 @@
     if (!strip) return;
     var slides = strip.querySelectorAll(".at-slide"), lis = card.querySelectorAll(".at-sights li"), dots = card.querySelectorAll(".at-dots i");
     var credit = card.querySelector(".at-credit"), cur = -1;
+    var paired = slides.length === lis.length;   // until every sight has its photo, the list is not tied to the slides
     function mark(i) {
       if (i === cur) return;
       cur = i;
-      Array.prototype.forEach.call(lis, function (li, j) { li.classList.toggle("on", j === i); });
+      if (paired) Array.prototype.forEach.call(lis, function (li, j) { li.classList.toggle("on", j === i); });
       Array.prototype.forEach.call(dots, function (d, j) { d.classList.toggle("on", j === i); });
       var s = slides[i];
       if (credit && s) {
@@ -233,7 +234,7 @@
     strip.addEventListener("scroll", function () { mark(Math.round(strip.scrollLeft / Math.max(1, strip.clientWidth))); }, { passive: true });
     Array.prototype.forEach.call(lis, function (li, j) {
       var b = li.querySelector(".at-sight");
-      if (b) b.addEventListener("click", function () { strip.scrollTo({ left: j * strip.clientWidth, behavior: reduce ? "auto" : "smooth" }); mark(j); });
+      if (b && paired) b.addEventListener("click", function () { strip.scrollTo({ left: j * strip.clientWidth, behavior: reduce ? "auto" : "smooth" }); mark(j); });
     });
     mark(0);
   });

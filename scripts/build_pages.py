@@ -514,16 +514,25 @@ def atlas_section(guide_pages):
         intro = (f'<p class="at-intro"><span data-lang="en">{esc(d["en"][0])}</span><span data-lang="ja">{esc(d["ja"][0])}</span></p>'
                  if d.get("en") else "")
         sl = (d.get("sights") or [])[:6]
+        # one slide for each sight that has a photo, and the list shows the same sights, so they always match
+        shown = [(en, ja, item_photo("atlas", f'{x["slug"]}|{en}')) for en, ja in sl]
+        with_ph = [t for t in shown if t[2]]
         slides, items = [], []
-        for i, (en, ja) in enumerate(sl):
-            ph = item_photo("atlas", f'{x["slug"]}|{en}')
-            img = (f'<img src="{esc(ph["local"])}" alt="{esc(en)}" loading="lazy">' if ph
-                   else (f'<img src="{esc(info["hero"])}" alt="" loading="lazy" referrerpolicy="no-referrer">' if i == 0 and info.get("hero") else ""))
-            credit = (f'{esc(ph["author"])}, {esc(ph["license"])}' if ph else "")
-            slides.append(f'<figure class="at-slide{"" if img else " no-img"}" data-i="{i}" data-credit="{credit}" data-page="{esc(ph["page"]) if ph else ""}">{img}'
-                          f'<figcaption><span class="at-sn"><span data-lang="en">{esc(en)}</span><span data-lang="ja">{esc(ja)}</span></span></figcaption></figure>')
+        if with_ph:
+            use = with_ph
+        else:
+            use = [(en, ja, None) for en, ja in sl]
+        for i, (en, ja, ph) in enumerate(use):
+            if ph:
+                slides.append(f'<figure class="at-slide" data-i="{i}" data-credit="{esc(ph["author"])}, {esc(ph["license"])}" data-page="{esc(ph["page"])}">'
+                              f'<img src="{esc(ph["local"])}" alt="{esc(en)}" loading="lazy">'
+                              f'<figcaption><span class="at-sn"><span data-lang="en">{esc(en)}</span><span data-lang="ja">{esc(ja)}</span></span></figcaption></figure>')
             items.append(f'<li data-i="{i}"><button type="button" class="at-sight"><span data-lang="en">{esc(en)}</span><span data-lang="ja">{esc(ja)}</span></button>'
                          f'{maps_link(ja + " " + x["ja"])}</li>')
+        if not slides and info.get("hero"):
+            # no sight photo yet: one photo of the prefecture, with no sight name on it
+            slides.append(f'<figure class="at-slide" data-i="0" data-credit="" data-page=""><img src="{esc(info["hero"])}" alt="" loading="lazy" referrerpolicy="no-referrer"></figure>')
+        sl = slides
         more = (f'<a class="at-more" href="{slug}.html"><span data-lang="en">Open the {esc(x["en"])} guide</span>'
                 f'<span data-lang="ja">{esc(x["ja"])}のガイドを見る</span> →</a>') if info else ""
         cards.append(
