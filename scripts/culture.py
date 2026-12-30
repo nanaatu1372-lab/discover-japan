@@ -657,7 +657,7 @@ def float_html():
             '<button type="button" class="nl-tab" aria-expanded="false" aria-controls="nl-form">'
             f'<span class="nl-k">{B("Newsletter", "ニュースレター")}</span>'
             f'<span class="nl-t"><i class="nl-dot" aria-hidden="true"></i>{B("News from the prefecture you choose", "好きな県のお知らせを受け取る")}</span>'
-            f'<span class="nl-s">{B("(Free · seasonal spots and events by email)", "（無料・季節の見どころやイベントをメールで）")}</span></button>'
+            f'<span class="nl-s">{B("(Free · seasonal spots and events, once a month)", "（無料・季節の見どころやイベントを月に1回）")}</span></button>'
             '<button type="button" class="nl-x" aria-label="Close / 閉じる">×</button>'
             f'<form class="nl-form" id="nl-form" method="post" action="{esc(act)}" target="_blank" data-ready="{"1" if act else ""}" hidden>'
             f'<label class="nl-l" for="nl-pref">{B("Prefecture", "都道府県")}</label>'

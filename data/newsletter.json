@@ -1,9 +1,12 @@
 {
-  "_help_ja": "右下の「県ごとのお知らせ」登録の窓です。Brevo（無料）でフォームを作ったら、そのフォームの送り先URLを action に入れてください。空のあいだは「準備中」と表示されます。",
-  "provider": "Brevo",
-  "action": "",
-  "email_field": "EMAIL",
-  "pref_field": "PREFECTURE",
-  "honeypot": "email_address_check",
-  "extra": {"locale": "en"}
+ "_help_ja": "右下の「県ごとのお知らせ」登録の窓です。Brevo（無料）でフォームを作ったら、そのフォームの送り先URLを action に入れてください。空のあいだは「準備中」と表示されます。",
+ "provider": "Brevo",
+ "action": "",
+ "email_field": "EMAIL",
+ "pref_field": "PREFECTURE",
+ "honeypot": "email_address_check",
+ "extra": {
+  "locale": "en"
+ },
+ "frequency": "monthly"
 }
