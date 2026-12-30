@@ -533,8 +533,8 @@ def atlas_section(guide_pages):
             # no sight photo yet: one photo of the prefecture, with no sight name on it
             slides.append(f'<figure class="at-slide" data-i="0" data-credit="" data-page=""><img src="{esc(info["hero"])}" alt="" loading="lazy" referrerpolicy="no-referrer"></figure>')
         sl = slides
-        more = (f'<a class="at-more" href="{slug}.html"><span data-lang="en">Open the {esc(x["en"])} guide</span>'
-                f'<span data-lang="ja">{esc(x["ja"])}のガイドを見る</span> &gt;</a>') if info else ""
+        more = (f'<a class="at-more" href="{slug}.html"><span data-lang="en"><span class="om"><span class="om-o">O</span>pen the {esc(x["en"])} guide</span></span>'
+                f'<span data-lang="ja">{esc(x["ja"])}のガイドを見る</span> <span class="om-arrow">&gt;</span><i class="om-dot" aria-hidden="true"></i></a>') if info else ""
         cards.append(
             f'<article class="at-card" id="pref-{x["slug"]}" data-pref="{x["slug"]}" aria-label="{esc(x["en"])}" hidden>'
             '<button type="button" class="at-close" aria-label="Close / 閉じる">×</button>'

@@ -239,6 +239,39 @@
     mark(0);
   });
 
+  /* "Open the … guide": the O turns into the red sun, rolls to the right end, then grows over the page as it fades, and the guide opens */
+  Array.prototype.forEach.call(root.querySelectorAll(".at-more"), function (a) {
+    a.addEventListener("click", function (e) {
+      if (reduce || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+      var dot = a.querySelector(".om-dot");
+      var o = a.querySelector('[data-lang="' + (document.documentElement.getAttribute("lang") === "ja" ? "ja" : "en") + '"] .om-o') || a.querySelector(".om-o");
+      if (!dot) return;
+      e.preventDefault();
+      var href = a.getAttribute("href");
+      var ar = a.getBoundingClientRect();
+      var start = o && o.offsetParent ? o.getBoundingClientRect() : { left: ar.left + 18, top: ar.top + ar.height / 2 - 8, width: 16, height: 16 };
+      var size = Math.max(12, start.height * 0.78);
+      var x0 = start.left + start.width / 2 - size / 2, y = ar.top + ar.height / 2 - size / 2;
+      var x1 = ar.right - size - 14;
+      a.classList.add("go");
+      dot.style.display = "none";
+      var sun = document.createElement("i");
+      sun.className = "sun-cover";
+      sun.style.cssText = "left:" + x0 + "px;top:" + y + "px;width:" + size + "px;height:" + size + "px;";
+      document.body.appendChild(sun);
+      var far = Math.hypot(Math.max(x1, innerWidth - x1), Math.max(y, innerHeight - y)) * 2.2 / size;
+      var roll = sun.animate([{ transform: "translateX(0)" }, { transform: "translateX(" + (x1 - x0) + "px)" }],
+        { duration: 520, easing: "cubic-bezier(.5,0,.2,1)", fill: "forwards" });
+      roll.onfinish = function () {
+        var grow = sun.animate([{ transform: "translateX(" + (x1 - x0) + "px) scale(1)", opacity: 1 },
+          { transform: "translateX(" + (x1 - x0) + "px) scale(" + far + ")", opacity: 0.15 }],
+          { duration: 620, easing: "cubic-bezier(.4,0,.6,1)", fill: "forwards" });
+        grow.onfinish = function () { location.href = href; };
+      };
+      setTimeout(function () { location.href = href; }, 1600);   // in case an animation never ends
+    });
+  });
+
   /* hit test in CSS px */
   function hit(x, y) {
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
