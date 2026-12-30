@@ -1297,7 +1297,7 @@ body:has(.at-stage.has-card) .nl-float { display: none; }
 
 /* ---------- seasons.html: folio (names scroll past a line, photo below, background follows the season) ---------- */
 .sza-hero { min-height: 62svh; }
-.szf { height: calc(var(--n) * 44svh + 100svh); position: relative; }
+.szf { --n: 28; height: calc(var(--n) * 44svh + 100svh); position: relative; }
 .szf-stage { position: sticky; top: 52px; height: calc(100svh - 52px); overflow: hidden; }
 .szf-count { position: absolute; z-index: 3; right: var(--pad); top: 14px; margin: 0; font-size: 11px; letter-spacing: .16em; font-weight: 700; color: var(--sza-mute); }
 .szf-names { position: absolute; left: 0; right: 0; top: 0; height: 44%; overflow: hidden;

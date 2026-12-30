@@ -173,6 +173,7 @@
     var phs = Array.prototype.slice.call(fo.querySelectorAll(".szf-ph"));
     var curEl = fo.querySelector(".szf-cur");
     var N = names.length, centers = [], active = -1, ticking = false;
+    fo.style.setProperty("--n", String(N));   // set here: the page's security rules block inline styles
     function headerH() { var h = document.querySelector("header"); return h ? h.getBoundingClientRect().height : 0; }
     function measure() {
       centers = names.map(function (a) { return a.offsetTop + a.offsetHeight / 2; });
