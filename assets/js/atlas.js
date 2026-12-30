@@ -270,9 +270,11 @@
           { transform: tx + "scale(" + far * 0.35 + ")", opacity: 0.85, offset: 0.55 },
           { transform: tx + "scale(" + far + ")", opacity: 0.08, offset: 1 }],
           { duration: 1700, easing: "cubic-bezier(.65,0,.35,1)", fill: "forwards" });
-        grow.onfinish = function () { location.href = href; };
+        grow.onfinish = leave;
       };
-      setTimeout(function () { location.href = href; }, 3200);   // in case an animation never ends
+      var gone = false, safety = setTimeout(leave, 3200);   // in case an animation never ends
+      // go only once: two navigations put the page in the history twice, so Back needed two taps
+      function leave() { if (gone) return; gone = true; clearTimeout(safety); location.href = href; }
     });
   });
 
