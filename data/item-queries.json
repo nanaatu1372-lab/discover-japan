@@ -1,22 +1,28 @@
 {
  "crafts": {
   "zaru-seiro": {
-   "q": "stainless steel steamer basket",
+   "q": "bamboo steamer",
    "more": [
-    "steamer basket kitchen",
-    "zaru colander stainless"
+    "steamer basket",
+    "dim sum steamer basket"
    ],
    "en": "A steamer basket (example photo)",
-   "ja": "蒸しざる（イメージ）"
+   "ja": "せいろ（イメージ）",
+   "not": [
+    "File:Five Islands Lobster Co. (27274453873).jpg"
+   ]
   },
   "washi-slippers": {
-   "q": "washi paper",
+   "q": "house slippers",
    "more": [
-    "Japanese slippers",
+    "slippers",
     "room slippers"
    ],
-   "en": "Washi paper (example photo)",
-   "ja": "和紙（イメージ）"
+   "en": "Slippers (example photo)",
+   "ja": "スリッパ（イメージ）",
+   "not": [
+    "File:折鶴 WUXGA.jpg"
+   ]
   },
   "ireko-bowls": {
    "q": "Mino ware bowls",
