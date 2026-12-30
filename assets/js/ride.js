@@ -6,7 +6,7 @@
   if (!cover || !bike) return;
   function end() { cover.remove(); bike.remove(); }
   if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) { end(); return; }
-  var started = false, DUR = 2300;
+  var started = false, DUR = 2800;
   function run() {
     if (started) return; started = true;
     var t0 = null;
@@ -14,11 +14,16 @@
       if (t0 === null) t0 = ts;
       var p = Math.min(1, (ts - t0) / DUR);
       p = p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;      // ease in and out
-      var vw = window.innerWidth, bw = bike.offsetWidth || 300;
-      var x = -bw + p * (vw + bw * 1.05);
+      var vw = window.innerWidth, vh = window.innerHeight, bw = bike.offsetWidth || 300;
+      var r = bike.getBoundingClientRect(), mid = r.top + r.height / 2;
+      /* a ">" opening: its point just behind the bike, its two arms trailing back and spreading
+         to the top and bottom of the screen, so the page widens out from behind him */
+      var depth = Math.max(vw, vh) * 0.55;
+      var x = -bw + p * (vw + depth + bw * 0.6);
       bike.style.transform = "translateX(" + x + "px)";
-      var edge = Math.max(0, x + bw * 0.45);                            // the page opens just behind him
-      cover.style.clipPath = "inset(0 0 0 " + edge + "px)";
+      var tip = x + bw * 0.4, back = tip - depth;
+      cover.style.clipPath = "polygon(" + back + "px 0px, " + (vw + 2) + "px 0px, " + (vw + 2) + "px " + (vh + 2) + "px, " +
+        back + "px " + (vh + 2) + "px, " + tip + "px " + mid + "px)";
       if (p < 1) window.requestAnimationFrame(frame); else end();
     }
     window.requestAnimationFrame(frame);
