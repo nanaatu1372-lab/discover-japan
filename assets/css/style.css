@@ -1174,7 +1174,7 @@ article.culture .mcq .print-ans { display: none; }
 .sz-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
 .sz-btn { display: inline-flex; align-items: center; gap: 6px; background: #fff; color: #0a0a0a; text-decoration: none; font-size: 13px; font-weight: 700; padding: 10px 16px; border-radius: 999px; }
 .sz-btn-line { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.55); }
-.sz-credit { position: absolute; right: 12px; top: 12px; font-size: 10px; color: rgba(255,255,255,.7); text-decoration: none; max-width: 60%; text-align: right; }
+.sz-credit { position: absolute; right: 10px; top: 10px; font-size: 10px; color: #fff; background: rgba(0,0,0,.38); padding: 2px 8px; border-radius: 999px; text-decoration: none; max-width: 60%; text-align: right; }
 .sz-after { padding-top: 48px; padding-bottom: 24px; }
 @media (min-width: 1000px) {
   .sz-folio { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }

@@ -16,11 +16,11 @@
       W = r.width; H = r.height; dpr = Math.min(2, window.devicePixelRatio || 1);
       cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
     }
-    var COUNT = { spring: 46, autumn: 26, winter: 120, summer: 0 };
+    var COUNT = { spring: 56, autumn: 34, winter: 130, summer: 0 };
     function make(top) {
       var x = rnd(-40, W + 40), y = top ? rnd(-H, H) : rnd(-80, -20);
-      if (kind === "spring") return { x: x, y: y, s: rnd(5, 10), vy: rnd(0.5, 1.2), vx: rnd(0.2, 0.9), a: rnd(0, 6.3), va: rnd(0.01, 0.04), f: rnd(0, 6.3), c: ["#f6bccb", "#f9d2dc", "#f2a7ba", "#fde6ec"][Math.floor(rnd(0, 4))] };
-      if (kind === "autumn") return { x: x, y: y, s: rnd(9, 16), vy: rnd(0.6, 1.4), vx: rnd(-0.3, 0.6), a: rnd(0, 6.3), va: rnd(-0.03, 0.03), f: rnd(0, 6.3), c: ["#c2412b", "#dd6a2c", "#e09a35", "#9d2c1f", "#b8562e"][Math.floor(rnd(0, 5))] };
+      if (kind === "spring") return { x: x, y: y, s: rnd(6, 12), vy: rnd(0.5, 1.2), vx: rnd(0.2, 0.9), a: rnd(0, 6.3), va: rnd(0.01, 0.04), f: rnd(0, 6.3), c: ["#f6bccb", "#f9d2dc", "#f2a7ba", "#fde6ec"][Math.floor(rnd(0, 4))] };
+      if (kind === "autumn") return { x: x, y: y, s: rnd(13, 24), vy: rnd(0.6, 1.4), vx: rnd(-0.3, 0.6), a: rnd(0, 6.3), va: rnd(-0.03, 0.03), f: rnd(0, 6.3), c: ["#c2412b", "#dd6a2c", "#e09a35", "#9d2c1f", "#b8562e"][Math.floor(rnd(0, 5))] };
       return { x: x, y: y, s: rnd(1, 3.4), vy: rnd(0.4, 1.3), vx: rnd(-0.2, 0.2), f: rnd(0, 6.3), o: rnd(0.45, 0.95) };
     }
     function reset() { items = []; for (var i = 0; i < (COUNT[kind] || 0) * Math.max(0.5, W / 1200); i++) items.push(make(true)); }
