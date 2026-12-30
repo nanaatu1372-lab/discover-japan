@@ -9423,5 +9423,89 @@
     "File:Kenroku-en Kotoji Lantern 2.jpg"
    ]
   }
+ },
+ "crafts": {
+  "zaru-seiro": {
+   "query": "stainless steel steamer basket",
+   "file": "File:Five Islands Lobster Co. (27274453873).jpg",
+   "author": "Paul VanDerWerf from Brunswick, Maine, USA",
+   "license": "CC BY 2.0",
+   "local": "assets/photos/item-crafts-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AFive_Islands_Lobster_Co._%2827274453873%29.jpg",
+   "en": "A steamer basket (example photo)",
+   "ja": "蒸しざる（イメージ）",
+   "others": []
+  },
+  "washi-slippers": {
+   "query": "washi paper",
+   "file": "File:Slipper Room interior with aerialist.jpg",
+   "author": "Citizenburlesque",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-crafts-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ASlipper_Room_interior_with_aerialist.jpg",
+   "en": "Washi paper (example photo)",
+   "ja": "和紙（イメージ）",
+   "others": [
+    "File:Koryo Hotel - room slippers (11416588205).jpg",
+    "File:Room in Martini's factory (beading slippers, etc.), 04777v.jpg",
+    "File:St Nicholas 1919 p 0783--slipper point mystery.jpg"
+   ]
+  },
+  "ireko-bowls": {
+   "query": "Mino ware bowls",
+   "file": "File:Tea bowl Furisode Mino ware.jpg",
+   "author": "KimonBerlin",
+   "license": "CC BY-SA 2.0",
+   "local": "assets/photos/item-crafts-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATea_bowl_Furisode_Mino_ware.jpg",
+   "en": "Mino ware bowls (example photo)",
+   "ja": "美濃焼の碗（イメージ）",
+   "others": []
+  },
+  "hat-bowl": {
+   "query": "Hasami ware",
+   "file": "File:Hasami porcelain.jpg",
+   "author": "Meuse inférieure",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-crafts-4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AHasami_porcelain.jpg",
+   "en": "Hasami ware (example photo)",
+   "ja": "波佐見焼（イメージ）",
+   "others": [
+    "File:Hasami ware - Nishiyama - March 28 2022 various.jpeg",
+    "File:Hasami ware - Nishiyama - March 28 2022 various 16 21 18 857000.jpeg",
+    "File:Hasami ware - Nishiyama - March 28 2022 various 16 19 00 222000.jpeg"
+   ]
+  },
+  "sazanami-plate": {
+   "query": "Seto ware plate",
+   "file": "File:黄瀬戸焼水指-Water jar MET DP304676b.jpg",
+   "author": "Wmpearl",
+   "license": "CC0",
+   "local": "assets/photos/item-crafts-5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A%E9%BB%84%E7%80%AC%E6%88%B8%E7%84%BC%E6%B0%B4%E6%8C%87-Water_jar_MET_DP304676b.jpg",
+   "en": "Seto ware (example photo)",
+   "ja": "瀬戸焼（イメージ）",
+   "others": [
+    "File:Yellow Seto ware water jar, 17th century, Metropolitan Museum of Art, 17.118.81a,b.JPG",
+    "File:Bottle. Seto ware. Kamakura stoneware.Musée Guimet.jpg",
+    "File:Tea pot. Seto ware. Muromachi earthenware.Musée Guimet .jpg"
+   ]
+  },
+  "nakiri-knife": {
+   "query": "Nakiri bocho",
+   "file": "File:Nakiri.jpg",
+   "author": "Benlisquare",
+   "license": "CC BY-SA 4.0",
+   "local": "assets/photos/item-crafts-6.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ANakiri.jpg",
+   "en": "A nakiri knife (example photo)",
+   "ja": "菜切包丁（イメージ）",
+   "others": [
+    "File:Gyuto, yanagiba, santoku, and nakiri (version 2).jpg",
+    "File:Gyuto, yanagiba, santoku, and nakiri.jpg",
+    "File:Nakiri (top-down view).jpg"
+   ]
+  }
  }
 }
