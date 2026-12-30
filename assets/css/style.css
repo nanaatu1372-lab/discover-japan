@@ -1455,3 +1455,9 @@ body:has(.at-stage.has-card) .nl-float { display: none; }
 .home-carousel .hc-dots button { box-shadow: 0 0 0 1px rgba(0,0,0,.25); }
 
 .home-carousel .caption { box-sizing: border-box; overflow-wrap: anywhere; }
+
+/* Learn Japanese pages: あいうえお opening */
+.kana-cover { position: fixed; inset: 0; z-index: 3000; background: #fff; display: flex; align-items: center; justify-content: center; pointer-events: none; overflow: hidden; animation: ride-off 0s linear 6s forwards; }
+.kana-cover .kc-row { display: flex; gap: 0.35em; font-family: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", YuMincho, "Noto Serif JP", "MS PMincho", serif; font-weight: 600; font-size: clamp(40px, 9vw, 88px); line-height: 1; color: #141414; }
+.kana-cover .kc-l { display: inline-block; opacity: 0; transform-origin: 50% 55%; }
+@media (prefers-reduced-motion: reduce) { .kana-cover { display: none; } }

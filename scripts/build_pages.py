@@ -872,9 +872,12 @@ def main():
                 fh.write(new)
     import materials
     materials.page(head, FOOT)
-    # Learn Japanese pages: the kabuki rider opening (her ask, 12-30)
+    # Learn Japanese pages: an opening animation (her asks, 12-30). Lessons by level keeps the kabuki rider;
+    # the others show あいうえお, then お swells over the screen.
     ride = ('<div class="ride-cover" aria-hidden="true"></div>'
             '<img class="ride-bike" src="assets/guide/kabuki-rider.webp" alt="" aria-hidden="true">')
+    kana = ('<div class="kana-cover" aria-hidden="true"><p class="kc-row">'
+            + "".join(f'<span class="kc-l">{c}</span>' for c in "あいうえお") + '</p></div>')
     for name in ("japanese-language", "learn-japanese-pdf", "japanese-0-class", "japanese-beginner", "japanese-intermediate",
                  "japanese-advanced", "japanese-for-kids", "japanese-culture", "book-creator", "wordwall", "journal"):
         fn = os.path.join(ROOT, name + ".html")
@@ -882,12 +885,17 @@ def main():
             continue
         with open(fn, encoding="utf-8") as fh:
             doc = fh.read()
-        if "ride-cover" in doc:
-            continue
-        doc = re.sub(r"(<body[^>]*>)", r"\1\n" + ride, doc, count=1)
-        doc = doc.replace("</head>", '<script src="assets/js/ride.js" defer></script>\n</head>', 1)
-        with open(fn, "w", encoding="utf-8") as fh:
-            fh.write(doc)
+        old = doc
+        # take out any earlier opening, then put in the right one
+        doc = re.sub(r'\n?<div class="ride-cover"[^>]*></div><img class="ride-bike"[^>]*>', "", doc)
+        doc = re.sub(r'\n?<div class="kana-cover".*?</p></div>', "", doc, flags=re.S)
+        doc = re.sub(r'<script src="assets/js/(ride|aiueo)\.js[^"]*" defer></script>\n', "", doc)
+        js = "ride" if name == "japanese-0-class" else "aiueo"
+        doc = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + "\n" + (ride if js == "ride" else kana), doc, count=1)
+        doc = doc.replace("</head>", f'<script src="assets/js/{js}.js" defer></script>\n</head>', 1)
+        if doc != old:
+            with open(fn, "w", encoding="utf-8") as fh:
+                fh.write(doc)
     import stamp_assets
     stamp_assets.stamp()
     print(f"Built {len(pages)} pages + japan-travel-guide.html")
