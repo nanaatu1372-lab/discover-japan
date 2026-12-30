@@ -14,6 +14,7 @@ on:
       - "scripts/fetch_art.py"
       - "scripts/find_item_photos.py"
       - "scripts/make_japan_map.py"
+      - "scripts/make_globe_data.py"
       - "scripts/build_pages.py"
       - "scripts/stamp_assets.py"
       - "assets/css/**"
@@ -38,6 +39,8 @@ jobs:
       # Copies pictures from the old Google Site into assets/photos, then builds the pages
       # Prefecture shapes for the map (Natural Earth, public domain); runs once
       - run: python scripts/make_japan_map.py
+      # Land for the globe map (Natural Earth 1:50m, public domain); runs once
+      - run: python scripts/make_globe_data.py || true
       # Cover, price and description of each Gumroad product in data/gumroad.json
       - run: python scripts/fetch_gumroad.py || true
       # Finds a free-licence Commons photo for each shop, dish and place in data/item-queries.json
@@ -53,14 +56,14 @@ jobs:
           mkdir -p /tmp/keep
           cp -r assets/photos /tmp/keep/ 2>/dev/null || true
           cp -r assets/art /tmp/keep/ 2>/dev/null || true
-          cp data/item-photos.json data/gumroad-found.json /tmp/keep/ 2>/dev/null || true
+          cp data/item-photos.json data/gumroad-found.json data/globe-land.json /tmp/keep/ 2>/dev/null || true
           for i in 1 2 3; do
             git reset -q --hard
             git clean -qfd
             git pull -q --rebase origin main
             cp -r /tmp/keep/photos/. assets/photos/ 2>/dev/null || true
             mkdir -p assets/art && cp -r /tmp/keep/art/. assets/art/ 2>/dev/null || true
-            cp /tmp/keep/item-photos.json /tmp/keep/gumroad-found.json data/ 2>/dev/null || true
+            cp /tmp/keep/item-photos.json /tmp/keep/gumroad-found.json /tmp/keep/globe-land.json data/ 2>/dev/null || true
             python scripts/build_pages.py
             git add -A .
             if git diff --cached --quiet; then echo "No changes"; exit 0; fi

@@ -9,7 +9,7 @@ The script writes <slug>.html at the site root, plus japan-travel-guide.html (al
                                             # (run by GitHub Actions, which can reach Google)
 Uses only the Python standard library. All text is HTML-escaped.
 """
-import glob, hashlib, html, json, os, re, sys, urllib.parse, urllib.request
+import glob, hashlib, html, json, math, os, re, sys, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OLD = "sites.google.com/japanproducts-jp.com/learn-japanese-free-discover-j/"
@@ -499,6 +499,64 @@ def map_section(guide_pages):
             '</section>')
 
 
+def atlas_section(guide_pages):
+    """The globe map: spin the Earth, hover a prefecture to light it red, tap it to fly in and see its sights."""
+    m = japan_map()
+    if not m.get("prefs"):
+        return ""
+    cards, index = [], []
+    by_code = m["prefs"]
+    for code, x in by_code.items():
+        slug = "sightseeing-" + x["slug"]
+        info = guide_pages.get(slug) or {}
+        ren, rja = region_of(code)
+        d = pref_intro_data(x["slug"]) or {}
+        intro = (f'<p class="at-intro"><span data-lang="en">{esc(d["en"][0])}</span><span data-lang="ja">{esc(d["ja"][0])}</span></p>'
+                 if d.get("en") else "")
+        sights = "".join(
+            f'<li><span class="at-sight"><span data-lang="en">{esc(en)}</span><span data-lang="ja">{esc(ja)}</span></span>'
+            f'{maps_link(ja + " " + x["ja"])}</li>' for en, ja in (d.get("sights") or [])[:6])
+        photo = (f'<figure class="at-photo"><img src="{esc(info["hero"])}" alt="" loading="lazy" referrerpolicy="no-referrer"></figure>'
+                 if info.get("hero") else "")
+        more = (f'<a class="at-more" href="{slug}.html"><span data-lang="en">Open the {esc(x["en"])} guide</span>'
+                f'<span data-lang="ja">{esc(x["ja"])}のガイドを見る</span> →</a>') if info else ""
+        cards.append(
+            f'<article class="at-card" id="pref-{x["slug"]}" data-pref="{x["slug"]}" aria-label="{esc(x["en"])}" hidden>'
+            '<button type="button" class="at-close" aria-label="Close / 閉じる">×</button>'
+            f'<p class="at-kicker">JP-{code} · <span data-lang="en">{esc(ren.upper())}</span><span data-lang="ja">{esc(rja)}</span></p>'
+            f'<h2 class="at-name"><span data-lang="en">{esc(x["en"])}</span><span data-lang="ja">{esc(x["ja"])}</span></h2>'
+            f'<p class="at-cap"><span data-lang="en">Capital · {esc(x["cap"]["en"])}</span><span data-lang="ja">県庁所在地・{esc(x["cap"]["ja"])}</span></p>'
+            f'{photo}{intro}'
+            + (f'<h3 class="at-h"><span data-lang="en">Top sights</span><span data-lang="ja">主な見どころ</span></h3><ol class="at-sights">{sights}</ol>' if sights else "")
+            + more + '</article>')
+    for en, ja, codes in REGIONS:
+        links = "".join(f'<li><a href="sightseeing-{by_code[c]["slug"]}.html" data-pref="{by_code[c]["slug"]}">'
+                        f'<span data-lang="en">{esc(by_code[c]["en"])}</span><span data-lang="ja">{esc(by_code[c]["ja"])}</span></a></li>'
+                        for c in codes if c in by_code)
+        index.append(f'<div class="at-region"><h3><span data-lang="en">{esc(en)}</span><span data-lang="ja">{esc(ja)}</span></h3><ul>{links}</ul></div>')
+    names = {x["slug"]: {"en": x["en"], "ja": x["ja"], "code": c, "cap": [x["cap"]["en"], x["cap"]["ja"]]} for c, x in by_code.items()}
+    kk = math.cos(math.radians(36)) * 60.0
+    for c, x in by_code.items():
+        lon, lat = (127.681, 26.212) if c == "47" else (x["cap"]["x"] / kk + 128.3, 45.8 - x["cap"]["y"] / 60.0)
+        names[x["slug"]]["ll"] = [round(lon, 3), round(lat, 3)]
+    return ('<section class="atlas" aria-label="Map of Japan">'
+            '<div class="at-stage">'
+            '<canvas class="at-canvas" aria-hidden="true"></canvas>'
+            '<div class="at-head"><p class="at-eyebrow"><span data-lang="en">Japan travel map · 47 prefectures</span><span data-lang="ja">日本の観光マップ・47都道府県</span></p>'
+            '<h1 class="at-title"><span data-lang="en">Where in Japan?</span><span data-lang="ja">日本のどこへ行く？</span></h1>'
+            '<p class="at-hint"><span data-lang="en">Drag to spin. Tap a prefecture.</span><span data-lang="ja">ドラッグで回して、県をタップ</span></p></div>'
+            '<div class="at-tip" hidden></div>'
+            '<div class="at-zoom" role="group" aria-label="Zoom">'
+            '<button type="button" data-view="earth"><span data-lang="en">Earth</span><span data-lang="ja">地球</span></button>'
+            '<button type="button" data-view="japan" aria-pressed="true"><span data-lang="en">Japan</span><span data-lang="ja">日本</span></button></div>'
+            + "".join(cards) +
+            f'<script type="application/json" id="atlas-names">{json.dumps(names, ensure_ascii=False)}</script>'
+            '</div>'
+            '<div class="wrap at-index"><h2><span data-lang="en">Japan travel guide by prefecture</span><span data-lang="ja">都道府県別の観光ガイド</span></h2>'
+            f'<div class="at-regions">{"".join(index)}</div></div>'
+            '</section>')
+
+
 INTRO = None
 INTRO_LABELS = [("Overview", "概要"), ("History and culture", "歴史と文化"), ("Food", "名物・食べもの"),
                 ("Traditional crafts", "伝統工芸"), ("Best time to visit", "行きやすい季節"), ("Getting there", "アクセス")]
@@ -759,8 +817,7 @@ def main():
                "Japan travel guide by prefecture: sightseeing, food and local crafts from Hokkaido to Okinawa. 都道府県別の日本の観光ガイド。")
     def b2(en, ja):
         return f'<span data-lang="en">{en}</span><span data-lang="ja">{ja}</span>'
-    hub += ('<div class="wrap wrap-map"><h1 class="sr-only">Japan travel guide by prefecture / 都道府県別の観光ガイド</h1>'
-            + map_section(guide_info) + "</div>\n" + FOOT)
+    hub += (atlas_section(guide_info) + '<script src="assets/js/atlas.js" defer></script>\n' + FOOT)
     with open(os.path.join(ROOT, "japan-travel-guide.html"), "w", encoding="utf-8") as fh:
         fh.write(hub)
     n_culture = culture.build(culture_cards, {"head": head, "FOOT": FOOT, "local_photo": local_photo,
