@@ -74,16 +74,17 @@
     var t0 = performance.now();
     /* bar 1: still the old film; on the drop (beat 5) the colour comes in */
     setTimeout(function () { html.classList.add("film-colour"); }, BEAT * 4 * 1000 - 60);
-    setTimeout(function () { fx.classList.add("gone"); html.classList.remove("film-on"); html.classList.add("film-done"); }, BEAT * 4 * 1000 + 900);
+    setTimeout(function () { fx.classList.add("gone"); html.classList.remove("film-on"); html.classList.add("film-rev"); }, BEAT * 4 * 1000 + 900);
     /* then one item comes in on each half beat */
     var items = targets(), k = 0;
     function reveal() {
       if (k === 0) items = targets();
-      if (k >= items.length) return;
+      if (k >= items.length) { html.classList.remove("film-rev"); return; }
       items[k].classList.add("fr-on"); k++;
       setTimeout(reveal, BEAT * 500);
     }
     setTimeout(reveal, BEAT * 4 * 1000 + 200);
+    setTimeout(function () { html.classList.remove("film-rev"); }, BEAT * 4 * 1000 + 9000);
     /* while the music plays, the title nods on each beat */
     var title = document.querySelector(".shop-hero .lx-title");
     (function nod() {
