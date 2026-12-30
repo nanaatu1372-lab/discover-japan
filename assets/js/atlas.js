@@ -244,7 +244,7 @@
     a.addEventListener("click", function (e) {
       if (reduce || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
       var dot = a.querySelector(".om-dot");
-      var o = a.querySelector('[data-lang="' + (document.documentElement.getAttribute("lang") === "ja" ? "ja" : "en") + '"] .om-o') || a.querySelector(".om-o");
+      var o = a.querySelector(".om-o");
       if (!dot) return;
       e.preventDefault();
       var href = a.getAttribute("href");
