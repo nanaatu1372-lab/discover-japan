@@ -306,10 +306,8 @@
       slides.push({ href: "japanese-0-class.html", img: "assets/guide/kabuki-cafe.webp", alt: "Ukiyo-e style picture of a kabuki actor studying in a Shibuya cafe", pos: "center 38%",
         eyebrow: JA ? "日本語を学ぶ" : "Learn Japanese", title: JA ? "レベル別レッスン" : "Lessons by level",
         lead: JA ? "0からJLPT N1まで。歌舞伎役者が案内します。" : "From zero to JLPT N1, with a kabuki guide." });
-      slides.push(post
-        ? { href: post.url || "japan-blog.html", img: post.image || "assets/goods/shop-hero-train.webp", alt: pick(post.title), eyebrow: "Japan Blog", title: pick(post.title), lead: pick(post.excerpt || "") }
-        : { href: "japan-blog.html", img: "assets/goods/shop-hero-train.webp", alt: "Ukiyo-e style picture of a samurai reading on a train", pos: "center 40%",
-            eyebrow: "Japan Blog", title: "Japan Blog", lead: t("blogEmpty") });
+      /* Japan Blog: only once there is a post (her ask, 12-30) */
+      if (post) slides.push({ href: post.url || "japan-blog.html", img: post.image || "assets/goods/shop-hero-train.webp", alt: pick(post.title), eyebrow: "Japan Blog", title: pick(post.title), lead: pick(post.excerpt || "") });
 
       heroBox.classList.add("home-carousel");
       heroBox.setAttribute("aria-label", "Discover Nippon");
