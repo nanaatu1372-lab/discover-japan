@@ -17,7 +17,7 @@ CONTACT = "nihongomichi.support@gmail.com"
 PHOTO_DIR = "assets/photos"
 
 # Pages that are folded into another page, or not built
-SKIP = {"sightseeing-tokyo", "sakura-spots", "objects-to-keep"}
+SKIP = {"sightseeing-tokyo", "sakura-spots", "objects-to-keep", "useful-websites-for-learning-japanese"}   # the last one deleted (her ask, 12-30)
 # The old "sightseeing" page holds the Tokyo guide
 RENAME = {"sightseeing": "sightseeing-tokyo"}
 
@@ -47,7 +47,7 @@ OLD_MAP = {
     "japanese-language/advanced": "japanese-advanced.html", "japanese-language/japanese-for-kids": "japanese-for-kids.html",
     "japanese-culture": "japanese-culture.html", "japanese-culture/book-creator": "book-creator.html",
     "japanese-culture/wordwall": "wordwall.html",
-    "japanese-culture/introduction-to-useful-websites-for-learning-japanese": "useful-websites-for-learning-japanese.html",
+    "japanese-culture/introduction-to-useful-websites-for-learning-japanese": "japanese-culture.html",
     "searching-for-property-in-japan": "property-in-japan.html", "job-search-in-japan": "job-search-in-japan.html",
     "helpful-information-about-japan": "helpful-information.html",
     "helpful-information-about-japan/special-pages": "special-pages.html",
