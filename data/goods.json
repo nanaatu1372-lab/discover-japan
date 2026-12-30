@@ -62,5 +62,15 @@
    ]
   }
  ],
- "worker": ""
+ "worker": "",
+ "hero": [
+  {
+   "img": "assets/goods/shop-hero-shibuya.webp",
+   "alt": "Ukiyo-e style picture of a rider crossing a busy Tokyo street"
+  },
+  {
+   "img": "assets/goods/shop-hero-train.webp",
+   "alt": "Ukiyo-e style picture of a samurai reading on a modern train"
+  }
+ ]
 }

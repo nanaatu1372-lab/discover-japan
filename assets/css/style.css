@@ -1405,3 +1405,18 @@ body:has(.at-stage.has-card) .nl-float { display: none; }
 .goods-note { color: var(--muted); }
 @media (max-width: 760px) { .goods-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .goods-price { margin: 0 0 8px; font-weight: 700; } .goods-size { font: inherit; width: 100%; padding: 8px 12px; border: 1px solid #dcdcdc; border-radius: 999px; margin: 0 0 10px; background: #fff; } .goods-buy { border: 1px solid #141414; background: #fff; color: #141414; cursor: pointer; } .goods-thanks { padding: 12px 16px; border: 1px solid #bc002d; border-radius: 12px; color: #bc002d; font-weight: 600; } .goods-msg { color: #bc002d; font-weight: 600; }
+
+/* Shop: picture slider at the top, swipe or drag sideways */
+.shop-hero { position: relative; overflow: hidden; }
+.shop-hero .sh-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; cursor: grab; }
+.shop-hero .sh-track::-webkit-scrollbar { display: none; }
+.shop-hero .sh-track.drag { cursor: grabbing; scroll-snap-type: none; }
+.shop-hero .sh-slide { position: relative; flex: 0 0 100%; margin: 0; scroll-snap-align: start; }
+.shop-hero .sh-slide img { display: block; width: 100%; height: min(72vh, 680px); object-fit: cover; user-select: none; -webkit-user-drag: none; }
+.shop-hero .sh-slide::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.15) 35%, rgba(0,0,0,0) 60%); pointer-events: none; }
+.shop-hero .sh-title { position: absolute; left: var(--pad); bottom: clamp(36px, 6vw, 64px); margin: 0; color: #fff; font-family: Helvetica, "Helvetica Neue", Arial, sans-serif; font-weight: 700; text-transform: uppercase; font-size: clamp(28px, 5vw, 60px); letter-spacing: -0.02em; line-height: 1.05; pointer-events: none; }
+.shop-hero .sh-dots { position: absolute; left: var(--pad); bottom: 16px; margin: 0; display: flex; gap: 8px; pointer-events: none; }
+.shop-hero .sh-dots i { width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,.5); }
+.shop-hero .sh-dots i.on { background: #fff; }
+.shop-soon { margin: 72px 0 88px; font-family: Helvetica, "Helvetica Neue", Arial, sans-serif; font-weight: 700; font-size: clamp(32px, 6vw, 72px); letter-spacing: -0.02em; line-height: 1; }
+.shop-soon[hidden] { display: none; }
