@@ -159,6 +159,11 @@
     backdrop.addEventListener("click", function () { open(false); });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape" && document.body.classList.contains("menu-open")) open(false); });
     document.body.appendChild(backdrop); document.body.appendChild(drawer);
+    /* the Learn Japanese openings play only when a page is opened from this menu (her ask, 12-30) */
+    drawer.addEventListener("click", function (e) {
+      var a = e.target.closest ? e.target.closest("a[href]") : null;
+      if (a) { try { sessionStorage.setItem("dn-intro", "1"); } catch (x) {} }
+    });
 
     getJSON("data/menu.json").then(function (m) {
       // Each group is a fold-out: tap the group name to show its pages

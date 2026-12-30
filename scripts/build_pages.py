@@ -892,7 +892,8 @@ def main():
         doc = re.sub(r'<script src="assets/js/(ride|aiueo)\.js[^"]*" defer></script>\n', "", doc)
         js = "ride" if name == "japanese-0-class" else "aiueo"
         doc = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + "\n" + (ride if js == "ride" else kana), doc, count=1)
-        doc = doc.replace("</head>", f'<script src="assets/js/{js}.js" defer></script>\n</head>', 1)
+        doc = re.sub(r'<script src="assets/js/intro-gate\.js[^"]*"></script>\n', "", doc)
+        doc = doc.replace("</head>", f'<script src="assets/js/intro-gate.js"></script>\n<script src="assets/js/{js}.js" defer></script>\n</head>', 1)
         if doc != old:
             with open(fn, "w", encoding="utf-8") as fh:
                 fh.write(doc)

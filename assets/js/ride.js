@@ -4,6 +4,7 @@
   "use strict";
   var cover = document.querySelector(".ride-cover"), bike = document.querySelector(".ride-bike");
   if (!cover || !bike) return;
+  if (!document.documentElement.classList.contains("intro")) { (cover.remove && cover.remove()); if (typeof bike !== "undefined" && bike) bike.remove(); return; }
   function end() { cover.remove(); bike.remove(); }
   if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) { end(); return; }
   var started = false, DUR = 2800;

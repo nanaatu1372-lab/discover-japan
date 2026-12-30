@@ -1461,3 +1461,5 @@ body:has(.at-stage.has-card) .nl-float { display: none; }
 .kana-cover .kc-row { display: flex; gap: 0.35em; font-family: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", YuMincho, "Noto Serif JP", "MS PMincho", serif; font-weight: 600; font-size: clamp(40px, 9vw, 88px); line-height: 1; color: #141414; }
 .kana-cover .kc-l { display: inline-block; opacity: 0; transform-origin: 50% 55%; }
 @media (prefers-reduced-motion: reduce) { .kana-cover { display: none; } }
+/* the openings show only when the page was opened from the menu */
+html:not(.intro) .ride-cover, html:not(.intro) .ride-bike, html:not(.intro) .kana-cover { display: none !important; }

@@ -4,6 +4,7 @@
   "use strict";
   var cover = document.querySelector(".kana-cover");
   if (!cover) return;
+  if (!document.documentElement.classList.contains("intro")) { (cover.remove && cover.remove()); if (typeof bike !== "undefined" && bike) bike.remove(); return; }
   var letters = cover.querySelectorAll(".kc-l");
   function end() { if (cover.parentNode) cover.remove(); }
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
