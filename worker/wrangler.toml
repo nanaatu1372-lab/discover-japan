@@ -1,0 +1,13 @@
+name = "discover-nippon-shop"
+main = "shop-worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+SITE_URL = "https://nanaatu1372-lab.github.io/discover-japan"
+ALLOWED_ORIGIN = "https://nanaatu1372-lab.github.io"
+# countries the shop sends to (Stripe two-letter codes)
+COUNTRIES = "US,CA,GB,AU,NZ,IE,DE,FR,NL,IT,ES,SE,DK,NO,FI,BE,AT,CH,SG,HK,TW,KR,JP"
+# extra shipping charge in the item's currency; 0 = shipping is in the price
+SHIPPING_FEE = "0"
+STORE_NAME = "Discover Nippon"
+# PRINTFUL_STORE_ID = ""   # only if you made an account-level token
