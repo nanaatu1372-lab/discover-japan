@@ -270,6 +270,21 @@
       ])
     ]);
   }
+  /* Crafts page: one row per craft (number, title left, story right, ">" button and picture), mount.jp style. */
+  function craftRow(p, i) {
+    addCredit(p.credit, p.credit_url);
+    var no = (i < 9 ? "0" : "") + (i + 1) + " · " + pick(p.code || "") + (p.type === "affiliate" ? " · PR" : "");
+    var story = pick(p.story) || pick(p.maker);
+    return el("li", { class: "crow" }, [
+      el("a", { class: "crow-a", href: "product.html?id=" + encodeURIComponent(p.id) }, [
+        el("p", { class: "crow-no", text: no }),
+        el("h3", { class: "crow-t", text: pick(p.name) }),
+        el("p", { class: "crow-d", text: story }),
+        el("span", { class: "crow-go", "aria-hidden": "true", text: ">" }),
+        el("span", { class: "crow-pic" }, [p.image ? img(p.image, pick(p.name)) : productArt(p)])
+      ])
+    ]);
+  }
   function noteCard(n) {
     return extLink({ class: "card note-card", href: n.url }, [
       el("div", { class: "thumb" }, [n.image ? img(n.image, "", "note") : el("span", { class: "placeholder", text: "note" })]),
@@ -496,7 +511,8 @@
         box.textContent = "";
         var list = all.filter(function (p) { return cat === "all" || p.category === cat; });
         if (sort.value === "name") list = list.slice().sort(function (a, b) { return pick(a.name).localeCompare(pick(b.name), LANG); });
-        list.forEach(function (p) { box.appendChild(productCard(p)); });
+        list.forEach(function (p, i) { box.appendChild(box.classList.contains("craft-rows") ? craftRow(p, i) : productCard(p)); });
+        document.dispatchEvent(new CustomEvent("crafts:rendered"));
         var cnt = document.getElementById("shop-count"); if (cnt) cnt.textContent = String(all.length);
         bar.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.key === cat)); });
       }
