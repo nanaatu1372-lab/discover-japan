@@ -179,8 +179,8 @@ def level_cards(cur):
              ("japanese-beginner", ("Beginner", "初級"), ("JLPT N5–N4", "JLPT N5〜N4")),
              ("japanese-intermediate", ("Intermediate", "中級"), ("JLPT N3", "JLPT N3")),
              ("japanese-advanced", ("Advanced", "上級"), ("JLPT N2–N1", "JLPT N2〜N1"))]
-    return ('<nav class="level-cards" aria-label="Levels"><p class="level-cards-h">' + B("Choose your level", "レベルを選ぶ") + '</p><div class="level-grid level-grid-4">'
-            + "".join(f'<a class="chip level{" on" if s2 == cur else ""}" href="{s2}.html"{" aria-current=\"page\"" if s2 == cur else ""}>'
+    return ('<nav class="level-cards" id="levels" aria-label="Levels"><p class="level-cards-h">' + B("Choose your level", "レベルを選ぶ") + '</p><div class="level-grid level-grid-4">'
+            + "".join(f'<a class="chip level{" on" if s2 == cur else ""}" href="{s2}.html#levels"{" aria-current=\"page\"" if s2 == cur else ""}>'
                       f'<b>{B(*t)}</b><span>{B(*sub)}</span></a>' for s2, t, sub in cards)
             + '</div></nav>')
 
@@ -688,11 +688,13 @@ def matcha_float():
         return ""
     return ('<div class="m-float mt-float no-print"><div class="nl-card">'
             '<button type="button" class="nl-tab mt-tab" aria-expanded="false" aria-controls="mt-pop">'
+            f'<span class="mt-thumb" aria-hidden="true">{matcha_art(7)}</span>'
             f'<span class="nl-k">{B("Support", "応援")}</span>'
             f'<span class="nl-t"><i class="nl-dot" aria-hidden="true"></i>{B("Buy me a matcha", "抹茶で応援する")}</span>'
             f'<span class="nl-s">{B("(Once, from $3 · 3 bowls = 1 new page)", "（1回だけ・3ドルから・抹茶3杯で新しいページ1つ）")}</span></button>'
             '<button type="button" class="nl-x mt-x" aria-label="Close / 閉じる">×</button>'
             '<section class="mt-pop matcha" id="mt-pop" data-level="2" hidden>'
+            f'<div class="m-art mt-art">{matcha_art(8)}</div>'
             + _amounts() +
             f'<a class="btn-buy mt-buy" href="{esc(cfg["url"])}" target="_blank" rel="noopener">{B("Buy me a matcha", "抹茶で応援する")} <span aria-hidden="true">&gt;</span></a>'
             f'<p class="nl-note">{B("Any amount from $3. You choose it on the secure " + cfg.get("provider", "") + " page.", "金額は3ドルから自由です。" + cfg.get("provider", "") + "の安全な画面で選べます。")}</p>'

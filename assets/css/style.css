@@ -1364,3 +1364,10 @@ body:has(.at-stage.has-card) .nl-float { display: none; }
 .mt-pop .m-amts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
 .mt-pop .btn-buy { justify-content: center; }
 .szf-list.padded::before, .szf-list.padded::after { display: none; }
+.mt-tab { grid-template-columns: 52px 1fr; column-gap: 10px; padding-left: 0; }
+.mt-tab > .nl-k, .mt-tab > .nl-t, .mt-tab > .nl-s { grid-column: 2; }
+.mt-tab .nl-t { padding-left: 14px; }
+.mt-thumb { grid-column: 1; grid-row: 1 / span 3; align-self: center; width: 52px; }
+.mt-thumb .bowl { width: 52px; height: auto; display: block; }
+.mt-art .bowl { width: 160px; }
+.level-cards { scroll-margin-top: 64px; }
