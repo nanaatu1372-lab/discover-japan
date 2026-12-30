@@ -263,14 +263,28 @@
       var roll = sun.animate([{ transform: "translateX(0)" }, { transform: "translateX(" + (x1 - x0) + "px)" }],
         { duration: 520, easing: "cubic-bezier(.5,0,.2,1)", fill: "forwards" });
       roll.onfinish = function () {
-        var grow = sun.animate([{ transform: "translateX(" + (x1 - x0) + "px) scale(1)", opacity: 1 },
-          { transform: "translateX(" + (x1 - x0) + "px) scale(" + far + ")", opacity: 0.15 }],
-          { duration: 620, easing: "cubic-bezier(.4,0,.6,1)", fill: "forwards" });
+        // a short hold at the end, then a slow, film-like swell over the page as it fades
+        var tx = "translateX(" + (x1 - x0) + "px) ";
+        var grow = sun.animate([{ transform: tx + "scale(1)", opacity: 1, offset: 0 },
+          { transform: tx + "scale(1)", opacity: 1, offset: 0.12 },
+          { transform: tx + "scale(" + far * 0.35 + ")", opacity: 0.85, offset: 0.55 },
+          { transform: tx + "scale(" + far + ")", opacity: 0.08, offset: 1 }],
+          { duration: 1700, easing: "cubic-bezier(.65,0,.35,1)", fill: "forwards" });
         grow.onfinish = function () { location.href = href; };
       };
-      setTimeout(function () { location.href = href; }, 1600);   // in case an animation never ends
+      setTimeout(function () { location.href = href; }, 3200);   // in case an animation never ends
     });
   });
+
+  /* coming back with the browser's Back button: take the red circle away */
+  function clearSun() {
+    Array.prototype.forEach.call(document.querySelectorAll(".sun-cover"), function (x) { x.remove(); });
+    Array.prototype.forEach.call(document.querySelectorAll(".at-more.go"), function (a) {
+      a.classList.remove("go"); var d = a.querySelector(".om-dot"); if (d) d.style.display = "";
+    });
+  }
+  window.addEventListener("pageshow", clearSun);
+  window.addEventListener("pagehide", function () { setTimeout(clearSun, 0); });
 
   /* hit test in CSS px */
   function hit(x, y) {
