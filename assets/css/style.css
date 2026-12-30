@@ -1506,8 +1506,10 @@ html.film-on.film-colour main, html.film-on.film-colour .site-header, html.film-
 html.film-on #shop-grid > *, html.film-on .a8-box, html.film-rev #shop-grid > *:not(.fr-on), html.film-rev .a8-box:not(.fr-on) { opacity: 0; transform: translateY(26px); }
 #shop-grid > *, .a8-box { transition: opacity .45s ease, transform .45s cubic-bezier(.2,.9,.25,1.2); }
 .fr-on { opacity: 1 !important; transform: none !important; }
-html.film-on .film-ui { display: flex; position: fixed; left: 50%; bottom: 12vh; transform: translateX(-50%); z-index: 2600; flex-direction: column; align-items: center; gap: 10px; transition: opacity .3s; }
+html.film-on .film-ui { display: flex; position: fixed; left: 0; right: 0; bottom: 12vh; z-index: 2600; pointer-events: none; flex-direction: column; align-items: center; gap: 10px; transition: opacity .3s; }
 .film-ui.gone { opacity: 0; pointer-events: none; }
+.film-ui button { pointer-events: auto; }
+.film-ui.gone button { pointer-events: none; }
 .film-ui .film-play { padding: 14px 26px; border: 1.5px solid #141414; border-radius: 999px; background: #fff; color: #141414; font: 700 16px/1 Helvetica, "Helvetica Neue", Arial, sans-serif; letter-spacing: .02em; cursor: pointer; }
 .film-ui .film-skip { border: 0; background: none; color: #141414; font-size: 13px; text-decoration: underline; cursor: pointer; }
 .film-music:not([hidden]) { display: inline-flex; position: fixed; left: 16px; bottom: 16px; z-index: 900; align-items: center; gap: 6px; padding: 10px 14px; border: 1.5px solid #141414; border-radius: 999px; background: #fff; color: #141414; font-size: 13px; font-weight: 700; cursor: pointer; }
