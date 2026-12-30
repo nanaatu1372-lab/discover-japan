@@ -204,7 +204,15 @@
         if (history.replaceState) history.replaceState(null, "", a.getAttribute("href"));
       });
     });
-    window.addEventListener("resize", update);
+    // room above the first name and below the last, so every name can reach the middle
+    var ol = fo.querySelector(".szf-list");
+    function pad() {
+      var h = names[0] ? names[0].offsetHeight : 44, p = Math.max(0, box.clientHeight / 2 - h / 2);
+      ol.style.paddingTop = p + "px"; ol.style.paddingBottom = p + "px";
+      ol.classList.add("padded");
+    }
+    pad();
+    window.addEventListener("resize", function () { pad(); update(); });
     setActive(0);
     var h = decodeURIComponent((location.hash || "").slice(1));
     if (h) {
