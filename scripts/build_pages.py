@@ -715,7 +715,7 @@ def render(page, slugs):
             shown = url_label(url, label, last_h if since_h <= 1 and run[bi_] == 1 and not GENERIC_H.search(last_h) else "") or name_label(url, label, page["slug"]) or bi(label)
             if ext and not cls:
                 cls = "btn-out"
-            links.append(f'<li><a class="{cls}" href="{esc(url)}"{attrs}>{shown}" &gt;"</a></li>')
+            links.append(f'<li><a class="{cls}" href="{esc(url)}"{attrs}>{shown} &gt;</a></li>')
             continue
         if (links or "h" in b) and pending_map[0]:
             links.append(f'<li>{maps_link(pending_map[0])}</li>')

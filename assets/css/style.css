@@ -1279,10 +1279,10 @@ body:has(.at-stage.has-card) .nl-float { display: none; }
 }
 
 /* ---------- Every action button: white background, black text, thin line (her rule, 12-30) ---------- */
-.buy, .link-list a.btn-out, .jmap-back, .pref-panel .btn, .btn-buy, .btn-spotify, .at-more, .nl-go, .sz-btn, .sz-btn-line, .pr-btn.primary, .btn-out {
+.buy, .link-list a.btn-out, .link-list a.btn-shop, .btn-shop, .jmap-back, .pref-panel .btn, .btn-buy, .btn-spotify, .at-more, .nl-go, .sz-btn, .sz-btn-line, .pr-btn.primary, .btn-out {
   background: #fff !important; color: #141414 !important; border: 1px solid #141414 !important;
 }
-.buy:hover, .link-list a.btn-out:hover, .jmap-back:hover, .pref-panel .btn:hover, .btn-buy:hover, .btn-spotify:hover, .at-more:hover, .nl-go:hover, .sz-btn:hover, .pr-btn.primary:hover, .btn-out:hover {
+.buy:hover, .link-list a.btn-out:hover, .link-list a.btn-shop:hover, .btn-shop:hover, .jmap-back:hover, .pref-panel .btn:hover, .btn-buy:hover, .btn-spotify:hover, .at-more:hover, .nl-go:hover, .sz-btn:hover, .pr-btn.primary:hover, .btn-out:hover {
   color: #bc002d !important; border-color: #bc002d !important; opacity: 1;
 }
 .sz-btn, .sz-btn-line { border-color: #fff !important; }
