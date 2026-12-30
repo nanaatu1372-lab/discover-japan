@@ -172,6 +172,18 @@ def grid(cards, local_photo, item_photo):
     return "".join(out)
 
 
+
+def level_cards(cur):
+    """The level choice as cards, like "Choose your level" on the PDF page."""
+    cards = [("japanese-0-class", ("From zero", "0から"), ("Start here · N5", "ここから · N5")),
+             ("japanese-beginner", ("Beginner", "初級"), ("JLPT N5–N4", "JLPT N5〜N4")),
+             ("japanese-intermediate", ("Intermediate", "中級"), ("JLPT N3", "JLPT N3")),
+             ("japanese-advanced", ("Advanced", "上級"), ("JLPT N2–N1", "JLPT N2〜N1"))]
+    return ('<nav class="level-cards" aria-label="Levels"><p class="level-cards-h">' + B("Choose your level", "レベルを選ぶ") + '</p><div class="level-grid level-grid-4">'
+            + "".join(f'<a class="chip level{" on" if s2 == cur else ""}" href="{s2}.html"{" aria-current=\"page\"" if s2 == cur else ""}>'
+                      f'<b>{B(*t)}</b><span>{B(*sub)}</span></a>' for s2, t, sub in cards)
+            + '</div></nav>')
+
 LEVEL_PAGES = [
     ("japanese-beginner", ("N5", "N4"), ("Japanese for beginners", "初級の日本語"), ("JLPT N5–N4", "JLPT N5〜N4"),
      ("Read about Japanese culture in short, easy sentences. Every line has romaji and English.", "日本の文化を、短くやさしい文で読みます。どの文にもローマ字と英語がついています。")),
@@ -227,10 +239,8 @@ def build_levels(cards, h):
                       + (f'<figcaption class="credit photo-credit">{B("Photo", "写真")}: <a href="{esc(hero["page"])}" target="_blank" rel="noopener noreferrer">{esc(hero["credit"])}</a>, via Wikimedia Commons</figcaption>' if not hero["own"] else "")
                       + '</figure>' if hero else "")
                    + '</header>\n<div class="wrap level-body">'
-                   f'<nav class="level-switch" aria-label="Levels"><a class="pill" href="japanese-0-class.html">{B("From zero", "0から")}</a>'
-                   + "".join(f'<a class="pill{" on" if s2 == slug else ""}" href="{s2}.html"{" aria-current=\"page\"" if s2 == slug else ""}>{B(t2[0], t2[1])}</a>' for s2, _, t2, _, _ in LEVEL_PAGES)
-                   + f'<a class="pill" href="japanese-culture.html">{B("All lessons", "すべてのレッスン")}</a></nav>'
-                   '<div class="bento culture-bento level-bento">'
+                   + level_cards(slug)
+                   + '<div class="bento culture-bento level-bento">'
                    + "".join(lesson_card(p, cards, h["local_photo"], h["item_photo"], n) for n, p in enumerate(ps))
                    + '</div>'
                    + f'<p class="level-note">{B("Levels marked here are a guide. Some lessons were placed by how many kanji they use.", "レベルは目安です。一部のレッスンは、使っている漢字の多さで振り分けています。")}</p>'
@@ -249,9 +259,8 @@ def build_levels(cards, h):
                f'<ul class="lx-meta"><li><b>{len(ps)}</b> {B("lessons", "レッスン")}</li><li><b>N5</b> {B("level", "レベル")}</li><li><b>0</b> {B("experience needed", "経験なしでOK")}</li><li><b>⭐ <span data-stars>0</span></b> {B("your stars", "あなたの星")}</li></ul>'
                f'<div class="lesson-tools"><button type="button" class="tool like" data-like="japanese-0-class" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> {B("Like", "いいね")} <span class="like-n" hidden></span></button></div>'
                '</div><figure class="lx-photo kid-art"><img src="assets/kids/hub.svg" alt="" fetchpriority="high"></figure></header>\n<div class="wrap level-body">'
-               f'<nav class="level-switch" aria-label="Levels"><a class="pill on" href="japanese-0-class.html" aria-current="page">{B("From zero", "0から")}</a>'
-               + "".join(f'<a class="pill" href="{s2}.html">{B(t2[0], t2[1])}</a>' for s2, _, t2, _, _ in LEVEL_PAGES) + '</nav>'
-               '<div class="bento culture-bento level-bento">'
+               + level_cards("japanese-0-class")
+               + '<div class="bento culture-bento level-bento">'
                + "".join(lesson_card(p, cards, h["local_photo"], h["item_photo"], n) for n, p in enumerate(ps))
                + '</div>' + support_box() + '</div><script src="assets/js/play.js" defer></script>\n' + h["FOOT"])
     with open(os.path.join(ROOT, "japanese-0-class.html"), "w", encoding="utf-8") as f:

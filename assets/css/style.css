@@ -1347,3 +1347,13 @@ body:has(.at-stage.has-card) .nl-float { display: none; }
 @media (prefers-reduced-motion: reduce) { .szf-ph, .szf-ph img, .szf-name { transition: none; } }
 .sza .sz-anim { transition: opacity .6s ease; }
 .sza { transition: background-color 1.2s ease, color 1.2s ease; }
+/* Lessons by level: the level choice as cards (like the PDF page) */
+.level-cards { margin: 6px 0 30px; }
+.level-cards-h { margin: 0 0 10px; font-size: 18px; font-weight: 700; letter-spacing: -0.01em; }
+.level-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+.level-cards a.chip.level { text-decoration: none; border: 1.5px solid #bc002d; color: #bc002d; background: #fff; }
+.level-cards a.chip.level span { color: #141414; }
+.level-cards a.chip.level.on { background: #bc002d; color: #fff; }
+.level-cards a.chip.level.on span { color: #fff; }
+@media (max-width: 620px) { .level-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
+.level-cards a.chip.level:hover span { color: #fff; }
