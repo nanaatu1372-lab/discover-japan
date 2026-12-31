@@ -26,6 +26,11 @@
     var r = cv.getBoundingClientRect(); dbg("cv " + Math.round(r.width) + "x" + Math.round(r.height) + " at " + Math.round(r.left) + "," + Math.round(r.top) + " em " + em + " dpr " + dpr);
     var g = cv.getContext("2d"), k = em * dpr / 100;
     var font = "800 " + (100 * k) + "px " + cs.fontFamily;
+    var ink = document.createElement("canvas");   // the whole title, drawn once
+    ink.width = cv.width; ink.height = cv.height;
+    var gi = ink.getContext("2d");
+    gi.fillStyle = "#bc002d"; gi.font = font; gi.textAlign = "center"; gi.textBaseline = "alphabetic";
+    for (var i = 0; i < TEXT.length; i++) gi.fillText(TEXT[i], 50 * k, (i * 100 + 87) * k);
     var list = [], t = 0;
     S.forEach(function (strokes, ci) {
       if (ci) t += 0.04;
@@ -49,9 +54,8 @@
         g.stroke(s.p);
       });
       g.setTransform(1, 0, 0, 1, 0, 0); g.setLineDash([]);
-      g.globalCompositeOperation = "source-in";
-      g.fillStyle = "#bc002d"; g.font = font; g.textAlign = "center"; g.textBaseline = "alphabetic";
-      for (var i = 0; i < TEXT.length; i++) g.fillText(TEXT[i], 50 * k, (i * 100 + 87) * k);
+      g.globalCompositeOperation = "source-in";   // keep the title's ink only where the brush has passed
+      g.drawImage(ink, 0, 0);
       if (SLOW > 1 && !frame.n) { frame.n = 1; dbg("frame ok total " + total.toFixed(2) + " font " + font); }
       if (el < total + 0.3) requestAnimationFrame(frame); else finish();
     }
