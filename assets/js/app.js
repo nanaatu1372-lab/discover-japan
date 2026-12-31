@@ -521,13 +521,16 @@
       if (!d.open) {
         d.open = true;
         var h = body.offsetHeight;
-        body.animate([{ height: "0px", opacity: 0, transform: "translateY(-6px)" },
-                      { height: h + "px", opacity: 1, transform: "translateY(0)" }],
-                     { duration: 520, easing: "cubic-bezier(.2,.7,.2,1)" }).onfinish = function () { busy = false; };
+        var pb = getComputedStyle(body).paddingBottom;
+        body.animate([{ height: "0px", paddingBottom: "0px", opacity: 0, transform: "translateY(-6px)" },
+                      { height: h + "px", paddingBottom: pb, opacity: 1, transform: "translateY(0)" }],
+                     { duration: 480, easing: "cubic-bezier(.2,.7,.2,1)" }).onfinish = function () { busy = false; };
       } else {
-        var h2 = body.offsetHeight;
-        body.animate([{ height: h2 + "px", opacity: 1 }, { height: "0px", opacity: 0 }],
-                     { duration: 360, easing: "cubic-bezier(.4,0,.2,1)" }).onfinish = function () { d.open = false; busy = false; };
+        var h2 = body.offsetHeight, pb2 = getComputedStyle(body).paddingBottom;
+        var an = body.animate([{ height: h2 + "px", paddingBottom: pb2, opacity: 1, transform: "translateY(0)" },
+                               { height: "0px", paddingBottom: "0px", opacity: 0, transform: "translateY(-6px)" }],
+                              { duration: 420, easing: "cubic-bezier(.2,.7,.2,1)", fill: "forwards" });
+        an.onfinish = function () { d.open = false; an.cancel(); busy = false; };
       }
     });
   }
