@@ -878,6 +878,9 @@ def main():
             '<img class="ride-bike" src="assets/guide/kabuki-rider.webp" alt="" aria-hidden="true">')
     kana = ('<div class="kana-cover" aria-hidden="true"><p class="kc-row">'
             + "".join(f'<span class="kc-l">{c}</span>' for c in "あいうえお") + '</p></div>')
+    # Crafts page (her ask 12-31): 日本の手仕事 is written as if with a brush, then the page fades in.
+    brush = ('<div class="brush-cover" aria-hidden="true"><p class="bc-t" lang="ja">'
+             + "".join(f'<span class="bc-c">{c}</span>' for c in "日本の手仕事") + '</p></div>')
     # Crafts page: each best-selling craft gets the free photo found for it (data/item-queries.json "crafts").
     pf = os.path.join(ROOT, "data", "products.json")
     with open(pf, encoding="utf-8") as fh:
@@ -901,9 +904,10 @@ def main():
         # take out any earlier opening, then put in the right one
         doc = re.sub(r'\n?<div class="ride-cover"[^>]*></div><img class="ride-bike"[^>]*>', "", doc)
         doc = re.sub(r'\n?<div class="kana-cover".*?</p></div>', "", doc, flags=re.S)
-        doc = re.sub(r'<script src="assets/js/(ride|aiueo)\.js[^"]*" defer></script>\n', "", doc)
-        js = "ride"   # her choice (12-30): the kabuki rider on every Learn page; aiueo.js is kept but not used
-        doc = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + "\n" + (ride if js == "ride" else kana), doc, count=1)
+        doc = re.sub(r'\n?<div class="brush-cover".*?</p></div>', "", doc, flags=re.S)
+        doc = re.sub(r'<script src="assets/js/(ride|aiueo|brush)\.js[^"]*" defer></script>\n', "", doc)
+        js = "brush" if name == "shop" else "ride"   # her choice (12-30): the kabuki rider on every Learn page; aiueo.js is kept but not used
+        doc = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + "\n" + {"ride": ride, "brush": brush}.get(js, kana), doc, count=1)
         doc = re.sub(r'<script src="assets/js/intro-gate\.js[^"]*"></script>\n', "", doc)
         doc = doc.replace("</head>", f'<script src="assets/js/intro-gate.js"></script>\n<script src="assets/js/{js}.js" defer></script>\n</head>', 1)
         if doc != old:
