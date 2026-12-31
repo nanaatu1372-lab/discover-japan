@@ -907,7 +907,8 @@ def main():
         doc = re.sub(r'\n?<div class="brush-cover".*?</p></div>', "", doc, flags=re.S)
         doc = re.sub(r'<script src="assets/js/(ride|aiueo|brush)\.js[^"]*" defer></script>\n', "", doc)
         js = "brush" if name == "shop" else "ride"   # her choice (12-30): the kabuki rider on every Learn page; aiueo.js is kept but not used
-        doc = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + "\n" + {"ride": ride, "brush": brush}.get(js, kana), doc, count=1)
+        if js != "brush":   # the crafts page writes its own title in place, so it needs no cover
+            doc = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + "\n" + (ride if js == "ride" else kana), doc, count=1)
         doc = re.sub(r'<script src="assets/js/intro-gate\.js[^"]*"></script>\n', "", doc)
         doc = doc.replace("</head>", f'<script src="assets/js/intro-gate.js"></script>\n<script src="assets/js/{js}.js" defer></script>\n</head>', 1)
         if doc != old:

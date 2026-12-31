@@ -1544,21 +1544,30 @@ html:not(.intro) .ride-cover, html:not(.intro) .ride-bike, html:not(.intro) .kan
 .mz-txt > span { display: block; }
 .mz-en { margin-left: 10px; }
 .mz-d { margin-left: 8px; }
-/* Crafts page opening: each character appears top to bottom with a soft, inky edge, like a brush stroke,
-   one after another; then the white cover fades and the page shows through. */
-.brush-cover { position: fixed; inset: 0; z-index: 3000; background: #fff; display: flex; align-items: center; justify-content: center; cursor: pointer;
-  animation: bc-fade .8s ease 2.9s forwards; }
-.brush-cover.bc-skip { animation: bc-fade .35s ease forwards; }
-.bc-t { margin: 0; writing-mode: vertical-rl; font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif; font-weight: 800;
-  font-size: min(13vh, 22vw); line-height: 1; letter-spacing: 0.02em; color: #141414; }
-.bc-c { display: inline-block; opacity: 0; filter: blur(3px);
-  -webkit-mask-image: linear-gradient(to bottom, #000 0 42%, transparent 58% 100%); mask-image: linear-gradient(to bottom, #000 0 42%, transparent 58% 100%);
-  -webkit-mask-size: 100% 260%; mask-size: 100% 260%; -webkit-mask-position: 0 100%; mask-position: 0 100%; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
-  animation: bc-write .55s cubic-bezier(.3, .1, .3, 1) forwards; }
-.bc-c:nth-child(1) { animation-delay: .25s; } .bc-c:nth-child(2) { animation-delay: .6s; } .bc-c:nth-child(3) { animation-delay: .95s; }
-.bc-c:nth-child(4) { animation-delay: 1.3s; } .bc-c:nth-child(5) { animation-delay: 1.65s; } .bc-c:nth-child(6) { animation-delay: 2s; }
-@keyframes bc-write { 0% { opacity: 1; filter: blur(3px); -webkit-mask-position: 0 100%; mask-position: 0 100%; }
-  70% { filter: blur(1px); } 100% { opacity: 1; filter: blur(0); -webkit-mask-position: 0 0; mask-position: 0 0; } }
-@keyframes bc-fade { to { opacity: 0; visibility: hidden; } }
-html:not(.intro) .brush-cover { display: none !important; }
-@media (prefers-reduced-motion: reduce) { .brush-cover { display: none; } }
+/* Crafts page opening (her ask 12-31): the big vertical title 日本の手仕事 writes itself in place, stroke by stroke
+   in stroke order like a brush (scripts/brush_title.py), then the rest of the page fades in. */
+.bc-svg { display: none; }
+html.intro .bc-txt { display: none; }
+html.intro .bc-svg { display: block; width: 1em; height: 6em; overflow: visible; }
+.bc-glyphs { font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif; font-weight: 800; font-size: 100px; text-anchor: middle; fill: #141414; }
+html.intro body[data-page="shop"] > header, html.intro body[data-page="shop"] > footer, html.intro body[data-page="shop"] > .m-float,
+html.intro .mz-head-txt, html.intro .shop-body { opacity: 0; animation: bc-in .7s ease 1.6s forwards; }
+@keyframes bc-in { to { opacity: 1; } }
+html.bc-skip .bc-svg { display: none; } html.bc-skip .bc-txt { display: inline; }
+html.bc-skip body[data-page="shop"] > header, html.bc-skip body[data-page="shop"] > footer, html.bc-skip body[data-page="shop"] > .m-float,
+html.bc-skip .mz-head-txt, html.bc-skip .shop-body { animation: none !important; opacity: 1 !important; }
+@media (prefers-reduced-motion: reduce) { html.intro .bc-svg { display: none; } html.intro .bc-txt { display: inline; }
+  html.intro .mz-head-txt, html.intro .shop-body, html.intro body[data-page="shop"] > * { animation: none !important; opacity: 1 !important; } }
+
+/* Crafts rows (her ask 12-31): photo, English and Japanese side by side in one row, read right to left. */
+.mz-list .mz-a { display: flex; align-items: flex-start; gap: 12px; }
+.mz-alt .mz-a { flex-direction: row-reverse; }
+.mz-list .mz-pic { flex: 1 1 0; min-width: 0; width: auto; }
+.mz-list .mz-txt { flex: none; height: 300px; }
+.mz-list .mz-v { flex: none; }
+@media (max-width: 760px) {
+  .mz-list .mz-pic { width: auto; }
+  .mz-list .mz-txt { height: 250px; }
+  .mz-list .mz-a { gap: 8px; }
+  .mz-list .mz-name { font-size: 28px; }
+}
