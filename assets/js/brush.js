@@ -12,14 +12,18 @@
   function skip() { finish(); h.classList.add("bc-tap"); document.removeEventListener("click", skip, true); }
   document.addEventListener("click", skip, true);
   setTimeout(function () { document.removeEventListener("click", skip, true); }, 2800);
+  function dbg(m) { if (SLOW === 1) return; var d = document.getElementById("bc-dbg"); if (!d) { d = document.createElement("p"); d.id = "bc-dbg"; document.body.appendChild(d); } d.textContent += " | " + m; }
+  window.addEventListener("error", function (e) { dbg("ERR " + e.message); });
   function go() {
     var box = document.querySelector(".mz-t-b"), txt = box && box.querySelector(".bc-txt");
+    dbg("go box " + !!box + " txt " + !!txt + " p2d " + !!window.Path2D);
     if (!box || !txt || !window.Path2D) return finish();
     var cs = getComputedStyle(box), em = parseFloat(cs.fontSize) || 40, dpr = Math.min(window.devicePixelRatio || 1, 3);
     var cv = document.createElement("canvas");
     cv.className = "bc-cv"; cv.setAttribute("aria-hidden", "true");
     cv.width = Math.round(em * dpr); cv.height = Math.round(em * 6 * dpr);
     box.appendChild(cv);
+    var r = cv.getBoundingClientRect(); dbg("cv " + Math.round(r.width) + "x" + Math.round(r.height) + " at " + Math.round(r.left) + "," + Math.round(r.top) + " em " + em + " dpr " + dpr);
     var g = cv.getContext("2d"), k = em * dpr / 100;
     var font = "800 " + (100 * k) + "px " + cs.fontFamily;
     var list = [], t = 0;
@@ -48,6 +52,7 @@
       g.globalCompositeOperation = "source-in";
       g.fillStyle = "#bc002d"; g.font = font; g.textAlign = "center"; g.textBaseline = "alphabetic";
       for (var i = 0; i < TEXT.length; i++) g.fillText(TEXT[i], 50 * k, (i * 100 + 87) * k);
+      if (SLOW > 1 && !frame.n) { frame.n = 1; dbg("frame ok total " + total.toFixed(2) + " font " + font); }
       if (el < total + 0.3) requestAnimationFrame(frame); else finish();
     }
     var ready = Promise.race([document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve(), new Promise(function (r) { setTimeout(r, 200); })]);
