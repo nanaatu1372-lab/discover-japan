@@ -8,7 +8,7 @@
   var S = [[["M26,12 L26,92", 82.0], ["M26,12 L74,12 L74,92", 130.0], ["M26,51 L74,51", 50.0], ["M26,88 L74,88", 50.0]], [["M8,30 L92,30", 86.0], ["M50,6 L50,96", 92.0], ["M49,34 Q34,62 8,80", 64.2], ["M51,34 Q66,62 92,80", 64.2], ["M30,72 L70,72", 42.0]], [["M56,22 C52,48 44,72 30,82 C17,90 9,70 14,52 C21,30 44,17 66,22 C89,28 96,56 82,73 C74,83 63,89 52,91", 277.4]], [["M74,8 Q50,18 22,22", 56.0], ["M14,40 L86,40", 74.0], ["M8,61 L92,61", 86.0], ["M50,16 L50,93 L39,86", 92.0]], [["M40,6 Q28,32 8,52", 58.3], ["M24,36 L24,96", 62.0], ["M38,37 L96,37", 60.0], ["M67,8 L67,88", 82.0], ["M38,88 L96,88", 60.0]], [["M10,13 L90,13", 82.0], ["M28,22 L28,40", 20.0], ["M28,22 L72,22 L72,40", 64.0], ["M28,40 L72,40", 46.0], ["M6,53 L94,53", 90.0], ["M18,63 L82,63 L82,80", 83.0], ["M18,80 L82,80", 66.0], ["M50,4 L50,95 L39,88", 106.0]]];
   var TEXT = "日本の手仕事";
   var SLOW = /brushslow/.test(location.hash) ? 12 : 1;
-  var SPEED = 1.2;   // her ask 1-1: 1.2 times faster   // for checking the writing frame by frame
+  var SPEED = 1.5;   // her ask 1-1: faster again (1.2, then 1.5)   // for checking the writing frame by frame
   function finish() { h.classList.add("bc-skip"); }
   function skip() { finish(); h.classList.add("bc-tap"); document.removeEventListener("click", skip, true); }
   document.addEventListener("click", skip, true);
