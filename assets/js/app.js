@@ -88,6 +88,7 @@
       var v = attrs[k];
       if (v == null || v === false) return;
       if (k === "text") n.textContent = v;
+      else if (typeof v === "function" && k.slice(0, 2) === "on") n.addEventListener(k.slice(2), v);
       else if (k === "class") n.className = v;
       else if (k === "href") { var s = safeUrl(v); if (s) n.setAttribute("href", s); }
       else if (k === "src") { var s2 = safeUrl(v); if (s2) n.setAttribute("src", s2); }
@@ -277,7 +278,7 @@
     var tag = pick(p.kind || "") + (p.yen ? (LANG === "ja" ? " " + p.yen.toLocaleString("ja-JP") + "円" : " ¥" + p.yen.toLocaleString("en-US")) : "");
     var rank = (LANG === "ja" ? "スタイルストア年間ランキング " + p.rank + "位" : "Style Store yearly ranking #" + p.rank) + (p.type === "affiliate" ? " · PR" : "");
     return el("li", { class: "mz-item" + (i % 2 ? " mz-alt" : "") + (p.frame === "square" ? " mz-sq" : "") }, [
-      el("a", { class: "mz-a", href: "product.html?id=" + encodeURIComponent(p.id) }, [
+      el("a", { class: "mz-a", href: "product.html?id=" + encodeURIComponent(p.id), onclick: rememberShopSpot }, [
         el("span", { class: "mz-pic" }, [p.image ? img(p.image, pick(p.name)) : productArt(p)]),
         el("span", { class: "mz-v" }, [
           el("span", { class: "mz-name", lang: "ja", text: p.tate || pick(p.name) }),
@@ -535,6 +536,23 @@
     });
   }
 
+  /* Crafts list (her ask 12-31): opening a craft and coming back returns to the same place in the list. */
+  function rememberShopSpot() {
+    try {
+      sessionStorage.setItem("dn-shop-y", String(window.scrollY || 0));
+      sessionStorage.setItem("dn-shop-url", "shop.html" + location.search);
+    } catch (e) {}
+  }
+  function restoreShopSpot() {
+    try {
+      if (sessionStorage.getItem("dn-shop-return") !== "1") return;
+      sessionStorage.removeItem("dn-shop-return");
+      var y = parseInt(sessionStorage.getItem("dn-shop-y") || "0", 10) || 0;
+      if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+      requestAnimationFrame(function () { window.scrollTo(0, y); setTimeout(function () { window.scrollTo(0, y); }, 120); });
+    } catch (e) {}
+  }
+
   pages.shop = function () {
     var box = document.getElementById("shop-grid");
     var bar = document.getElementById("cat-filter");
@@ -548,6 +566,7 @@
         var list = all.filter(function (p) { return cat === "all" || p.category === cat; });
         list.forEach(function (p, i) { box.appendChild(box.classList.contains("craft-rows") ? craftRow(p, i) : productCard(p)); });
         document.dispatchEvent(new CustomEvent("crafts:rendered"));
+        restoreShopSpot();
         var cnt = document.getElementById("shop-count"); if (cnt) cnt.textContent = String(all.length);
         bar.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.key === cat)); });
       }
@@ -589,7 +608,11 @@
         null
       ]));
       addCredit(p.credit, p.credit_url);
-      box.appendChild(el("a", { class: "back", href: "shop.html", "aria-label": t("back"), text: "‹" }));
+      var backTo = "shop.html";
+      try { backTo = sessionStorage.getItem("dn-shop-url") || "shop.html"; } catch (e) {}
+      if (!/^shop\.html(\?cat=[a-z]+)?$/.test(backTo)) backTo = "shop.html";
+      box.appendChild(el("a", { class: "back", href: backTo, "aria-label": t("back"), text: "‹",
+        onclick: function () { try { sessionStorage.setItem("dn-shop-return", "1"); } catch (e) {} } }));
       box.appendChild(el("div", { class: "detail" }, [gallery, info]));
     }).catch(function () { fail(box); });
   };

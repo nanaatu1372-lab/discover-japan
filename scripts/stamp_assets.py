@@ -6,7 +6,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def stamp():
-    for asset in ("assets/css/style.css", "assets/js/app.js", "assets/js/intro.js", "assets/js/learn.js", "assets/js/atlas.js", "assets/js/seasons.js", "assets/js/play.js", "assets/js/kana-play.js"):
+    fixed = ["assets/css/style.css", "assets/js/app.js", "assets/js/intro.js", "assets/js/learn.js", "assets/js/atlas.js", "assets/js/seasons.js", "assets/js/play.js", "assets/js/kana-play.js"]
+    # every other script of ours too (brush.js, ride.js, intro-gate.js ...), so a phone never keeps an old one
+    others = sorted("assets/js/" + os.path.basename(x) for x in glob.glob(os.path.join(ROOT, "assets", "js", "*.js")))
+    for asset in fixed + [a for a in others if a not in fixed]:
         with open(os.path.join(ROOT, asset), "rb") as f:
             v = hashlib.sha1(f.read()).hexdigest()[:8]
         pat = re.compile(re.escape(asset) + r'(\?v=[0-9a-f]+)?"')
