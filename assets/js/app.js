@@ -14,7 +14,7 @@
       newsletter: "Newsletter", newsTitle: "Get seasonal picks from Japan", newsSub: "(Free, about once a month)",
       closeNews: "Close newsletter",
       blogTitle: "Japan Blog", blogEmpty: "The first posts are on their way: konbini finds, Japanese brands and everyday Japan.", placesTitle: "Japan by season", placesLead: "Things to do in Japan in each season, with links to each area's guide.",
-      shopTitle: "Best-selling Japanese crafts", shopLead: "Six Japanese crafts, made in Japan, from the 2026 yearly ranking of Style Store, a Japanese shop for everyday tools and tableware.",
+      shopTitle: "Japanese crafts", shopLead: "Six Japanese crafts, made in Japan, from the 2026 yearly ranking of Style Store, a Japanese shop for everyday tools and tableware.",
       notesTitle: "Journal", notesLead: "Notes on Japanese language and culture, from note.",
       learnTitle: "Learn Japanese", skip: "Skip to content", viewAll: "View all", newsTitle: "Travel news", videoTitle: "Watch", watchOnYouTube: "Watch on YouTube", readOnNote: "Read on note",
       all: "All", sort: "Sort", sortDefault: "Recommended", sortName: "Name A–Z",
@@ -34,7 +34,7 @@
       newsletter: "ニュースレター", newsTitle: "日本の季節のおすすめを届けます", newsSub: "（無料・月1回ほど）",
       closeNews: "ニュースレターを閉じる",
       blogTitle: "Japan Blog", blogEmpty: "最初の記事を準備中です。コンビニの新作、日本のブランド、日本の毎日のこと。", placesTitle: "季節の日本", placesLead: "季節ごとに、日本でできること。各地のガイドにつながります。",
-      shopTitle: "いま売れている日本の手仕事", shopLead: "暮らしの道具の店「スタイルストア」2026年の年間ランキングから選んだ、日本製の工芸品6点。",
+      shopTitle: "日本の手仕事", shopLead: "暮らしの道具の店「スタイルストア」2026年の年間ランキングから選んだ、日本製の工芸品6点。",
       notesTitle: "読みもの", notesLead: "日本語と日本文化についての記事（note）。",
       learnTitle: "日本語を学ぶ", skip: "本文へ移動", viewAll: "すべて見る", newsTitle: "旅行ニュース（英語の記事）", videoTitle: "動画", watchOnYouTube: "YouTubeで見る", readOnNote: "noteで読む",
       all: "すべて", sort: "並び替え", sortDefault: "おすすめ順", sortName: "名前順",
@@ -276,7 +276,7 @@
     if (p.credit) addCredit(p.credit, p.credit_url);
     var tag = pick(p.kind || "") + (p.yen ? (LANG === "ja" ? " " + p.yen.toLocaleString("ja-JP") + "円" : " ¥" + p.yen.toLocaleString("en-US")) : "");
     var rank = (LANG === "ja" ? "スタイルストア年間ランキング " + p.rank + "位" : "Style Store yearly ranking #" + p.rank) + (p.type === "affiliate" ? " · PR" : "");
-    return el("li", { class: "mz-item" + (i % 2 ? " mz-alt" : "") }, [
+    return el("li", { class: "mz-item" + (i % 2 ? " mz-alt" : "") + (p.frame === "square" ? " mz-sq" : "") }, [
       el("a", { class: "mz-a", href: "product.html?id=" + encodeURIComponent(p.id) }, [
         el("span", { class: "mz-pic" }, [p.image ? img(p.image, pick(p.name)) : productArt(p)]),
         el("span", { class: "mz-v" }, [
@@ -510,14 +510,12 @@
   pages.shop = function () {
     var box = document.getElementById("shop-grid");
     var bar = document.getElementById("cat-filter");
-    var sort = document.getElementById("sort");
     getJSON("data/products.json").then(function (d) {
       var all = d.products || [];
       var cat = new URLSearchParams(location.search).get("cat") || "all";
       function render() {
         box.textContent = "";
         var list = all.filter(function (p) { return cat === "all" || p.category === cat; });
-        if (sort.value === "name") list = list.slice().sort(function (a, b) { return pick(a.name).localeCompare(pick(b.name), LANG); });
         list.forEach(function (p, i) { box.appendChild(box.classList.contains("craft-rows") ? craftRow(p, i) : productCard(p)); });
         document.dispatchEvent(new CustomEvent("crafts:rendered"));
         var cnt = document.getElementById("shop-count"); if (cnt) cnt.textContent = String(all.length);
@@ -529,9 +527,6 @@
         b.addEventListener("click", function () { cat = c.id; render(); });
         bar.appendChild(b);
       });
-      sort.querySelector('[value="default"]').textContent = t("sortDefault");
-      sort.querySelector('[value="name"]').textContent = t("sortName");
-      sort.addEventListener("change", render);
       render();
     }).catch(function () { fail(box); });
   };
