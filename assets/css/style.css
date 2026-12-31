@@ -1579,3 +1579,6 @@ html.bc-tap .mz-head-txt, html.bc-tap .shop-body { animation: none !important; o
 details.acc .acc-body { overflow: hidden; }
 details.acc summary::after { transition: transform .35s ease; }
 details.acc[open] summary::after { transform: rotate(180deg); }
+/* Product page buy button (her ask 12-31): white with black text at rest, red like the sun when pressed or hovered. */
+.product a.buy, a.buy { transition: background .2s, color .2s, border-color .2s; -webkit-tap-highlight-color: transparent; }
+a.buy:hover, a.buy:active, a.buy:focus-visible { background: #bc002d !important; border-color: #bc002d !important; color: #fff !important; opacity: 1; }
