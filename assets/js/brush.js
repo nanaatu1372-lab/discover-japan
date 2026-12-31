@@ -48,7 +48,7 @@
       for (var i = 0; i < TEXT.length; i++) g.fillText(TEXT[i], 50 * k, (i * 100 + 87) * k);
       if (el < total + 0.3) requestAnimationFrame(frame); else finish();
     }
-    var ready = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+    var ready = Promise.race([document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve(), new Promise(function (r) { setTimeout(r, 200); })]);
     ready.then(function () { requestAnimationFrame(frame); });
     setTimeout(finish, 4000);   // never leave the title hidden
   }

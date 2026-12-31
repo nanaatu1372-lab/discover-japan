@@ -1566,7 +1566,9 @@ html.bc-tap .mz-head-txt, html.bc-tap .shop-body { animation: none !important; o
 .mz-alt .mz-a { flex-direction: row-reverse; }
 .mz-list .mz-pic { flex: 1 1 0; min-width: 0; width: auto; }
 .mz-list .mz-txt { flex: none; height: 300px; }
-.mz-list .mz-v { flex: none; }
+.mz-list .mz-v { flex: none; order: 2; }
+.mz-list .mz-txt { order: 1; }
+.mz-list .mz-pic { order: 0; }
 @media (max-width: 760px) {
   .mz-list .mz-pic { width: auto; }
   .mz-list .mz-txt { height: 250px; }
