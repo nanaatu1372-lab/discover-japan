@@ -513,6 +513,8 @@
     getJSON("data/products.json").then(function (d) {
       var all = d.products || [];
       var cat = new URLSearchParams(location.search).get("cat") || "all";
+      if (cat === "tools") cat = "kitchen";   // older menu links
+      if (cat !== "all" && !(d.categories || []).some(function (c) { return c.id === cat; })) cat = "all";
       function render() {
         box.textContent = "";
         var list = all.filter(function (p) { return cat === "all" || p.category === cat; });

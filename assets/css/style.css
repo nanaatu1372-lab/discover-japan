@@ -1554,8 +1554,8 @@ html.intro body[data-page="shop"] > header, html.intro body[data-page="shop"] > 
 html.intro .mz-head-txt, html.intro .shop-body { opacity: 0; animation: bc-in .7s ease 1.6s forwards; }
 @keyframes bc-in { to { opacity: 1; } }
 html.bc-skip .bc-svg { display: none; } html.bc-skip .bc-txt { display: inline; }
-html.bc-skip body[data-page="shop"] > header, html.bc-skip body[data-page="shop"] > footer, html.bc-skip body[data-page="shop"] > .m-float,
-html.bc-skip .mz-head-txt, html.bc-skip .shop-body { animation: none !important; opacity: 1 !important; }
+html.bc-tap body[data-page="shop"] > header, html.bc-tap body[data-page="shop"] > footer, html.bc-tap body[data-page="shop"] > .m-float,
+html.bc-tap .mz-head-txt, html.bc-tap .shop-body { animation: none !important; opacity: 1 !important; }
 @media (prefers-reduced-motion: reduce) { html.intro .bc-svg { display: none; } html.intro .bc-txt { display: inline; }
   html.intro .mz-head-txt, html.intro .shop-body, html.intro body[data-page="shop"] > * { animation: none !important; opacity: 1 !important; } }
 

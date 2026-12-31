@@ -53,12 +53,12 @@ def svg(text="日本の手仕事"):
                          f'<animate id="{aid}" attributeName="stroke-dashoffset" from="{L}" to="0" dur="{dur:.3f}s" begin="{begin}" fill="freeze"/></path>')
             prev, n = aid, n + 1
         defs.append(f'<mask id="bm{ci}" maskUnits="userSpaceOnUse" x="0" y="{ci*100}" width="100" height="100">'
-                    f'<g transform="translate(0 {ci*100})" fill="none" stroke="#fff" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" filter="url(#bink)">'
+                    f'<g transform="translate(0 {ci*100})" fill="none" stroke="#fff" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" filter="url(#bink)">'
                     + "".join(paths) + '</g></mask>')
         body.append(f'<text x="50" y="{ci*100+87}" mask="url(#bm{ci})">{ch}</text>')
     return ('<svg class="bc-svg" viewBox="0 0 100 600" aria-hidden="true" focusable="false"><defs>'
             '<filter id="bink" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="2" seed="3"/>'
-            '<feDisplacementMap in="SourceGraphic" scale="9" xChannelSelector="R" yChannelSelector="G"/></filter>'
+            '<feDisplacementMap in="SourceGraphic" scale="5" xChannelSelector="R" yChannelSelector="G"/></filter>'
             + "".join(defs) + '</defs><g class="bc-glyphs">' + "".join(body) + '</g></svg>')
 
 if __name__ == "__main__":
