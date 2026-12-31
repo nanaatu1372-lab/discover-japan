@@ -1547,11 +1547,13 @@ html:not(.intro) .ride-cover, html:not(.intro) .ride-bike, html:not(.intro) .kan
 /* Crafts page opening (her ask 12-31): the big vertical title 日本の手仕事 writes itself in place, stroke by stroke
    in stroke order like a brush (scripts/brush_title.py), then the rest of the page fades in. */
 html.intro .bc-txt { visibility: hidden; }
-.mz-t-b { position: relative; letter-spacing: 0; }
+.mz-t-b { position: relative; letter-spacing: 0; color: #bc002d; }
 .bc-cv { position: absolute; top: 0; right: 0; width: 1em; height: 6em; pointer-events: none; }
 html.bc-skip .bc-cv { display: none; }
 html.intro body[data-page="shop"] > header, html.intro body[data-page="shop"] > footer, html.intro body[data-page="shop"] > .m-float,
-html.intro .mz-head-txt, html.intro .shop-body { opacity: 0; animation: bc-in .7s ease 1.6s forwards; }
+html.intro .mz-head-txt, html.intro .shop-body { opacity: 0; transition: opacity .8s ease; }
+html.intro.bc-skip body[data-page="shop"] > header, html.intro.bc-skip body[data-page="shop"] > footer, html.intro.bc-skip body[data-page="shop"] > .m-float,
+html.intro.bc-skip .mz-head-txt, html.intro.bc-skip .shop-body { opacity: 1; }
 @keyframes bc-in { to { opacity: 1; } }
 html.bc-skip .bc-txt { visibility: visible; }
 html.bc-tap body[data-page="shop"] > header, html.bc-tap body[data-page="shop"] > footer, html.bc-tap body[data-page="shop"] > .m-float,
@@ -1574,3 +1576,6 @@ html.bc-tap .mz-head-txt, html.bc-tap .shop-body { animation: none !important; o
 /* Back button (her ask 12-31): a red circle like the Hinomaru. */
 .back { background: #bc002d; border-color: #bc002d; color: #fff; text-decoration: none; font-size: 22px; line-height: 1; padding-bottom: 3px; }
 .back:hover { background: #a00026; color: #fff; }
+details.acc .acc-body { overflow: hidden; }
+details.acc summary::after { transition: transform .35s ease; }
+details.acc[open] summary::after { transform: rotate(180deg); }

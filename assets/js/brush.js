@@ -44,13 +44,13 @@
       });
       g.setTransform(1, 0, 0, 1, 0, 0); g.setLineDash([]);
       g.globalCompositeOperation = "source-in";
-      g.fillStyle = "#141414"; g.font = font; g.textAlign = "center"; g.textBaseline = "alphabetic";
+      g.fillStyle = "#bc002d"; g.font = font; g.textAlign = "center"; g.textBaseline = "alphabetic";
       for (var i = 0; i < TEXT.length; i++) g.fillText(TEXT[i], 50 * k, (i * 100 + 87) * k);
-      if (el < total + 0.05) requestAnimationFrame(frame); else finish();
+      if (el < total + 0.3) requestAnimationFrame(frame); else finish();
     }
     var ready = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
     ready.then(function () { requestAnimationFrame(frame); });
-    setTimeout(finish, 3000);   // never leave the title hidden
+    setTimeout(finish, 4000);   // never leave the title hidden
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
 })();

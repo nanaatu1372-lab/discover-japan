@@ -507,6 +507,31 @@
     }).catch(function () { fail(box); });
   };
 
+  /* Product page sections (her ask 12-31, like her reference site): opening grows the section smoothly and
+     the text fades in; closing fades it out and folds it away. */
+  function smoothAcc(d) {
+    var sum = d.querySelector("summary"), body = d.querySelector(".acc-body");
+    if (!sum || !body || !body.animate) return;
+    var busy = false;
+    sum.addEventListener("click", function (e) {
+      e.preventDefault();
+      if (busy) return;
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) { d.open = !d.open; return; }
+      busy = true;
+      if (!d.open) {
+        d.open = true;
+        var h = body.offsetHeight;
+        body.animate([{ height: "0px", opacity: 0, transform: "translateY(-6px)" },
+                      { height: h + "px", opacity: 1, transform: "translateY(0)" }],
+                     { duration: 520, easing: "cubic-bezier(.2,.7,.2,1)" }).onfinish = function () { busy = false; };
+      } else {
+        var h2 = body.offsetHeight;
+        body.animate([{ height: h2 + "px", opacity: 1 }, { height: "0px", opacity: 0 }],
+                     { duration: 360, easing: "cubic-bezier(.4,0,.2,1)" }).onfinish = function () { d.open = false; busy = false; };
+      }
+    });
+  }
+
   pages.shop = function () {
     var box = document.getElementById("shop-grid");
     var bar = document.getElementById("cat-filter");
@@ -546,6 +571,7 @@
         .map(function (x, i) {
           var dEl = el("details", { class: "acc" }, [el("summary", { text: t(x[0]) }), el("div", { class: "acc-body", text: pick(x[1]) })]);
           if (i === 0) dEl.open = true;
+          smoothAcc(dEl);
           return dEl;
         });
       var info = el("div", { class: "info" }, [
