@@ -1539,7 +1539,7 @@ html:not(.intro) .ride-cover, html:not(.intro) .ride-bike, html:not(.intro) .kan
 /* Crafts page 12-31 (her asks): filter buttons in Helvetica; slippers + steamer shown whole in a rounded square;
    the English under each photo set vertically like a Japanese book (letters turned, tops to the right). */
 .shop-toolbar .filters .pill { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
-.mz-sq .mz-pic img, .mz-item.mz-sq:nth-child(3n) .mz-pic img { border-radius: 14px; aspect-ratio: 1 / 1; object-fit: contain; background: #fff; }
+.mz-sq .mz-pic img, .mz-item.mz-sq:nth-child(3n) .mz-pic img { border-radius: 14px; aspect-ratio: 1 / 1; object-fit: contain; background: #f3f2ef; padding: 6%; box-sizing: border-box; }
 .mz-txt { display: block; writing-mode: vertical-rl; height: clamp(220px, 24vw, 300px); }
 .mz-txt > span { display: block; }
 .mz-en { margin-left: 10px; }
