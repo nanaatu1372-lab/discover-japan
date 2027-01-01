@@ -849,6 +849,8 @@ def main():
     import goods
     goods.build(head, FOOT)
     culture.build_levels(culture_cards, {"head": head, "FOOT": FOOT, "local_photo": local_photo, "item_photo": item_photo})
+    import conjunctions
+    print(f"Built conjunctions page ({conjunctions.build(head, FOOT)} practices)")
     # The matcha (tip) button on every page, also the hand-made ones (home, seasons, journal ...).
     fl = _culture.float_html()
     mf = _culture.matcha_float()
@@ -894,7 +896,7 @@ def main():
         with open(pf, "w", encoding="utf-8") as fh:
             json.dump(prods, fh, ensure_ascii=False, indent=1)
     for name in ("shop", "japanese-language", "learn-japanese-pdf", "japanese-0-class", "japanese-beginner", "japanese-intermediate",
-                 "japanese-advanced", "japanese-for-kids", "japanese-culture", "book-creator", "wordwall", "journal"):
+                 "japanese-advanced", "japanese-for-kids", "japanese-culture", "book-creator", "wordwall", "journal", "japanese-conjunctions"):
         fn = os.path.join(ROOT, name + ".html")
         if not os.path.exists(fn):
             continue
