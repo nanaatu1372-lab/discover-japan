@@ -1584,3 +1584,5 @@ details.acc[open] summary::after { transform: rotate(180deg); }
 /* Product page buy button (her ask 12-31): white with black text at rest, red like the sun when pressed or hovered. */
 .product a.buy, a.buy { transition: background .2s, color .2s, border-color .2s; -webkit-tap-highlight-color: transparent; }
 a.buy:hover, a.buy:active, a.buy:focus-visible { background: #bc002d !important; border-color: #bc002d !important; color: #fff !important; opacity: 1; }
+/* Level buttons and search (her ask 1-1): a card the filter hides must really disappear. */
+[data-filter-list] > [hidden], .cwrap[hidden] { display: none !important; }
