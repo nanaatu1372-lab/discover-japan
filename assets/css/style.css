@@ -1754,3 +1754,33 @@ ruby rt { font-size: 0.5em; }
 .cj-level-lead a { color: var(--ink); font-weight: 700; white-space: nowrap; }
 .cj-up { margin: 0 0 10px; font-size: 14px; }
 .cj-up a { color: var(--ink); font-weight: 700; text-decoration: none; }
+
+/* ---------- Lessons by level: video opening (vhero.js) ---------- */
+.vhero { position: relative; height: calc(100svh - 53px); min-height: 520px; max-height: 980px; overflow: hidden; background: #fff; color: var(--ink); }
+.vh-media { position: absolute; inset: 0; opacity: 0; transition: opacity .9s ease; }
+.vhero.vid .vh-media { opacity: 1; }
+.vh-v { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .8s ease; }
+.vh-v.on { opacity: 1; }
+.vh-dim { position: absolute; inset: 0; background: rgba(0,0,0,.28); }
+.vh-in { position: relative; z-index: 1; height: 100%; max-width: var(--max); margin: 0 auto; padding: 0 var(--pad) 22px;
+  display: flex; flex-direction: column; justify-content: flex-end; }
+.vh-tag { margin: 0; font-size: clamp(28px, 7.5vw, 60px); font-weight: 700; line-height: 1.12; letter-spacing: -0.03em; transition: color .9s ease; }
+.vhero.vid .vh-tag { color: #fff; }
+.vh-tag .ch { opacity: 0; transition: opacity .35s ease; }
+.vhero.go .vh-tag .ch { opacity: 1; }
+.vh-sub, .vh-levels, .vh-foot { opacity: 0; transform: translateY(8px); transition: opacity .6s ease, transform .6s ease; }
+.vhero.done .vh-sub, .vhero.done .vh-levels, .vhero.done .vh-foot { opacity: 1; transform: none; }
+.vh-sub { margin: 18px 0 10px; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: -0.01em; }
+.vh-levels { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+@media (min-width: 760px) { .vh-levels { grid-template-columns: repeat(4, 1fr); } }
+.vh-lv { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 8px; padding: 12px 14px; background: #fff; color: var(--ink);
+  border-radius: var(--radius); text-decoration: none; }
+.vh-lv b { font-size: 16px; letter-spacing: -0.02em; }
+.vh-lv span { grid-column: 1; font-size: 12px; color: var(--muted); }
+.vh-lv i { grid-column: 2; grid-row: 1 / span 2; font-style: normal; font-weight: 700; }
+.vh-lv:active, .vh-lv:hover { background: #f2f2f2; }
+.vh-foot { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; margin: 14px 0 0; color: #fff; }
+.vh-now { color: #fff; font-size: 13px; font-weight: 700; text-decoration: none; }
+.vh-now i { font-style: normal; }
+.vh-credit { font-size: 10px; opacity: .8; text-align: right; }
+.vhero + .lx-hero { padding-top: 40px; }

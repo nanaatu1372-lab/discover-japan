@@ -10,9 +10,9 @@
  "seo_ja": "着物とは？着物の歴史（小袖・江戸のおしゃれ）、家紋の意味、着物が高い理由を、やさしい日本語と英語で。着物の語彙リストつき（N3）。",
  "excerpt_en": "A kimono can take months — even over a year — to make, and its crest carries a family’s memory.",
  "excerpt_ja": "着物は、「伝統をまとう」ものとして、大事にされています。",
- "photo_query": "kimono silk pattern Japan",
- "photo_label_en": "A colorful silk kimono",
- "photo_label_ja": "色あざやかな絹の着物",
+ "photo_query": "yuzen kimono Honolulu Museum of Art",
+ "photo_label_en": "A yūzen-dyed kimono, painted by hand",
+ "photo_label_ja": "手描きの友禅染の着物",
  "blocks": [
   {
    "t": "line",
@@ -516,5 +516,6 @@
     ]
    ]
   }
- ]
+ ],
+ "photo_file": "File:Woman’s ceremonial kimono, silk with yūzen (paste resist, hand painted) and embroidery, Honolulu Museum of Art.jpg"
 }

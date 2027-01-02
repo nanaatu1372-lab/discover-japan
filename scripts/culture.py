@@ -289,6 +289,7 @@ def build_levels(cards, h):
     ps = sorted([p for p in allp if (p.get("home") or {}).get("href") == "japanese-0-class.html"], key=lambda p: p.get("order", 999))
     out = [h["head"]("Japanese from zero: hiragana, katakana, numbers, time and verbs | 0からの日本語",
                      "Learn Japanese from zero: hiragana and katakana charts with audio, pronunciation, basic grammar, numbers, dates, colours, position words, time and verbs, with quizzes. ひらがな・カタカナから始める日本語。")]
+    out.append(video_hero())
     out.append('<header class="lx-hero wrap level-hero zero-hero"><div class="lx-head">'
                f'<p class="eyebrow">{B("Learn Japanese · Start here · JLPT N5", "日本語を学ぶ · ここから · JLPT N5")}</p>'
                f'<h1 class="lx-title">{B("Japanese from zero", "0からの日本語")}</h1>'
@@ -309,6 +310,36 @@ def build_levels(cards, h):
     return len(LEVEL_PAGES)
 
 
+def video_hero():
+    """Top of the Lessons by level page: the words appear letter by letter on white, then silent
+    clips of lesson themes (data/hero-videos.json) play one after another with the level buttons."""
+    try:
+        clips = json.load(open(os.path.join(ROOT, "data", "hero-videos.json"), encoding="utf-8"))["clips"]
+    except Exception:
+        return ""
+    clips = [c for c in clips if os.path.exists(os.path.join(ROOT, "assets", "hero", c["id"] + ".mp4"))]
+    if not clips:
+        return ""
+    vids = "".join(
+        f'<video class="vh-v{" on" if i == 0 else ""}" muted playsinline preload="{"auto" if i == 0 else "none"}" '
+        f'poster="assets/hero/{esc(c["id"])}.jpg" data-src="assets/hero/{esc(c["id"])}.mp4" '
+        f'data-href="{esc(c["lesson"])}" data-en="{esc(c["en"])}" data-ja="{esc(c["ja"])}" '
+        f'data-credit="{esc(c["artist"])}, {esc(c["license"])}" aria-hidden="true"></video>' for i, c in enumerate(clips))
+    lv = [("japanese-0-class.html#levels", "From zero", "0から", "N5"), ("japanese-beginner.html#levels", "Beginner", "初級", "N5–N4"),
+          ("japanese-intermediate.html#levels", "Intermediate", "中級", "N3"), ("japanese-advanced.html#levels", "Advanced", "上級", "N2–N1")]
+    btns = "".join(f'<a class="vh-lv" href="{h}"><b>{B(en, ja)}</b><span>{esc(n)}</span><i aria-hidden="true">&gt;</i></a>' for h, en, ja, n in lv)
+    c0 = clips[0]
+    return ('<section class="vhero" aria-label="Learn Japanese through Japan">'
+            f'<div class="vh-media">{vids}<div class="vh-dim"></div></div>'
+            '<div class="vh-in">'
+            f'<p class="vh-tag" data-split>{B("Learn Japanese through Japan.", "日本を通して、日本語を学ぶ。")}</p>'
+            f'<p class="vh-sub">{B("Choose your level", "レベルを選ぶ")}</p>'
+            f'<nav class="vh-levels" aria-label="Levels">{btns}</nav>'
+            f'<p class="vh-foot"><a class="vh-now" href="{esc(c0["lesson"])}"><span data-lang="en">{esc(c0["en"])}</span><span data-lang="ja">{esc(c0["ja"])}</span> <i aria-hidden="true">&gt;</i></a>'
+            f'<span class="vh-credit">Video: <span class="vh-cr">{esc(c0["artist"])}, {esc(c0["license"])}</span>, via Wikimedia Commons</span></p>'
+            '</div></section><script src="assets/js/vhero.js" defer></script>\n')
+
+
 def queries():
     """Free-photo searches for data/item-queries.json: a card photo for themes with no
     picture of the owner's, and up to two photos inside each theme page."""
@@ -317,6 +348,8 @@ def queries():
         if p.get("photo_query"):
             q["culture"][p["slug"]] = {"q": p["photo_query"], "en": p.get("photo_label_en") or p["title_en"],
                                        "ja": p.get("photo_label_ja") or p["title_ja"]}
+            if p.get("photo_file"):
+                q["culture"][p["slug"]]["file"] = p["photo_file"]
         n = 0
         for b in p["blocks"]:
             if b["t"] == "image" and b.get("photo_query") and n < 2:

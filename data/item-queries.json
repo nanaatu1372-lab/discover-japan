@@ -2022,9 +2022,10 @@
    ]
   },
   "kimono": {
-   "q": "kimono silk pattern Japan",
-   "en": "A colorful silk kimono",
-   "ja": "色あざやかな絹の着物"
+   "q": "yuzen kimono Honolulu Museum of Art",
+   "file": "File:Woman’s ceremonial kimono, silk with yūzen (paste resist, hand painted) and embroidery, Honolulu Museum of Art.jpg",
+   "en": "A yūzen-dyed kimono, painted by hand",
+   "ja": "手描きの友禅染の着物"
   },
   "japanese-wedding": {
    "q": "Shinto wedding Japan shrine shiromuku",
