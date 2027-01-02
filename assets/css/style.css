@@ -1740,3 +1740,10 @@ ruby rt { font-size: 0.5em; }
 .pw-notice { border: 1px solid var(--ink); border-radius: 14px; background: #fff; padding: 16px 20px; margin: 16px var(--pad); }
 .pw-notice p { margin: 0 0 8px; font-size: 14px; line-height: 1.8; }
 .pw-notice .pw-code-show { font-size: 22px; font-weight: 700; letter-spacing: 0.04em; color: #bc002d; }
+/* legal notice page */
+.legal-note { padding: 40px var(--pad) 64px; max-width: 760px; }
+.legal-table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 14px; line-height: 1.8; }
+.legal-table th, .legal-table td { text-align: left; vertical-align: top; padding: 12px 8px; border-top: 1px solid var(--line, #ddd); }
+.legal-table th { width: 34%; font-weight: 700; }
+@media (max-width: 600px) { .legal-table th, .legal-table td { display: block; width: auto; padding: 6px 0; } .legal-table td { border-top: 0; padding-bottom: 14px; } }
+.pw-box .pw-legal { font-size: 12px; margin: 12px 0 0; } .pw-box .pw-legal a { color: var(--muted); }

@@ -860,6 +860,35 @@ def main():
                  '<p><span data-lang="en">This page has not been saved on this device yet. Pages you have opened before can still be read. Please connect to the internet to open this one.</span>'
                  '<span data-lang="ja">このページは、まだこの端末に保存されていません。一度開いたページは、電波がなくても読めます。このページを開くには、インターネットにつないでください。</span></p>'
                  '<p><a class="btn-buy" href="index.html"><span data-lang="en">Home</span><span data-lang="ja">ホーム</span> &gt;</a></p></section>\n' + FOOT)
+    # Legal notice (特定商取引法に基づく表記) for the pass (her ask 1-2): no personal name; name, address and phone are given on request (law art. 11 proviso)
+    def _tr(k_en, k_ja, v_en, v_ja):
+        return (f'<tr><th><span data-lang="en">{k_en}</span><span data-lang="ja">{k_ja}</span></th>'
+                f'<td><span data-lang="en">{v_en}</span><span data-lang="ja">{v_ja}</span></td></tr>')
+    _mail = '<a href="mailto:nihongomichi.support@gmail.com">nihongomichi.support@gmail.com</a>'
+    _rows = "".join([
+        _tr("Seller", "販売事業者", "Nihongo Michi (sole proprietor)", "Nihongo Michi（個人事業）"),
+        _tr("Name of the person responsible, address and phone number", "運営責任者の氏名・所在地・電話番号",
+            "We will send these by email without delay and free of charge when you ask. Please write to the address below.",
+            "ご請求があれば、電子メールで遅滞なく無料でお知らせします。下記のメールアドレスへご連絡ください。"),
+        _tr("Email", "メールアドレス", _mail, _mail),
+        _tr("Product and price", "商品と販売価格", "Discover Nippon Pass: US$19 (one payment, no subscription)", "Discover Nippon パス：19米ドル（1回払い・月額ではありません）"),
+        _tr("Other costs", "商品代金以外の必要料金", "Internet connection costs are paid by the customer.", "インターネット接続に必要な通信料は、お客様のご負担となります。"),
+        _tr("Payment", "お支払い方法", "Credit card and the other methods shown on the Stripe payment page", "クレジットカードなど、Stripeの支払い画面に表示される方法"),
+        _tr("When you pay", "お支払い時期", "At the time of purchase.", "ご購入時にお支払いが確定します。"),
+        _tr("When you can use it", "引渡時期", "Right after payment, on this site (digital content).", "決済完了後、ただちにこのサイトでご利用いただけます（デジタルコンテンツ）。"),
+        _tr("Returns and refunds", "返品・キャンセル",
+            "Because this is digital content, we do not accept returns or refunds after purchase. If the content does not work and we cannot fix it, please contact us and we will refund you.",
+            "デジタルコンテンツの性質上、ご購入後の返品・返金はお受けしておりません。ただし、コンテンツに不具合があり当方で解決できない場合は、ご連絡をいただいたうえで返金いたします。"),
+        _tr("Requirements", "動作環境",
+            "A recent version of Google Chrome, Safari or Microsoft Edge. The pass is saved in your browser. On another device, use your unlock code.",
+            "最新版の Google Chrome・Safari・Microsoft Edge を推奨します。パスはお使いのブラウザに保存されます。別の端末では解錠コードをお使いください。"),
+    ])
+    with open(os.path.join(ROOT, "legal-notice.html"), "w", encoding="utf-8") as fh:
+        fh.write(head("Legal notice (Specified Commercial Transactions Act) | 特定商取引法に基づく表記 | Discover Nippon",
+                      "Seller information for the Discover Nippon Pass, a pay-once pass for Japanese lessons. 特定商取引法に基づく表記。")
+                 + '<section class="wrap legal-note"><h1><span data-lang="en">Legal notice</span><span data-lang="ja">特定商取引法に基づく表記</span></h1>'
+                 '<p><span data-lang="en">Seller information under the Japanese Act on Specified Commercial Transactions.</span><span data-lang="ja">特定商取引法にもとづく、販売事業者の情報です。</span></p>'
+                 f'<table class="legal-table"><tbody>{_rows}</tbody></table></section>\n' + FOOT)
     import conjunctions
     print(f"Built conjunctions page ({conjunctions.build(head, FOOT)} practices)")
     # The matcha (tip) button on every page, also the hand-made ones (home, seasons, journal ...).

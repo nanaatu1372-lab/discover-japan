@@ -27,7 +27,7 @@
       guide: "Area guide", guideTitle: "Japan travel guide by prefecture", aboutTitle: "What is Discover Nippon?", notFound: "This item was not found.", back: "Back",
       footAbout: "About", footFollow: "Follow", footContact: "Contact",
       appTitle: "Use as an app", appInstall: "Add to home screen", appLead: "Open Discover Nippon from your home screen, like an app. Pages you have opened stay readable offline.", appIos: "On iPhone or iPad: open this site in Safari, tap Share, then Add to Home Screen.", appAndroid: "On Android: open the browser menu (⋮), then Add to Home screen or Install app.", appDone: "You are using the app.",
-      forMakers: "For makers", privacy: "Privacy & affiliate policy",
+      forMakers: "For makers", privacy: "Privacy & affiliate policy", legal: "Legal notice",
       loadError: "Sorry, this list could not be loaded."
     },
     ja: {
@@ -48,7 +48,7 @@
       guide: "エリアガイド", guideTitle: "都道府県別の観光ガイド", aboutTitle: "Discover Nipponとは", notFound: "この商品は見つかりませんでした。", back: "戻る",
       footAbout: "サイトについて", footFollow: "フォロー", footContact: "お問い合わせ",
       appTitle: "アプリとして使う", appInstall: "ホーム画面に追加", appLead: "ホーム画面から、アプリのように開けます。一度開いたページは、電波がなくても読めます。", appIos: "iPhone・iPad：Safariでこのサイトを開き、共有ボタン、「ホーム画面に追加」の順に押します。", appAndroid: "Android：ブラウザのメニュー（⋮）から「ホーム画面に追加」または「アプリをインストール」を押します。", appDone: "アプリで使っています。",
-      forMakers: "職人・作り手の方へ", privacy: "プライバシーとアフィリエイトについて",
+      forMakers: "職人・作り手の方へ", privacy: "プライバシーとアフィリエイトについて", legal: "特定商取引法に基づく表記",
       loadError: "一覧を読みこめませんでした。"
     }
   };
@@ -202,7 +202,8 @@
         el("h3", { text: t("footAbout") }),
         el("a", { href: "concept.html", text: t("concept") }),
         el("a", { href: "concept.html#makers", text: t("forMakers") }),
-        el("a", { href: "concept.html#policy", text: t("privacy") })
+        el("a", { href: "concept.html#policy", text: t("privacy") }),
+        el("a", { href: "legal-notice.html", text: t("legal") })
       ]));
       w.appendChild(el("div", {}, [
         el("h3", { text: t("footFollow") }),

@@ -65,7 +65,8 @@
       '<form class="pw-code"><label><span data-lang="en">Already bought it? Enter your code</span><span data-lang="ja">購入済みの方は、コードを入れてください</span>' +
       '<input type="text" name="c" autocomplete="off" spellcheck="false" inputmode="latin" placeholder="DN-XXXXXX"></label>' +
       '<button type="submit" class="cj-btn"><span data-lang="en">Open</span><span data-lang="ja">開く</span> &gt;</button>' +
-      '<p class="pw-msg" role="status"></p></form>';
+      '<p class="pw-msg" role="status"></p></form>' +
+      '<p class="pw-legal"><a href="legal-notice.html"><span data-lang="en">Legal notice (Japan)</span><span data-lang="ja">特定商取引法に基づく表記</span></a></p>';
     b.querySelector("form").addEventListener("submit", function (e) {
       e.preventDefault();
       var msg = b.querySelector(".pw-msg");
