@@ -321,7 +321,7 @@ def video_hero():
     if not clips:
         return ""
     vids = "".join(
-        f'<video class="vh-v{" on" if i == 0 else ""}" muted playsinline preload="{"auto" if i == 0 else "none"}" '
+        f'<video class="vh-v" muted playsinline loop preload="{"auto" if i == 0 else "none"}" '
         f'poster="assets/hero/{esc(c["id"])}.jpg" data-src="assets/hero/{esc(c["id"])}.mp4" '
         f'data-href="{esc(c["lesson"])}" data-en="{esc(c["en"])}" data-ja="{esc(c["ja"])}" '
         f'data-credit="{esc(c["artist"])}, {esc(c["license"])}" aria-hidden="true"></video>' for i, c in enumerate(clips))
@@ -330,7 +330,7 @@ def video_hero():
     btns = "".join(f'<a class="vh-lv" href="{h}"><b>{B(en, ja)}</b><span>{esc(n)}</span><i aria-hidden="true">&gt;</i></a>' for h, en, ja, n in lv)
     c0 = clips[0]
     return ('<section class="vhero" aria-label="Learn Japanese through Japan">'
-            f'<div class="vh-media">{vids}<div class="vh-dim"></div></div>'
+            f'<div class="vh-media">{vids}<div class="vh-dim"></div><span class="vh-dot" aria-hidden="true"></span></div>'
             '<div class="vh-in">'
             f'<p class="vh-tag" data-split>{B("Learn Japanese through Japan.", "日本を通して、日本語を学ぶ。")}</p>'
             f'<p class="vh-sub">{B("Choose your level", "レベルを選ぶ")}</p>'

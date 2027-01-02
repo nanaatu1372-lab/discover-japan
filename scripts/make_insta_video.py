@@ -14,7 +14,7 @@ FR = "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"
 W, H, X, FPS = 1080, 1920, 0.5, 30
 SITE = "https://nanaatu1372-lab.github.io/discover-japan/"
 TMP = "/tmp/insta"
-ENC = ["-c:v", "libx264", "-preset", "slow", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS), "-an"]
+ENC = ["-c:v", "libx264", "-preset", "slow", "-crf", "16", "-tune", "film", "-pix_fmt", "yuv420p", "-r", str(FPS), "-an"]
 _n = [0]
 
 
@@ -64,8 +64,20 @@ def intro(path):
 
 
 CX, CY, CR = W - 200, H // 2, 150          # the red circle of the flag, at the right edge
-STEP, CUT = 3.0, 0.3                           # a new clip every 3 seconds, quick cuts
-CUTS = ["circleopen", "slideleft", "circleopen", "slideup", "circleopen"]
+STEP, OPEN = 2.0, 0.9                          # a new clip every 2 seconds, each opening out of the flag
+
+
+def sun_open():
+    """An xfade transition: the red circle pops up at the right edge over the old picture, then the
+    new picture opens out of it and fills the screen (the same in every plane of yuv420p)."""
+    k = "(W/1080)"
+    q = "(1-P)"
+    d = f"hypot(X-W*{CX / W:.4f}\\,Y-H*{CY / H:.4f})"
+    red = "if(eq(PLANE\\,0)\\,69\\,if(eq(PLANE\\,1)\\,120\\,207))"
+    r1 = f"{CR}*{k}*min(1\\,{q}/0.35)"
+    r2 = f"{CR}*{k}+1500*{k}*pow(max(0\\,({q}-0.35)/0.65)\\,2)"
+    e = f"if(lt({q}\\,0.35)\\,if(lte({d}\\,{r1})\\,{red}\\,A)\\,if(lte({d}\\,{r2})\\,B\\,A))"
+    return f"custom:expr='{e}'"
 
 
 def src_of(c):
@@ -75,9 +87,12 @@ def src_of(c):
     return src
 
 
-def look(c, d):
-    """Fill the screen, push in slowly for rhythm, dim a little, name the theme."""
-    return [f"scale=-2:{H}", f"crop={W}:{H}", f"fps={FPS}", "setsar=1",
+def look(c, d, src=None):
+    """Fill the screen sharply, push in slowly for rhythm, dim a little."""
+    small = src and subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=height",
+                                    "-of", "csv=p=0", src], capture_output=True, text=True).stdout.strip().split("\n")[0]
+    sharp = ["unsharp=5:5:0.9"] if small and small.isdigit() and int(small) < 1080 else ["unsharp=3:3:0.4"]
+    return [f"scale=-2:{H}:flags=lanczos", f"crop={W}:{H}"] + sharp + [f"fps={FPS}", "setsar=1",
             f"scale=w='2*trunc({W}*(1+0.08*t/{d})/2)':h=-2:eval=frame", f"crop={W}:{H}",
             "drawbox=x=0:y=0:w=iw:h=ih:color=black@0.28:t=fill"]
 
@@ -87,28 +102,8 @@ def label(c, a):
 
 
 def clip(c, path, d):
-    run(["-ss", str(c["start"]), "-t", str(d), "-i", src_of(c), "-vf", ",".join(look(c, d) + label(c, 0.15))] + ENC + [path])
-
-
-def flag_open(c, path):
-    """White screen with the red circle at the right edge (the flag); it pops in, then the first
-    scene opens out of the circle and fills the screen."""
-    POP, OPEN, D = 1.1, 0.8, 1.1 + 0.8 + STEP
-    circle = os.path.join(ROOT, "tmp", "insta", "hinomaru.png")
-    far = int(((CX) ** 2 + (CY) ** 2) ** 0.5) + 20
-    rr = f"if(lt(T\\,{POP})\\,0\\,{CR}+({far}-{CR})*pow(min(1\\,(T-{POP})/{OPEN})\\,2))"
-    f = [f"[0:v]" + ",".join(look(c, D)) + f"[v]",
-         f"color=c=black:s={W}x{H}:r={FPS}:d={D},format=gray,geq=lum='255*lte(hypot(X-{CX}\\,Y-{CY})\\,{rr})'[m]",
-         "[v][m]alphamerge[vm]",
-         f"[2:v]scale=w='2*trunc({2 * CR}*min(1\\,max(0.02\\,(t-0.5)/0.35))/2)':h=-2:eval=frame[c]",
-         f"[1:v][c]overlay=x={CX}-overlay_w/2:y={CY}-overlay_h/2[bg]",
-         "[bg][vm]overlay=0:0:format=auto[o]",
-         "[o]" + ",".join(label(c, POP + OPEN)) + "[out]"]
-    run(["-ss", str(c["start"]), "-t", str(D), "-i", src_of(c),
-         "-f", "lavfi", "-t", str(D), "-i", f"color=c=white:s={W}x{H}:r={FPS}",
-         "-loop", "1", "-t", str(D), "-i", circle,
-         "-filter_complex", ";".join(f), "-map", "[out]"] + ENC + [path])
-    return D
+    src = src_of(c)
+    run(["-ss", str(c["start"]), "-t", str(d), "-i", src, "-vf", ",".join(look(c, d, src) + label(c, OPEN * 0.5))] + ENC + [path])
 
 
 def shot(url, png, top=0):
@@ -125,8 +120,8 @@ def shot(url, png, top=0):
 def screen(url, en, ja, path, top=0):
     png = path + ".png"
     shot(url, png, top)
-    D = 3.0
-    f = [f"[1:v]scale={W - 120}:-2[s]", f"[0:v][s]overlay=x=60:y=330[b]",
+    D = 2.3
+    f = [f"[1:v]scale={W - 120}:-2:flags=lanczos[s]", f"[0:v][s]overlay=x=60:y=330[b]",
          "[b]" + ",".join([dt(en, FB, 62, 60, 110, "black", 0.2), dt(ja, FR, 44, 62, 200, "black", 0.2)]) + "[v]"]
     run(["-f", "lavfi", "-t", str(D), "-i", f"color=c=white:s={W}x{H}:r={FPS}", "-loop", "1", "-t", str(D), "-i", png,
          "-filter_complex", ";".join(f), "-map", "[v]"] + ENC + [path])
@@ -147,23 +142,34 @@ def main():
     out_dir = os.path.join(ROOT, "tmp", "insta"); os.makedirs(out_dir, exist_ok=True)
     segs, trans = [f"{TMP}/s0.mp4"], []
     intro(segs[0])
-    p = f"{TMP}/c0.mp4"; flag_open(clips[0], p); segs.append(p); trans.append(("fade", X))
-    for i, c in enumerate(clips[1:], start=1):
-        p = f"{TMP}/c{i}.mp4"; clip(c, p, STEP + CUT); segs.append(p); trans.append((CUTS[(i - 1) % len(CUTS)], CUT))
+    for i, c in enumerate(clips):
+        p = f"{TMP}/c{i}.mp4"; clip(c, p, STEP + OPEN); segs.append(p); trans.append((sun_open(), OPEN))
     screens = [("japanese-beginner.html", "Lessons by level", "レベル別のレッスン　N5〜N1", 0),
                ("culture-kimono.html", "Easy Japanese with furigana", "ふりがな・英語・音声つき", 640),
                ("culture-hiragana.html", "Start free with hiragana", "ひらがなから無料で始める", 560)]
+    first_screen = len(segs)
     for i, (u, en, ja, top) in enumerate(screens):
-        p = f"{TMP}/p{i}.mp4"; screen(SITE + u, en, ja, p, top); segs.append(p); trans.append(("fade", X))
+        p = f"{TMP}/p{i}.mp4"; screen(SITE + u, en, ja, p, top); segs.append(p)
+        trans.append(("fade", 0.5) if i == 0 else ("slideleft", 0.3))
     p = f"{TMP}/end.mp4"; endcard(p); segs.append(p); trans.append(("fade", X))
-    inputs, f, t, prev = [], [], 0.0, "0:v"
+    inputs, f, t, prev, starts = [], [], 0.0, "0:v", [0.0]
     for s in segs:
         inputs += ["-i", s]
     for i in range(1, len(segs)):
         kind, d = trans[i - 1]
         t += dur(segs[i - 1]) - d
-        f.append(f"[{prev}][{i}:v]xfade=transition={kind}:duration={d}:offset={t:.2f}[x{i}]")
+        starts.append(t)
+        tr = f"transition={kind}" if not kind.startswith("custom:") else "transition=custom:" + kind[len("custom:"):]
+        f.append(f"[{prev}][{i}:v]xfade={tr}:duration={d}:offset={t:.2f}[x{i}]")
         prev = f"x{i}"
+    # the kabuki rider turns round and rides back (right to left) over the site screens
+    ts, RIDE = starts[first_screen] + 0.2, 2.6
+    rider = os.path.join(ROOT, "tmp", "insta", "rider.png")
+    inputs += ["-loop", "1", "-t", f"{t + 10:.2f}", "-i", rider]
+    f.append(f"[{len(segs)}:v]hflip,scale=-1:560[rb]")
+    f.append(f"[{prev}][rb]overlay=x='W-(W+w)*min(max(t-{ts:.2f}\\,0)/{RIDE}\\,1)':y=H-560-60:"
+             f"enable='between(t,{ts:.2f},{ts + RIDE:.2f})':shortest=1[ride]")
+    prev = "ride"
     mp4 = os.path.join(out_dir, "discover-nippon-learn-japanese.mp4")
     run(inputs + ["-filter_complex", ";".join(f), "-map", f"[{prev}]", "-movflags", "+faststart"] + ENC + [mp4])
     credits = ["Video clips from Wikimedia Commons:"] + [f"- {c['en']} ({c['ja']}): {c['artist']}, {c['license']}" for c in clips]

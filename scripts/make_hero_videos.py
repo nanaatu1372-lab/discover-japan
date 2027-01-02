@@ -30,6 +30,15 @@ def fetch(name, path):
     raise SystemExit("could not fetch " + name)
 
 
+def height(src):
+    out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=height",
+                          "-of", "csv=p=0", src], capture_output=True, text=True).stdout.strip()
+    try:
+        return int(out.splitlines()[0])
+    except Exception:
+        return 1080
+
+
 def main():
     cfg = json.load(open(os.path.join(ROOT, "data", "hero-videos.json"), encoding="utf-8"))
     out = os.path.join(ROOT, "assets", "hero"); chk = os.path.join(ROOT, "tmp", "hero-check")
@@ -44,10 +53,11 @@ def main():
         src = "/tmp/hero-src-" + c["id"]
         if not os.path.exists(src):
             fetch(c["file"], src)
+        sharp = ",unsharp=5:5:0.8" if height(src) < 1080 else ""
         run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(c["start"]), "-i", src, "-t", str(c["dur"]), "-an",
-             "-vf", "scale=-2:720,fps=30", "-c:v", "libx264", "-preset", "slow", "-crf", "30", "-pix_fmt", "yuv420p",
-             "-movflags", "+faststart", mp4])
-        run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-frames:v", "1", "-vf", "scale=-2:720", "-q:v", "5",
+             "-vf", f"scale=-2:1080:flags=lanczos{sharp},fps=30", "-c:v", "libx264", "-preset", "slow", "-crf", "23",
+             "-pix_fmt", "yuv420p", "-movflags", "+faststart", mp4])
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-frames:v", "1", "-q:v", "4",
              os.path.join(out, c["id"] + ".jpg")])
         dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
                                    capture_output=True, text=True).stdout.strip() or 30)

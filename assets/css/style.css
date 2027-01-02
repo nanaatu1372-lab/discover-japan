@@ -1757,12 +1757,18 @@ ruby rt { font-size: 0.5em; }
 
 /* ---------- Lessons by level: video opening (vhero.js) ---------- */
 .vhero { position: relative; height: calc(100svh - 53px); min-height: 520px; max-height: 980px; overflow: hidden; background: #fff; color: var(--ink); }
-.vh-media { position: absolute; inset: 0; opacity: 0; transition: opacity .9s ease; }
-.vhero.vid .vh-media { opacity: 1; }
-.vh-v { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .8s ease; }
-.vh-v.on { opacity: 1; }
-.vh-dim { position: absolute; inset: 0; background: rgba(0,0,0,.28); }
-.vh-in { position: relative; z-index: 1; height: 100%; max-width: var(--max); margin: 0 auto; padding: 0 var(--pad) 22px;
+.vh-media { position: absolute; inset: 0; }
+.vh-v { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; clip-path: circle(0 at 82% 50%); }
+.vh-v.shown { z-index: 1; clip-path: none; }
+.vh-v.open { z-index: 2; animation: vh-open .8s cubic-bezier(.6,0,.35,1) forwards; }
+@keyframes vh-open { from { clip-path: circle(7vmin at 82% 50%); } to { clip-path: circle(150vmax at 82% 50%); } }
+.vh-dim { position: absolute; inset: 0; z-index: 3; background: rgba(0,0,0,.28); opacity: 0; transition: opacity .6s ease; }
+.vhero.vid .vh-dim { opacity: 1; }
+.vh-dot { position: absolute; left: 82%; top: 50%; z-index: 4; width: 14vmin; height: 14vmin; border-radius: 50%; background: #bc002d;
+  transform: translate(-50%, -50%) scale(0); }
+.vh-dot.pop { animation: vh-pop .35s ease-out forwards; }
+@keyframes vh-pop { to { transform: translate(-50%, -50%) scale(1); } }
+.vh-in { position: relative; z-index: 5; height: 100%; max-width: var(--max); margin: 0 auto; padding: 0 var(--pad) 22px;
   display: flex; flex-direction: column; justify-content: flex-end; }
 .vh-tag { margin: 0; font-size: clamp(28px, 7.5vw, 60px); font-weight: 700; line-height: 1.12; letter-spacing: -0.03em; transition: color .9s ease; }
 .vhero.vid .vh-tag { color: #fff; }
