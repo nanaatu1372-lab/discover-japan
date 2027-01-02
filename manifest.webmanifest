@@ -9,15 +9,90 @@
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#ffffff",
-  "categories": ["education", "travel"],
+  "categories": [
+    "education",
+    "travel"
+  ],
   "icons": [
-    { "src": "assets/app/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "assets/app/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "assets/app/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "assets/app/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/app/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/app/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ],
   "shortcuts": [
-    { "name": "Lessons by level", "short_name": "Lessons", "url": "./japanese-0-class.html?source=app" },
-    { "name": "Japanese conjunctions", "short_name": "Conjunctions", "url": "./japanese-conjunctions.html?source=app" },
-    { "name": "Where in Japan", "short_name": "Map", "url": "./japan-travel-guide.html?source=app" }
+    {
+      "name": "Lessons by level",
+      "short_name": "Lessons",
+      "url": "./japanese-0-class.html?source=app"
+    },
+    {
+      "name": "Japanese conjunctions",
+      "short_name": "Conjunctions",
+      "url": "./japanese-conjunctions.html?source=app"
+    },
+    {
+      "name": "Where in Japan",
+      "short_name": "Map",
+      "url": "./japan-travel-guide.html?source=app"
+    }
+  ],
+  "orientation": "any",
+  "screenshots": [
+    {
+      "src": "assets/app/screens/01-home.jpg",
+      "sizes": "540x960",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Home: Japan by season"
+    },
+    {
+      "src": "assets/app/screens/02-levels.jpg",
+      "sizes": "540x960",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Japanese lessons by level"
+    },
+    {
+      "src": "assets/app/screens/03-furigana.jpg",
+      "sizes": "540x960",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Reading with furigana"
+    },
+    {
+      "src": "assets/app/screens/04-hiragana.jpg",
+      "sizes": "540x960",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Hiragana practice"
+    },
+    {
+      "src": "assets/app/screens/05-conjunctions.jpg",
+      "sizes": "540x960",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Japanese linking words"
+    },
+    {
+      "src": "assets/app/screens/06-map.jpg",
+      "sizes": "540x960",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Where in Japan: travel map"
+    }
   ]
 }

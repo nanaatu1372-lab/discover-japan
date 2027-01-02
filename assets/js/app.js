@@ -272,7 +272,7 @@
     }).catch(function () {});
   }
   if ("serviceWorker" in navigator && location.protocol === "https:") {
-    window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
+    navigator.serviceWorker.register("sw.js").catch(function () {});   // right away, so app checkers find it
   }
 
   /* ---------- Photo credits (listed once, at the bottom of the page) ---------- */
