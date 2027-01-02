@@ -63,14 +63,52 @@ def intro(path):
          "-filter_complex", ";".join(f), "-map", "[v]"] + ENC + [path])
 
 
-def clip(c, path):
+CX, CY, CR = W - 200, H // 2, 150          # the red circle of the flag, at the right edge
+STEP, CUT = 3.0, 0.3                           # a new clip every 3 seconds, quick cuts
+CUTS = ["circleopen", "slideleft", "circleopen", "slideup", "circleopen"]
+
+
+def src_of(c):
     src = "/tmp/hero-src-" + c["id"]
     if not os.path.exists(src):
         fetch(c["file"], src)
-    d = [f"scale=-2:{H}", f"crop={W}:{H}", f"fps={FPS}", "setsar=1",
-         "drawbox=x=0:y=0:w=iw:h=ih:color=black@0.28:t=fill",
-         dt(c["en"], FB, 58, 70, "h-260", "white", 0.3), dt(c["ja"], FR, 42, 72, "h-185", "white", 0.3)]
-    run(["-ss", str(c["start"]), "-t", str(c["dur"]), "-i", src, "-vf", ",".join(d)] + ENC + [path])
+    return src
+
+
+def look(c, d):
+    """Fill the screen, push in slowly for rhythm, dim a little, name the theme."""
+    return [f"scale=-2:{H}", f"crop={W}:{H}", f"fps={FPS}", "setsar=1",
+            f"scale=w='2*trunc({W}*(1+0.08*t/{d})/2)':h=-2:eval=frame", f"crop={W}:{H}",
+            "drawbox=x=0:y=0:w=iw:h=ih:color=black@0.28:t=fill"]
+
+
+def label(c, a):
+    return [dt(c["en"], FB, 58, 70, "h-260", "white", a), dt(c["ja"], FR, 42, 72, "h-185", "white", a)]
+
+
+def clip(c, path, d):
+    run(["-ss", str(c["start"]), "-t", str(d), "-i", src_of(c), "-vf", ",".join(look(c, d) + label(c, 0.15))] + ENC + [path])
+
+
+def flag_open(c, path):
+    """White screen with the red circle at the right edge (the flag); it pops in, then the first
+    scene opens out of the circle and fills the screen."""
+    POP, OPEN, D = 0.6, 0.8, 0.6 + 0.8 + STEP
+    circle = os.path.join(ROOT, "tmp", "insta", "hinomaru.png")
+    far = int(((CX) ** 2 + (CY) ** 2) ** 0.5) + 20
+    rr = f"if(lt(T\\,{POP})\\,0\\,{CR}+({far}-{CR})*pow(min(1\\,(T-{POP})/{OPEN})\\,2))"
+    f = [f"[0:v]" + ",".join(look(c, D)) + f"[v]",
+         f"color=c=black:s={W}x{H}:r={FPS}:d={D},format=gray,geq=lum='255*lte(hypot(X-{CX}\\,Y-{CY})\\,{rr})'[m]",
+         "[v][m]alphamerge[vm]",
+         f"[2:v]scale=w='2*trunc({2 * CR}*min(1\\,max(0.02\\,t/0.35))/2)':h=-2:eval=frame[c]",
+         f"[1:v][c]overlay=x={CX}-overlay_w/2:y={CY}-overlay_h/2[bg]",
+         "[bg][vm]overlay=0:0:format=auto[o]",
+         "[o]" + ",".join(label(c, POP + OPEN)) + "[out]"]
+    run(["-ss", str(c["start"]), "-t", str(D), "-i", src_of(c),
+         "-f", "lavfi", "-t", str(D), "-i", f"color=c=white:s={W}x{H}:r={FPS}",
+         "-loop", "1", "-t", str(D), "-i", circle,
+         "-filter_complex", ";".join(f), "-map", "[out]"] + ENC + [path])
+    return D
 
 
 def shot(url, png, top=0):
@@ -107,22 +145,24 @@ def main():
     os.makedirs(TMP, exist_ok=True)
     clips = json.load(open(os.path.join(ROOT, "data", "hero-videos.json"), encoding="utf-8"))["clips"]
     out_dir = os.path.join(ROOT, "tmp", "insta"); os.makedirs(out_dir, exist_ok=True)
-    segs = [f"{TMP}/s0.mp4"]
+    segs, trans = [f"{TMP}/s0.mp4"], []
     intro(segs[0])
-    for i, c in enumerate(clips):
-        p = f"{TMP}/c{i}.mp4"; clip(c, p); segs.append(p)
+    p = f"{TMP}/c0.mp4"; flag_open(clips[0], p); segs.append(p); trans.append(("fade", X))
+    for i, c in enumerate(clips[1:], start=1):
+        p = f"{TMP}/c{i}.mp4"; clip(c, p, STEP + CUT); segs.append(p); trans.append((CUTS[(i - 1) % len(CUTS)], CUT))
     screens = [("japanese-beginner.html", "Lessons by level", "レベル別のレッスン　N5〜N1", 0),
                ("culture-kimono.html", "Easy Japanese with furigana", "ふりがな・英語・音声つき", 640),
                ("culture-hiragana.html", "Start free with hiragana", "ひらがなから無料で始める", 560)]
     for i, (u, en, ja, top) in enumerate(screens):
-        p = f"{TMP}/p{i}.mp4"; screen(SITE + u, en, ja, p, top); segs.append(p)
-    p = f"{TMP}/end.mp4"; endcard(p); segs.append(p)
+        p = f"{TMP}/p{i}.mp4"; screen(SITE + u, en, ja, p, top); segs.append(p); trans.append(("fade", X))
+    p = f"{TMP}/end.mp4"; endcard(p); segs.append(p); trans.append(("fade", X))
     inputs, f, t, prev = [], [], 0.0, "0:v"
     for s in segs:
         inputs += ["-i", s]
     for i in range(1, len(segs)):
-        t += dur(segs[i - 1]) - X
-        f.append(f"[{prev}][{i}:v]xfade=transition=fade:duration={X}:offset={t:.2f}[x{i}]")
+        kind, d = trans[i - 1]
+        t += dur(segs[i - 1]) - d
+        f.append(f"[{prev}][{i}:v]xfade=transition={kind}:duration={d}:offset={t:.2f}[x{i}]")
         prev = f"x{i}"
     mp4 = os.path.join(out_dir, "discover-nippon-learn-japanese.mp4")
     run(inputs + ["-filter_complex", ";".join(f), "-map", f"[{prev}]", "-movflags", "+faststart"] + ENC + [mp4])
