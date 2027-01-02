@@ -51,9 +51,9 @@ def shot(s, hero, path, length):
     inp = ["-loop", "1", "-framerate", str(FPS), "-t", str(length), "-i", p] if image else \
         ["-ss", str(start), "-t", str(length), "-i", p]
     vf = [f"scale=-2:{H}:flags=lanczos", f"crop={W}:{H}:'min(max(iw*{cx}-{W / 2}\\,0)\\,iw-{W})':0",
-          "unsharp=3:3:0.4", f"fps={FPS}", "setsar=1",
+          "unsharp=3:3:0.4", f"eq=brightness={s.get('bright', 0)}:contrast={1 + s.get('bright', 0)}", f"fps={FPS}", "setsar=1",
           f"scale=w='2*trunc({W}*(1+0.06*t/{length})/2)':h=-2:eval=frame", f"crop={W}:{H}",
-          "drawbox=x=0:y=0:w=iw:h=ih:color=black@0.22:t=fill",
+          f"drawbox=x=0:y=0:w=iw:h=ih:color=black@{0.22 - s.get('bright', 0):.2f}:t=fill",
           dt(s["en"], FB, 76, 70, "h-300", "white", OPEN * 0.4), dt(s["ja"], FR, 46, 72, "h-200", "white", OPEN * 0.4)]
     run(inp + ["-vf", ",".join(vf)] + ENC + [path])
 
