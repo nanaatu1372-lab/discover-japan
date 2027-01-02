@@ -26,6 +26,7 @@
       photo: "Photo", seasonWinter: "Winter", seasonSpring: "Spring", seasonSummer: "Summer", seasonAutumn: "Autumn",
       guide: "Area guide", guideTitle: "Japan travel guide by prefecture", aboutTitle: "What is Discover Nippon?", notFound: "This item was not found.", back: "Back",
       footAbout: "About", footFollow: "Follow", footContact: "Contact",
+      appTitle: "Use as an app", appInstall: "Add to home screen", appLead: "Open Discover Nippon from your home screen, like an app. Pages you have opened stay readable offline.", appIos: "On iPhone or iPad: open this site in Safari, tap Share, then Add to Home Screen.", appAndroid: "On Android: open the browser menu (⋮), then Add to Home screen or Install app.", appDone: "You are using the app.",
       forMakers: "For makers", privacy: "Privacy & affiliate policy",
       loadError: "Sorry, this list could not be loaded."
     },
@@ -46,6 +47,7 @@
       photo: "写真", seasonWinter: "冬", seasonSpring: "春", seasonSummer: "夏", seasonAutumn: "秋",
       guide: "エリアガイド", guideTitle: "都道府県別の観光ガイド", aboutTitle: "Discover Nipponとは", notFound: "この商品は見つかりませんでした。", back: "戻る",
       footAbout: "サイトについて", footFollow: "フォロー", footContact: "お問い合わせ",
+      appTitle: "アプリとして使う", appInstall: "ホーム画面に追加", appLead: "ホーム画面から、アプリのように開けます。一度開いたページは、電波がなくても読めます。", appIos: "iPhone・iPad：Safariでこのサイトを開き、共有ボタン、「ホーム画面に追加」の順に押します。", appAndroid: "Android：ブラウザのメニュー（⋮）から「ホーム画面に追加」または「アプリをインストール」を押します。", appDone: "アプリで使っています。",
       forMakers: "職人・作り手の方へ", privacy: "プライバシーとアフィリエイトについて",
       loadError: "一覧を読みこめませんでした。"
     }
@@ -212,10 +214,38 @@
         el("h3", { text: t("footContact") }),
         el("a", { href: "mailto:" + CONTACT, text: CONTACT })
       ]));
+      w.appendChild(appBox());
       w.appendChild(el("p", { class: "fine", id: "credits" }));
       w.appendChild(el("p", { class: "fine", text: t("disclosure") + "  © Nihongo Michi" }));
       footer.appendChild(w);
     }
+  }
+
+  /* ---------- Use the site as an app (her ask, 1-2): install button + how-to, in the footer ---------- */
+  var installEvt = null;
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault(); installEvt = e;
+    var b = document.querySelector(".app-install"); if (b) b.hidden = false;
+  });
+  function standalone() { return (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true; }
+  function appBox() {
+    var box = el("div", { class: "app-box" }, [el("h3", { text: t("appTitle") })]);
+    if (standalone()) { box.appendChild(el("p", { text: t("appDone") })); return box; }
+    box.appendChild(el("p", { text: t("appLead") }));
+    var b = el("button", { type: "button", class: "app-install", text: t("appInstall") + " >" });
+    b.hidden = !installEvt;
+    b.addEventListener("click", function () {
+      if (!installEvt) return;
+      installEvt.prompt();
+      installEvt.userChoice.then(function () { installEvt = null; b.hidden = true; }).catch(function () {});
+    });
+    box.appendChild(b);
+    var ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    box.appendChild(el("p", { class: "fine", text: ios ? t("appIos") : t("appAndroid") }));
+    return box;
+  }
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
   }
 
   /* ---------- Photo credits (listed once, at the bottom of the page) ---------- */

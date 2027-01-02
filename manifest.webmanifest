@@ -1,0 +1,23 @@
+{
+  "name": "Discover Nippon: Learn Japanese and travel Japan",
+  "short_name": "Nippon",
+  "description": "Learn Japanese from zero to JLPT N1, Japanese culture, conjunctions and travel guides. 日本語の勉強と日本の旅。",
+  "lang": "en",
+  "start_url": "./index.html?source=app",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "categories": ["education", "travel"],
+  "icons": [
+    { "src": "assets/app/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/app/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/app/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Lessons by level", "short_name": "Lessons", "url": "./japanese-0-class.html?source=app" },
+    { "name": "Japanese conjunctions", "short_name": "Conjunctions", "url": "./japanese-conjunctions.html?source=app" },
+    { "name": "Where in Japan", "short_name": "Map", "url": "./japan-travel-guide.html?source=app" }
+  ]
+}

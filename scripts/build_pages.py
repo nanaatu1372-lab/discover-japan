@@ -167,6 +167,11 @@ def head(title, desc):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <link rel="stylesheet" href="assets/css/style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/app/favicon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="assets/app/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Nippon">
 <script src="assets/js/app.js" defer></script>
 <script src="assets/js/learn.js" defer></script>
 </head>
@@ -849,6 +854,12 @@ def main():
     import goods
     goods.build(head, FOOT)
     culture.build_levels(culture_cards, {"head": head, "FOOT": FOOT, "local_photo": local_photo, "item_photo": item_photo})
+    with open(os.path.join(ROOT, "offline.html"), "w", encoding="utf-8") as fh:   # shown by sw.js when a page was never opened and there is no connection
+        fh.write(head("Offline | オフライン", "This page is not saved on this device yet.")
+                 + '<section class="wrap offline-note"><h1><span data-lang="en">You are offline</span><span data-lang="ja">オフラインです</span></h1>'
+                 '<p><span data-lang="en">This page has not been saved on this device yet. Pages you have opened before can still be read. Please connect to the internet to open this one.</span>'
+                 '<span data-lang="ja">このページは、まだこの端末に保存されていません。一度開いたページは、電波がなくても読めます。このページを開くには、インターネットにつないでください。</span></p>'
+                 '<p><a class="btn-buy" href="index.html"><span data-lang="en">Home</span><span data-lang="ja">ホーム</span> &gt;</a></p></section>\n' + FOOT)
     import conjunctions
     print(f"Built conjunctions page ({conjunctions.build(head, FOOT)} practices)")
     # The matcha (tip) button on every page, also the hand-made ones (home, seasons, journal ...).
@@ -867,6 +878,8 @@ def main():
         for a, b2 in ((" →</a>", " &gt;</a>"), ("→</a>", "&gt;</a>"), (" ↗</a>", " &gt;</a>"), ("↗</a>", "&gt;</a>"),
                       ('<span aria-hidden="true">→</span>', '<span aria-hidden="true">&gt;</span>'), (" →</span></a>", " &gt;</span></a>")):
             new = new.replace(a, b2)
+        if 'rel="manifest"' not in new:     # use the site as an app (her ask, 1-2)
+            new = new.replace("</head>", '<link rel="manifest" href="manifest.webmanifest">\n<meta name="theme-color" content="#ffffff">\n<link rel="icon" href="assets/app/favicon-48.png" sizes="48x48">\n<link rel="apple-touch-icon" href="assets/app/apple-touch-icon.png">\n<meta name="apple-mobile-web-app-title" content="Nippon">\n' + "</head>", 1)
         if "m-float" in new and "assets/js/learn.js" not in new:     # the button needs learn.js
             new = re.sub(r'(<script src="assets/js/app\.js[^"]*" defer></script>)', r'\1\n<script src="assets/js/learn.js" defer></script>', new, count=1)
         if new != doc:
