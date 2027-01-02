@@ -23,6 +23,7 @@ on:
       - "scripts/build_pages.py"
       - "scripts/stamp_assets.py"
       - "assets/css/**"
+      - "assets/hero/made.json"
       - "assets/js/**"
       - ".github/workflows/build-pages.yml"
   workflow_dispatch: {}
