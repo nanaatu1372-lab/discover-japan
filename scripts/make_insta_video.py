@@ -73,16 +73,20 @@ def clip(c, path):
     run(["-ss", str(c["start"]), "-t", str(c["dur"]), "-i", src, "-vf", ",".join(d)] + ENC + [path])
 
 
-def shot(url, png):
+def shot(url, png, top=0):
+    """A phone-size picture of the page from `top` px down, 850 px tall. The window is taller so the
+    floating matcha box (fixed at the bottom) stays outside the picture."""
     chrome = shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chromium-browser")
+    raw = png + ".raw.png"
     subprocess.run([chrome, "--headless=new", "--hide-scrollbars", "--disable-gpu", "--no-sandbox",
-                    "--force-device-scale-factor=2", "--window-size=540,850", "--virtual-time-budget=6000",
-                    f"--screenshot={png}", url], check=True, timeout=120)
+                    "--force-device-scale-factor=2", f"--window-size=540,{top + 1100}", "--virtual-time-budget=6000",
+                    f"--screenshot={raw}", url], check=True, timeout=120)
+    run(["-i", raw, "-vf", f"crop=1080:1700:0:{top * 2}", png])
 
 
-def screen(url, en, ja, path):
+def screen(url, en, ja, path, top=0):
     png = path + ".png"
-    shot(url, png)
+    shot(url, png, top)
     D = 3.0
     f = [f"[1:v]scale={W - 120}:-2[s]", f"[0:v][s]overlay=x=60:y=330[b]",
          "[b]" + ",".join([dt(en, FB, 62, 60, 110, "black", 0.2), dt(ja, FR, 44, 62, 200, "black", 0.2)]) + "[v]"]
@@ -107,11 +111,11 @@ def main():
     intro(segs[0])
     for i, c in enumerate(clips):
         p = f"{TMP}/c{i}.mp4"; clip(c, p); segs.append(p)
-    screens = [("japanese-beginner.html", "Lessons by level", "レベル別のレッスン　N5〜N1"),
-               ("culture-kimono.html", "Easy Japanese with furigana", "ふりがな・英語・音声つき"),
-               ("culture-hiragana.html", "Start free with hiragana", "ひらがなから無料で始める")]
-    for i, (u, en, ja) in enumerate(screens):
-        p = f"{TMP}/p{i}.mp4"; screen(SITE + u, en, ja, p); segs.append(p)
+    screens = [("japanese-beginner.html", "Lessons by level", "レベル別のレッスン　N5〜N1", 0),
+               ("culture-kimono.html", "Easy Japanese with furigana", "ふりがな・英語・音声つき", 640),
+               ("culture-hiragana.html", "Start free with hiragana", "ひらがなから無料で始める", 560)]
+    for i, (u, en, ja, top) in enumerate(screens):
+        p = f"{TMP}/p{i}.mp4"; screen(SITE + u, en, ja, p, top); segs.append(p)
     p = f"{TMP}/end.mp4"; endcard(p); segs.append(p)
     inputs, f, t, prev = [], [], 0.0, "0:v"
     for s in segs:
