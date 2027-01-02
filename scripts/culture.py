@@ -196,6 +196,18 @@ LEVEL_PAGES = [
 ]
 
 
+
+def _wc_img(path):
+    """Her watercolour picture, with its real size so the page keeps its shape (landscape or square)."""
+    w, h = 600, 600
+    try:
+        from PIL import Image
+        with Image.open(os.path.join(ROOT, path)) as im:
+            w, h = im.size
+    except Exception:
+        pass
+    return f'<img class="wc-pic" src="{path}" alt="" width="{w}" height="{h}" loading="lazy">'
+
 def pic_html(pic):
     """Word pictures: our own hand-drawn icons where we have one, otherwise the emoji."""
     out = []
@@ -411,7 +423,7 @@ def page_html(p, cards, prev, nxt, h):
                 n_pic += 1
                 wc = f'assets/kids/w/{p["slug"]}-{n_pic:02d}.webp'   # her own watercolour picture for this example, when she has sent it
                 parts.append(f'<span class="jl-pic" aria-hidden="true">'
-                             + (f'<img class="wc-pic" src="{wc}" alt="" width="600" height="600" loading="lazy">' if os.path.exists(os.path.join(ROOT, wc)) else pic_html(b["pic"]))
+                             + (_wc_img(wc) if os.path.exists(os.path.join(ROOT, wc)) else pic_html(b["pic"]))
                              + '</span>')
             if b.get("ja"):
                 parts.append(f'<p class="ja" lang="ja" data-say="{esc(plain(b.get("ja_r") or b["ja"]))}">{_rich(b.get("ja_r") or b["ja"])}</p>')
@@ -461,8 +473,7 @@ def page_html(p, cards, prev, nxt, h):
         elif t == "beats":
             def _bp(k, pic):   # her watercolour picture for beat row k, when she has sent it
                 wc = f'assets/kids/w/{p["slug"]}-beat-{k:02d}.webp'
-                return (f'<img class="wc-pic" src="{wc}" alt="" width="600" height="600" loading="lazy">'
-                        if os.path.exists(os.path.join(ROOT, wc)) else pic_html(pic))
+                return (_wc_img(wc) if os.path.exists(os.path.join(ROOT, wc)) else pic_html(pic))
             out.append('<div class="beat-set no-print">' + "".join(
                 f'<button type="button" class="beat-row" data-w="{esc(w)}"><span class="beat-pic" aria-hidden="true">{_bp(k, pic)}</span><span class="beat-w" lang="ja">{esc(w)}</span><span class="beats" lang="ja"></span><span class="beat-en">{esc(en)}</span></button>'
                 for k, (w, pic, en) in enumerate(b["rows"], start=1)) + f'<p class="beat-tip">{B("Tap a word: each box is one beat. Long sounds take one more box.", "ことばを押してね。四角1つが1拍です。のばす音は1拍ふえます。")}</p></div>'

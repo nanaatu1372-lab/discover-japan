@@ -1080,7 +1080,7 @@ article.culture .mcq .print-ans { display: none; }
 .burst i:nth-child(even) { background: #f2c200; }
 @keyframes burst { to { transform: rotate(var(--a)) translateY(-70px); opacity: 0; } }
 .beat-set { display: grid; gap: 8px; margin: 16px 0 26px; }
-.beat-row { font: inherit; display: grid; grid-template-columns: 44px 130px 1fr; grid-template-rows: auto auto; align-items: center; column-gap: 12px; text-align: left; padding: 10px 14px; border: 1px solid #e6e2dc; border-radius: 14px; background: #fff; cursor: pointer; }
+.beat-row { font: inherit; display: grid; grid-template-columns: 60px 130px 1fr; grid-template-rows: auto auto; align-items: center; column-gap: 12px; text-align: left; padding: 10px 14px; border: 1px solid #e6e2dc; border-radius: 14px; background: #fff; cursor: pointer; }
 .beat-pic { grid-row: 1 / 3; font-size: 30px; text-align: center; }
 .beat-w { font-size: 20px; font-weight: 700; }
 .beat-en { grid-column: 2; font-size: 13px; color: #666; }
@@ -1088,7 +1088,7 @@ article.culture .mcq .print-ans { display: none; }
 .beats i { font-style: normal; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 9px; background: #f3f0eb; font-weight: 700; transition: background .15s, color .15s, transform .15s; }
 .beats i.on { background: #bc002d; color: #fff; transform: translateY(-4px); }
 .beat-tip { font-size: 14px; color: #666; margin: 4px 0 0; }
-@media (max-width: 560px) { .beat-row { grid-template-columns: 40px 1fr; } .beats { grid-column: 1 / 3; grid-row: 3; margin-top: 8px; } }
+@media (max-width: 560px) { .beat-row { grid-template-columns: 56px 1fr; } .beats { grid-column: 1 / 3; grid-row: 3; margin-top: 8px; } }
 .trace-pad { margin: 10px 0 30px; }
 .tr-head { color: #555; margin: 0 0 10px; }
 .tr-box { position: relative; width: min(320px, 100%); aspect-ratio: 1; border-radius: 20px; background: #fff; border: 1.5px solid #111;
@@ -1533,9 +1533,9 @@ html:not(.intro) .ride-cover, html:not(.intro) .ride-bike, html:not(.intro) .kan
 .lx-photo.lesson-art img { aspect-ratio: 4 / 3 !important; height: auto !important; max-height: none !important; object-fit: contain; background: #f6efe0; }
 
 /* Example lines: her watercolour pictures (12-30) */
-.jl-pic .wc-pic { width: 96px; height: 96px; object-fit: contain; display: block; }
-@media (max-width: 760px) { .jl-pic .wc-pic { width: 76px; height: 76px; } }
-.beat-pic .wc-pic { width: 64px; height: 64px; object-fit: contain; display: block; }
+.jl-pic .wc-pic { width: 150px; height: auto; max-height: 130px; object-fit: contain; display: block; border-radius: 8px; }
+@media (max-width: 760px) { .jl-pic .wc-pic { width: 112px; max-height: 100px; } }
+.beat-pic .wc-pic { width: 56px; height: 64px; object-fit: contain; display: block; border-radius: 6px; }
 /* Crafts page 12-31 (her asks): filter buttons in Helvetica; slippers + steamer shown whole in a rounded square;
    the English under each photo set vertically like a Japanese book (letters turned, tops to the right). */
 .shop-toolbar .filters .pill { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
