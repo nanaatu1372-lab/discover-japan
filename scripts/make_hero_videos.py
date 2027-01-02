@@ -5,11 +5,29 @@ A clip is made again only when its file, start or length changes. Needs ffmpeg. 
 import json, os, subprocess, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-UA = "DiscoverNipponBuild/1.0 (GitHub Actions; static site build)"
+UA = "DiscoverJapanSite/1.0 (https://github.com/nanaatu1372-lab/discover-japan)"
+import time
 
 
 def run(cmd):
     print(" ".join(cmd)[:200]); subprocess.run(cmd, check=True)
+
+
+def fetch(name, path):
+    """The original file, found through the Commons API; waits and tries again when asked to slow down."""
+    api = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(
+        {"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url", "titles": "File:" + name})
+    for wait in (0, 20, 60, 120, 240):
+        time.sleep(wait)
+        try:
+            with urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": UA}), timeout=60) as r:
+                url = next(iter(json.load(r)["query"]["pages"].values()))["imageinfo"][0]["url"]
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=600) as r, open(path, "wb") as f:
+                f.write(r.read())
+            return
+        except Exception as e:
+            print("fetch failed, waiting:", name, e)
+    raise SystemExit("could not fetch " + name)
 
 
 def main():
@@ -25,10 +43,7 @@ def main():
             continue
         src = "/tmp/hero-src-" + c["id"]
         if not os.path.exists(src):
-            url = "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(c["file"].replace(" ", "_"))
-            req = urllib.request.Request(url, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=300) as r, open(src, "wb") as f:
-                f.write(r.read())
+            fetch(c["file"], src)
         run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(c["start"]), "-i", src, "-t", str(c["dur"]), "-an",
              "-vf", "scale=-2:720,fps=30", "-c:v", "libx264", "-preset", "slow", "-crf", "30", "-pix_fmt", "yuv420p",
              "-movflags", "+faststart", mp4])
@@ -40,6 +55,7 @@ def main():
              "-q:v", "6", os.path.join(chk, c["id"] + ".jpg")])
         stamp[c["id"]] = key
         json.dump(stamp, open(stamp_p, "w"), indent=1)
+        time.sleep(10)
     print("hero clips ready")
 
 
