@@ -82,14 +82,14 @@ def card(cfg, it, f, n, key, big=False):
 def page(head, FOOT):
     cfg, found = load()
     items = [(g, it) for g in cfg["groups"] for it in g["items"]]
-    out = [head("Japanese Learning PDFs & Workbooks: JLPT N5–N1, Kids, Travel, Manga and Kaigo",
-                "Printable Japanese learning PDFs and workbooks by a Japanese teacher: JLPT N5–N1 textbooks, kids workbooks, "
-                "travel phrasebook, manga Japanese and care-work (kaigo) Japanese. 日本語教材 PDF ワークブック JLPT")]
+    out = [head("Japanese Textbooks & Workbooks (PDF): JLPT N5–N1, Kids, Travel, Manga and Kaigo | 日本語の教科書・ワークブック",
+                "Printable Japanese textbooks and workbooks (PDF) by a Japanese teacher: JLPT N5–N1 textbooks, kids workbooks, "
+                "travel phrasebook, manga Japanese and care-work (kaigo) Japanese. 日本語の教科書 ワークブック 日本語教材 PDF JLPT Japanese textbook Japanese workbook")]
     covers = [(it, cover_of(found.get(it["p"], {}))) for g, it in items]
     covers = [(it, c) for it, c in covers if c]
     out.append('<div class="materials">'
                '<section class="mx-hero"><div class="wrap">'
-               f'<p class="eyebrow">{B("Learn Japanese · Japanese learning materials", "日本語を学ぶ · 日本語教材（PDF）")}</p>'
+               f'<p class="eyebrow">{B("Learn Japanese · Japanese textbooks & workbooks (PDF)", "日本語を学ぶ · 日本語の教科書・ワークブック（PDF）")}</p>'
                '<h1 class="mx-title"><span data-lang="en">Learn Japanese<br>with books made<br>by a teacher.</span><span data-lang="ja">日本語教師が<br>つくった本で<br>日本語を学ぶ。</span></h1>'
                f'<p class="lead">{B("Printable Japanese textbooks and workbooks from a Japanese teacher with 20 years of experience: JLPT N5 to N1, workbooks for kids, travel and manga Japanese, and Japanese for care workers.", "日本語教師歴20年の教師がつくった、印刷して使える日本語の教科書とワークブック。JLPT N5〜N1、子ども向けワークブック、旅行とマンガの日本語、介護の日本語があります。")}</p>'
                f'<ul class="mx-stats"><li><b>{len(items)}</b> {B("titles", "タイトル")}</li><li><b>N5–N1</b> {B("JLPT levels", "JLPTレベル")}</li>'
