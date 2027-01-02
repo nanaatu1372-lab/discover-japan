@@ -244,6 +244,19 @@
     box.appendChild(el("p", { class: "fine", text: ios ? t("appIos") : t("appAndroid") }));
     return box;
   }
+  /* ---------- Visitor counter (her ask, 1-2): Cloudflare Web Analytics, no cookies.
+     Off until data/analytics.json has her token. ---------- */
+  if (location.protocol === "https:") {
+    fetch("data/analytics.json", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : {}; }).then(function (a) {
+      var tok = a && typeof a.cloudflare_token === "string" ? a.cloudflare_token.trim() : "";
+      if (!/^[0-9a-f]{32}$/i.test(tok)) return;
+      var sc = document.createElement("script");
+      sc.defer = true;
+      sc.src = "https://static.cloudflareinsights.com/beacon.min.js";
+      sc.setAttribute("data-cf-beacon", JSON.stringify({ token: tok }));
+      document.head.appendChild(sc);
+    }).catch(function () {});
+  }
   if ("serviceWorker" in navigator && location.protocol === "https:") {
     window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
   }

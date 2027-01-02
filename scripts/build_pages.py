@@ -59,8 +59,8 @@ OLD_MAP = {
 }
 
 CSP = ("default-src 'self'; img-src 'self' https://*.a8.net https://upload.wikimedia.org https://assets.st-note.com "
-       "https://sites.google.com https://*.googleusercontent.com https://commons.wikimedia.org https://thumb.wikimedia.org data:; script-src 'self'; style-src 'self'; "
-       "connect-src 'self' https://firestore.googleapis.com; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action https://*.sibforms.com; object-src 'none'")
+       "https://sites.google.com https://*.googleusercontent.com https://commons.wikimedia.org https://thumb.wikimedia.org data:; script-src 'self' https://static.cloudflareinsights.com; style-src 'self'; "
+       "connect-src 'self' https://firestore.googleapis.com https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action https://*.sibforms.com; object-src 'none'")
 
 esc = html.escape
 
@@ -874,6 +874,10 @@ def main():
         new = doc.replace(old.group(0), here) if old else doc.replace('<footer class="site-footer"', here + '<footer class="site-footer"', 1)
         new = new.replace("connect-src 'self';", "connect-src 'self' https://firestore.googleapis.com;")
         new = new.replace("form-action 'none'", "form-action https://*.sibforms.com")   # the newsletter box posts to Brevo
+        # visitor counter (her ask, 1-2): Cloudflare Web Analytics, no cookies; on only when data/analytics.json has a token
+        if "cloudflareinsights" not in new:
+            new = re.sub(r"script-src 'self'(;| )", r"script-src 'self' https://static.cloudflareinsights.com\1", new, count=1)
+            new = re.sub(r"connect-src 'self'( [^;]*)?;", lambda m: m.group(0)[:-1] + " https://cloudflareinsights.com;", new, count=1)
         # every link and button arrow is a plain ">" (her rule, 12-30); arrows inside lesson text stay
         for a, b2 in ((" →</a>", " &gt;</a>"), ("→</a>", "&gt;</a>"), (" ↗</a>", " &gt;</a>"), ("↗</a>", "&gt;</a>"),
                       ('<span aria-hidden="true">→</span>', '<span aria-hidden="true">&gt;</span>'), (" →</span></a>", " &gt;</span></a>")):
