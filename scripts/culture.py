@@ -389,7 +389,7 @@ def page_html(p, cards, prev, nxt, h):
     toc = "".join(f'<li><a href="#s{i + 1}">{esc(re.sub(r"^[^\w\u3040-\u30ff\u4e00-\u9fff]+", "", t).strip())}</a></li>' for i, t in enumerate(heads))
     out.append('<div class="wrap lx-body"><aside class="lx-side no-print" aria-label="Lesson tools">TOOLS_HERE'
                + (f'<nav class="lx-toc"><p class="lx-toc-h">{B("On this page", "このページ")}</p><ol>{toc}</ol></nav>' if len(heads) >= 2 else "")
-               + '</aside>\n<article class="prose article culture">\n')
+               + '</aside>\n<article class="prose article culture"' + (f' data-paid="{esc(lv)}"' if lv in ("N3", "N2", "N1") else "") + '>\n')
     lines = [b for b in p["blocks"] if b["t"] == "line" and b.get("ja") and b.get("en")]
     tools = (f'<div class="lesson-tools no-print" data-slug="{esc(p["slug"])}">'
              f'<button type="button" class="tool like" data-like="{esc(p["slug"])}" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> {B("Like", "いいね")} <span class="like-n" hidden></span></button>'

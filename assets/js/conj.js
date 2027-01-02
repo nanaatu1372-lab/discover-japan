@@ -21,6 +21,9 @@
     return c ? c.getAttribute("data-filter") : "all";
   }
   function itemized(id) { return id in lists; }
+  /* pay-once pass (her ask, 1-2): N3/N2 practice opens with the pass; the first item of each stays free */
+  function P() { return window.DNPass && window.DNPass.locked(); }
+  function paidSec(s) { return String(s.lv || "").split(/\s+/).indexOf("n4") < 0; }
   var uid = 0;
 
   /* ---------- routing ---------- */
@@ -53,8 +56,10 @@
     root.innerHTML = h + '<div class="cj-main"></div>';
     var m = root.querySelector(".cj-main");
     var L = lists[r.sec];
-    if (SINGLE.indexOf(r.sec) >= 0) { see(r.sec); singlePage(m, s); }
+    if (SINGLE.indexOf(r.sec) >= 0 && paidSec(s) && P()) { m.innerHTML = head(s, s.title, s.desc); m.appendChild(window.DNPass.box()); }
+    else if (SINGLE.indexOf(r.sec) >= 0) { see(r.sec); singlePage(m, s); }
     else if (!r.n || r.n < 1 || r.n > L.length) indexPage(m, s);
+    else if (r.n > 1 && paidSec(s) && P()) { m.innerHTML = head(s, s.title, ""); m.appendChild(window.DNPass.box()); }
     else { see(r.sec + "/" + r.n); itemPage(m, s, r.n); }
     document.title = strip(s.title) + (r.n ? " " + r.n : "") + " | Japanese conjunctions | Discover Nippon";
     widths(root);
@@ -180,7 +185,9 @@
     var lv = curLevel();
     var cs = D.cards.filter(function (c) { return lv === "all" || c.lv === lv; });
     if (!cs.length) cs = D.cards;
+    var lk = P();
     return '<div class="cj-cards">' + cs.map(function (c) {
+      if (lk && c.lv !== "n4") return '<article class="cj-card pw-card"><p class="cj-card-lv">' + LVNAME[c.lv] + '</p><h3 class="word" lang="ja">' + c.word + '</h3><p class="en">' + esc(c.en) + '</p><p class="cj-small"><span data-lang="en">Examples and notes open with the pass.</span><span data-lang="ja">例文と説明は、パスで開きます。</span></p></article>';
       return '<article class="cj-card"><p class="cj-card-lv">' + LVNAME[c.lv] + '</p><h3 class="word" lang="ja">' + c.word + '</h3><p class="en">' + esc(c.en) + "</p>" +
         c.ex.map(function (e) { return '<p class="ex" lang="ja">' + e[0] + "</p>" + (e[1] ? '<p class="ex-en">' + esc(e[1]) + "</p>" : ""); }).join("") +
         (c.sp ? '<dl class="cj-use"><div><dt><span data-lang="en">Speaking</span><span data-lang="ja">話すとき</span></dt><dd lang="ja">' + esc(c.sp) + '</dd></div><div><dt><span data-lang="en">Writing</span><span data-lang="ja">書くとき</span></dt><dd lang="ja">' + esc(c.wr) + "</dd></div></dl>" : "") +
@@ -191,6 +198,7 @@
     m.innerHTML = head(s, s.title, s.desc);
     if (s.id === "cards") {
       m.insertAdjacentHTML("beforeend", cardsHtml() + '<div class="cj-pn"><span></span><a class="cj-btn dark" href="#/quiz">' + secById.quiz.title + " &gt;</a></div>");
+      if (P() && curLevel() !== "n4") m.insertBefore(window.DNPass.box(), m.querySelector(".cj-pn"));
     } else if (s.id === "quiz") quizFlow(m, D.questions);
     else if (s.id === "level") quizFlow(m, D.level);
     else if (s.id === "apguide") apGuide(m);
@@ -392,7 +400,8 @@
     var c = document.querySelector('.level-pick .chip[data-filter="' + m[1] + '"]');
     if (c) setTimeout(function () { if (!c.classList.contains("on")) c.click(); }, 0);
   }
-  fetch("data/conjunctions.json").then(function (r) { return r.json(); }).then(function (data) {
+  Promise.all([fetch("data/conjunctions.json").then(function (r) { return r.json(); }), window.DNPass ? window.DNPass.ready : null]).then(function (all) {
+    var data = all[0];
     D = data; UI = D.UI;
     lists = { sum: D.passages, tsu: D.tsu, kono: D.kono, kek: D.kek, story: D.story, fix: D.fix, news: D.news, culture: D.culture, books: D.books, apmail: D.ap.emails, apstory: D.ap.stories, appres: D.ap.pres };
     secById = {}; D.sections.forEach(function (s) { secById[s.id] = s; });
