@@ -1,0 +1,30 @@
+name: Store screenshots
+# Phone screenshots of the live site for the Google Play listing (scripts/store_shots.py).
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["scripts/store_shots.py", ".github/workflows/store-shots.yml"]
+permissions:
+  contents: write
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk
+      - run: sleep 120 && python3 scripts/store_shots.py
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/keep && cp -r store/screenshots /tmp/keep/
+          for i in 1 2 3; do
+            git reset -q --hard && git pull -q --rebase origin main
+            mkdir -p store/screenshots && cp -r /tmp/keep/screenshots/. store/screenshots/
+            git add -A store/screenshots
+            git diff --cached --quiet && break
+            git commit -qm "Store screenshots for Google Play" && git push -q origin HEAD:main && break
+            sleep 5
+          done
