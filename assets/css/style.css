@@ -1705,3 +1705,4 @@ ruby rt { font-size: 0.5em; }
 .cj-promo span:not(.go) { grid-column: 1; font-size: 13px; color: var(--muted); }
 .cj-promo .go { grid-row: 1 / span 2; grid-column: 2; font-weight: 700; }
 .cj-promo:hover b { color: #bc002d; }
+.cj-view [hidden], .cj-btn[hidden] { display: none !important; }

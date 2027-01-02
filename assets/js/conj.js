@@ -184,7 +184,7 @@
       return '<article class="cj-card"><p class="cj-card-lv">' + LVNAME[c.lv] + '</p><h3 class="word" lang="ja">' + c.word + '</h3><p class="en">' + esc(c.en) + "</p>" +
         c.ex.map(function (e) { return '<p class="ex" lang="ja">' + e[0] + "</p>" + (e[1] ? '<p class="ex-en">' + esc(e[1]) + "</p>" : ""); }).join("") +
         '<p class="note" lang="ja">' + c.note + "</p></article>";
-    }).join("") + "</div>" + (lv !== "all" ? '<p class="cj-small"><span data-lang="en">Showing the ' + LVNAME[lv] + ' cards. Choose "All" above to see all 8.</span><span data-lang="ja">' + LVNAME[lv] + 'のカードだけを出しています。8まい全部は、上の「すべて」で見られます。</span></p>' : "");
+    }).join("") + "</div>" + (lv !== "all" ? '<p class="cj-small"><span data-lang="en">Showing the ' + LVNAME[lv] + ' cards. To see all 8, go back to the list and choose All.</span><span data-lang="ja">' + LVNAME[lv] + 'のカードだけを出しています。8まい全部は、一覧にもどって「すべて」を選ぶと見られます。</span></p>' : "");
   }
   function singlePage(m, s) {
     m.innerHTML = head(s, s.title, s.desc);
