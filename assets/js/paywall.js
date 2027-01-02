@@ -33,10 +33,24 @@
       if (m) {
         var u = location.pathname + location.search.replace(/([?&])unlock=[^&]*&?/, "$1").replace(/[?&]$/, "") + location.hash;
         try { history.replaceState(null, "", u); } catch (e) {}
-        if (ok) document.documentElement.classList.add("pw-just-opened");
+        if (ok) notice(m[1].toUpperCase());
       }
     });
   });
+  function notice(code) {
+    var show = function () {
+      var n = document.createElement("div");
+      n.className = "pw-notice no-print"; n.setAttribute("role", "status");
+      n.innerHTML = '<p><b><span data-lang="en">Thank you. Your pass is open.</span><span data-lang="ja">ありがとうございます。パスが開きました。</span></b></p>' +
+        '<p><span data-lang="en">To open it on another phone or computer, use this code. Please keep it.</span><span data-lang="ja">別のスマホやパソコンでは、このコードで開けます。控えておいてください。</span></p>' +
+        '<p class="pw-code-show" lang="en"></p><button type="button" class="cj-btn"><span data-lang="en">Close</span><span data-lang="ja">閉じる</span></button>';
+      n.querySelector(".pw-code-show").textContent = code;
+      n.querySelector("button").addEventListener("click", function () { n.remove(); });
+      var main = document.getElementById("main") || document.body;
+      main.insertBefore(n, main.firstChild);
+    };
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", show); else show();
+  }
   function locked() { return !!cfg.payment_link && (!has() || /[?&]pwtest=1/.test(location.search)); }
   function el(tag, cls, html) { var n = document.createElement(tag); if (cls) n.className = cls; if (html) n.innerHTML = html; return n; }
   function box() {

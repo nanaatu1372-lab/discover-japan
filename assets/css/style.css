@@ -1737,3 +1737,6 @@ ruby rt { font-size: 0.5em; }
 .pw-code input { display: block; width: 100%; max-width: 260px; margin-top: 6px; padding: 9px 12px; font: inherit; font-size: 16px; border: 1px solid var(--ink); border-radius: 8px; background: #fff; color: var(--ink); text-transform: uppercase; }
 .pw-code .pw-msg { color: #bc002d; font-size: 13px; margin: 8px 0 0; min-height: 1em; }
 .pw-card .cj-small { margin-top: 8px; }
+.pw-notice { border: 1px solid var(--ink); border-radius: 14px; background: #fff; padding: 16px 20px; margin: 16px var(--pad); }
+.pw-notice p { margin: 0 0 8px; font-size: 14px; line-height: 1.8; }
+.pw-notice .pw-code-show { font-size: 22px; font-weight: 700; letter-spacing: 0.04em; color: #bc002d; }
