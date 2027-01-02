@@ -1,20 +1,60 @@
 {
-  "_note": "Silent background clips for the top of japanese-0-class.html (Lessons by level). One clip per lesson theme, free licences from Wikimedia Commons. start = second in the original to begin, dur = length of the clip. scripts/make_hero_videos.py makes assets/hero/<id>.mp4 and <id>.jpg in GitHub Actions.",
-  "clips": [
-    {"id": "kagura", "file": "Takachiho-Cho Takachiho-Kagura 20231203 DSC01449.webm", "start": 40, "dur": 7,
-     "lesson": "culture-kagura.html", "en": "Kagura, sacred dance", "ja": "神楽",
-     "artist": "鶉野隆央", "license": "CC0"},
-    {"id": "shrine", "file": "Mitsumine Shrine - various scenes - Feb 3 2021.webm", "start": 4, "dur": 7,
-     "lesson": "culture-shrines-and-temples.html", "en": "Shrines and temples", "ja": "神社とお寺",
-     "artist": "Nesnad", "license": "CC BY 4.0"},
-    {"id": "sakura", "file": "Time-lapse of cherry tree blossoms in Japan.webm", "start": 20, "dur": 7,
-     "lesson": "culture-cherry-blossoms.html", "en": "Cherry blossoms", "ja": "桜",
-     "artist": "The Nature Box", "license": "CC BY 4.0"},
-    {"id": "garden", "file": "Kyu-Furukawa Gardens 2012 11 9.webm", "start": 10, "dur": 7,
-     "lesson": "culture-kenrokuen-garden.html", "en": "Japanese gardens", "ja": "日本庭園",
-     "artist": "Nesnad", "license": "CC BY 4.0"},
-    {"id": "nachi", "file": "Nachi Falls - Summer 2010.ogv", "start": 5, "dur": 7,
-     "lesson": "culture-nachi-fire-festival.html", "en": "Nachi, fire and falls", "ja": "那智",
-     "artist": "Nesnad", "license": "CC BY-SA 4.0"}
-  ]
+ "_note": "Silent background clips for the top of japanese-0-class.html (Lessons by level). One clip per lesson theme, free licences from Wikimedia Commons. start = second in the original to begin, dur = length of the clip. scripts/make_hero_videos.py makes assets/hero/<id>.mp4 and <id>.jpg in GitHub Actions.",
+ "clips": [
+  {
+   "id": "kagura",
+   "file": "Takachiho-Cho Takachiho-Kagura 20231203 DSC01449.webm",
+   "start": 76,
+   "dur": 7,
+   "lesson": "culture-kagura.html",
+   "en": "Kagura, sacred dance",
+   "ja": "神楽",
+   "artist": "鶉野隆央",
+   "license": "CC0"
+  },
+  {
+   "id": "shrine",
+   "file": "Mitsumine Shrine - various scenes - Feb 3 2021.webm",
+   "start": 1,
+   "dur": 7,
+   "lesson": "culture-shrines-and-temples.html",
+   "en": "Shrines and temples",
+   "ja": "神社とお寺",
+   "artist": "Nesnad",
+   "license": "CC BY 4.0"
+  },
+  {
+   "id": "sakura",
+   "file": "Japan, Tokyo - Imperial Palace cherry blossoms 2014.webm",
+   "start": 10,
+   "dur": 7,
+   "lesson": "culture-cherry-blossoms.html",
+   "en": "Cherry blossoms",
+   "ja": "桜",
+   "artist": "ContributorQ",
+   "license": "CC BY 3.0"
+  },
+  {
+   "id": "garden",
+   "file": "Kyu-Furukawa Gardens 2012 11 9.webm",
+   "start": 12,
+   "dur": 7,
+   "lesson": "culture-kenrokuen-garden.html",
+   "en": "Japanese gardens",
+   "ja": "日本庭園",
+   "artist": "Nesnad",
+   "license": "CC BY 4.0"
+  },
+  {
+   "id": "nachi",
+   "file": "Nachi Falls - Summer 2010.ogv",
+   "start": 0,
+   "dur": 6,
+   "lesson": "culture-nachi-fire-festival.html",
+   "en": "Nachi, fire and falls",
+   "ja": "那智",
+   "artist": "Nesnad",
+   "license": "CC BY-SA 4.0"
+  }
+ ]
 }
