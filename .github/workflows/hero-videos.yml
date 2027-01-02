@@ -1,0 +1,40 @@
+name: Hero videos
+# Silent background clips for the Lessons by level page (scripts/make_hero_videos.py).
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - "data/hero-videos.json"
+      - "scripts/make_hero_videos.py"
+      - ".github/workflows/hero-videos.yml"
+concurrency:
+  group: hero-videos
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  clips:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: python scripts/make_hero_videos.py
+      - name: Save clips
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/keep && cp -r assets/hero tmp/hero-check /tmp/keep/
+          for i in 1 2 3; do
+            git reset -q --hard && git pull -q --rebase origin main
+            mkdir -p assets/hero tmp/hero-check
+            cp -r /tmp/keep/hero/. assets/hero/ && cp -r /tmp/keep/hero-check/. tmp/hero-check/
+            git add -A assets/hero tmp/hero-check
+            git diff --cached --quiet && break
+            git commit -qm "Hero videos: clips for the Lessons by level page" && git push -q origin HEAD:main && break
+            sleep 5
+          done
