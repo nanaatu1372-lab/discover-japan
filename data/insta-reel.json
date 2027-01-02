@@ -1,0 +1,24 @@
+{
+ "_note": "The beat video for Instagram (scripts/make_insta_reel.py): 12 one-second shots cut on the beat of scripts/make_beat.py (120 BPM). hero = a clip from hero-videos.json; otherwise a Wikimedia Commons file, start = second in the original, cx = where the 9:16 window sits across the picture (0 left, 1 right). Labels: English big, Japanese small with romaji, so the video teaches 12 words.",
+ "shots": [
+  {"file": "Mochi Pounding Event, Marine Corps Air Station Iwakuni, Japan 2025 (976455).webm", "start": 29.0, "cx": 0.4,
+   "en": "Mochi pounding", "ja": "もちつき  mochitsuki", "artist": "Alejandra Vega, U.S. Marine Corps", "license": "Public domain"},
+  {"hero": "kagura", "en": "Kagura dance", "ja": "かぐら  kagura"},
+  {"file": "2026-0120 Hiden sushi making Seijun Okano.webm", "start": 10.0, "cx": 0.55,
+   "en": "Sushi", "ja": "すし  sushi", "artist": "Bobak Ha'Eri", "license": "CC BY 3.0"},
+  {"hero": "sakura", "en": "Cherry blossoms", "ja": "さくら  sakura"},
+  {"file": "Man bakt takoyaki's in het restaurantje Takomasa in station Shin-Osaka, -februari 2020.webm", "start": 97.0, "cx": 0.5,
+   "en": "Takoyaki", "ja": "たこやき  takoyaki", "artist": "エミコ グラヴェル", "license": "CC BY 3.0"},
+  {"file": "Bon Odori Festival Marine Corps Air Station Iwakuni, Japan 2026 (No Graphic) (1021195).webm", "start": 31.2, "cx": 0.62,
+   "en": "Taiko drums", "ja": "たいこ  taiko", "artist": "Andrew Knight, U.S. Marine Corps", "license": "Public domain"},
+  {"hero": "shrine", "en": "Shrines", "ja": "じんじゃ  jinja"},
+  {"file": "Bon Odori Festival Marine Corps Air Station Iwakuni, Japan 2026 (No Graphic) (1021195).webm", "start": 24.6, "cx": 0.42,
+   "en": "Bon dance", "ja": "ぼんおどり  bon odori", "artist": "Andrew Knight, U.S. Marine Corps", "license": "Public domain"},
+  {"file": "Mochi Pounding Event, Marine Corps Air Station Iwakuni, Japan 2025 (976455).webm", "start": 56.6, "cx": 0.32,
+   "en": "Let's eat!", "ja": "いただきます  itadakimasu", "artist": "Alejandra Vega, U.S. Marine Corps", "license": "Public domain"},
+  {"hero": "garden", "en": "Gardens", "ja": "にわ  niwa"},
+  {"file": "2024-0606 Sushi Masaki Saito clip.webm", "start": 4.0, "cx": 0.35,
+   "en": "A chef's knife", "ja": "ほうちょう  hōchō", "artist": "Bobak Ha'Eri", "license": "CC BY 3.0"},
+  {"hero": "nachi", "en": "Nachi Falls", "ja": "なちのたき  Nachi no taki"}
+ ]
+}
