@@ -25,14 +25,14 @@
   },
   {
    "id": "sakura",
-   "file": "Japan, Tokyo - Imperial Palace cherry blossoms 2014.webm",
-   "start": 10,
+   "file": "Hanami at Kikko Park, Iwakuni, Japan 2026 (B-Roll) (1001984).webm",
+   "start": 3.4,
    "dur": 2.6,
    "lesson": "culture-cherry-blossoms.html",
    "en": "Cherry blossoms",
    "ja": "桜",
-   "artist": "ContributorQ",
-   "license": "CC BY 3.0"
+   "artist": "Saul Hernandez, U.S. Marine Corps",
+   "license": "Public domain"
   },
   {
    "id": "garden",
@@ -59,10 +59,5 @@
    "y": 0.25
   }
  ],
- "candidates": [
-  "Hanami at Kikko Park, Iwakuni, Japan 2026 (B-Roll) (1001984).webm",
-  "Camp Zama’s cherry blossoms are in full, stunning bloom! (1001519).webm",
-  "JP Park Sakura C 20180330.webm",
-  "Cherry Blossom season in Okinawa (950847).webm"
- ]
+ "candidates": []
 }
