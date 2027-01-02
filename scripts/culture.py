@@ -678,7 +678,7 @@ def support_box():
             f'<div class="m-art">{matcha_art(1)}</div>'
             '<div class="m-text">'
             f'<h2>{B("Buy me a matcha", "抹茶で応援")}</h2>'
-            f'<p>{B("This site is free. 3 bowls of matcha = 1 new culture page.", "このサイトは無料です。抹茶3杯で、新しいページが1つ増えます。")}</p>'
+            f'<p>{B("Most of this site is free. 3 bowls of matcha = 1 new culture page.", "このサイトのほとんどは無料です。抹茶3杯で、新しいページが1つ増えます。")}</p>'
             f'<a class="btn-buy" href="{esc(cfg["url"])}" target="_blank" rel="noopener">{B("Buy me a matcha", "抹茶で応援する")} <span aria-hidden="true">&gt;</span></a>'
             '</div></aside>\n')
 

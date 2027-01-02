@@ -884,7 +884,7 @@ def main():
             new = new.replace(a, b2)
         if 'rel="manifest"' not in new:     # use the site as an app (her ask, 1-2)
             new = new.replace("</head>", '<link rel="manifest" href="manifest.webmanifest">\n<meta name="theme-color" content="#ffffff">\n<link rel="icon" href="assets/app/favicon-48.png" sizes="48x48">\n<link rel="apple-touch-icon" href="assets/app/apple-touch-icon.png">\n<meta name="apple-mobile-web-app-title" content="Nippon">\n' + "</head>", 1)
-        if ("data-paid=" in new or "assets/js/conj.js" in new) and "assets/js/paywall.js" not in new:   # pay-once pass for N3/N2 (her ask, 1-2)
+        if ("data-paid=" in new or "assets/js/conj.js" in new or os.path.basename(fn) in ("japanese-intermediate.html", "japanese-advanced.html", "japanese-beginner.html")) and "assets/js/paywall.js" not in new:   # pay-once pass for N3/N2 (her ask, 1-2)
             new = re.sub(r'(<script src="assets/js/app\.js[^"]*" defer></script>)', r'\1\n<script src="assets/js/paywall.js" defer></script>', new, count=1)
         if "m-float" in new and "assets/js/learn.js" not in new:     # the button needs learn.js
             new = re.sub(r'(<script src="assets/js/app\.js[^"]*" defer></script>)', r'\1\n<script src="assets/js/learn.js" defer></script>', new, count=1)
