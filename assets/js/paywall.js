@@ -69,7 +69,7 @@
     var kids = Array.prototype.slice.call(art.children), seen = 0, cut = -1;
     for (var i = 0; i < kids.length; i++) {
       if (kids[i].classList && kids[i].classList.contains("jline")) seen++;
-      if (seen >= 4 || (i > 0 && kids[i].tagName === "HR")) { cut = i + 1; break; }
+      if (seen >= 4 || (seen >= 3 && kids[i].tagName === "HR")) { cut = i + 1; break; }
     }
     if (cut < 0) cut = Math.min(kids.length, 6);
     for (var j = cut; j < kids.length; j++) kids[j].classList.add("pw-hide");
