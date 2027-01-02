@@ -2,8 +2,8 @@
   "_note": "Pay-once pass for the N3/N2 parts (her ask 1-2). payment_link empty = everything stays open. codes_sha256 = SHA-256 of the unlock codes (the Stripe success page gives ?unlock=CODE).",
   "payment_link": "",
   "price": {
-    "en": "",
-    "ja": ""
+    "en": "$19",
+    "ja": "19ドル"
   },
   "codes_sha256": [
     "518b07f8a0a663767af8c4c273a813d6e4cdb1961821213382c2ed9cbf829203"
