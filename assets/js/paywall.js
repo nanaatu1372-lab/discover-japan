@@ -56,7 +56,15 @@
   function box() {
     var p = cfg.price || {};
     var b = el("div", "pw-box no-print");
-    b.innerHTML =
+    if (window.DNPlay) {      // in the Google Play app: open with a code only, no outside payment link
+      b.innerHTML =
+        '<p class="pw-k"><span data-lang="en">Discover Nippon Pass</span><span data-lang="ja">Discover Nippon パス</span></p>' +
+        '<h3><span data-lang="en">The rest of this lesson is in the pass</span><span data-lang="ja">このレッスンの続きは、パスで読めます</span></h3>' +
+        '<form class="pw-code"><label><span data-lang="en">Have a pass code? Enter it here</span><span data-lang="ja">パスのコードをお持ちの方は、ここに入れてください</span>' +
+        '<input type="text" name="c" autocomplete="off" spellcheck="false" inputmode="latin" placeholder="DN-XXXXXX"></label>' +
+        '<button type="submit" class="cj-btn"><span data-lang="en">Open</span><span data-lang="ja">開く</span> &gt;</button>' +
+        '<p class="pw-msg" role="status"></p></form>';
+    } else b.innerHTML =
       '<p class="pw-k"><span data-lang="en">Discover Nippon Pass</span><span data-lang="ja">Discover Nippon パス</span></p>' +
       '<h3><span data-lang="en">Read the rest of this lesson</span><span data-lang="ja">このレッスンの続きを読む</span></h3>' +
       '<p><span data-lang="en">Pay once and open every N3 and N2 lesson, the practice and quizzes, and the N3 and N2 conjunctions. No subscription.</span>' +

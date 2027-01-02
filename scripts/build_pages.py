@@ -889,6 +889,40 @@ def main():
                  + '<section class="wrap legal-note"><h1><span data-lang="en">Legal notice</span><span data-lang="ja">特定商取引法に基づく表記</span></h1>'
                  '<p><span data-lang="en">Seller information under the Japanese Act on Specified Commercial Transactions.</span><span data-lang="ja">特定商取引法にもとづく、販売事業者の情報です。</span></p>'
                  f'<table class="legal-table"><tbody>{_rows}</tbody></table></section>\n' + FOOT)
+    # Privacy policy (needed for the Google Play app, her pick 1-2). Says only what the site really does.
+    def _sec(h_en, h_ja, p_en, p_ja):
+        return (f'<h2><span data-lang="en">{h_en}</span><span data-lang="ja">{h_ja}</span></h2>'
+                + "".join(f'<p><span data-lang="en">{a}</span><span data-lang="ja">{b}</span></p>' for a, b in zip(p_en, p_ja)))
+    _priv = "".join([
+        _sec("Who we are", "運営者",
+             ["Discover Nippon (this website and the Discover Nippon app for Android) is run by Nihongo Michi, a sole proprietor in Japan. Contact: " + _mail + "."],
+             ["Discover Nippon（このサイトとAndroid版アプリ）は、日本の個人事業 Nihongo Michi が運営しています。お問い合わせ：" + _mail + "。"]),
+        _sec("What we collect", "集める情報",
+             ["You do not need an account. We do not ask for your name, email address, location, contacts or photos, and we do not sell or share personal information.",
+              "The app for Android shows this website inside the app. It collects nothing more than the website does."],
+             ["アカウント登録は必要ありません。お名前・メールアドレス・位置情報・連絡先・写真などはお聞きしません。個人情報を売ったり、第三者に渡したりすることもありません。",
+              "Android版アプリは、このサイトをアプリの中で表示しています。サイト以上の情報を集めることはありません。"]),
+        _sec("What stays on your device", "端末に保存されるもの",
+             ["Your language setting (English or Japanese), your lesson progress, the words you mark, your likes and your Discover Nippon Pass are saved only in your browser on your device (local storage). We cannot see them. You can delete them by clearing the site data in your browser or the app's storage."],
+             ["表示言語（英語・日本語）、レッスンの進み具合、覚えた言葉の印、「いいね」、Discover Nippon パスは、お使いの端末のブラウザの中（ローカルストレージ）にだけ保存されます。運営者からは見えません。ブラウザのサイトデータ、またはアプリのストレージを消すと削除できます。"]),
+        _sec("Counts without cookies", "Cookieを使わない集計",
+             ["To see which pages are read, we may count visits with Cloudflare Web Analytics, which uses no cookies and does not identify you. If shared like counts are turned on, a like button sends only a count (no information about you) to Google Cloud Firestore."],
+             ["どのページが読まれているかを知るため、Cloudflare Web Analytics で訪問数を数えることがあります。Cookieは使わず、個人を特定しません。「いいね」の数を共有する設定にした場合、「いいね」ボタンは数だけを Google Cloud Firestore に送ります（あなたの情報は送りません）。"]),
+        _sec("Payments, newsletter and links", "お支払い・ニュースレター・リンク",
+             ["The Discover Nippon Pass is paid on Stripe's page, and Stripe handles your payment details under its own privacy policy; we never see your card number. If you sign up for the newsletter, your email address is kept by Brevo, the newsletter service, only to send it, and you can stop it at any time. Shops and sites linked from here (some are affiliate links marked PR) have their own privacy policies."],
+             ["Discover Nippon パスのお支払いは Stripe の画面で行い、お支払い情報は Stripe のプライバシーポリシーにもとづいて扱われます。カード番号が運営者に届くことはありません。ニュースレターに登録された場合、メールアドレスはニュースレターを送るためだけに配信サービスの Brevo が保管し、いつでも解除できます。このサイトからリンクしているお店やサイト（PRと表示したアフィリエイトリンクを含む）には、それぞれのプライバシーポリシーがあります。"]),
+        _sec("Children", "お子さまについて",
+             ["Discover Nippon is for learners of all ages, including children learning with their families. We do not knowingly collect personal information from anyone, including children."],
+             ["Discover Nippon は、ご家族と一緒に学ぶお子さまを含め、どなたでも使える教材です。お子さまを含め、どなたの個人情報も意図して集めることはありません。"]),
+        _sec("Changes and contact", "変更とお問い合わせ",
+             ["If this policy changes, we will update this page and the date below. Questions: " + _mail + ".", "Last updated: January 2, 2027"],
+             ["このポリシーを変えるときは、このページと下の日付を更新します。ご質問は " + _mail + " へどうぞ。", "最終更新日：2027年1月2日"]),
+    ])
+    with open(os.path.join(ROOT, "privacy.html"), "w", encoding="utf-8") as fh:
+        fh.write(head("Privacy policy | プライバシーポリシー | Discover Nippon: Learn Japanese app",
+                      "Privacy policy for Discover Nippon, the Learn Japanese website and Android app: no account, no personal data, progress saved on your device. プライバシーポリシー。")
+                 + '<section class="wrap legal-note"><h1><span data-lang="en">Privacy policy</span><span data-lang="ja">プライバシーポリシー</span></h1>'
+                 + _priv + '</section>\n' + FOOT)
     import conjunctions
     print(f"Built conjunctions page ({conjunctions.build(head, FOOT)} practices)")
     # The matcha (tip) button on every page, also the hand-made ones (home, seasons, journal ...).

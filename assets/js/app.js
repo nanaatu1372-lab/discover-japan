@@ -7,6 +7,18 @@
 
   var CONTACT = "nihongomichi.support@gmail.com";
 
+  /* ---------- Opened from the Google Play app (her pick 1-2): the app starts with ?source=play.
+     Kept for this visit only (sessionStorage), so the website in a normal browser is not changed.
+     In the app: no "add to home screen" box, and the pass can only be opened with a code
+     (Google Play's rules: digital content in an Android app is sold through Google Play). ---------- */
+  var PLAY = false;
+  try {
+    if (/[?&]source=play(&|$)/.test(location.search) || /^android-app:\/\//.test(document.referrer)) sessionStorage.setItem("dn-play", "1");
+    PLAY = sessionStorage.getItem("dn-play") === "1";
+  } catch (e) {}
+  if (PLAY) document.documentElement.classList.add("in-play");
+  window.DNPlay = PLAY;
+
   /* ---------- Words used on every page ---------- */
   var T = {
     en: {
@@ -202,7 +214,7 @@
         el("h3", { text: t("footAbout") }),
         el("a", { href: "concept.html", text: t("concept") }),
         el("a", { href: "concept.html#makers", text: t("forMakers") }),
-        el("a", { href: "concept.html#policy", text: t("privacy") }),
+        el("a", { href: "privacy.html", text: t("privacy") }),
         el("a", { href: "legal-notice.html", text: t("legal") })
       ]));
       w.appendChild(el("div", {}, [
@@ -230,6 +242,7 @@
   });
   function standalone() { return (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true; }
   function appBox() {
+    if (PLAY) return el("div", { hidden: true });
     var box = el("div", { class: "app-box" }, [el("h3", { text: t("appTitle") })]);
     if (standalone()) { box.appendChild(el("p", { text: t("appDone") })); return box; }
     box.appendChild(el("p", { text: t("appLead") }));
