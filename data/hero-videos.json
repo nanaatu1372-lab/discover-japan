@@ -1,5 +1,5 @@
 {
- "_note": "Silent background clips for the top of japanese-0-class.html (Lessons by level). One clip per lesson theme, free licences from Wikimedia Commons. start = second in the original to begin, dur = length of the clip. scripts/make_hero_videos.py makes assets/hero/<id>.mp4 and <id>.jpg in GitHub Actions.",
+ "_note": "Silent background clips for the top of japanese-0-class.html (Lessons by level). One clip per lesson theme, free licences from Wikimedia Commons. start = second in the original to begin, dur = length of the clip. scripts/make_hero_videos.py makes assets/hero/<id>.mp4 and <id>.jpg in GitHub Actions. image = a photo pushed in slowly (y = where the window sits). candidates = check strips only (tmp/hero-check/cand-N.jpg), not on the site.",
  "clips": [
   {
    "id": "kagura",
@@ -47,14 +47,22 @@
   },
   {
    "id": "nachi",
-   "file": "Nachi Falls - Summer 2010.ogv",
+   "file": "Nachi Falls 2025-10-13.jpg",
    "start": 0,
    "dur": 2.6,
    "lesson": "culture-nachi-fire-festival.html",
    "en": "Nachi, fire and falls",
    "ja": "那智",
-   "artist": "Nesnad",
-   "license": "CC BY-SA 4.0"
+   "artist": "Alpsdake",
+   "license": "CC0",
+   "image": true,
+   "y": 0.25
   }
+ ],
+ "candidates": [
+  "Hanami at Kikko Park, Iwakuni, Japan 2026 (B-Roll) (1001984).webm",
+  "Camp Zama’s cherry blossoms are in full, stunning bloom! (1001519).webm",
+  "JP Park Sakura C 20180330.webm",
+  "Cherry Blossom season in Okinawa (950847).webm"
  ]
 }

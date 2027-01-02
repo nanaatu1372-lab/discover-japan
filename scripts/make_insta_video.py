@@ -3,7 +3,7 @@ appear letter by letter, the lesson-theme clips play (data/hero-videos.json), th
 screens show that you can learn Japanese there, and an end card. Writes
 tmp/insta/discover-nippon-learn-japanese.mp4 and tmp/insta/credits.txt. Needs ffmpeg, Noto CJK
 and Chrome (for the screen pictures). Reuses the originals make_hero_videos.py downloaded. Own code."""
-import json, os, shutil, subprocess, sys
+import json, math, os, shutil, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
@@ -103,7 +103,9 @@ def label(c, a):
 
 def clip(c, path, d):
     src = src_of(c)
-    run(["-ss", str(c["start"]), "-t", str(d), "-i", src, "-vf", ",".join(look(c, d, src) + label(c, OPEN * 0.5))] + ENC + [path])
+    inp = ["-loop", "1", "-framerate", str(FPS), "-t", str(d), "-i", src] if c.get("image") else \
+        ["-ss", str(c["start"]), "-t", str(d), "-i", src]
+    run(inp + ["-vf", ",".join(look(c, d, src) + label(c, OPEN * 0.5))] + ENC + [path])
 
 
 def shot(url, png, top=0):
@@ -127,13 +129,70 @@ def screen(url, en, ja, path, top=0):
          "-filter_complex", ";".join(f), "-map", "[v]"] + ENC + [path])
 
 
+INTER = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
+
+
+def ease(x):
+    x = min(max(x, 0.0), 1.0)
+    return 4 * x ** 3 if x < 0.5 else 1 - (-2 * x + 2) ** 3 / 2
+
+
 def endcard(path):
-    D = 3.4
-    d = [dt("Discover Nippon", FB, 100, 70, "h/2-180", "black", 0.2),
-         dt("Free Japanese lessons, zero to JLPT N1", FR, 44, 74, "h/2-30", "black", 0.2),
-         dt("0からJLPT N1まで、無料の日本語レッスン", FR, 40, 74, "h/2+40", "black", 0.2),
-         dt("Link in bio >", FB, 50, 74, "h/2+160", "0xbc002d", 0.2)]
-    run(["-f", "lavfi", "-t", str(D), "-i", f"color=c=white:s={W}x{H}:r={FPS}", "-vf", ",".join(d)] + ENC + [path])
+    """The red circle comes back from the right edge into the o of Discover Nippon and glows, the
+    words come in, then the kabuki rider rides in and stops at the right edge. Drawn frame by frame."""
+    from PIL import Image, ImageDraw, ImageFilter, ImageFont
+    D = 6.0
+    red, bright, ink = (188, 0, 45), (230, 20, 60), (17, 17, 17)
+    tfont = ImageFont.truetype(INTER if os.path.exists(INTER) else FB, 124)
+    sub1, sub2 = ImageFont.truetype(FR, 44), ImageFont.truetype(FR, 40)
+    link = ImageFont.truetype(FB, 50)
+    x0, base = 66, H // 2 - 80                                   # left edge and baseline of the title
+    probe = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    w_pre, w_o = probe.textlength("Disc", font=tfont), probe.textlength("o", font=tfont)
+    l, t, r, b = probe.textbbox((0, 0), "o", font=tfont, anchor="ls")
+    ox, oy, ro = x0 + w_pre + w_o / 2, base + (t + b) / 2, (r - l) / 2 * 1.02
+    rider = Image.open(os.path.join(ROOT, "tmp", "insta", "rider.png")).convert("RGBA")
+    rider = rider.resize((round(rider.width * 560 / rider.height), 560), Image.LANCZOS)
+    rx_end, ry = W - rider.width - 20, H - 560 - 70
+    proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
+                             "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"] + ENC + [path], stdin=subprocess.PIPE)
+    for n in range(round(D * FPS)):
+        tt = n / FPS
+        im = Image.new("RGB", (W, H), "white")
+        # the circle: pops at the right edge, travels into the o, then glows once
+        if tt >= 0.4:
+            pop, go = ease((tt - 0.4) / 0.3), ease((tt - 0.7) / 0.8)
+            cx, cy = CX + (ox - CX) * go, CY + (oy - CY) * go
+            rad = (CR * pop) + (ro - CR) * go
+            g = max(0.0, min(1.0, (tt - 1.5) / 1.0))
+            glow = math.sin(math.pi * g) if 0 < g < 1 else 0.0
+            if glow > 0.01:
+                halo = Image.new("L", (W, H), 0)
+                hr = rad * (1.6 + 1.4 * glow)
+                ImageDraw.Draw(halo).ellipse((cx - hr, cy - hr, cx + hr, cy + hr), fill=round(150 * glow))
+                halo = halo.filter(ImageFilter.GaussianBlur(rad * 0.9))
+                im.paste(Image.new("RGB", (W, H), bright), (0, 0), halo)
+            col = tuple(round(a + (c - a) * glow) for a, c in zip(red, bright))
+            ImageDraw.Draw(im).ellipse((cx - rad, cy - rad, cx + rad, cy + rad), fill=col)
+        d = ImageDraw.Draw(im, "RGBA")
+
+        def text(xy, s, f, fill, a0, anchor="ls"):
+            a = max(0.0, min(1.0, (tt - a0) / 0.3))
+            if a > 0:
+                d.text(xy, s, font=f, fill=fill + (round(255 * a),), anchor=anchor)
+        text((x0, base), "Disc", tfont, ink, 1.3)
+        text((x0 + w_pre + w_o, base), "ver Nippon", tfont, ink, 1.3)
+        text((x0 + 4, base + 110), "Free Japanese lessons, zero to JLPT N1", sub1, ink, 1.8)
+        text((x0 + 4, base + 180), "0からJLPT N1まで、無料の日本語レッスン", sub2, ink, 1.9)
+        text((x0 + 4, base + 300), "Link in bio >", link, red, 2.2)
+        # the rider rides in from the left and stops at the right edge
+        if tt >= 2.5:
+            k = 1 - (1 - min((tt - 2.5) / 1.8, 1.0)) ** 3
+            im.paste(rider, (round(-rider.width + (rx_end + rider.width) * k), ry), rider)
+        proc.stdin.write(im.tobytes())
+    proc.stdin.close()
+    if proc.wait():
+        raise SystemExit("end card failed")
 
 
 def main():
