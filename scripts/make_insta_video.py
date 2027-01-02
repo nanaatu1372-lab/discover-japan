@@ -93,14 +93,14 @@ def clip(c, path, d):
 def flag_open(c, path):
     """White screen with the red circle at the right edge (the flag); it pops in, then the first
     scene opens out of the circle and fills the screen."""
-    POP, OPEN, D = 0.6, 0.8, 0.6 + 0.8 + STEP
+    POP, OPEN, D = 1.1, 0.8, 1.1 + 0.8 + STEP
     circle = os.path.join(ROOT, "tmp", "insta", "hinomaru.png")
     far = int(((CX) ** 2 + (CY) ** 2) ** 0.5) + 20
     rr = f"if(lt(T\\,{POP})\\,0\\,{CR}+({far}-{CR})*pow(min(1\\,(T-{POP})/{OPEN})\\,2))"
     f = [f"[0:v]" + ",".join(look(c, D)) + f"[v]",
          f"color=c=black:s={W}x{H}:r={FPS}:d={D},format=gray,geq=lum='255*lte(hypot(X-{CX}\\,Y-{CY})\\,{rr})'[m]",
          "[v][m]alphamerge[vm]",
-         f"[2:v]scale=w='2*trunc({2 * CR}*min(1\\,max(0.02\\,t/0.35))/2)':h=-2:eval=frame[c]",
+         f"[2:v]scale=w='2*trunc({2 * CR}*min(1\\,max(0.02\\,(t-0.5)/0.35))/2)':h=-2:eval=frame[c]",
          f"[1:v][c]overlay=x={CX}-overlay_w/2:y={CY}-overlay_h/2[bg]",
          "[bg][vm]overlay=0:0:format=auto[o]",
          "[o]" + ",".join(label(c, POP + OPEN)) + "[out]"]
