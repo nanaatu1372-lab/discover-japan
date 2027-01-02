@@ -1784,3 +1784,4 @@ ruby rt { font-size: 0.5em; }
 .vh-now i { font-style: normal; }
 .vh-credit { font-size: 10px; opacity: .8; text-align: right; }
 .vhero + .lx-hero { padding-top: 40px; }
+html.vh-on .m-float { opacity: 0; pointer-events: none; transition: opacity .3s ease; }

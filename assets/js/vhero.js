@@ -63,6 +63,12 @@
   } else {
     start();
   }
+  /* keep the small matcha box out of the way while the opening fills the screen */
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (es) {
+      document.documentElement.classList.toggle("vh-on", es[0].intersectionRatio > 0.5);
+    }, { threshold: [0, 0.5, 1] }).observe(hero);
+  }
   /* pause when the page is hidden or the hero is scrolled away */
   document.addEventListener("visibilitychange", function () {
     var v = vids[cur]; if (!v) return;
