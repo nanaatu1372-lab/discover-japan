@@ -39,13 +39,13 @@ def height(src):
         return 1080
 
 
-def strip(src, out, image=False):
+def strip(src, out, image=False, n=3):
     """9 frames from the whole original (or the photo itself), to choose a start point."""
     if image:
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", "scale=600:-2", "-q:v", "5", out]); return
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
                                capture_output=True, text=True).stdout.strip() or 30)
-    run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", f"fps=9/{dur:.2f},scale=320:-2,tile=3x3", "-frames:v", "1",
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", f"fps={n * n}/{dur:.2f},scale=320:-2,tile={n}x{n}", "-frames:v", "1",
          "-q:v", "6", out])
 
 
@@ -58,7 +58,7 @@ def candidates(cfg, chk):
             continue
         src = "/tmp/hero-cand"
         fetch(name, src)
-        strip(src, out)
+        strip(src, out, n=5)
         open(mark, "w", encoding="utf-8").write(name)
         os.remove(src)
         time.sleep(10)
