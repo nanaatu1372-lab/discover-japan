@@ -1706,3 +1706,17 @@ ruby rt { font-size: 0.5em; }
 .cj-promo .go { grid-row: 1 / span 2; grid-column: 2; font-weight: 700; }
 .cj-promo:hover b { color: #bc002d; }
 .cj-view [hidden], .cj-btn[hidden] { display: none !important; }
+/* conjunctions: why practise, speaking vs writing (her ask 1-2) */
+.cj-why { margin: 24px 0 8px; max-width: 880px; }
+.cj-why h2 { font-size: 20px; letter-spacing: -0.01em; margin: 22px 0 8px; }
+.cj-why p { line-height: 1.9; margin: 0 0 10px; }
+.cj-table-wrap { overflow-x: auto; margin: 8px 0 12px; }
+.cj-use-table { min-width: 460px; }
+.cj-use-table thead th { font-size: 13px; color: var(--muted); font-weight: 700; }
+.cj-use-table tbody th { font-size: 16px; }
+.cj-tips { margin: 6px 0 0; padding-left: 1.2em; line-height: 1.9; }
+.cj-tips li { margin: 4px 0; }
+.cj-use { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 10px 0 0; }
+.cj-use div { border: 1px solid var(--line); border-radius: 10px; padding: 4px 10px; }
+.cj-use dt { font-size: 11px; font-weight: 700; color: var(--muted); line-height: 1.8; }
+.cj-use dd { margin: 0; font-size: 14px; line-height: 1.8; }
