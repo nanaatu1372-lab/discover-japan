@@ -120,8 +120,9 @@ def level_block(lv):
         rows.append(f'<li class="cj-row"><a href="{SLUG}.html?lv={lv}#/{esc(s["id"])}">'
                     f'<span class="cj-lvs"><span class="lv-pill">{lv.upper()}</span></span>'
                     f'<span class="cj-name"><b>{esc(s["en"])}</b><span class="ja" lang="ja">{s["title"]}</span>'
-                    f'<span class="d">{B(s["den"], plain(s["desc"]))}</span></span>'
-                    f'<span class="cj-count">{count[s["id"]]}</span><span class="go" aria-hidden="true">&gt;</span></a></li>')
+                    + (f'<span class="d">{B(f"The {count[s["id"]]} linking words for this level, each with examples and when to use it.", f"このレベルの接続詞{count[s["id"]]}つ。例文と使い方つき。")}</span></span>' if s["id"] == "cards"
+                       else f'<span class="d">{B(s["den"], plain(s["desc"]))}</span></span>')
+                    + f'<span class="cj-count">{count[s["id"]]}</span><span class="go" aria-hidden="true">&gt;</span></a></li>')
     return (f'<section class="cj-level" id="conjunctions" aria-label="Conjunction practice">'
             f'<h2>{B("Linking-word practice · " + lv.upper(), "接続詞の練習 · " + lv.upper())}</h2>'
             f'<p class="cj-level-lead">{B("Linking words like でも, だから and つまり make your Japanese sound natural and easy to follow.", "「でも」「だから」「つまり」などの接続詞を使うと、自然で聞き取りやすい日本語になります。")}'
