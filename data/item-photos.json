@@ -3149,19 +3149,15 @@
    ]
   },
   "kimono": {
-   "query": "kimono silk pattern Japan",
-   "file": "File:Kimono 20260529 135705.jpg",
-   "author": "Ka23 13",
-   "license": "CC BY 4.0",
+   "query": "yuzen kimono Honolulu Museum of Art",
+   "file": "File:Woman’s ceremonial kimono, silk with yūzen (paste resist, hand painted) and embroidery, Honolulu Museum of Art.jpg",
+   "author": "Hiart",
+   "license": "CC0",
    "local": "assets/photos/item-culture-9.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AKimono_20260529_135705.jpg",
-   "en": "A colorful silk kimono",
-   "ja": "色あざやかな絹の着物",
-   "others": [
-    "File:Kimono voor een ongetrouwde vrouw (furisode) voor Nieuwjaar Furisode met Nieuwjaarsplanten, AK-RAK-2009-3-5.jpg",
-    "File:'Beauty Wearing Shunga-Patterned Kimono', Japan, c. 1930, Anonymous (details).jpg",
-    "File:WLA vanda Black Kimono with trees.jpg"
-   ]
+   "page": "https://commons.wikimedia.org/wiki/File%3AWoman%E2%80%99s_ceremonial_kimono%2C_silk_with_y%C5%ABzen_%28paste_resist%2C_hand_painted%29_and_embroidery%2C_Honolulu_Museum_of_Art.jpg",
+   "en": "A yūzen-dyed kimono, painted by hand",
+   "ja": "手描きの友禅染の着物",
+   "others": []
   },
   "itsukushima-shrine": {
    "query": "Itsukushima Shrine floating torii Miyajima",
