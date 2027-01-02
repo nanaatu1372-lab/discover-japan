@@ -277,11 +277,10 @@ def build_levels(cards, h):
                       + '</figure>' if hero else "")
                    + '</header>\n<div class="wrap level-body">'
                    + level_cards(slug)
-                   + (lambda cl: f'<a class="cj-promo" href="japanese-conjunctions.html?lv={cl}"><b>{B("Japanese conjunctions · " + cl.upper(), "接続詞カード · " + cl.upper())}</b>'
-                      f'<span>{B("Cards, quizzes and writing practice for this level", "このレベルのカード・クイズ・書く練習")}</span><span class="go" aria-hidden="true">&gt;</span></a>')({"japanese-beginner": "n4", "japanese-intermediate": "n3", "japanese-advanced": "n2"}[slug])
                    + '<div class="bento culture-bento level-bento">'
                    + "".join(lesson_card(p, cards, h["local_photo"], h["item_photo"], n) for n, p in enumerate(ps))
                    + '</div>'
+                   + __import__("conjunctions").level_block({"japanese-beginner": "n4", "japanese-intermediate": "n3", "japanese-advanced": "n2"}[slug])
                    + f'<p class="level-note">{B("Levels marked here are a guide. Some lessons were placed by how many kanji they use.", "レベルは目安です。一部のレッスンは、使っている漢字の多さで振り分けています。")}</p>'
                    + support_box() + '</div>\n' + h["FOOT"])
         with open(os.path.join(ROOT, f"{slug}.html"), "w", encoding="utf-8") as f:

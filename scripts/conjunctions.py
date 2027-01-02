@@ -36,7 +36,7 @@ ROWS = [  # (word, speaking, writing)  her ask 1-2: spoken and written Japanese
 def why_block(D):
     """Why practise linking words, and which ones to use when speaking or writing (her ask, 1-2)."""
     rows = "".join(f'<tr><th lang="ja">{esc(w)}</th><td lang="ja">{esc(sp)}</td><td lang="ja">{esc(wr)}</td></tr>' for w, sp, wr in ROWS)
-    return ('<section class="cj-why">'
+    return ('<section class="cj-why" id="why">'
             f'<h2>{B("Why practise linking words?", "接続詞を練習すると")}</h2>'
             f'<p>{B("Linking words show how one sentence leads to the next. When you use them well, your Japanese sounds more natural, closer to a native speaker, and Japanese people can follow you more easily.", "接続詞は、文と文のつながりを見せることばです。うまく使えると、日本語がよりネイティブに近く、自然になり、日本人が聞いても聞き取りやすくなります。")}</p>'
             f'<h2>{B("Speaking or writing? 話し言葉と書き言葉", "話し言葉と書き言葉の使い分け")}</h2>'
@@ -70,6 +70,7 @@ def build(head, FOOT):
     out = [head(title, desc)]
     out.append('<div id="cj-home">'
                '<header class="lx-hero wrap level-hero cj-hero"><div class="lx-head">'
+               f'<p class="cj-up"><a href="japanese-0-class.html#levels">&lt; {B("Lessons by level", "レベル別レッスン")}</a></p>'
                f'<p class="eyebrow">{B("Learn Japanese · Conjunctions · JLPT N4–N2", "日本語を学ぶ · 接続詞 · JLPT N4〜N2")}</p>'
                f'<h1 class="lx-title"><span data-lang="en">Japanese conjunctions</span><span data-lang="ja">接続詞カード</span></h1>'
                f'<p class="lx-sub" lang="ja"><span data-lang="en">接続詞カード</span><span data-lang="ja">Japanese conjunctions</span></p>'
@@ -102,3 +103,27 @@ def build(head, FOOT):
     with open(os.path.join(ROOT, SLUG + ".html"), "w", encoding="utf-8") as f:
         f.write("".join(out))
     return len(secs)
+
+
+def level_block(lv):
+    """The conjunction practice of one level, for the Lessons by level pages (her ask, 1-2: fewer menu tabs)."""
+    with open(os.path.join(ROOT, "data", "conjunctions.json"), encoding="utf-8") as f:
+        D = json.load(f)
+    count = {"cards": sum(1 for c in D["cards"] if c["lv"] == lv), "quiz": len(D["questions"]), "level": len(D["level"]), "apguide": 1,
+             "sum": len(D["passages"]), "tsu": len(D["tsu"]), "kono": len(D["kono"]), "kek": len(D["kek"]),
+             "story": len(D["story"]), "fix": len(D["fix"]), "news": len(D["news"]), "culture": len(D["culture"]),
+             "books": len(D["books"]), "apmail": len(D["ap"]["emails"]), "apstory": len(D["ap"]["stories"]), "appres": len(D["ap"]["pres"])}
+    secs = [s for s in D["sections"] if lv in s["lv"].split()]
+    secs.sort(key=lambda s: 0 if s["id"] == "cards" else 1)
+    rows = []
+    for s in secs:
+        rows.append(f'<li class="cj-row"><a href="{SLUG}.html?lv={lv}#/{esc(s["id"])}">'
+                    f'<span class="cj-lvs"><span class="lv-pill">{lv.upper()}</span></span>'
+                    f'<span class="cj-name"><b>{esc(s["en"])}</b><span class="ja" lang="ja">{s["title"]}</span>'
+                    f'<span class="d">{B(s["den"], plain(s["desc"]))}</span></span>'
+                    f'<span class="cj-count">{count[s["id"]]}</span><span class="go" aria-hidden="true">&gt;</span></a></li>')
+    return (f'<section class="cj-level" id="conjunctions" aria-label="Conjunction practice">'
+            f'<h2>{B("Linking-word practice · " + lv.upper(), "接続詞の練習 · " + lv.upper())}</h2>'
+            f'<p class="cj-level-lead">{B("Linking words like でも, だから and つまり make your Japanese sound natural and easy to follow.", "「でも」「だから」「つまり」などの接続詞を使うと、自然で聞き取りやすい日本語になります。")}'
+            f' <a href="{SLUG}.html#why">{B("Speaking or writing?", "話し言葉と書き言葉")} &gt;</a></p>'
+            f'<ol class="cj-list">{"".join(rows)}</ol></section>')

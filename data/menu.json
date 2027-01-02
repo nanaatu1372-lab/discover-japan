@@ -1,152 +1,147 @@
 {
- "_help_ja": "左上の三本線メニューの中身です。グループ（groups）ごとに、押すと開きます。上から順に表示されます。",
- "groups": [
-  {
-   "title": {
-    "en": "Discover Nippon",
-    "ja": "Discover Nippon"
-   },
-   "items": [
+  "_help_ja": "左上の三本線メニューの中身です。グループ（groups）ごとに、押すと開きます。上から順に表示されます。",
+  "groups": [
     {
-     "en": "Home",
-     "ja": "ホーム",
-     "href": "index.html"
+      "title": {
+        "en": "Discover Nippon",
+        "ja": "Discover Nippon"
+      },
+      "items": [
+        {
+          "en": "Home",
+          "ja": "ホーム",
+          "href": "index.html"
+        },
+        {
+          "en": "Japan Blog",
+          "ja": "ブログ",
+          "href": "japan-blog.html"
+        },
+        {
+          "en": "Concept",
+          "ja": "コンセプト",
+          "href": "concept.html"
+        }
+      ]
     },
     {
-     "en": "Japan Blog",
-     "ja": "ブログ",
-     "href": "japan-blog.html"
+      "direct": true,
+      "items": [
+        {
+          "en": "Where in Japan",
+          "ja": "日本のどこへ",
+          "href": "japan-travel-guide.html"
+        },
+        {
+          "en": "Season",
+          "ja": "季節",
+          "href": "seasons.html"
+        },
+        {
+          "en": "Shop",
+          "ja": "ショップ",
+          "href": "goods.html"
+        }
+      ]
     },
     {
-     "en": "Concept",
-     "ja": "コンセプト",
-     "href": "concept.html"
+      "title": {
+        "en": "Crafts & Makers",
+        "ja": "工芸と作り手"
+      },
+      "items": [
+        {
+          "en": "Shop Japanese crafts",
+          "ja": "日本の工芸品を見る",
+          "href": "shop.html"
+        },
+        {
+          "en": "Tableware",
+          "ja": "器・食器",
+          "href": "shop.html?cat=tableware"
+        },
+        {
+          "en": "Tools",
+          "ja": "道具",
+          "href": "shop.html?cat=tools"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Learn Japanese",
+        "ja": "日本語を学ぶ"
+      },
+      "items": [
+        {
+          "en": "Japanese language",
+          "ja": "日本語について",
+          "href": "japanese-language.html"
+        },
+        {
+          "en": "Japanese learning PDFs",
+          "ja": "日本語教材（PDF）",
+          "href": "learn-japanese-pdf.html"
+        },
+        {
+          "en": "Lessons by level",
+          "ja": "レベル別レッスン",
+          "href": "japanese-0-class.html"
+        },
+        {
+          "en": "Japanese for kids",
+          "ja": "子どもの日本語",
+          "href": "japanese-for-kids.html"
+        },
+        {
+          "en": "Japanese culture",
+          "ja": "日本の文化",
+          "href": "japanese-culture.html"
+        },
+        {
+          "en": "Book Creator",
+          "ja": "Book Creator",
+          "href": "book-creator.html"
+        },
+        {
+          "en": "Wordwall",
+          "ja": "Wordwall",
+          "href": "wordwall.html"
+        },
+        {
+          "en": "Journal (note)",
+          "ja": "読みもの（note）",
+          "href": "journal.html"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Living in Japan",
+        "ja": "日本で暮らす"
+      },
+      "items": [
+        {
+          "en": "Searching for property",
+          "ja": "家さがし",
+          "href": "property-in-japan.html"
+        },
+        {
+          "en": "Job search in Japan",
+          "ja": "仕事さがし",
+          "href": "job-search-in-japan.html"
+        },
+        {
+          "en": "Helpful information",
+          "ja": "役立つ情報",
+          "href": "helpful-information.html"
+        },
+        {
+          "en": "Special pages",
+          "ja": "特集ページ",
+          "href": "special-pages.html"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "direct": true,
-   "items": [
-    {
-     "en": "Where in Japan",
-     "ja": "日本のどこへ",
-     "href": "japan-travel-guide.html"
-    },
-    {
-     "en": "Season",
-     "ja": "季節",
-     "href": "seasons.html"
-    },
-    {
-     "en": "Shop",
-     "ja": "ショップ",
-     "href": "goods.html"
-    }
-   ]
-  },
-  {
-   "title": {
-    "en": "Crafts & Makers",
-    "ja": "工芸と作り手"
-   },
-   "items": [
-    {
-     "en": "Shop Japanese crafts",
-     "ja": "日本の工芸品を見る",
-     "href": "shop.html"
-    },
-    {
-     "en": "Tableware",
-     "ja": "器・食器",
-     "href": "shop.html?cat=tableware"
-    },
-    {
-     "en": "Tools",
-     "ja": "道具",
-     "href": "shop.html?cat=tools"
-    }
-   ]
-  },
-  {
-   "title": {
-    "en": "Learn Japanese",
-    "ja": "日本語を学ぶ"
-   },
-   "items": [
-    {
-     "en": "Japanese language",
-     "ja": "日本語について",
-     "href": "japanese-language.html"
-    },
-    {
-     "en": "Japanese learning PDFs",
-     "ja": "日本語教材（PDF）",
-     "href": "learn-japanese-pdf.html"
-    },
-    {
-     "en": "Lessons by level",
-     "ja": "レベル別レッスン",
-     "href": "japanese-0-class.html"
-    },
-    {
-     "en": "Japanese conjunctions",
-     "ja": "接続詞カード",
-     "href": "japanese-conjunctions.html"
-    },
-    {
-     "en": "Japanese for kids",
-     "ja": "子どもの日本語",
-     "href": "japanese-for-kids.html"
-    },
-    {
-     "en": "Japanese culture",
-     "ja": "日本の文化",
-     "href": "japanese-culture.html"
-    },
-    {
-     "en": "Book Creator",
-     "ja": "Book Creator",
-     "href": "book-creator.html"
-    },
-    {
-     "en": "Wordwall",
-     "ja": "Wordwall",
-     "href": "wordwall.html"
-    },
-    {
-     "en": "Journal (note)",
-     "ja": "読みもの（note）",
-     "href": "journal.html"
-    }
-   ]
-  },
-  {
-   "title": {
-    "en": "Living in Japan",
-    "ja": "日本で暮らす"
-   },
-   "items": [
-    {
-     "en": "Searching for property",
-     "ja": "家さがし",
-     "href": "property-in-japan.html"
-    },
-    {
-     "en": "Job search in Japan",
-     "ja": "仕事さがし",
-     "href": "job-search-in-japan.html"
-    },
-    {
-     "en": "Helpful information",
-     "ja": "役立つ情報",
-     "href": "helpful-information.html"
-    },
-    {
-     "en": "Special pages",
-     "ja": "特集ページ",
-     "href": "special-pages.html"
-    }
-   ]
-  }
- ]
+  ]
 }

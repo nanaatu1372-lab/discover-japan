@@ -50,7 +50,11 @@
     if (home) home.hidden = true;
     root.hidden = false;
     var off = document.body.classList.contains("cj-nofg");
-    var h = '<div class="cj-back"><a href="#/">&lt; ' + '<span data-lang="en">All practice</span><span data-lang="ja">練習の一覧</span></a>' +
+    var fromLv = /[?&]lv=(n[2-4])/.exec(location.search);
+    var LVPAGE = { n4: ["japanese-beginner.html", "Beginner lessons", "初級のレッスン"], n3: ["japanese-intermediate.html", "Intermediate lessons", "中級のレッスン"], n2: ["japanese-advanced.html", "Advanced lessons", "上級のレッスン"] };
+    var back = fromLv ? '<a href="' + LVPAGE[fromLv[1]][0] + '#conjunctions">&lt; <span data-lang="en">' + LVPAGE[fromLv[1]][1] + '</span><span data-lang="ja">' + LVPAGE[fromLv[1]][2] + '</span></a>'
+      : '<a href="#/">&lt; <span data-lang="en">All practice</span><span data-lang="ja">練習の一覧</span></a>';
+    var h = '<div class="cj-back">' + back +
       '<button type="button" class="cj-btn cj-fg" aria-pressed="' + !off + '"><span data-lang="en" data-fg data-on="Furigana on" data-off="Furigana off">Furigana ' + (off ? "off" : "on") + '</span>' +
       '<span data-lang="ja" data-fg data-on="ふりがな ON" data-off="ふりがな OFF">ふりがな ' + (off ? "OFF" : "ON") + '</span></button></div>';
     root.innerHTML = h + '<div class="cj-main"></div>';

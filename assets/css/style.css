@@ -1747,3 +1747,10 @@ ruby rt { font-size: 0.5em; }
 .legal-table th { width: 34%; font-weight: 700; }
 @media (max-width: 600px) { .legal-table th, .legal-table td { display: block; width: auto; padding: 6px 0; } .legal-table td { border-top: 0; padding-bottom: 14px; } }
 .pw-box .pw-legal { font-size: 12px; margin: 12px 0 0; } .pw-box .pw-legal a { color: var(--muted); }
+/* conjunction practice inside the level pages (her ask 1-2) */
+.cj-level { margin: 40px 0 8px; }
+.cj-level h2 { font-size: 22px; margin: 0 0 6px; }
+.cj-level-lead { font-size: 14px; line-height: 1.8; color: var(--muted); margin: 0 0 8px; }
+.cj-level-lead a { color: var(--ink); font-weight: 700; white-space: nowrap; }
+.cj-up { margin: 0 0 10px; font-size: 14px; }
+.cj-up a { color: var(--ink); font-weight: 700; text-decoration: none; }
